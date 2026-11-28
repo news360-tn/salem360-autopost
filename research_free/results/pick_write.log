@@ -1,6 +1,22 @@
-writing [N]: ஏற்காடில் குவிந்த சுற்றுலா பயணியர்
+writing [N]: வீடு முன் நிறுத்திய  லாரி திருட்டு
+writing [N]: பிறந்த 5 குழந்தைகளுக்கு  மோதிரம் அணிவித்த எம்.பி.,
+writing [N]: தொடர்ந்து குற்றங்கள் 2 பேருக்கு குண்டாஸ்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,91 +27,172 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok groq/openai/gpt-oss-120b (6s)
-attempt 1 groq/openai/gpt-oss-120b: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-ok groq/qwen/qwen3.8-27b (5s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (1s)
-factcheck by groq/qwen/qwen3.8-27b: 3 problems
-  Headline and multiple sections use the word 'பெருமொழி' (fame/praise) instead of 'பெருமொழி' (crowd/rush) or 'பெருமொழி' is a typo for 'பெருமொழி' which is not the correct term for a crowd; the article says 'குவிந்த' (gathered/crowded). The word 'பெருமொழி' means 'fame' or 'praise', which is factually incorrect in this context.
-  The phrase 'சூழல் சுற்றுலா, அண்ணா, ஏரி பூங்காக்கள்' in the reel_script and caption is ungrammatical and unclear. The article lists 'சூழல் சுற்றுலா' (Ecotourism) as a category or place, but the draft mixes it awkwardly with 'அண்ணா' (Anna) and 'ஏரி பூங்காக்கள்' (Lake Parks) without clear separation or context, making the sentence structure broken.
-  The slide title 'பார்வையிடும்' is an incomplete verb form (meaning 'viewing' or 'to view') and is not a proper noun or complete phrase for a slide title, making it grammatically awkward.
-attempt 2 groq/qwen/qwen3.8-27b: 3 problems
-  fact-check: Headline and multiple sections use the word 'பெருமொழி' (fame/praise) instead of 'பெருமொழி' (crowd/rush) or 'பெருமொழி' is a typo for 'பெருமொழி' which is not the correct term for a crowd; the article says 'குவிந்த' (gathered/crowded). The word 'பெருமொழி' means 'fame' or 'praise', which is factually incorrect in this context.
-  fact-check: The phrase 'சூழல் சுற்றுலா, அண்ணா, ஏரி பூங்காக்கள்' in the reel_script and caption is ungrammatical and unclear. The article lists 'சூழல் சுற்றுலா' (Ecotourism) as a category or place, but the draft mixes it awkwardly with 'அண்ணா' (Anna) and 'ஏரி பூங்காக்கள்' (Lake Parks) without clear separation or context, making the sentence structure broken.
-  fact-check: The slide title 'பார்வையிடும்' is an incomplete verb form (meaning 'viewing' or 'to view') and is not a proper noun or complete phrase for a slide title, making it grammatically awkward.
+ok groq/qwen/qwen3.8-27b (3s)
+attempt 1 groq/qwen/qwen3.8-27b: 1 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  slide 3 line 1 is cut off mid-phrase ('ட துணை செயலர் சம்பத்') - write a complete short phrase
+  reel_script has 57 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('ாவட்ட துணை செயலர் சம்பத்') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): இளம்பிள்ளை ('அதை, என் நண்பரான, இளம்பிள்ளையை சேர்ந்த மணிகண்டன் ஓட்டி வந்தா')
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  reel_script says 'விடுமுறை நாளில்' (on a holiday) and the headline/caption frame the crowd as holiday-driven, but the article only says tourists gather on holidays generally and does not state that today (Nov 28) was a holiday
-  reel_script omits the places 'ஜென்ஸ் சீட்' and 'பொட்டானிக்கல் கார்டன' that the article lists among the places tourists visited
-  reel_script says tourists 'பக்கோடா பாயின்ட், சேர்வராயன் கோவிலுக்கும் சென்றனர்' (went to) while the article only says they saw/enjoyed these places, a slight wording change in the reel_script that adds a movement claim not in the article
-  reel_script says 'ஏராளமானோர் ஏற்காடுக்கு வந்தனர்' while the article's sentence is about crowds gathering, and the reel_script's 'பலர் வந்து செல்கின்றனர்' (many come and go daily) is drawn from a different sentence than the 'ஏராளமான' wording, a mild mixing that is not a clear factual error
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: reel_script says 'விடுமுறை நாளில்' (on a holiday) and the headline/caption frame the crowd as holiday-driven, but the article only says tourists gather on holidays generally and does not state that today (Nov 28) was a holiday
-  fact-check: reel_script omits the places 'ஜென்ஸ் சீட்' and 'பொட்டானிக்கல் கார்டன' that the article lists among the places tourists visited
-  fact-check: reel_script says tourists 'பக்கோடா பாயின்ட், சேர்வராயன் கோவிலுக்கும் சென்றனர்' (went to) while the article only says they saw/enjoyed these places, a slight wording change in the reel_script that adds a movement claim not in the article
-  fact-check: reel_script says 'ஏராளமானோர் ஏற்காடுக்கு வந்தனர்' while the article's sentence is about crowds gathering, and the reel_script's 'பலர் வந்து செல்கின்றனர்' (many come and go daily) is drawn from a different sentence than the 'ஏராளமான' wording, a mild mixing that is not a clear factual error
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The article never gives the calendar dates 27 and 28 November; it says the birthday celebration was 'நேற்று முன்தினம்' (the day before yesterday) and the ring ceremony was 'நேற்று' (yesterday), so the specific dates in reel_script, slides_spec and caption are invented.
+  The reel_script says the 5 babies were born in Mettur, which matches the article, but the slides_spec and caption repeat the same invented dates, so the 'எப்போது நடந்தது?' slide and the caption's 'நாள்' line are unsupported.
+  The reel_script calls Selvaganapathi 'நாடாளுமன்ற உறுப்பினர்' (Member of Parliament) in the body while the article's 'எம்.பி.' is used; this is consistent, so no problem there, but the caption's English footer line 'Babies given rings by Salem MP in Mettur' is outside the checked fields and is therefore not a problem.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The article never gives the calendar dates 27 and 28 November; it says the birthday celebration was 'நேற்று முன்தினம்' (the day before yesterday) and the ring ceremony was 'நேற்று' (yesterday), so the specific dates in reel_script, slides_spec and caption are invented.
+  fact-check: The reel_script says the 5 babies were born in Mettur, which matches the article, but the slides_spec and caption repeat the same invented dates, so the 'எப்போது நடந்தது?' slide and the caption's 'நாள்' line are unsupported.
+  fact-check: The reel_script calls Selvaganapathi 'நாடாளுமன்ற உறுப்பினர்' (Member of Parliament) in the body while the article's 'எம்.பி.' is used; this is consistent, so no problem there, but the caption's English footer line 'Babies given rings by Salem MP in Mettur' is outside the checked fields and is therefore not a problem.
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 0 problems
 claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script and slides_spec state Jayaprakash's age as 39, which is in the article, so no issue there; however the reel_script says 'இரு நாட்களுக்கு முன்' lorry was missing, which matches the article.
+  Caption and reel_script say the lorry was parked 'வீட்டு அருகே' while headline says 'வீடு முன் நின்ற' — consistent with article, no issue.
+  slides_spec 'சந்தேகம்' slide and reel_script wrongly imply suspicion of Manikandan; the article only reports the tyre change, and the draft's 'லாரியை ஓட்டி வந்து வீட்டு அருகே நிறுத்தினார்' is accurate, but the draft never states that the complaint was about theft by Manikandan, which is not claimed — no invented fact here.
+  Caption adds the English line 'Salem lorry stolen from house, police probe | Salem news' which is a translation of the headline and is not a factual claim.
+  Ungrammatical/unclear Tamil: slides_spec line 'இளம்பிள்ளையைச் சேர்ந்தவர் மணிகண்டன்' duplicates the earlier point rather than being wrong; 'நண்பர் மணிகண்டன் லாரியை ஓட்டி வந்தார்' is clear.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script and slides_spec state Jayaprakash's age as 39, which is in the article, so no issue there; however the reel_script says 'இரு நாட்களுக்கு முன்' lorry was missing, which matches the article.
+  fact-check: Caption and reel_script say the lorry was parked 'வீட்டு அருகே' while headline says 'வீடு முன் நின்ற' — consistent with article, no issue.
+  fact-check: slides_spec 'சந்தேகம்' slide and reel_script wrongly imply suspicion of Manikandan; the article only reports the tyre change, and the draft's 'லாரியை ஓட்டி வந்து வீட்டு அருகே நிறுத்தினார்' is accurate, but the draft never states that the complaint was about theft by Manikandan, which is not claimed — no invented fact here.
+  fact-check: Caption adds the English line 'Salem lorry stolen from house, police probe | Salem news' which is a translation of the headline and is not a factual claim.
+  fact-check: Ungrammatical/unclear Tamil: slides_spec line 'இளம்பிள்ளையைச் சேர்ந்தவர் மணிகண்டன்' duplicates the earlier point rather than being wrong; 'நண்பர் மணிகண்டன் லாரியை ஓட்டி வந்தார்' is clear.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  slide 3 line 1 is cut off mid-phrase ('துணைச் செயலர் சம்பத்') - write a complete short phrase
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('ட்ட துணைச் செயலர் சம்பத்') - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+real photo: no picture on the source page -> AI pictures
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
-real photo: vision check out of free quota
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 71 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 71 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Huge crowd of tourists gathers at Yercau'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0031","first":"RN-371"}
+ok anthropic/claude-haiku-5-5
+images made: 2 for 'Two men booked under Goonda Act for repe'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0203","first":"RN-372"}
 posting job started at once
+real photo: no picture on the source page -> AI pictures
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 71 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 71 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Salem MP gives rings to 5 babies born at'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0203","first":"RN-373"}
+real photo: no picture on the source page -> AI pictures
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 71 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 71 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Lorry parked outside house in Salem stol'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0203","first":"RN-374"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/tourists-throng-yercaud/4388897
-candidate filter: collected=1
-to write: 1 Salem district candidates (max 1 stories)
-round: top 1 of 1 candidates
-candidates waiting: 1 Salem; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/tourists-thro
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/truck-parked-in-front-of-house-stolen/4389026
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/kundas-for-2-more-consecutive-crimes/4389041
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/mp-wears-ring-for-5-newborns/4389039
+candidate filter: collected=3
+to write: 3 Salem district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Salem; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min
-filed: 1 Salem district stories (target 1), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":0} 
-stories: 1
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
