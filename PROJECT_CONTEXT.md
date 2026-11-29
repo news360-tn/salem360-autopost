@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-29 | `fddcf8d` | history reel on this page (owner 29 Nov: "history reels as all pages") - one sourced story a day at 07:15 IST, made here because this repository holds the page's Instagram and Facebook access; the same job as on the Namakkal page (history/, lanes/), the news voice, no approval hold; the watchdog starts it when GitHub skips the schedule |
+| 2026-11-29 | `2a679a0` | stories shared / Instagram pause |
 | 2026-11-29 | `4e37459` | POCSO news names nobody and tells only the town (owner 29 Nov) - the writer rule (research_free/rules.md), a check that sends a story with a name, an age in brackets or a village / street / school back to be rewritten and holds it if it stays (research_free/pocso.py, validate.py); the news reader is never on news about a sexual offence |
 | 2026-11-29 | `071bf0d` | stories shared / Instagram pause |
 | 2026-11-29 | `9f1e440` | stories shared / Instagram pause |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-29 | `21b0d64` | facebook RN-370 |
 | 2026-11-29 | `ca2d018` | posted RN-370 |
 | 2026-11-29 | `28a442c` | stories shared / Instagram pause |
-| 2026-11-29 | `4906905` | stories shared / Instagram pause |
-| 2026-11-29 | `bb4de71` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
