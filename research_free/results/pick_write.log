@@ -1,32 +1,11 @@
-writing [N]: சைக்கிளில் டில்லி பயணம்: ஆத்தூரில் வரவேற்பு
-writing [N]: கால்வாய் கட்ட திட்டம் தனியார் நிலத்தால் சிக்கல்
-writing [N]: நீதிமன்றம் பிடிவாரன்ட் 2 பேர் சுற்றிவளைப்பு
+writing [N]: அரசு பள்ளி மாணவர்களின் ஆரோக்கியத்தை மேம்படுத்த புதிய திட்டம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -39,147 +18,159 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-ok groq/qwen/qwen3.8-27b (4s)
-attempt 1 groq/qwen/qwen3.8-27b: 2 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 26 ('தொடர்ந்து டில்லி செல்ல, காரைக்கால் துறைமுகத்துக்கு ரோந்து கப')
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+writing [N]: ஜன., 21ல் கள் இறக்கி சந்தைப்படுத்த முடிவு
+writing [N]: காவிரியில் ஆகாயத்தாமரைகள் உடனே அகற்ற வலியுறுத்தல்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (3s)
+attempt 1 groq/qwen/qwen3.8-27b: 1 problems
+  reel_script has 56 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok gemini/gemini-3-flash-preview (9s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  not grounded: location 'மாநகரம்' is not in the article
-  hl1 (the first headline on screen) must name the place 'சேலம் மாநகரம்', e.g. 'சேலம் மாநகரம்: ...' or 'சேலம் மாநகரம்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('சேலம்: சேலம், பொன்னம்மாபேட்டை அண்ணா நகர், 4வது தெருவை சேர்ந்')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 6 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 90 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('அரசு பள்ளி மாணவர்களின் ஆரோக்கியத்தை மேம்படுத்த புதிய திட்டம் - அதிகாரிகள் தகவல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'ஓமலூர்', e.g. 'ஓமலூர்: ...' or 'ஓமலூர்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('இதற்காக தமிழக அரசு ரூ.1 கோடியே 60 லட்சம் நிதி ஒதுக்கீடு செய்')
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok gemini/gemini-3.5-flash (31s)
-attempt 1 gemini/gemini-3.5-flash: 2 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  not grounded: location 'மாநகரம்' is not in the article
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 27 ('கடந்த, 27ல் காரைக்கால் துறைமுகத்தில், இப்பயணத்தை தொடங்கினோம்')
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl1 (the first headline on screen) must name the place 'பொன்னம்மாபேட்டை', e.g. 'பொன்னம்மாபேட்டை: ...' or 'பொன்னம்மாபேட்டை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('சேலம்: சேலம், பொன்னம்மாபேட்டை அண்ணா நகர், 4வது தெருவை சேர்ந்'); சின்னதிருப்பதி ('அதேபோல் சின்னதிருப்பதி, குருக்கள் காலனியை சேர்ந்த ஸ்ரீநாத், ')
+  reel_script has 95 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('அரசு பள்ளி மாணவர்களின் ஆரோக்கியத்தை மேம்படுத்த புதிய திட்டம் - அதிகாரிகள் தகவல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  slides must have 3 or 4 items
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script says the drain construction 'is stalled' (தடைபட்டுள்ளது), while the article only describes a difficulty/problem (சிக்கல்) in construction; 'stalled' overstates the article's claim.
-  The reel_script and caption say the 150 houses belong to 'பனமரத்துப்பட்டி ஊராட்சி, தம்மநாயக்கன்பட்டி ஊராட்சியின் மேல் காலனி' — the article states the colony is in Thammanayakkanpatti panchayat under Panamarathupatti; the draft attributes the colony to both panchayats in a confusing, partly inaccurate way.
-  The caption's 'பாதிப்பு: 150 வீடுகள்' labels the 150 houses as affected, which the article does not state; the article only says the houses lack drainage facilities.
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script says the drain construction 'is stalled' (தடைபட்டுள்ளது), while the article only describes a difficulty/problem (சிக்கல்) in construction; 'stalled' overstates the article's claim.
-  fact-check: The reel_script and caption say the 150 houses belong to 'பனமரத்துப்பட்டி ஊராட்சி, தம்மநாயக்கன்பட்டி ஊராட்சியின் மேல் காலனி' — the article states the colony is in Thammanayakkanpatti panchayat under Panamarathupatti; the draft attributes the colony to both panchayats in a confusing, partly inaccurate way.
-  fact-check: The caption's 'பாதிப்பு: 150 வீடுகள்' labels the 150 houses as affected, which the article does not state; the article only says the houses lack drainage facilities.
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  reel_script says the Nerunjipettai dam water power station stores water all year round; article says the dam (கதவணை நீர்மின் நிலையம்) holds water all year, which matches, but the reel_script phrase 'நீர்மின் நிலையத்தில் ஆண்டு முழுதும் தண்ணீர் தேக்கி' is fine; however the reel_script states the public 'வலியுறுத்தியுள்ளனர்' to officials, adding 'அதிகாரிகளிடம்' in slides_spec, which is not in the article
+  reel_script sentence 'மாசடைந்த நீரால் குடிநீரால் மக்களுக்கு பாதிப்பு ஏற்படும் அபாயம் உள்ளது' is ungrammatical and repeats 'குடிநீரால' awkwardly, making the meaning unclear
+  slides_spec and caption say the 4 schemes serve 'Idappadi, Konganapuram, Magudanchavadi' areas as beneficiaries; the article lists these as union combined water schemes, so the 'பயனடைகின்றன' framing is a slight reinterpretation, and reel_script claims Irumbalai, Idappadi municipality and Poolampatti town panchayat are among the 4 schemes while also listing 'உள்ளிட்ட' which is acceptable, but the slide 'இடைப்பாடி, கொங்கணாபுரம், மகுடஞ்சாவடி பகுதிகள்' omits Irumbalai and Idappadi municipality, which is incomplete
+  reel_script omits the article's note that the water is pumped ('பம்பிங்') from the dam to supply residents; it does mention pumping, so this is acceptable, but the slide 'ஏன் ஆபத்து?' says 'அங்கிருந்து 4 திட்டங்கள் மூலம் குடிநீர் வினியோகம்' which is fine
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: reel_script says the Nerunjipettai dam water power station stores water all year round; article says the dam (கதவணை நீர்மின் நிலையம்) holds water all year, which matches, but the reel_script phrase 'நீர்மின் நிலையத்தில் ஆண்டு முழுதும் தண்ணீர் தேக்கி' is fine; however the reel_script states the public 'வலியுறுத்தியுள்ளனர்' to officials, adding 'அதிகாரிகளிடம்' in slides_spec, which is not in the article
+  fact-check: reel_script sentence 'மாசடைந்த நீரால் குடிநீரால் மக்களுக்கு பாதிப்பு ஏற்படும் அபாயம் உள்ளது' is ungrammatical and repeats 'குடிநீரால' awkwardly, making the meaning unclear
+  fact-check: slides_spec and caption say the 4 schemes serve 'Idappadi, Konganapuram, Magudanchavadi' areas as beneficiaries; the article lists these as union combined water schemes, so the 'பயனடைகின்றன' framing is a slight reinterpretation, and reel_script claims Irumbalai, Idappadi municipality and Poolampatti town panchayat are among the 4 schemes while also listing 'உள்ளிட்ட' which is acceptable, but the slide 'இடைப்பாடி, கொங்கணாபுரம், மகுடஞ்சாவடி பகுதிகள்' omits Irumbalai and Idappadi municipality, which is incomplete
+  fact-check: reel_script omits the article's note that the water is pumped ('பம்பிங்') from the dam to supply residents; it does mention pumping, so this is acceptable, but the slide 'ஏன் ஆபத்து?' says 'அங்கிருந்து 4 திட்டங்கள் மூலம் குடிநீர் வினியோகம்' which is fine
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 99 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'ஓமலூர்', e.g. 'ஓமலூர்: ...' or 'ஓமலூர்-இல் ...' - viewers share news of their own area
+hl1 shortened at a natural break: 'அரசு பள்ளி மாணவர்களுக்கு புதிய சுகாதார திட்டம்' -> 'அரசு பள்ளி மாணவர்களுக்கு சுகாதார திட்டம்'
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 51 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The headline and reel_script say the arrested people were in Ponnammapettai (பொன்னம்மாபேட்டையில்), but the article only gives Ponnammapettai as the home address of Ranjith; Sreenath is from Chinnathirupathi, and the arrests were not stated to have happened in Ponnammapettai.
-  The reel_script calls Sreenath's case a drug case and the slides say he was accused of selling drug tablets; the article says he was accused of selling 'போதை மாத்திரை' (drug tablets), which matches, so this is consistent. However, the reel_script says 'இருவரும்... நீதிமன்ற பிடிவாரன்ட் பிறப்பித்தது' correctly, but the reel_script describes both as 'இளைஞர்' (youth), which is not stated in the article for the age-based wording beyond ages 30 and 28 (minor wording, not a factual error).
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The headline and reel_script say the arrested people were in Ponnammapettai (பொன்னம்மாபேட்டையில்), but the article only gives Ponnammapettai as the home address of Ranjith; Sreenath is from Chinnathirupathi, and the arrests were not stated to have happened in Ponnammapettai.
-  fact-check: The reel_script calls Sreenath's case a drug case and the slides say he was accused of selling drug tablets; the article says he was accused of selling 'போதை மாத்திரை' (drug tablets), which matches, so this is consistent. However, the reel_script says 'இருவரும்... நீதிமன்ற பிடிவாரன்ட் பிறப்பித்தது' correctly, but the reel_script describes both as 'இளைஞர்' (youth), which is not stated in the article for the age-based wording beyond ages 30 and 28 (minor wording, not a factual error).
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
 real photo: vision check out of free quota
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
 ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script says the local panchayat 'decided' to build the drain; the article only says the panchayat (ஊராட்சி) is building it with a survey done, not that a decision was announced — minor wording change, but the reel_script also says 'ஊராட்சி நிர்வாகம் கழிவுநீர் கால்வாய் கட்ட முடிவு செய்தது', which is a slight addition not in the article.
-  The reel_script states the 150 houses lack a way for sewage and rainwater to drain ('வழியின்றி தவிக்கின்றனர்'), which adds an emotional claim ('suffering') not stated in the article.
-  The reel_script says people made the demand 'வைத்துள்ளனர்' and calls it a 'கோரிக்கை' — acceptable, but the slide text 'பணி தடை' (work blocked) in hl2 is an overstatement; the article only says the drain construction faces a problem (சிக்கல்), not that work is halted.
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script says the local panchayat 'decided' to build the drain; the article only says the panchayat (ஊராட்சி) is building it with a survey done, not that a decision was announced — minor wording change, but the reel_script also says 'ஊராட்சி நிர்வாகம் கழிவுநீர் கால்வாய் கட்ட முடிவு செய்தது', which is a slight addition not in the article.
-  fact-check: The reel_script states the 150 houses lack a way for sewage and rainwater to drain ('வழியின்றி தவிக்கின்றனர்'), which adds an emotional claim ('suffering') not stated in the article.
-  fact-check: The reel_script says people made the demand 'வைத்துள்ளனர்' and calls it a 'கோரிக்கை' — acceptable, but the slide text 'பணி தடை' (work blocked) in hl2 is an overstatement; the article only says the drain construction faces a problem (சிக்கல்), not that work is halted.
-hl1 shortened at a natural break: 'பனமரத்துப்பட்டியில் கால்வாய் கட்டுவதில் சிக்கல்' -> 'பனமரத்துப்பட்டியில் கட்டுவதில் சிக்கல்'
+  The draft's reel_script and caption say the 4 water schemes (இரும்பாலை, இடைப்பாடி நகராட்சி, பூலாம்பட்டி டவுன் பஞ்சாயத்து, இடைப்பாடி-கொங்கணாபுரம்-மகுடஞ்சாவடி ஒன்றிய கூட்டு குடிநீர்) are a fact in the reel and caption, but the article lists them; this matches, so no issue here, but the reel_script says 'இரும்பாலை... ஆகியவை ஆகும்' which is accurate. However, the reel_script's first sentence says the water is 'இடைப்பாடி அருகே' - the article places the dam at பூலாம்பட்டி, which the draft does mention; the location 'இடைப்பாடி அருகே' is not stated in the article and is an unsupported location claim.
+  The caption's footer line in English ('Water hyacinth in Cauvery at Idappadi dam, drinking water risk | Salem news') is an English summary that adds the word 'dam' and 'Salem news'; 'dam' is a description not stated in the article for the water body itself, and is an unsupported characterization of the location.
+  The reel_script states the water is 'பம்பிங் மூலம்' delivered 'ஆண்டு முழுவதும்' and the reel says the dam is a 'நெருஞ்சிப்பேட்டை கதவணை நீர்மின் நிலையத்தில்' - the article says the dam is across the Cauvery and the water is held in it; saying the 'நீர்மின் நிலையத்தில்' stores water is consistent, but the slide_spec loc field 'பூலாம்பட்டி, இடைப்பாடி' adds Idappadi as a location for the water body beyond the article's Idappadi town reference, which is acceptable.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The draft's reel_script and caption say the 4 water schemes (இரும்பாலை, இடைப்பாடி நகராட்சி, பூலாம்பட்டி டவுன் பஞ்சாயத்து, இடைப்பாடி-கொங்கணாபுரம்-மகுடஞ்சாவடி ஒன்றிய கூட்டு குடிநீர்) are a fact in the reel and caption, but the article lists them; this matches, so no issue here, but the reel_script says 'இரும்பாலை... ஆகியவை ஆகும்' which is accurate. However, the reel_script's first sentence says the water is 'இடைப்பாடி அருகே' - the article places the dam at பூலாம்பட்டி, which the draft does mention; the location 'இடைப்பாடி அருகே' is not stated in the article and is an unsupported location claim.
+  fact-check: The caption's footer line in English ('Water hyacinth in Cauvery at Idappadi dam, drinking water risk | Salem news') is an English summary that adds the word 'dam' and 'Salem news'; 'dam' is a description not stated in the article for the water body itself, and is an unsupported characterization of the location.
+  fact-check: The reel_script states the water is 'பம்பிங் மூலம்' delivered 'ஆண்டு முழுவதும்' and the reel says the dam is a 'நெருஞ்சிப்பேட்டை கதவணை நீர்மின் நிலையத்தில்' - the article says the dam is across the Cauvery and the water is held in it; saying the 'நீர்மின் நிலையத்தில்' stores water is consistent, but the slide_spec loc field 'பூலாம்பட்டி, இடைப்பாடி' adds Idappadi as a location for the water body beyond the article's Idappadi town reference, which is acceptable.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script says the Nerunjipettai dam's stored water is pumped out as drinking water, but the article does not say the water is pumped from the dam itself — this is consistent. However, the reel_script says the 4 schemes are 'இதில் அடங்கும்' (included in this), which is fine; no clear error there.
+  slides_spec slide title 'எந்தெந்த' is an incomplete, ungrammatical heading (meaning 'which ones' with no noun), so it does not have a clear meaning in Tamil.
+  The reel_script and caption describe 'சேலம் த்ரீ சிக்ஸ்டி' follow line only as allowed, but the slides_spec 'loc' value 'பூலாம்பட்டி, இடைப்பாடி' adds Idappadi as a location, which is consistent with the article; no issue there.
+  The caption's 4-scheme list omits the 'Idappadi' etc. grouping distinction only in formatting; no factual error found beyond the items already listed.
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script says the Nerunjipettai dam's stored water is pumped out as drinking water, but the article does not say the water is pumped from the dam itself — this is consistent. However, the reel_script says the 4 schemes are 'இதில் அடங்கும்' (included in this), which is fine; no clear error there.
+  fact-check: slides_spec slide title 'எந்தெந்த' is an incomplete, ungrammatical heading (meaning 'which ones' with no noun), so it does not have a clear meaning in Tamil.
+  fact-check: The reel_script and caption describe 'சேலம் த்ரீ சிக்ஸ்டி' follow line only as allowed, but the slides_spec 'loc' value 'பூலாம்பட்டி, இடைப்பாடி' adds Idappadi as a location, which is consistent with the article; no issue there.
+  fact-check: The caption's 4-scheme list omits the 'Idappadi' etc. grouping distinction only in formatting; no factual error found beyond the items already listed.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'NCC cyclists on Delhi trip welcomed at A'
 ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0650","first":"RN-379"}
+image match: False The photo shows students doing outdoor physical exercises or drill, not a school health scheme event or medical checkup.
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'New school health scheme for govt school'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0807","first":"RN-382"}
 posting job started at once
 real photo: no picture on the source page -> AI pictures
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Drain construction hits snag over privat'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0650","first":"RN-380"}
+images made: 2 for 'Salem: Toddy tapping and sale across Tam'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0807","first":"RN-383"}
 real photo: no picture on the source page -> AI pictures
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Salem city: 2 arrested on court arrest w'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0650","first":"RN-381"}
+images made: 2 for 'Water hyacinth in Kaveri at Idappadi thr'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0807","first":"RN-384"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/canal-project-hit-by-private-land/4389038
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/court-summons-2-on-bail/4389048
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/bicycle-ride-to-delhi-welcome-to-athoor/4389044
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/urge-immediate-removal-of-sky-trees-in-cauvery/4389045
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/decided-to-launch-on-21st-january/4389035
+manual link added: https://www.dailythanthi.com/news/tamilnadu/new-scheme-to-improve-health-of-government-school-students-officials-inform
 candidate filter: collected=3
 to write: 3 Salem district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Salem; time left 79 min
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/new-scheme-to-im
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+auto images: 1 of 1 stories ({'pollinations': 3})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+auto images: 1 of 1 stories ({'pollinations': 5})
+auto images: 1 of 1 stories ({'pollinations': 7})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
 filed: 3 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
