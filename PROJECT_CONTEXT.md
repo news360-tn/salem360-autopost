@@ -87,6 +87,19 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-29 | `889c060` | Safe first: Facebook 8 news a day an hour apart on the six limited pages (urgent news spaced too, owner news first); YouTube never above 10 uploads in a rolling 24 hours on the capped channels, no wasted tries after a refusal, the real reason for a 403 |
+| 2026-11-29 | `26019f9` | powercut: notices written |
+| 2026-11-29 | `c1312b3` | stories shared / Instagram pause |
+| 2026-11-29 | `910ecf4` | stories shared / Instagram pause |
+| 2026-11-29 | `509272f` | pick: written and posted |
+| 2026-11-29 | `38eda2b` | stories shared / Instagram pause |
+| 2026-11-29 | `3654fde` | autofix: corrected held news |
+| 2026-11-29 | `165964f` | stories shared / Instagram pause |
+| 2026-11-29 | `2f0cbdd` | stories shared / Instagram pause |
+| 2026-11-29 | `60badde` | stories shared / Instagram pause |
+| 2026-11-29 | `d5f3202` | stories shared / Instagram pause |
+| 2026-11-29 | `a3b4614` | facebook RN-388 |
+| 2026-11-29 | `fc9c756` | posted RN-388 |
 | 2026-11-29 | `280c47e` | Facebook news caption names its source (owner 29 Nov): it ended with the stray heading line and named no source on every news - the short text took the heading instead of the Source line |
 | 2026-11-29 | `1c8e579` | stories shared / Instagram pause |
 | 2026-11-29 | `f7e3ba5` | pick: picked news saved |
@@ -104,17 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-29 | `daf9098` | stories shared / Instagram pause |
 | 2026-11-29 | `18be820` | stories shared / Instagram pause |
 | 2026-11-29 | `1b4f7ba` | stories shared / Instagram pause |
-| 2026-11-29 | `d40ebb8` | stories shared / Instagram pause |
-| 2026-11-29 | `7f00cb2` | pick: written and posted |
-| 2026-11-29 | `8561b88` | facebook RN-386 |
-| 2026-11-29 | `102cdc5` | posted RN-386 |
-| 2026-11-29 | `a260def` | stories shared / Instagram pause |
-| 2026-11-29 | `6a87e84` | stories shared / Instagram pause |
-| 2026-11-29 | `75eeed4` | stories shared / Instagram pause |
-| 2026-11-29 | `21ddf3c` | stories shared / Instagram pause |
-| 2026-11-29 | `4f3a28b` | stories shared / Instagram pause |
-| 2026-11-29 | `84c6fd3` | pick: picked news saved |
-| 2026-11-29 | `ca59db1` | pick: picked news saved |
-| 2026-11-29 | `717543a` | pick: list sent |
-| 2026-11-29 | `6e45762` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
