@@ -87,6 +87,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-29 | `e0ddd80` | Captions: the word for evidence is no longer deleted (owner 29 Nov - Coimbatore RN-806 went out as a broken line); only its use as a source label is removed or reported |
+| 2026-11-29 | `858e509` | stories shared / Instagram pause |
+| 2026-11-29 | `46a0ac5` | stories shared / Instagram pause |
+| 2026-11-29 | `ecb37dc` | stories shared / Instagram pause |
 | 2026-11-29 | `7aec336` | Backend Add news: a news added in the backend is started by hand - it posts at once, no gap (owner 28 Nov rule for manual news; 29 Nov Coimbatore RN-806 waited in line) |
 | 2026-11-29 | `7db9ecb` | stories shared / Instagram pause |
 | 2026-11-29 | `3db2295` | stories shared / Instagram pause |
@@ -113,8 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-29 | `3c08e08` | posted RN-371 |
 | 2026-11-29 | `2d15df5` | stories shared / Instagram pause |
 | 2026-11-29 | `fc50326` | stories shared / Instagram pause |
-| 2026-11-29 | `8ff5624` | stories shared / Instagram pause |
-| 2026-11-29 | `1adfb14` | stories shared / Instagram pause |
-| 2026-11-29 | `8f62e4f` | facebook RN-373 |
-| 2026-11-29 | `7a6fcad` | posted RN-373 |
 <!-- recent-changes:end -->
