@@ -3,7 +3,7 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Nov/30/சேலம்-வழியாக-இயக்கப்படும்-ஹைதராபாத்-மங்களூரு-சிறப்பு-ரயில்-சேவை-நீட்டிப்பு",
+  "manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Nov/30/சேலம்-புத்தகத்-திருவிழாவுக்கு-பள்ளி-மாணவா்கள்-ஆா்வமுடன்-வருகை",
   "candidate filter: collected=1",
   "to write: 1 Salem district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
@@ -11,7 +11,7 @@
   "try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min",
   "filed: 1 Salem district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
@@ -21,11 +21,8 @@
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3-flash-preview (11s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "ok groq/openai/gpt-oss-120b (7s)",
@@ -37,82 +34,83 @@
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok groq/qwen/qwen3.8-27b (0s)",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok groq/qwen/qwen3.8-27b (2s)",
+  "ok groq/qwen/qwen3.8-27b (0s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok groq/qwen/qwen3.8-27b (1s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "சேலம் வழியாக ஹைதராபாத் - மங்களூரு சிறப்பு ரயில் ஜனவரி வரை நீட்டிப்பு",
-   "english_headline": "Hyderabad-Mangaluru Central special train via Salem extended till January",
-   "category": "Roads & Transport",
-   "location": "Salem railway division, Salem district",
-   "importance": "High",
+   "tamil_headline": "சேலம் புத்தகத் திருவிழாவில் பள்ளி மாணவர்கள் ஆர்வத்துடன் வருகை",
+   "english_headline": "Students throng Salem book fair in large numbers, buying books on the 4th day",
+   "category": "Education",
+   "location": "Salem city, Salem district",
+   "importance": "Medium",
    "scope": "district",
    "post_to": "Salem 360",
    "slides_spec": {
     "v": 3,
-    "cat": "ரயில் சேவை",
+    "cat": "புத்தகத் திருவிழா",
     "loc": "சேலம்",
-    "hl1": "சேலம் வழியாக சிறப்பு ரயில் நீட்டிப்பு",
-    "hl2": "ஜனவரி 27, 28 வரை",
+    "hl1": "சேலம் புத்தகத் திருவிழா மாணவர் கூட்டம்",
+    "hl2": "டிசம்பர் 7 வரை நடைபெறும்",
     "slides": [
      {
-      "title": "ரயில் நீட்டிப்பு",
+      "title": "திருவிழா விவரம்",
       "lines": [
-       "ஹைதராபாத் - மங்களூரு சென்ட்ரல் வாராந்திர சிறப்பு ரயில்",
-       "சேலம் வழியாக இயக்கப்படுகிறது",
-       "ஜனவரி வரை நீட்டிக்கப்பட்டுள்ளது"
+       "சேலம் மாவட்ட நிர்வாகம் சார்பில் <b>நவம்பர் 27</b> அன்று தொடங்கியது",
+       "டிசம்பர் <b>7</b> வரை நடைபெறும்",
+       "பபாசி உள்ளிட்ட <b>165</b> அரங்குகள் அமைக்கப்பட்டுள்ளன"
       ]
      },
      {
-      "title": "ஹைதராபாத் →",
+      "title": "புத்தகங்கள்",
       "lines": [
-       "டிச. <b>2</b> முதல் ஜன. <b>27</b> வரை, புதன்கிழமைகளில்",
-       "ஹைதராபாத்தில் புதன்கிழமை அதிகாலை <b>4.20</b> மணிக்கு புறப்படும்",
-       "மறுநாள் இரவு <b>9.30</b> மணிக்கு மங்களூரு சென்ட்ரல் சேரும்"
+       "<b>1 லட்சத்துக்கும்</b> மேற்பட்ட புத்தகங்கள் விற்பனைக்கு",
+       "தமிழ், அறிவியல், வரலாறு, பொது அறிவு நூல்கள்",
+       "அறிஞர்களின் படைப்புகளும் உள்ளன"
       ]
      },
      {
-      "title": "மங்களூரு →",
+      "title": "மாணவர் வருகை",
       "lines": [
-       "டிச. <b>3</b> முதல் ஜன. <b>28</b> வரை, வியாழக்கிழமைகளில்",
-       "மங்களூரு சென்ட்ரலில் வியாழக்கிழமை இரவு <b>8</b> மணிக்கு புறப்படும்",
-       "சனிக்கிழமை அதிகாலை <b>4</b> மணிக்கு ஹைதராபாத் சேரும்"
+       "4ஆம் நாளான திங்கள்கிழமை ஏராளமான மாணவர்கள் வருகை",
+       "நாள்தோறும் சுமார் <b>7,000</b> மாணவர்கள் வருகை தர ஏற்பாடு",
+       "மாணவர்களின் கலை நிகழ்ச்சிகளும் போட்டிகளும் நடைபெறுகின்றன"
       ]
      },
      {
-      "title": "வழித்தடம்",
+      "title": "கவனத்திற்கு",
       "lines": [
-       "சேலம், ஈரோடு, திருப்பூர் வழியாக இயக்கப்படும்",
-       "கூட்ட நெரிசலை குறைக்க சிறப்பு ரயில் இயக்கப்படுகிறது",
-       "சேலம் கோட்ட நிர்வாகம் தகவல் வெளியிட்டுள்ளது"
+       "பிடித்த புத்தகங்களை மாணவர்கள் ஆர்வத்துடன் வாங்குகின்றனர்",
+       "புத்தகங்களின் சிறப்புகளை அறிந்து தேர்வு செய்கின்றனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "சேலம் வழியாக ஹைதராபாத் மங்களூரு சிறப்பு ரயில் ஜனவரி வரை நீட்டிக்கப்பட்டுள்ளது. ரயில்களில் கூட்ட நெரிசல் அதிகரிப்பதால் இந்த சிறப்பு ரயில் இயக்கப்படுகிறது. இந்த ரயில் ஹைதராபாத் - மங்களூரு சென்ட்ரல் இடையே வாராந்திர சேவையாக இயக்கப்படும். டிசம்பர் 2 முதல் ஜனவரி 27ஆம் தேதி வரை புதன்கிழமைகளில் ஹைதராபாத்தில் இருந்து ரயில் புறப்படும். ஹைதராபாத்தில் புதன்கிழமை அதிகாலை 4.20 மணிக்கு புறப்படும் ரயில், மறுநாள் இரவு 9.30 மணிக்கு மங்களூரு சென்ட்ரல் சென்றடையும். மறுமார்க்கத்தில் டிசம்பர் 3 முதல் ஜனவரி 28ஆம் தேதி வரை வியாழக்கிழமைகளில் மங்களூரு சென்ட்ரலில் இருந்து ரயில் இயக்கப்படும். வியாழக்கிழமை இரவு 8 மணிக்கு புறப்படும் ரயில், சேலம், ஈரோடு, திருப்பூர் வழியாக சனிக்கிழமை அதிகாலை 4 மணிக்கு ஹைதராபாத் சென்றடையும். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚆 சேலம் வழியாக ஹைதராபாத் - மங்களூரு சிறப்பு ரயில் ஜனவரி வரை நீட்டிப்பு\n\n📰 முழு விவரம்:\nஹைதராபாத் - மங்களூரு சென்ட்ரல் இடையே இயக்கப்படும் வாராந்திர சிறப்பு ரயில் சேவை ஜனவரி வரை நீட்டிக்கப்பட்டுள்ளது. கூட்ட நெரிசலைக் கருத்தில் கொண்டு இந்த ரயில் இயக்கப்படுகிறது. ஹைதராபாத்தில் இருந்து டிசம்பர் 2 முதல் ஜனவரி 27ஆம் தேதி வரை புதன்கிழமைகளில் ரயில் புறப்படும். மங்களூரு சென்ட்ரலில் இருந்து டிசம்பர் 3 முதல் ஜனவரி 28ஆம் தேதி வரை வியாழக்கிழமைகளில் ரயில் புறப்படும்.\n🕓 ஹைதராபாத்: புதன்கிழமை அதிகாலை 4.20 மணி\n🕗 மங்களூரு சென்ட்ரல்: மறுநாள் இரவு 9.30 மணி\n🕗 மங்களூரு சென்ட்ரல்: வியாழக்கிழமை இரவு 8 மணி\n🕓 ஹைதராபாத்: சனிக்கிழமை அதிகாலை 4 மணி\n🛤️ வழித்தடம்: சேலம், ஈரோடு, திருப்பூர் வழியாக இயக்கம்\n📞 தகவல்: தெற்கு ரயில்வே சேலம் கோட்ட நிர்வாகம்\n\nHyderabad Mangaluru special train via Salem extended | Salem news\n📍 சேலம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
-   "prompts": "A long Indian Railways passenger train, painted in the standard livery, stands stationary on the tracks at Salem Junction railway station. The train is the Hyderabad-Mangaluru Central special service. The platform is visible in the foreground with a few passengers waiting, seen from behind or at a distance, wearing casual clothes. The station building and overhead electric lines are visible in the background. The scene is set during daylight hours with clear weather. The camera is positioned at eye level, using a 35 mm lens to capture the length of the train and the station environment. The focus is on the train as the main subject, illustrating the transport news. The atmosphere is calm and typical of a busy railway hub in Salem city. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of the front of the locomotive of the special train at Salem Junction. The engine is coupled to the passenger coaches. The tracks and ballast are clearly visible in the foreground. The background shows the station infrastructure, including concrete pillars and overhead wires. The lighting is natural daylight. The camera is slightly high, looking down at the front of the train to emphasize the machinery and the readiness of the service. This detail shot highlights the specific vehicle mentioned in the news, the special train, without showing any readable text or logos. The scene conveys the operational aspect of the extended railway service. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Nov/30/சேலம்-வழியாக-இயக்கப்படும்-ஹைதராபாத்-மங்களூரு-சிறப்பு-ரயில்-சேவை-நீட்டிப்பு",
-   "published": "2026-11-30T18:35:00.000Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "reel_script": "சேலம் புத்தகத் திருவிழாவில் பள்ளி மாணவர்கள் ஆர்வத்துடன் வந்து புத்தகங்களை வாங்குகின்றனர். சேலம் மாவட்ட நிர்வாகம் சார்பில் இந்தப் புத்தகத் திருவிழா நவம்பர் 27ஆம் தேதி தொடங்கியது. டிசம்பர் 7ஆம் தேதி வரை இது நடைபெறும். தென்னிந்திய புத்தக விற்பனையாளர் மற்றும் பதிப்பாளர் சங்கம் உள்ளிட்ட 165 அரங்குகள் அமைக்கப்பட்டுள்ளன. ஒரு லட்சத்துக்கும் மேற்பட்ட புத்தகங்கள் விற்பனைக்கு வைக்கப்பட்டுள்ளன. 4ஆம் நாளான திங்கள்கிழமை ஏராளமான பள்ளி மாணவர்கள் வந்து புத்தகங்களைப் பார்வையிட்டனர். தமிழ் நூல்கள், கதைகள், அறிவியல், பொது அறிவு, வரலாற்று நூல்கள் ஆகியவற்றை மாணவர்கள் ஆர்வத்துடன் பார்த்தனர். புத்தகங்களின் சிறப்புகளை அறிந்து, தங்களுக்குப் பிடித்தவற்றை வாங்கினர். நாள்தோறும் சுமார் 7,000 மாணவர்கள் வருகை தரும் வகையில் சிறப்பு ஏற்பாடுகள் செய்யப்பட்டுள்ளன. மாணவர்களின் கலை நிகழ்ச்சிகளும் பல்வேறு போட்டிகளும் நடைபெறுகின்றன. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "📚 சேலம் புத்தகத் திருவிழாவில் மாணவர்கள் ஆர்வத்துடன் வருகை\n\n📰 முழு விவரம்:\nசேலம் மாவட்ட நிர்வாகம் சார்பில் புத்தகத் திருவிழா நவம்பர் 27ஆம் தேதி தொடங்கியது. டிசம்பர் 7ஆம் தேதி வரை நடைபெறும். பபாசி உள்ளிட்ட 165 அரங்குகள் அமைக்கப்பட்டு, சுமார் 1 லட்சத்துக்கும் மேற்பட்ட புத்தகங்கள் விற்பனைக்கு வைக்கப்பட்டுள்ளன.\n4ஆம் நாளான திங்கள்கிழமை ஏராளமான பள்ளி மாணவர்கள் வந்து புத்தகங்களைப் பார்வையிட்டனர். தமிழ் நூல்கள், கதைகள், அறிவியல், பொது அறிவு, வரலாற்று நூல்கள், அறிஞர்களின் படைப்புகள் ஆகியவற்றை ஆர்வத்துடன் கண்டு ரசித்தனர். புத்தகங்களின் சிறப்புகளை அறிந்து தங்களுக்குப் பிடித்தவற்றை வாங்கினர்.\n🎭 நாள்தோறும் பள்ளி மாணவர்களின் கலை நிகழ்ச்சிகளும் பல்வேறு போட்டிகளும் நடத்தப்படுகின்றன.\n👥 நாள்தோறும் சுமார் 7,000 மாணவர்கள் வருகை தரும் வகையில் சிறப்பு ஏற்பாடுகள் செய்யப்பட்டுள்ளன.\n\nSalem book fair students visit | Salem news\n📍 சேலம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
+   "prompts": "A large crowd of school students in uniform browses through stacks of books at a bustling book fair stall. The scene is set in an open fairground area in Salem city, characterized by rows of temporary stalls and a busy atmosphere. Dozens of students, seen from behind and at a distance, are gathered around the stalls, some pointing at books while others hold purchased items. The stalls are packed with colorful book covers, though no specific titles are readable. The lighting is bright daylight, casting clear shadows on the ground. The camera is positioned at eye level, using a 35 mm lens to capture the density of the crowd and the organized chaos of the fair. The focus is on the collective action of students engaging with the literature, highlighting the scale of the event with 165 stalls visible in the background. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of a table at a book stall, piled high with neat stacks of Tamil books. The books are arranged in rows, showing various spine colors and sizes, representing literature, science, and history genres. A student's hand, wearing a school uniform sleeve, is seen reaching out to pick up a book from the stack. In the blurred background, other students and stall owners are visible, but out of focus. The lighting is natural daylight, highlighting the texture of the book covers and the paper edges. The camera is slightly high, looking down at the table, using a 35 mm lens to emphasize the abundance of books available for sale. This detail shot captures the core activity of the news: the purchase and selection of books by students. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Nov/30/சேலம்-புத்தகத்-திருவிழாவுக்கு-பள்ளி-மாணவா்கள்-ஆா்வமுடன்-வருகை",
+   "published": "2026-11-30T17:51:01.517Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796065351/salem360/ztrrbonducg1ysyubmtc.jpg",
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796065359/salem360/tfgqjrlr1mf3lbxw0s0g.jpg"
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796072691/salem360/xwxawucob9sukgi2o9q9.jpg",
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796072696/salem360/pkpi2fthvwzp5y9xzmda.jpg"
    ]
   }
  ]
