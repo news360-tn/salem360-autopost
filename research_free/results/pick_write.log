@@ -1,37 +1,16 @@
-writing [N]: பல்லாங்குழியான சாலை
+writing [N]: மேட்டூர் அணை நீர்மட்டம் 62.12 அடியாக உயர்வு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: இன்று மாதா திருவிழா கொடியேற்றம்
-writing [N]: தனியார் வேலை வேண்டுமா? 12ல் அம்மாபேட்டை வாங்க...
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -39,149 +18,161 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+writing [N]: நோய்த்தொற்று அபாயம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: சீரழிந்த கப்பி சாலை; தார்ச்சாலை எப்போது?
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok groq/qwen/qwen3.8-27b (3s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok gemini/gemini-3-flash-preview (8s)
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('சுற்றுலாப் பயணிகள் இக்காட்சியை ரசிக்கின்றனர்..தமிழக, கர்நாடக'); 5 ('சுற்றுலாப் பயணிகள் இக்காட்சியை ரசிக்கின்றனர்..தமிழக, கர்நாடக')
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  numbers not found in the article: 994
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The draft says 'அதிகாரிகள் தீ வைத்து எரிக்கின்றனர்' (officials burn the waste), but the article says the waste is set on fire without naming who does it; attributing the burning to officials is an invented detail.
+  The reel_script says 'சேலம்-ஓமலூர் தேசிய நெடுஞ்சாலையில் நோய்த்தொற்று அபாயம் நிலவுகிறது' and 'நோய்த்தொற்று பரவ அபாயம் உள்ளது', which is a reasonable paraphrase, but the reel_script and slides_spec also repeat the claim that residents and students are affected, consistent with the article; no further issue there.
+  The caption repeats the same invented attribution: 'அதிகாரிகள் இந்தக் குப்பைகளை தீ வைத்து எரிக்கின்றனர்' (officials burn the waste), which is not in the article.
+attempt 1 groq/qwen/qwen3.8-27b: 3 problems
+  fact-check: The draft says 'அதிகாரிகள் தீ வைத்து எரிக்கின்றனர்' (officials burn the waste), but the article says the waste is set on fire without naming who does it; attributing the burning to officials is an invented detail.
+  fact-check: The reel_script says 'சேலம்-ஓமலூர் தேசிய நெடுஞ்சாலையில் நோய்த்தொற்று அபாயம் நிலவுகிறது' and 'நோய்த்தொற்று பரவ அபாயம் உள்ளது', which is a reasonable paraphrase, but the reel_script and slides_spec also repeat the claim that residents and students are affected, consistent with the article; no further issue there.
+  fact-check: The caption repeats the same invented attribution: 'அதிகாரிகள் இந்தக் குப்பைகளை தீ வைத்து எரிக்கின்றனர்' (officials burn the waste), which is not in the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  numbers not found in the article: 994
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('சுற்றுலாப் பயணிகள் இக்காட்சியை ரசிக்கின்றனர்..தமிழக, கர்நாடக'); 5 ('சுற்றுலாப் பயணிகள் இக்காட்சியை ரசிக்கின்றனர்..தமிழக, கர்நாடக'); 3 ('சுற்றுலாப் பயணிகள் இக்காட்சியை ரசிக்கின்றனர்..தமிழக, கர்நாடக')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 58 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  reel_script says the road is 1 km long (ஒரு கிலோமீட்டர் தூரத்துக்கு கப்பி சாலை சீரழிந்து கிடக்கிறது) and says the gravel road itself is damaged; the article says the 1 km of gravel road was laid and the tar road was never built, which is a different framing but arguably acceptable.
+  reel_script states the 10 km trip is needed to get a puncture repaired (பஞ்சர் ஒட்ட 10 கிலோமீட்டர் தூரம் செல்ல வேண்டியுள்ளது) - the article says 10 km travel is needed to repair the puncture, which matches; however the reel_script sentence 'இரவில் விளக்கு வெளிச்சமும் இல்லாததால் வாகனம் ஓட்டுவது சிரமமாக உள்ளது' is acceptable.
+  reel_script places the road as leading to அடிமலைப்பட்டி village at Pothamalai foothills, but the article says the road runs from அடிமலைப்பட்டி to அடிக்காடு, கொசவன் காடு, கரடி காடு and the lake at the Pothamalai foothills; the reel_script omits these destinations, an important detail of the route.
+  The slides_spec line 'இரவில் விளக்கு வெளிச்சமும் இல்லை' is placed under the heading 'ஊராட்சி பதில்' (panchayat response), though it is a villagers' complaint, not a panchayat response; this mixes two different facts/attributions into one slide.
+  The slides_spec line 'அதிகாரிகள் நடவடிக்கை எடுக்க மக்கள் கோரிக்கை' is also under 'ஊராட்சி பதில்', mixing the villagers' demand with the panchayat's response.
+  caption's 'Panamarathupatti damaged gravel road, tar road demand | Salem news' English line is an added English headline line not present in the article (a translation-style line, not a fact error, but an unverified wording addition).
 claude rewrite 1 anthropic/claude-haiku-5-5: 6 problems
-  reel_script has English words (com, gmail, gov, in) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  reel_script has numbers without their meaning (2); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  source/outlet name or link appears: www.
-  numbers not found in the article: 5000
-  known issue english_in_voice: voice script has English words the voice skips (com, gmail, gov, in) - rewrite so it does not happen again
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The caption's event-details line '🕕 நேரம்: மாலை 6:15 மணி' and the summary are consistent, but the caption's '🗓️ நாள்: நவம்பர் 30' is the posting date, which is allowed; however the English line in the caption ('Omalur 135th Annalorpavam Mother's Festival...') is not a Tamil claim and is fine. Main issue: the reel_script and slides say 'டிசம்பர் 8ஆம் தேதி ... தேர்பவணியை தொடங்கி வைப்பார்' and 'டிசம்பர் 9ஆம் தேதி' — the article says 'டிச., 8ல்' and '9ல்' which matches, so no issue there. The article does not mention the day or the date 'நவம்பர் 30' in any way other than posting date, so no issue. Reel script states the festival is held at 'ஆர் சி செட்டிப்பட்டி புனித ராயப்பர் சின்னப்பர் ஆலயத்தில்' which matches. Additional check: the article says 'கொடியேற்ற உள்ளார்' and the draft says 'கொடியேற்றம் செய்வார்' — equivalent. Slide 2 line 'நாளை முதல் தினமும் திருப்பலிகள் நடக்கும்' omits the 'அன்பியங்கள் சார்பில்' detail, which is a minor omission but not a missing key fact (who did what, where, result).
-attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  fact-check: The caption's event-details line '🕕 நேரம்: மாலை 6:15 மணி' and the summary are consistent, but the caption's '🗓️ நாள்: நவம்பர் 30' is the posting date, which is allowed; however the English line in the caption ('Omalur 135th Annalorpavam Mother's Festival...') is not a Tamil claim and is fine. Main issue: the reel_script and slides say 'டிசம்பர் 8ஆம் தேதி ... தேர்பவணியை தொடங்கி வைப்பார்' and 'டிசம்பர் 9ஆம் தேதி' — the article says 'டிச., 8ல்' and '9ல்' which matches, so no issue there. The article does not mention the day or the date 'நவம்பர் 30' in any way other than posting date, so no issue. Reel script states the festival is held at 'ஆர் சி செட்டிப்பட்டி புனித ராயப்பர் சின்னப்பர் ஆலயத்தில்' which matches. Additional check: the article says 'கொடியேற்ற உள்ளார்' and the draft says 'கொடியேற்றம் செய்வார்' — equivalent. Slide 2 line 'நாளை முதல் தினமும் திருப்பலிகள் நடக்கும்' omits the 'அன்பியங்கள் சார்பில்' detail, which is a minor omission but not a missing key fact (who did what, where, result).
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  reel_script adds an unsupported claim that residents complain of accident risk (விபத்துகள் ஏற்படும் அபாயம் உள்ளதாக அப்பகுதி மக்கள் கவலை தெரிவிக்கின்றனர்); the article does not mention accident risk
-  reel_script says complaints were made to 'அதிகாரிகளிடம்' (officials); the article only says complaints were made many times, without naming who they were made to
-  slides_spec slide 3 line 'விபத்துகளை தவிர்க்க நடவடிக்கை தேவை' (action needed to avoid accidents) introduces an accident-prevention claim not in the article
-  caption's 'நிலை' and 'கோரிக்கை' lines are fine, but caption body adds 'மழை பெய்யும் போது' and the reel says 'மழைக்காலங்களில', which is consistent; no further issue there
-attempt 1 gemini/gemini-3-flash-preview: 4 problems
-  fact-check: reel_script adds an unsupported claim that residents complain of accident risk (விபத்துகள் ஏற்படும் அபாயம் உள்ளதாக அப்பகுதி மக்கள் கவலை தெரிவிக்கின்றனர்); the article does not mention accident risk
-  fact-check: reel_script says complaints were made to 'அதிகாரிகளிடம்' (officials); the article only says complaints were made many times, without naming who they were made to
-  fact-check: slides_spec slide 3 line 'விபத்துகளை தவிர்க்க நடவடிக்கை தேவை' (action needed to avoid accidents) introduces an accident-prevention claim not in the article
-  fact-check: caption's 'நிலை' and 'கோரிக்கை' lines are fine, but caption body adds 'மழை பெய்யும் போது' and the reel says 'மழைக்காலங்களில', which is consistent; no further issue there
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 7 problems
-  reel_script has English words (gov, in, tn, tnprivatejobs) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  reel_script has numbers without their meaning (2); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  source/outlet name or link appears: www.
-  numbers not found in the article: 5000
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2, ('8 முதல், பிளஸ் 2, ஐ.டி.ஐ., டிப்ளமோ, பட்டப்படிப்பு, பொறியியல்')
-  known issue english_in_voice: voice script has English words the voice skips (gov, in, tn, tnprivatejobs) - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 54 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  fact-check: reel_script says the road is 1 km long (ஒரு கிலோமீட்டர் தூரத்துக்கு கப்பி சாலை சீரழிந்து கிடக்கிறது) and says the gravel road itself is damaged; the article says the 1 km of gravel road was laid and the tar road was never built, which is a different framing but arguably acceptable.
+  fact-check: reel_script states the 10 km trip is needed to get a puncture repaired (பஞ்சர் ஒட்ட 10 கிலோமீட்டர் தூரம் செல்ல வேண்டியுள்ளது) - the article says 10 km travel is needed to repair the puncture, which matches; however the reel_script sentence 'இரவில் விளக்கு வெளிச்சமும் இல்லாததால் வாகனம் ஓட்டுவது சிரமமாக உள்ளது' is acceptable.
+  fact-check: reel_script places the road as leading to அடிமலைப்பட்டி village at Pothamalai foothills, but the article says the road runs from அடிமலைப்பட்டி to அடிக்காடு, கொசவன் காடு, கரடி காடு and the lake at the Pothamalai foothills; the reel_script omits these destinations, an important detail of the route.
+  fact-check: The slides_spec line 'இரவில் விளக்கு வெளிச்சமும் இல்லை' is placed under the heading 'ஊராட்சி பதில்' (panchayat response), though it is a villagers' complaint, not a panchayat response; this mixes two different facts/attributions into one slide.
+  fact-check: The slides_spec line 'அதிகாரிகள் நடவடிக்கை எடுக்க மக்கள் கோரிக்கை' is also under 'ஊராட்சி பதில்', mixing the villagers' demand with the panchayat's response.
+  fact-check: caption's 'Panamarathupatti damaged gravel road, tar road demand | Salem news' English line is an added English headline line not present in the article (a translation-style line, not a fact error, but an unverified wording addition).
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has numbers without their meaning (2); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problemsgroq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-  The reel_script states the flag hoisting is on 'நவம்பர் 30ஆம் தேதி' (November 30), but the article gives no date for today's event; it only says 'இன்று' (today). The date is an invented detail.
-  
-The slides_spec 'எப்போது?' slide says 'இன்று 30 நவம்பர்' (today, 30 November), which is the same invented date, not supported by the article.
-  The caption's '🗓️ நாள்: 30 நவம்பர் 2026 (கொடியேற்றம்)' gives the flag hoisting date as 30 November 2026, which is not stated in the article.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script states the flag hoisting is on 'நவம்பர் 30ஆம் தேதி' (November 30), but the article gives no date for today's event; it only says 'இன்று' (today). The date is an invented detail.
-  fact-check: The slides_spec 'எப்போது?' slide says 'இன்று 30 நவம்பர்' (today, 30 November), which is the same invented date, not supported by the article.
-  fact-check: The caption's '🗓️ நாள்: 30 நவம்பர் 2026 (கொடியேற்றம்)' gives the flag hoisting date as 30 November 2026, which is not stated in the article.
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 52 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-real photo: no picture on the source page -> AI pictures
-imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 54 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Private job camp at Ammapet on 12 Dec, 2'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-1024","first":"RN-411"}
-posting job started at once
 real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
 real photo: vision check out of free quota
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Potholed road in front of Kengavalli cen'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-1024","first":"RN-412"}
-real photo: no picture on the source page -> AI pictures
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+images made: 2 for 'Mettur dam water level rises to 62.12 ft'
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-1158","first":"RN-414"}
+posting job started at once
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The article says the tar road was never laid, and the 10 km trip to fix a puncture is only mentioned as something residents must travel; the draft's claim that the road is 'damaged' and 'dirt road laid over a year ago' is consistent, but the reel_script says '10 கிலோமீட்டர் தூரம் செல்ல வேண்டியுள்ளது' which matches; however the caption and slides attribute the 'இரவில் விளக்கு வெளிச்சம் இல்லை' point to the road generally, which the article does state, so no error there.
+  The reel_script says the road was 'அடிமலைப்பட்டி மலைக்கிராமச் சாலை' and that the sentence 'சாலை முழுவதும் சிதறிக்கிடக்கிறது' (scattered across the whole road); the article only says the gravel stones are scattered on the road without saying the whole road, an overstatement.
+  The reel_script says the road runs 'ஏரி வரை' and lists the route, which matches, but it describes the entire route as the damaged stretch, while the article specifies only the 1 km gravel-laid section was built and is damaged.
+  The reel_script states the local body's position 'நிதி ஆதாரம் வந்த பின் சாலை அமைக்கப்படும்' correctly, but the slide 'ஊராட்சி பதில்' line about residents asking officials is accurate; no problem there.
+  The reel_script's sentence 'மண் சாலை போடப்பட்டு ஓராண்டுக்கு மேல் ஆகிறது' combines the residents' remark about the dirt road age with the tar-road issue in a way that could be read as two separate facts merged into one sentence.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The article says the tar road was never laid, and the 10 km trip to fix a puncture is only mentioned as something residents must travel; the draft's claim that the road is 'damaged' and 'dirt road laid over a year ago' is consistent, but the reel_script says '10 கிலோமீட்டர் தூரம் செல்ல வேண்டியுள்ளது' which matches; however the caption and slides attribute the 'இரவில் விளக்கு வெளிச்சம் இல்லை' point to the road generally, which the article does state, so no error there.
+  fact-check: The reel_script says the road was 'அடிமலைப்பட்டி மலைக்கிராமச் சாலை' and that the sentence 'சாலை முழுவதும் சிதறிக்கிடக்கிறது' (scattered across the whole road); the article only says the gravel stones are scattered on the road without saying the whole road, an overstatement.
+  fact-check: The reel_script says the road runs 'ஏரி வரை' and lists the route, which matches, but it describes the entire route as the damaged stretch, while the article specifies only the 1 km gravel-laid section was built and is damaged.
+  fact-check: The reel_script states the local body's position 'நிதி ஆதாரம் வந்த பின் சாலை அமைக்கப்படும்' correctly, but the slide 'ஊராட்சி பதில்' line about residents asking officials is accurate; no problem there.
+  fact-check: The reel_script's sentence 'மண் சாலை போடப்பட்டு ஓராண்டுக்கு மேல் ஆகிறது' combines the residents' remark about the dirt road age with the tar-road issue in a way that could be read as two separate facts merged into one sentence.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 59 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+real photo: vision check resting (free quota busy)
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script says the road from the village to the lake is a 'ஏரி வரை' road but also that the 1 km gravel road was laid with mud and gravel; the article says the road is maintained by the panchayat — this matches. However, the caption says 'தொடர்புக்கு: தும்பல்பட்டி ஊராட்சி நிர்வாகம்' which adds a contact line not stated in the article as a contact (minor), and the reel_script claims 'ஓராண்டுக்கு மேலாகியும் தார்ச்சாலை போடப்படவில்லை' which the article attributes to residents' statement about the mud road being laid over a year ago, not explicitly to the lack of tarring for over a year (slight extension)
+  The reel_script states 'ஏரி வரை' road is in 'போதமலை அடிவாரத்தில்' and that the village is 'போதமலை அடிவாரத்தில்' — consistent; but the slides_spec line 'பஞ்சர் ஒட்ட 10 கி.மீ. செல்ல வேண்டும்' is accurate, however the reel_script wording 'வாகனம் ஓட்டுவதே சிரமமாக உள்ளது' is a slightly generalized rendering of 'இரவில் ... பைக்கை ஓட்டிச்செல்லவே சிரமம்' that loses the 'at night' qualifier in the reel_script (the night detail is present in the next sentence, so acceptable)
+  The reel_script omits the detail that the gravel road itself has deteriorated (the article's core headline 'சீரழிந்த கப்பி சாலை') only partly — it does mention ஜல்லி கற்கள் பெயர்ந்து சிதறிக்கிடக்கின்றன, so this is covered; no major omission found
+  The caption's '📰 முழு விவரம்' paragraph states 'அப்பகுதி மக்கள் சிரமத்துக்கு ஆளாகியுள்ளனர்' which matches the article; the English hashtag-like line 'Adimalaipatti damaged gravel road' is an addition not in the article but is a non-problem per footer rules only if considered footer; it is a translation tag, so flagged as minor
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script says the road from the village to the lake is a 'ஏரி வரை' road but also that the 1 km gravel road was laid with mud and gravel; the article says the road is maintained by the panchayat — this matches. However, the caption says 'தொடர்புக்கு: தும்பல்பட்டி ஊராட்சி நிர்வாகம்' which adds a contact line not stated in the article as a contact (minor), and the reel_script claims 'ஓராண்டுக்கு மேலாகியும் தார்ச்சாலை போடப்படவில்லை' which the article attributes to residents' statement about the mud road being laid over a year ago, not explicitly to the lack of tarring for over a year (slight extension)
+  fact-check: The reel_script states 'ஏரி வரை' road is in 'போதமலை அடிவாரத்தில்' and that the village is 'போதமலை அடிவாரத்தில்' — consistent; but the slides_spec line 'பஞ்சர் ஒட்ட 10 கி.மீ. செல்ல வேண்டும்' is accurate, however the reel_script wording 'வாகனம் ஓட்டுவதே சிரமமாக உள்ளது' is a slightly generalized rendering of 'இரவில் ... பைக்கை ஓட்டிச்செல்லவே சிரமம்' that loses the 'at night' qualifier in the reel_script (the night detail is present in the next sentence, so acceptable)
+  fact-check: The reel_script omits the detail that the gravel road itself has deteriorated (the article's core headline 'சீரழிந்த கப்பி சாலை') only partly — it does mention ஜல்லி கற்கள் பெயர்ந்து சிதறிக்கிடக்கின்றன, so this is covered; no major omission found
+  fact-check: The caption's '📰 முழு விவரம்' paragraph states 'அப்பகுதி மக்கள் சிரமத்துக்கு ஆளாகியுள்ளனர்' which matches the article; the English hashtag-like line 'Adimalaipatti damaged gravel road' is an addition not in the article but is a non-problem per footer rules only if considered footer; it is a translation tag, so flagged as minor
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Omalur RC Chettipatti Mata festival flag'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-1024","first":"RN-413"}
+images made: 2 for 'Garbage burning near Karuppur Government'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-1159","first":"RN-415"}
+real photo: vision check resting (free quota busy)
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Panamarathupatti: Damaged gravel road in'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-1159","first":"RN-416"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/today-is-the-flag-hoisting-of-the-mata-festival/4389902
-manual link added: https://pukaarpetti.dailythanthi.com/road/news-68958
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/want-a-private-job/4389901
+manual link added: https://www.maalaimalar.com/news/tamilnadu/mettur-dam-water-level-details-10
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/the-dilapidated-kapi-road-when-is-the-tarpaulin/4389911
+manual link added: https://pukaarpetti.dailythanthi.com/garbage/news-68957
 candidate filter: collected=3
 to write: 3 Salem district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Salem; time left 79 min
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/garbage/news-68957
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-try (N) manual=True: https://pukaarpetti.dailythanthi.com/road/news-68958
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-auto images: 1 of 1 stories ({'pollinations': 2})
+try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/mettur-dam-water-
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'pollinations': 4})
-auto images: 1 of 1 stories ({'pollinations': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
 filed: 3 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
