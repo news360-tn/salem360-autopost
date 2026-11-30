@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/rs-2000-backup-for-snatch-rowdy/4389897",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/rowdy-circling/4389898",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/this-is-veppam-patty/4389905",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/20-booked-for-land-encroachment/4389912",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/mettur-records-99--rains-in-6-days/4389908",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/rainwater-harvesting-awareness-at-home/4389914",
   "candidate filter: collected=3",
   "to write: 3 Salem district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -13,11 +13,11 @@
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})",
   "posting job started at once",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
   "filed: 3 Salem district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
@@ -27,8 +27,8 @@
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -43,57 +43,51 @@
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "ok groq/openai/gpt-oss-120b (6s)",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
-  "ok groq/qwen/qwen3.8-27b (3s)",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (8s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "ok gemini/gemini-3-flash-preview (11s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "ok groq/qwen/qwen3.8-27b (0s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
@@ -103,174 +97,173 @@
  ],
  "stories": [
   {
-   "tamil_headline": "வேடப்பட்டி ஏரி வனமாக மாறியது: பராமரிப்பின்றி புதர் மண்டியது",
-   "english_headline": "Vedappatti lake turned into forest due to neglect; Forest Department urged to desilt and strengthen bund",
-   "category": "Civic Issues",
-   "location": "Vedappatti lake near Kullapanaickenur, Panamarathupatti, Salem district",
+   "tamil_headline": "ஓமலூர் அருகே அரசு நிலத்தில் குடிசை: 20 பேர் மீது வழக்கு",
+   "english_headline": "20 people booked for encroaching government land near Omalur",
+   "category": "Crime & Safety",
+   "location": "Thosampatti, Omalur taluk, Salem district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Salem 360",
    "slides_spec": {
     "v": 3,
-    "cat": "ஏரி பராமரிப்பு",
-    "loc": "பனமரத்துப்பட்டி",
-    "hl1": "வேடப்பட்டி ஏரி வனமாக மாறியது",
-    "hl2": "6 ஆண்டாக தண்ணீர் வரத்து",
-    "slides": [
-     {
-      "title": "என்ன நிலை?",
-      "lines": [
-       "பனமரத்துப்பட்டி அருகே வேடப்பட்டி ஏரி புதர் மண்டியுள்ளது",
-       "மரம், செடி, கொடிகள் வளர்ந்து ஏரி வனம்போல் மாறியது",
-       "கரை, தண்ணீர் வெளியேறும் பகுதிகள் சேதமடைந்துள்ளன"
-      ]
-     },
-     {
-      "title": "ஏரியின் வரலாறு",
-      "lines": [
-       "<b>6 ஆண்டுக்கு</b> முன் ஏரி நிரம்பியது",
-       "அதன் பின் தண்ணீர் வரத்து இல்லாமல் வறண்டது",
-       "ஏரி இருந்ததற்கான அடையாளமே தற்போது இல்லை"
-      ]
-     },
-     {
-      "title": "விவசாயிகள்",
-      "lines": [
-       "ஏரி வனத்துறை கட்டுப்பாட்டில் உள்ளது",
-       "ஏரியைத் தூர்வாரி, கரையை பலப்படுத்த கோரிக்கை",
-       "மழைநீரை சேமிக்க வனத்துறை நடவடிக்கை எடுக்க வேண்டும்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "பனமரத்துப்பட்டி அருகே வேடப்பட்டி ஏரி வனம்போல் மாறியுள்ளது. பராமரிப்பின்றி மரம், செடி, கொடிகள் வளர்ந்து ஏரி முழுவதும் புதர் மண்டியுள்ளது. குள்ளப்பநாயக்கனூர் அருகே தும்பல்பட்டி ஊராட்சி எல்லையில், இரு மலைக்கு நடுவே இந்த ஏரி உள்ளது. வேடப்பட்டி மலைத்தொடரில் உற்பத்தியாகும் மழைநீர் சாலையைக் கடந்து ஏரிக்கு வரும். ஏரி நிரம்பிய பின், தண்ணீர் குள்ளப்பநாயக்கனூர், திப்பம்பட்டி வழியாக பனமரத்துப்பட்டி ஏரிக்குச் செல்லும். ஆனால் தற்போது ஏரியின் கரைப் பகுதிகளும், தண்ணீர் வெளியேறும் பகுதிகளும் சேதமடைந்துள்ளன. மலையில் இருந்து ஏரிக்கு வரும் தடமும் புதர் மண்டியுள்ளது. 6 ஆண்டுக்கு முன் ஏரி நிரம்பியது. அதன் பின் தண்ணீர் வரத்து இல்லாமல் ஏரி வறண்டது. இந்த வழியே செல்லும் மக்கள், இங்கு ஏரி இருந்ததா என கேட்கின்றனர். ஏரியைத் தூர்வாரி, கரையை பலப்படுத்த அப்பகுதி விவசாயிகள் வனத்துறையிடம் கோரிக்கை வைத்துள்ளனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌿 பனமரத்துப்பட்டி வேடப்பட்டி ஏரி வனமாக மாறியது\n\n📰 முழு விவரம்:\nபனமரத்துப்பட்டி அருகே வேடப்பட்டி ஏரி பராமரிப்பின்றி மரம், செடி, கொடிகள் வளர்ந்து புதர் மண்டியுள்ளது. ஏரி குள்ளப்பநாயக்கனூர் அருகே, தும்பல்பட்டி ஊராட்சி எல்லையில், இரு மலைக்கு நடுவே உள்ளது.\n6 ஆண்டுக்கு முன் ஏரி நிரம்பியது. அதன் பின் தண்ணீர் வரத்து இல்லாமல் வறண்டது. தற்போது அடர்ந்த வனம்போல் மாறியுள்ளது.\nஏரியின் கரைப் பகுதி, தண்ணீர் வெளியேறும் பகுதிகள் சேதமடைந்துள்ளன. மலையில் இருந்து ஏரிக்கு வரும் தடமும் புதர் மண்டியுள்ளது.\n📍 இடம்: வேடப்பட்டி ஏரி, பனமரத்துப்பட்டி, சேலம் மாவட்டம்\n👮 கோரிக்கை: ஏரியைத் தூர்வாரி, கரையை பலப்படுத்த வனத்துறை நடவடிக்கை எடுக்க வேண்டும் என விவசாயிகள் கோரிக்கை.\n\nVedappatti lake turned into forest, Panamarathupatti | Salem news\n📍 பனமரத்துப்பட்டி, சேலம் மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Panamarathupatti #SalemNews #சேலம்",
-   "prompts": "A dense, overgrown patch of trees, shrubs and creepers has swallowed the former Vedappatti lake in a rural hilly stretch near Kullapanaickenur, Panamarathupatti, Salem district. Where a lake once stood between two hills, the land now looks like a thick green forest, with tall wild trees, tangled bushes and climbing vines filling the lake bed, while a cracked, crumbling earthen bund runs along one edge. Two farmers in plain shirts and veshti, seen from behind and far away, stand on the edge of the bund looking at the wilderness, their cloth bags hanging at their sides. The rocky, brown-green Vedappatti hill range rises in the background under a clear daylight sky. The scene is shot at eye level from a slightly high angle with a 35 mm lens, wide enough to show the lake bed, the bund and the hills together. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the damaged bund edge of Vedappatti lake, where earth has crumbled away and a water outlet channel is choked with dry grass, roots and thick bushes. Eroded soil, broken stones and a narrow overgrown track leading down from the hill to the lake are visible in the foreground, with dense shrubs pressing in on either side. A worn rubber slipper lies half-buried in the dry mud near the outlet, showing that people have passed this way. Brown, cracked soil and dry leaves cover the ground in daylight. The camera is held at low, near-ground eye level with a 35 mm lens, focusing on the broken bund and blocked outlet so the viewer sees the neglect of the lake at a glance. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/this-is-veppam-patty/4389905",
-   "published": "2026-11-30T02:02:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'பனமரத்துப்பட்டி', e.g. 'பனமரத்துப்பட்டி: ...' or 'பனமரத்துப்பட்டி-இல் ...' - viewers share news of their own area",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261130/b0b8182ce679fe1a.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261130/e1c851ee58b05620.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "சேலத்தில் ஆட்டோ டிரைவரிடம் ரூ.2,000 பறிப்பு: ரவுடி கைது",
-   "english_headline": "Auto driver robbed of Rs 2,000 at knifepoint near Gandhinagar cemetery in Salem; rowdy arrested, second accused sought",
-   "category": "Crime & Safety",
-   "location": "Kichipalayam, Salem city, Salem district",
-   "importance": "High",
-   "scope": "local",
-   "post_to": "Salem 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "வழிப்பறி",
-    "loc": "கிச்சிப்பாளையம், சேலம்",
-    "hl1": "கிச்சிப்பாளையத்தில் டிரைவரிடம் பறிப்பு",
-    "hl2": "ரவுடி கைது, இன்னொருவர்",
+    "cat": "நில ஆக்கிரமிப்பு",
+    "loc": "தொளசம்பட்டி, ஓமலூர்",
+    "hl1": "ஓமலூரில் அரசு நிலத்தில் குடிசை: வழக்கு",
+    "hl2": "20 பேர் மீது வழக்குப்பதிவு",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "ஆட்டோ டிரைவர் கேசவனிடம் <b>2,000 ரூபாய்</b> பறிப்பு",
-       "கத்தி காட்டி மிரட்டி பணம் பறித்தனர்",
-       "காந்திநகர் மயானம் அருகே நடந்த சம்பவம்"
-      ]
-     },
-     {
-      "title": "யார் இவர்கள்?",
-      "lines": [
-       "கிச்சிப்பாளையம் ரவுடி சுரேஷ், <b>41 வயது</b>",
-       "பாலமுருகன், <b>37 வயது</b> என தெரியவந்தது",
-       "இருவரும் கிச்சிப்பாளையம், எஸ்.எம்.சி."
+       "தொளசம்பட்டி ஏரி அருகே அரசு நீர் பிடிப்பு நிலத்தில் குடிசைகள்",
+       "30க்கும் மேற்பட்டோர் இலவச வீட்டு மனை கோரி <b>24ஆம் தேதி</b>",
+       "அந்த நிலத்தில் ஆதிதிராவிட மக்கள் வசிக்கின்றனர்"
       ]
      },
      {
       "title": "போலீஸ் நடவடிக்கை",
       "lines": [
-       "போலீசார் சுரேஷைக் கைது செய்தனர்",
-       "பாலமுருகனை போலீசார் தேடி வருகின்றனர்",
-       "கேசவன் அளித்த புகார் அடிப்படையில் விசாரணை"
+       "வருவாய்த்துறை, போலீசார் பேச்சுவார்த்தைக்குப் பின் அனைவரும்",
+       "ஆனால் ஆக்கிரமிப்பு அகற்றப்படவில்லை",
+       "வி.ஏ.ஓ. கீர்த்தி புகாரின் பேரில் <b>20 பேர்</b> மீது வழக்கு"
+      ]
+     },
+     {
+      "title": "பிரிவுகள்",
+      "lines": [
+       "ஆக்கிரமிப்பு, சட்டவிரோதமாகக் கூடியது ஆகிய பிரிவுகளில் வழக்கு",
+       "அடையாளம் தெரியாத நபர்கள் மீதும் வழக்குப்பதிவு",
+       "தொளசம்பட்டி போலீசார் வழக்குப்பதிவு செய்தனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "சேலம் கிச்சிப்பாளையத்தில் ஆட்டோ டிரைவரிடம் 2,000 ரூபாய் பறிக்கப்பட்டது. நவம்பர் 28ஆம் தேதி இரவு ஆட்டோவில் சென்ற கேசவனை இருவர் வழிமறித்தனர். கத்தியைக் காட்டி மிரட்டி, அவரின் சட்டைப் பையில் இருந்த 2,000 ரூபாயைப் பறித்துச் சென்றனர். இச்சம்பவம் காந்திநகர் மயானம் அருகே நடந்தது. கேசவன் அளித்த புகாரின் அடிப்படையில் கிச்சிப்பாளையம் போலீசார் விசாரணை நடத்தினர். விசாரணையில் வழிப்பறியில் ஈடுபட்டவர்கள் கிச்சிப்பாளையம், எஸ் எம் சி காலனியைச் சேர்ந்த ரவுடி சுரேஷ், 41 வயது மற்றும் பாலமுருகன், 37 வயது என தெரியவந்தது. போலீசார் சுரேஷைக் கைது செய்தனர். பாலமுருகனை போலீசார் தேடி வருகின்றனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 கிச்சிப்பாளையத்தில் ஆட்டோ டிரைவரிடம் ரூ.2,000 பறிப்பு: ரவுடி கைது\n\n📰 முழு விவரம்:\nகிச்சிப்பாளையம் கஸ்தூரிபாய் தெருவைச் சேர்ந்த ஆட்டோ டிரைவர் கேசவன் (34 வயது), நவம்பர் 28ஆம் தேதி இரவு ஆட்டோவில் காந்திநகர் மயானம் அருகே சென்றுகொண்டிருந்தார்.\nஅப்போது இருவர் அவரை வழிமறித்து, கத்தியைக் காட்டி மிரட்டி, சட்டைப் பாக்கெட்டில் இருந்த 2,000 ரூபாயைப் பறித்துக்கொண்டு தப்பினர்.\nகேசவனின் புகாரின் பேரில் கிச்சிப்பாளையம் போலீசார் விசாரணை நடத்தினர். இதில் வழிப்பறியில் ஈடுபட்டவர்கள் கிச்சிப்பாளையம், எஸ்.எம்.சி. காலனியைச் சேர்ந்த ரவுடி சுரேஷ் (41 வயது) மற்றும் பாலமுருகன் (37 வயது) என தெரியவந்தது.\n👮 நடவடிக்கை: சுரேஷ் கைது செய்யப்பட்டார். பாலமுருகனை போலீசார் தேடி வருகின்றனர்.\n\nSalem auto driver robbed Rs 2,000 Kichipalayam | Salem news\n📍 கிச்சிப்பாளையம், சேலம் மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
-   "prompts": "A Tamil Nadu police constable in khaki stands beside a parked auto-rickshaw on a quiet roadside in Kichipalayam, Salem city, near the boundary wall of Gandhinagar cemetery. The auto-rickshaw is yellow-and-black, with its door open. Two police officers in khaki stand at a distance, one holding a notebook, while a man in a plain shirt and trousers is seen from behind, his back to the camera, speaking with them. The road is a narrow city street lined with low concrete buildings, a tall cemetery wall with tree branches overhanging it, and a few two-wheelers parked on the side. The scene is in daylight with soft, even light and a clear sky. Camera at eye level, 35 mm lens, wide enough to show the street, the auto-rickshaw, the wall and the officers. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of the rear seat of an auto-rickshaw on a Salem city roadside, showing a folded shirt and a small pile of loose Indian rupee notes placed on the seat cushion by a police officer's gloved hand, with no face visible. Behind the vehicle, the blurred edge of a cemetery wall and green tree foliage fill the background. The lighting is natural daylight falling across the worn vinyl seat. Camera close and slightly high, 50 mm lens, shallow depth of field keeping the notes and seat sharp while the background softens. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/rs-2000-backup-for-snatch-rowdy/4389897",
-   "published": "2026-11-30T01:29:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('அப்போது, 2 பேர் வழிமறித்து, கத்தியை காட்டி மிரட்டி, கேசவன் ச')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "reel_script": "ஓமலூர் அருகே அரசு நிலத்தில் குடிசை அமைத்ததாக 20 பேர் மீது வழக்குப்பதிவு செய்யப்பட்டது. ஓமலூர் தாலுகா தொளசம்பட்டி ஏரி அருகே வசிக்கும் ஆதிதிராவிட மக்கள் 30க்கும் மேற்பட்டோர் இந்த நிகழ்வில் ஈடுபட்டனர். அரசுக்குச் சொந்தமான நீர் பிடிப்பு தரிசு நிலத்தில் இலவச வீட்டு மனை கோரி, கடந்த 24ஆம் தேதி மூங்கில் கம்புகளை ஊன்றி கூரைகளை அமைத்தனர். வருவாய்த்துறையினரும் போலீசாரும் பேச்சுவார்த்தை நடத்தினர். அதன் பிறகு அனைவரும் கலைந்து சென்றனர். ஆனால் ஆக்கிரமிப்புகள் அகற்றப்படவில்லை. தொளசம்பட்டி கிராம நிர்வாக அலுவலர் கீர்த்தி அளித்த புகாரின் பேரில், தொளசம்பட்டி போலீசார் அடையாளம் தெரிந்த 20 பேர் மற்றும் அடையாளம் தெரியாத நபர்கள் மீது ஆக்கிரமிப்பு, சட்டவிரோதமாகக் கூடியது ஆகிய பிரிவுகளில் நேற்று வழக்குப்பதிவு செய்தனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 ஓமலூரில் அரசு நிலத்தில் குடிசை அமைத்த 20 பேர் மீது வழக்கு\n\n📰 முழு விவரம்:\nஓமலூர் தாலுகா தொளசம்பட்டி ஏரி அருகே வசிக்கும் ஆதிதிராவிட மக்கள் 30க்கும் மேற்பட்டோர், அரசு நீர் பிடிப்பு தரிசு நிலத்தில் இலவச வீட்டு மனை கோரி, கடந்த 24ஆம் தேதி மூங்கில் கம்புகளை ஊன்றி கூரைகள் அமைத்தனர். வருவாய்த்துறையினர், போலீசார் பேச்சுவார்த்தைக்குப் பின் அனைவரும் கலைந்து சென்றனர். ஆனால் ஆக்கிரமிப்புகள் அகற்றப்படவில்லை. தொளசம்பட்டி வி.ஏ.ஓ. கீர்த்தி அளித்த புகாரின் பேரில், தொளசம்பட்டி போலீசார் 20 பேர் மற்றும் அடையாளம் தெரியாத நபர்கள் மீது ஆக்கிரமிப்பு, சட்டவிரோதமாகக் கூடியது ஆகிய பிரிவுகளில் நேற்று வழக்குப்பதிவு செய்தனர்.\n\nOmalur encroachment case 20 booked | Salem news\n📍 தொளசம்பட்டி, ஓமலூர், சேலம் மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Omalur #SalemNews #சேலம்",
+   "prompts": "A group of police in khaki uniform stands with a village revenue officer beside a row of makeshift thatched shelters built on barren land at the edge of a village lake near Thosampatti in Omalur taluk, Salem district. Bamboo poles stand upright holding up rough palm-leaf and tarpaulin roofs, and dry scrub grass surrounds the plot. Beyond the shelters the shallow lake water shines faintly under a flat daylight sky, and dry palm trees line the far bank. A few villagers, seen from behind at a distance, watch quietly near the edge of the plot. The officers are seen from behind or in profile with their faces turned away. Shot at eye level on a 35 mm lens, wide enough to show the shelters, the lake and the open barren land together, in clear midday light. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/20-booked-for-land-encroachment/4389912",
+   "published": "2026-11-30T02:05:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script must tell how the story ENDED, as the article's last lines say ('நில ஆக்கிரமிப்பு 20 பேர் மீது வழக்கு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261130/ced4a74c8bedb6ef.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261130/6b55c444dd239014.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261130/521c28efbc99b8b4.jpg"
    ]
   },
   {
-   "tamil_headline": "வாழப்பாடியில் கத்தி காட்டி மிரட்டிய ரவுடி கைது",
-   "english_headline": "Rowdy arrested for threatening Vazhapadi labourer with knife for money",
-   "category": "Crime & Safety",
-   "location": "Ayodhiyapattinam, Vazhapadi taluk, Salem district",
+   "tamil_headline": "மேட்டூரில் 6 நாளில் 99 மி.மீ. மழை பதிவு",
+   "english_headline": "Mettur records 99.4 mm rain in 6 days this month, farmers happy as well water rises",
+   "category": "Weather & Agriculture",
+   "location": "Mettur, Salem district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Salem 360",
    "slides_spec": {
     "v": 3,
-    "cat": "கைது",
-    "loc": "அயோத்தியாப்பட்டணம்",
-    "hl1": "அயோத்தியாப்பட்டணத்தில் ரவுடி கைது",
-    "hl2": "கத்தி காட்டி பணம் மிரட்டல்",
+    "cat": "மழை பதிவு",
+    "loc": "மேட்டூர்",
+    "hl1": "மேட்டூரில் 6 நாளில் மழை",
+    "hl2": "99.4 மி.மீ. பதிவு",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "எவ்வளவு மழை?",
       "lines": [
-       "கூலித்தொழிலாளி வெங்கடேஷை <b>கத்தி</b> காட்டி மிரட்டல்",
-       "தன்னை ரவுடி என கூறி பணம் கேட்டார்",
-       "பணம் தரவில்லை என்றால் கொலை செய்வதாக மிரட்டல்"
+       "மேட்டூர் சுற்றுப்பகுதியில் <b>99.4 மி.மீ.</b> மழை",
+       "நவம்பர் 1, 3, 4, 24, 25, 27 தேதிகளில் மழை",
+       "அதிகபட்சமாக நவம்பர் 4ல் <b>68.4 மி.மீ.</b>"
       ]
      },
      {
-      "title": "எங்கே, எப்போது?",
+      "title": "விவசாயிகளுக்கு",
       "lines": [
-       "அயோத்தியாப்பட்டணம், முட்டைக்கடை பேருந்து நிறுத்தம் அருகே",
-       "கடந்த <b>27</b> இரவு நடந்தது",
-       "வெங்கடேஷ் கூச்சலிட்டதால் அக்கம் பக்கத்தினர் வந்தனர்"
+       "கொளத்தூர் ஒன்றியம், காவிரி கரையோரம் சம்பா நெல், கரும்பு",
+       "மற்ற ஊராட்சிகளில் பருத்தி, எள், வேர்க்கடலை",
+       "கிணறுகளில் நீர்மட்டம் சற்று உயர்ந்துள்ளது"
       ]
      },
      {
-      "title": "கைது நடவடிக்கை",
+      "title": "விவசாயிகள்",
       "lines": [
-       "வெங்கடேஷ் புகார்படி போலீசார் வழக்குப் பதிவு செய்தனர்",
-       "குற்றவாளி தங்கதுரை, <b>52</b>, கைது",
-       "காரிப்பட்டி போலீசார் நேற்று முன்தினம் கைது செய்தனர்"
+       "இந்த மழை விவசாயிகளுக்கு மகிழ்ச்சி தந்துள்ளது",
+       "நடப்பு மாதம் அவ்வப்போது இடைவெளி விட்டு மழை",
+       "மழை தொடர்ந்தால் பயிர்களுக்கு நன்மை"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "வாழப்பாடி அருகே கத்தி காட்டி பணம் கேட்டு மிரட்டிய ரவுடி கைது செய்யப்பட்டார். கடந்த 27ஆம் தேதி இரவு அயோத்தியாப்பட்டணம், முட்டைக்கடை பேருந்து நிறுத்தம் அருகே இந்தச் சம்பவம் நடந்தது. சேசன்சாவடியைச் சேர்ந்த 51 வயது கூலித்தொழிலாளி வெங்கடேஷ் நடந்து சென்றபோது சம்பவம் நடந்தது. வெள்ளியம்பட்டியைச் சேர்ந்த தங்கதுரை (52 வயது), என்பவர் கத்தியைக் காட்டி மிரட்டினார். தான் ரவுடி என்று கூறி, பாக்கெட்டில் உள்ள பணத்தைக் கொடுக்காவிட்டால் கொலை செய்வதாக மிரட்டினார். வெங்கடேஷ் கூச்சலிட்டதால் அக்கம் பக்கத்தினர் வந்தனர். அதற்குள் தங்கதுரை தப்பியோடினார். வெங்கடேஷ் அளித்த புகாரின்படி காரிப்பட்டி போலீசார் நேற்று முன்தினம் தங்கதுரையைக் கைது செய்தனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 வாழப்பாடி அருகே கத்தி காட்டி பணம் மிரட்டிய ரவுடி கைது\n\n📰 முழு விவரம்:\nஅயோத்தியாப்பட்டணம், முட்டைக்கடை பேருந்து நிறுத்தம் அருகே கடந்த 27ஆம் தேதி இரவு, சேசன்சாவடியைச் சேர்ந்த கூலித்தொழிலாளி வெங்கடேஷ் (51 வயது), நடந்து சென்றபோது சம்பவம் நடந்தது.\nவெள்ளியம்பட்டியைச் சேர்ந்த தங்கதுரை (52 வயது), என்பவர் கத்தியைக் காட்டி மிரட்டி, தான் ரவுடி என்று கூறி பாக்கெட்டில் உள்ள பணத்தைக் கேட்டார். கொடுக்கவில்லை என்றால் கொலை செய்வதாகவும் மிரட்டினார்.\nவெங்கடேஷ் கூச்சலிட்டதால் அக்கம் பக்கத்தினர் வந்தனர்; அதற்குள் தங்கதுரை தப்பினார்.\nவெங்கடேஷ் அளித்த புகாரின்படி, காரிப்பட்டி போலீசார் நேற்று முன்தினம் தங்கதுரையைக் கைது செய்தனர்.\n\nVazhapadi rowdy arrested for knife threat | Salem news\n📍 அயோத்தியாப்பட்டணம், வாழப்பாடி, சேலம் மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Vazhapadi #SalemNews #சேலம்",
-   "prompts": "A khaki-uniformed Tamil Nadu police constable walks a handcuffed man in a shirt and veshti toward a police jeep on a roadside at night at Ayodhiyapattinam bus stop area, Vazhapadi taluk, Salem district. The bus stop shelter stands along a narrow village road lined with small roadside shops with shutters half closed, and a few two-wheelers parked at the edge. Two onlookers stand at a distance in the background, seen from behind, one in a shirt and one in a saree, watching quietly. The arrested man is seen from behind, head down, no weapon visible. The police jeep is parked with its headlights on, lighting the road and a concrete bus shelter. It is night under dim street lamps, with a calm, dark sky. Camera at eye level, 35 mm, wide enough to show the bus stop, the police and the road. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up on a table at a police station with a folding knife with a plain wooden handle laid beside a small brown leather wallet and a few loose folded currency notes, under a bright office lamp. In the soft background, a khaki-clad police officer's sleeve and a blurred wall calendar are out of focus, with no readable text. The knife is closed and not pointed at anyone. Evening light from a tube light, slightly warm. Camera slightly high, 35 mm, focused on the knife and wallet to show the threat and the seized money. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/rowdy-circling/4389898",
-   "published": "2026-11-30T01:30:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script sentence 1 (heard in the first 3 seconds) must name the place 'அயோத்தியாப்பட்டணம்' and the news itself, e.g. 'அயோத்தியாப்பட்டணம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
+   "reel_script": "மேட்டூர் சுற்றுப்பகுதியில் 6 நாட்களில் 99.4 மில்லிமீட்டர் மழை பதிவாகியுள்ளது. நவம்பர் 4ஆம் தேதி மட்டும் 68.4 மில்லிமீட்டர் மழை பெய்தது. நவம்பர் 1, 3, 24, 25, 27ஆம் தேதிகளிலும் மழை பெய்தது. நடப்பு மாதம் அவ்வப்போது இடைவெளி விட்டு மழை பெய்துள்ளது. இதன் எதிரொலியாக கொளத்தூர் ஒன்றியத்தில் காவிரி கரையோரம் நவப்பட்டி, கோல்நாயக்கன்பட்டி ஊராட்சிகளில் சம்பா நெல், கரும்பு சாகுபடி செய்யப்பட்டுள்ளது. மற்ற ஊராட்சிகளில் பருத்தி, எள், வேர்க்கடலை பயிரிடப்பட்டுள்ளது. கிணறுகளில் நீர்மட்டம் சற்று உயர்ந்துள்ளது. இது விவசாயிகளுக்கு மகிழ்ச்சியை ஏற்படுத்தியுள்ளது. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌧️ மேட்டூரில் 6 நாளில் 99.4 மி.மீ. மழை பதிவு: விவசாயிகள் மகிழ்ச்சி\n\n📰 முழு விவரம்:\nமேட்டூர் சுற்றுப்பகுதியில் நவம்பர் 1, 3, 4, 24, 25, 27 ஆகிய தேதிகளில் மொத்தம் 99.4 மி.மீ. மழை பெய்துள்ளது. அதிகபட்சமாக நவம்பர் 4ஆம் தேதி 68.4 மி.மீ. மழை பதிவானது.\nஇதன் எதிரொலியாக கிணறுகளில் நீர்மட்டம் சற்று உயர்ந்துள்ளது. விவசாயிகளுக்கு இது மகிழ்ச்சியை ஏற்படுத்தியுள்ளது.\n🌾 கொளத்தூர் ஒன்றியம், காவிரி கரையோரம் நவப்பட்டி, கோல்நாயக்கன்பட்டி ஊராட்சிகளில் சம்பா நெல், கரும்பு சாகுபடி.\n🌱 மற்ற ஊராட்சிகளில் பருத்தி, எள், வேர்க்கடலை சாகுபடி.\n\nMettur 99.4 mm rain in 6 days | Salem news\n📍 மேட்டூர், சேலம் மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Mettur #மழை #SalemNews",
+   "prompts": "Farmers in white veshti and shirts stand in a green paddy field along the Cauvery riverbank near Mettur, watching a dug well where the water level has risen after recent rain. Behind them lies a lush sugarcane field and a tall stretch of wet paddy, with the Mettur dam's distant water visible under a grey monsoon sky. A farmer in a red towel lowers a bucket into the well, and a few women in cotton sarees stand near the bund. The ground is glistening with fresh rain puddles and the air feels cool and fresh. Shot at eye level, 35 mm lens, wide enough to show the field, the well and the river in the background. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a stone-lined open well in a dry-but-greening farm field outside Mettur, its water surface risen close to the rim and reflecting the grey sky. A rope and an empty steel bucket rest on the edge, and wet earth, young groundnut and sesame plants surround the well. Drops of rain sit on the stone steps and the nearby pump pipe. A rubber slipper lies on the mud near the bund. Soft overcast daylight, shot from slightly above at 35 mm, focused on the well water and the wet crops. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/mettur-records-99--rains-in-6-days/4389908",
+   "published": "2026-11-30T02:04:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('மேட்டூர்: மேட்டூர் சுற்றுப்பகுதியில் கடந்த, 1ல், 0.2 மி.மீ.,'); 5 ('மேட்டூர்: மேட்டூர் சுற்றுப்பகுதியில் கடந்த, 1ல், 0.2 மி.மீ.,'); 8 ('மேட்டூர்: மேட்டூர் சுற்றுப்பகுதியில் கடந்த, 1ல், 0.2 மி.மீ.,'); 9 ('மேட்டூர்: மேட்டூர் சுற்றுப்பகுதியில் கடந்த, 1ல், 0.2 மி.மீ.,'); 11 ('மேட்டூர்: மேட்டூர் சுற்றுப்பகுதியில் கடந்த, 1ல், 0.2 மி.மீ.,')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261130/5620efad01c7a615.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261130/6b57e5b78a81543b.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261130/42d2756e92cdba76.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261130/54b51da9d9e84519.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "அயோத்தியாப்பட்டணத்தில் மழைநீர் சேகரிப்பு விழிப்புணர்வு",
+   "english_headline": "Rainwater harvesting awareness drive in Ayodhiyapattanam town panchayat homes",
+   "category": "Civic Issues",
+   "location": "Ayodhiyapattanam town panchayat, Salem district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Salem 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "விழிப்புணர்வு",
+    "loc": "அயோத்தியாப்பட்டணம்",
+    "hl1": "அயோத்தியாப்பட்டணத்தில் விழிப்புணர்வு",
+    "hl2": "தொட்டி அமைக்க வலியுறுத்தல்",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "டவுன் பஞ்சாயத்து செயல் அலுவலர் நந்தகுமார் தலைமையில்",
+       "பணியாளர்கள் வீடுகளில் மழைநீர் சேகரிப்பு தொட்டிகள்",
+       "நேற்று முன்தினம் இந்த விழிப்புணர்வு நடைபெற்றது"
+      ]
+     },
+     {
+      "title": "ஏன் முக்கியம்?",
+      "lines": [
+       "எதிர்காலத்தில் குடிநீர் தட்டுப்பாட்டை தவிர்க்க வேண்டும்",
+       "நிர்வாகமும் மக்களும் சேர்ந்து பங்களிக்க வேண்டும்",
+       "தொட்டிகளை கட்டாயம் அமைத்து பராமரிக்க வேண்டும்"
+      ]
+     },
+     {
+      "title": "கட்டாய விதிகள்",
+      "lines": [
+       "புதிய கட்டடங்களுக்கு மழைநீர் ஏற்பாடு இருந்தால் மட்டுமே",
+       "பழைய தொட்டிகள் சேதமடைந்தால் உடனே சீரமைக்க வேண்டும்",
+       "வீடுகள், கடைகள், வணிக நிறுவனங்களுக்கும் பொருந்தும்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "அயோத்தியாப்பட்டணத்தில் வீடுகளில் மழைநீர் சேகரிப்பு தொட்டிகள் அமைக்க வலியுறுத்தி விழிப்புணர்வு நடைபெற்றது. டவுன் பஞ்சாயத்து செயல் அலுவலர் நந்தகுமார் தலைமையில் பணியாளர்கள் இதில் ஈடுபட்டனர். நேற்று முன்தினம் இந்த விழிப்புணர்வு நடைபெற்றது. எதிர்காலத்தில் குடிநீர் தட்டுப்பாடு ஏற்படுவதைத் தவிர்க்க நிர்வாகமும் மக்களும் பங்களிப்பு வழங்க வேண்டும். வீடுகள், அடுக்குமாடி குடியிருப்புகள், கடைகள், வணிக நிறுவனங்களில் மழைநீர் சேகரிப்பு தொட்டிகளை கட்டாயம் அமைத்து பராமரிக்க வேண்டும். புதிதாகக் கட்டப்படும் கட்டடங்களில் மழைநீர் சேகரிப்பு ஏற்பாடு இருந்தால் மட்டுமே கட்டட அனுமதி வழங்கப்படும். ஏற்கனவே தொட்டிகள் அமைக்கப்பட்டு சேதமடைந்திருந்தாலோ பயன்பாடின்றி இருந்தாலோ உடனே சீரமைக்க வேண்டும் என அறிவுறுத்தப்பட்டது. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "💧 அயோத்தியாப்பட்டணத்தில் மழைநீர் சேகரிப்பு தொட்டி அமைக்க விழிப்புணர்வு\n\n📰 முழு விவரம்:\nஅயோத்தியாப்பட்டணம் டவுன் பஞ்சாயத்து செயல் அலுவலர் நந்தகுமார் தலைமையில் பணியாளர்கள் வீடுகளில் மழைநீர் சேகரிப்பு தொட்டிகள் அமைக்கக் கோரி நேற்று முன்தினம் விழிப்புணர்வு ஏற்படுத்தினர். எதிர்காலத்தில் குடிநீர் தட்டுப்பாடு ஏற்படுவதைத் தவிர்க்க நிர்வாகமும் மக்களும் பங்களிக்க வேண்டும். வீடுகள், அடுக்குமாடி குடியிருப்புகள், கடைகள், வணிக நிறுவனங்களில் தொட்டிகளை கட்டாயம் அமைத்துப் பராமரிக்க வேண்டும். புதிய கட்டடங்களுக்கு மழைநீர் ஏற்பாடு இருந்தால் மட்டுமே கட்டட அனுமதி வழங்கப்படும். பழைய தொட்டிகள் சேதமடைந்தோ பயன்பாடின்றியோ இருந்தால் உடனே சீரமைக்க வேண்டும் என அறிவுறுத்தப்பட்டது.\n\n📍 இடம்: அயோத்தியாப்பட்டணம் டவுன் பஞ்சாயத்து, சேலம் மாவட்டம்\n🗓️ நாள்: நவம்பர் 28, 2026\n\nWater harvesting awareness Ayodhiyapattanam | Salem news\n📍 அயோத்தியாப்பட்டணம், சேலம் மாவட்டம் | 30 நவம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Ayodhiyapattanam #SalemNews #சேலம்",
+   "prompts": "A town panchayat staff member in a shirt and trousers, with a government-issued file in hand, stands at the gate of a small residential house in Ayodhiyapattanam town panchayat, Salem district, talking with a resident about rainwater harvesting tanks. Behind them, a few other panchayat workers stand near the gate. The street is a narrow residential lane with concrete compound walls, a few two-wheelers parked along the side and a row of low tiled-roof houses. Some houses have flat concrete rooftops with rainwater pipes running down the walls. Men in shirts and veshti and women in sarees stand at doorways watching. The scene is in daylight, under a clear sky. Shot at eye level, 35 mm, wide enough to show the lane and several houses, with the people seen from behind or at a distance. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a concrete rooftop of an ordinary house in Ayodhiyapattanam town panchayat, showing a rainwater harvesting tank of plastic or concrete placed beside a rainwater downpipe, with a damaged cracked lid and rusty pipe joints that need repair. A folded paper or file lies on the rooftop ledge beside it, as if left by the panchayat workers. Behind, a few neighbouring flat roofs and a water tank on the terrace are visible. The light is soft daylight, the tank is in sharp focus and the background is slightly blurred, with no readable text. Shot from slightly above, 35 mm, close enough to show the tank and pipe detail. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/rainwater-harvesting-awareness-at-home/4389914",
+   "published": "2026-11-30T02:06:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261130/2a4e7a6b8e11743d.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261130/744388e605d5185c.jpg"
    ]
   }
  ]
