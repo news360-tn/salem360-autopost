@@ -1,4 +1,5 @@
-writing [N]: முதல் ஆளாக வந்து மோடிக்கு வாழ்த்து சொன்ன எடப்பாடி.. தொகுதி ம
+writing [N]: ஓடும் ரயிலில் இருந்து தவறிவிழுந்த
+முதியவா் உயிரிழப்பு: மகன் 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -11,79 +12,54 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (15s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  caption needs 5 hashtags (Instagram max), has 6
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'எடப்பாடி' and the news itself, e.g. 'எடப்பாடி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('தற்போதைய மாநில விகிதம் மாறாது என்ற திருத்தத்தால் திமுக உள்ளி'); 2 ('தற்போதைய மாநில விகிதம் மாறாது என்ற திருத்தத்தால் திமுக உள்ளி'); 30 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக'); 11 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக'); 12 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக'); 1971 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (14s)
-attempt 2 gemini/gemini-3-flash-preview: 3 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('தற்போதைய மாநில விகிதம் மாறாது என்ற திருத்தத்தால் திமுக உள்ளி'); 2 ('தற்போதைய மாநில விகிதம் மாறாது என்ற திருத்தத்தால் திமுக உள்ளி'); 30 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக'); 11 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக'); 12 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக'); 543 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok groq/openai/gpt-oss-120b (7s)
-attempt 3 groq/openai/gpt-oss-120b: 3 problems
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 53 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 1 line 2 longer than 60 characters
+  hl1 (the first headline on screen) must name the place 'சேலம் மேக்னசைட்', e.g. 'சேலம் மேக்னசைட்: ...' or 'சேலம் மேக்னசைட்-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'மேக்னசைட்', e.g. 'மேக்னசைட்: ...' or 'மேக்னசைட்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/openai/gpt-oss-120b (5s)
+proofread rejected (3 problems)
   missing key: reel_script
   missing key: caption
   missing key: scenes
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  reel_script has 92 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('தற்போதைய மாநில விகிதம் மாறாது என்ற திருத்தத்தால் திமுக உள்ளி'); 2 ('தற்போதைய மாநில விகிதம் மாறாது என்ற திருத்தத்தால் திமுக உள்ளி'); 30 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக'); 11 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக'); 12 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக'); 543 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 90 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('தற்போதைய மாநில விகிதம் மாறாது என்ற திருத்தத்தால் திமுக உள்ளி'); 2 ('தற்போதைய மாநில விகிதம் மாறாது என்ற திருத்தத்தால் திமுக உள்ளி')
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('தற்போதைய மாநில விகிதம் மாறாது என்ற திருத்தத்தால் திமுக உள்ளி'); 30 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக'); 11 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக'); 12 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக'); 1971 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக'); 543 ('கரப்பான் கட்சி விளக்கம் எடப்பாடி பழனிசாமிஇது தொடர்பாக அதிமுக')
+ok groq/openai/gpt-oss-120b (3s)
+real photo skipped (photo uploaded 2026-11-13 (older than the news)): https://media.dinamani.com/dinamani/2026-11-13/grocjsdy/Coramandel-express-Train-rail-edi.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (4s)
-proofread by groq/qwen/qwen3.8-27b: 2 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
-real photo: vision check out of free quota
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 40 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 40 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Delimitation bill passed in Lok Sabha; E'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0034","first":"RN-458"}
+images made: 2 for 'Elderly man dies after falling from movi'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0233","first":"RN-459"}
 posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://tamil.oneindia.com/news/chennai/edappadi-palanisamy-on-delimitation-bill-welcomes-move-says-tamil-nadu-seats-increased-to-59-850035.html
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/01/elderly-man-dies-after-falling-from-moving-train-son-critically-injured
 candidate filter: collected=1
 to write: 1 Salem district candidates (max 1 stories)
 round: top 1 of 1 candidates
 candidates waiting: 1 Salem; time left 79 min
-try (N) manual=True: https://tamil.oneindia.com/news/chennai/edappadi-palanisamy-
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min
