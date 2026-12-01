@@ -1,24 +1,14 @@
-writing [N]: சபரிமலை சீசன்: பெங்களூருவிலிருந்து சேலம், திருப்பூர் வழியாக 
-writing [N]: தொகுதி மறுசீரமைப்பு மசோதா நிறைவேற்றம்: இபிஎஸ் வெளியிட்ட அறிக
+writing [N]: கொல்லம்-ஐதராபாத் இடையே சேலம் வழியாக சிறப்பு ரெயில்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+writing [N]: ஓமலூர் டவுன் பஞ்.,ல் ரூ.86 லட்சம் பாக்கி 10 குத்தகைதாரர் மீத
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -29,99 +19,113 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok gemini/gemini-3-flash-preview (13s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1971 ('இதற்கு அதிமுக சார்பில் மகிழ்ச்சியை தெரிவித்துக் கொள்கிறோம்.8'); 543 ('இதற்கு அதிமுக சார்பில் மகிழ்ச்சியை தெரிவித்துக் கொள்கிறோம்.8'); 11 ('இந்த மசோதாவிற்கு ஆதரவளித்த அனைத்து அரசியல் கட்சிகளுக்கும் என'); 12 ('இந்த மசோதாவிற்கு ஆதரவளித்த அனைத்து அரசியல் கட்சிகளுக்கும் என'); 1971 ('இந்த மசோதாவிற்கு ஆதரவளித்த அனைத்து அரசியல் கட்சிகளுக்கும் என'); 543 ('இந்த மசோதாவிற்கு ஆதரவளித்த அனைத்து அரசியல் கட்சிகளுக்கும் என')
-ok groq/openai/gpt-oss-120b (4s)
-factcheck by groq/openai/gpt-oss-120b: 2 problems
-  Slide 1 states the departure day as புதன்கிழமை (Wednesday), which is not mentioned in the article
-  Caption lists the date as டிசம்பர் 2, புதன்கிழமை, adding a weekday that the article does not specify
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  fact-check: Slide 1 states the departure day as புதன்கிழமை (Wednesday), which is not mentioned in the article
-  fact-check: Caption lists the date as டிசம்பர் 2, புதன்கிழமை, adding a weekday that the article does not specify
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/openai/gpt-oss-120b (3s)
+factcheck by groq/openai/gpt-oss-120b: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 11 ('இந்த மசோதாவிற்கு ஆதரவளித்த அனைத்து அரசியல் கட்சிகளுக்கும் என'); 12 ('இந்த மசோதாவிற்கு ஆதரவளித்த அனைத்து அரசியல் கட்சிகளுக்கும் என')
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl1 (the first headline on screen) must name the place 'தமிழ்நாடு', e.g. 'தமிழ்நாடு: ...' or 'தமிழ்நாடு-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 11 ('இந்த மசோதாவிற்கு ஆதரவளித்த அனைத்து அரசியல் கட்சிகளுக்கும் என'); 12 ('இந்த மசோதாவிற்கு ஆதரவளித்த அனைத்து அரசியல் கட்சிகளுக்கும் என')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script says the trains depart in December (டிசம்பர்), but the article never mentions the month; it only gives dates like 4, 18, 5, 19 without naming a month.
+  The reel_script says the Kollam-to-Kasipet train reaches Kasipet at 7 am on the second day; the article says this, but the reel_script omits the Kasipet/Telangana return details inconsistently and the sentence about the 'இரண்டாம் நாள் காலை 7 மணிக்கு காசிபேட்' return is not matched to the Kollam departure facts clearly, mixing the 'காசிபேட்' destination with the Hyderabad-Kollam route.
+  The reel_script's January Kollam departure sentence ends at 'இரவு' without the time 7.30 mentioned in the slides/caption, and the caption's line says the Hyderabad train reaches Kollam at 4.55 pm for all trains, which the article supports only for the Hyderabad-departing trains; the caption also states 'ஐதராபாத்தில் இருந்து புறப்படும் ரெயில்' generally, which is fine, but the reel_script merges the 'ஐதராபாத் அதிகாலை 4 மணிக்கு' return into the January train without the article's 2nd-day clarification.
+  The slides_spec 'டிசம்பர் பயணம்' slide says the Kollam departure is 'இரவு 7.30 மணிக்கு' for dates 5, 19 but omits the Kasipet arrival detail, and the slide 'ஜனவரி பயணம்' merges two separate trains (Hyderabad-departing and Kollam-departing) into one slide, mixing facts.
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script says the trains depart in December (டிசம்பர்), but the article never mentions the month; it only gives dates like 4, 18, 5, 19 without naming a month.
+  fact-check: The reel_script says the Kollam-to-Kasipet train reaches Kasipet at 7 am on the second day; the article says this, but the reel_script omits the Kasipet/Telangana return details inconsistently and the sentence about the 'இரண்டாம் நாள் காலை 7 மணிக்கு காசிபேட்' return is not matched to the Kollam departure facts clearly, mixing the 'காசிபேட்' destination with the Hyderabad-Kollam route.
+  fact-check: The reel_script's January Kollam departure sentence ends at 'இரவு' without the time 7.30 mentioned in the slides/caption, and the caption's line says the Hyderabad train reaches Kollam at 4.55 pm for all trains, which the article supports only for the Hyderabad-departing trains; the caption also states 'ஐதராபாத்தில் இருந்து புறப்படும் ரெயில்' generally, which is fine, but the reel_script merges the 'ஐதராபாத் அதிகாலை 4 மணிக்கு' return into the January train without the article's 2nd-day clarification.
+  fact-check: The slides_spec 'டிசம்பர் பயணம்' slide says the Kollam departure is 'இரவு 7.30 மணிக்கு' for dates 5, 19 but omits the Kasipet arrival detail, and the slide 'ஜனவரி பயணம்' merges two separate trains (Hyderabad-departing and Kollam-departing) into one slide, mixing facts.
+ok groq/openai/gpt-oss-120b (6s)
+proofread rejected (3 problems)
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (1s)
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok groq/qwen/qwen3.8-27b (5s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has numbers without their meaning (4, 5); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம் வழியாக' and the news itself, e.g. 'சேலம் வழியாக-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (3s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
-real photo: vision check out of free quota
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 40 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 40 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-ok groq/qwen/qwen3.8-27b (1s)
-factcheck by groq/qwen/qwen3.8-27b: 1 problems
-  Missing intermediate stations (Thoor, Mahé, Talassery) in the 'Which Route?' slide of slides_spec, which lists only a subset of the 13 stations mentioned in the article and reel_script.
-proofread rejected (1 problems)
-  fact-check: Missing intermediate stations (Thoor, Mahé, Talassery) in the 'Which Route?' slide of slides_spec, which lists only a subset of the 13 stations mentioned in the article and reel_script.
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 40 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Delimitation bill passed in Lok Sabha: T'
+images made: 2 for 'Omalur town panchayat: 10 lease holders '
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-2034","first":"RN-454"}
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The article gives the outbound dates for 07187 as 4 and 18 and the return dates for 07188 as 5 and 19 without naming a month; the draft adds 'டிசம்பர்' (December), which is not stated in the article.
+  The draft's caption states that the 07188 return train reaches 'காசிபேட்' (Kasibet) on the second day, which matches the article, but the reel_script says the same thing. No mismatch here, but the caption's 'ஜனவரி 1, 8, 15' section gives 07173 arrival as 'மறுநாள் மாலை 4.55' which matches the article.
+  The caption adds 'சபரிமலை பயணம் திட்டமிடுவோர் தேதி, நேரத்தை சரிபார்த்துக்கொள்ளுங்கள்' as a public advisory, which is not in the article.
+  The caption's sentence 'ஐதராபாத்–கொல்லம் இடையே சிறப்பு ரெயில்கள் இயக்கப்பட உள்ளன' is fine, but the reel_script states the special train 'இயக்கப்படுகிறது' (is being operated) as a present fact, while the article says it 'இயக்கப்பட உள்ளது' (is to be operated), a change in meaning about timing.
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The article gives the outbound dates for 07187 as 4 and 18 and the return dates for 07188 as 5 and 19 without naming a month; the draft adds 'டிசம்பர்' (December), which is not stated in the article.
+  fact-check: The draft's caption states that the 07188 return train reaches 'காசிபேட்' (Kasibet) on the second day, which matches the article, but the reel_script says the same thing. No mismatch here, but the caption's 'ஜனவரி 1, 8, 15' section gives 07173 arrival as 'மறுநாள் மாலை 4.55' which matches the article.
+  fact-check: The caption adds 'சபரிமலை பயணம் திட்டமிடுவோர் தேதி, நேரத்தை சரிபார்த்துக்கொள்ளுங்கள்' as a public advisory, which is not in the article.
+  fact-check: The caption's sentence 'ஐதராபாத்–கொல்லம் இடையே சிறப்பு ரெயில்கள் இயக்கப்பட உள்ளன' is fine, but the reel_script states the special train 'இயக்கப்படுகிறது' (is being operated) as a present fact, while the article says it 'இயக்கப்பட உள்ளது' (is to be operated), a change in meaning about timing.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2xrr0edj82ech8tq0xtz4` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1677. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (1s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-2234","first":"RN-456"}
 posting job started at once
-real photo skipped (photo uploaded 2026-10-06 (older than the news)): https://media.assettype.com/dailythanthi%2F2026-10-06%2F4bnfbfpw%2Fstrain.jpg?w=1200&ar=40
-real photo skipped (photo uploaded 2026-10-06 (older than the news)): https://media.assettype.com/dailythanthi/2026-10-06/4bnfbfpw/strain.jpg?w=1200&h=675&auto=
+real photo: no picture on the source page -> AI pictures
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 40 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 40 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Sabarimala season: special train from Be'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-2035","first":"RN-455"}
+images made: 2 for 'Special trains between Hyderabad and Kol'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-2235","first":"RN-457"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dailythanthi.com/news/india/sabarimala-season-special-train-bangalore-to-mangalore
-manual link added: https://tamil.samayam.com/tamil-nadu/news/edappadi-palaniswami-welcomes-delimitation-bill-as-tamil-nadu-lok-sabha-seats-rise-to-59/articleshow/136334670.cms
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/court-action-against-10-tenant-of-rs-86-lakh-in-omalur-town-police-station/4391548
+manual link added: https://www.dailythanthi.com/news/tamilnadu/special-train-between-kollam-hyderabad-via-salem
 candidate filter: collected=2
 to write: 2 Salem district candidates (max 2 stories)
 round: top 2 of 2 candidates
 candidates waiting: 2 Salem; time left 79 min
-try (N) manual=True: https://tamil.samayam.com/tamil-nadu/news/edappadi-palaniswa
-try (N) manual=True: https://www.dailythanthi.com/news/india/sabarimala-season-sp
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/special-train-be
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/court-action-
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
