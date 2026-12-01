@@ -3,14 +3,14 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.vikatan.com/business/from-one-laptop-to-3-5-crore-turnover-salem-couples-success-story",
-  "manual link added: https://www.thanthitv.com/news/breaking/yercaud-girls-death-case-shocking-findings-in-the-post-mortem-report",
+  "manual link added: https://www.dailythanthi.com/news/india/sabarimala-season-special-train-bangalore-to-mangalore",
+  "manual link added: https://tamil.samayam.com/tamil-nadu/news/edappadi-palaniswami-welcomes-delimitation-bill-as-tamil-nadu-lok-sabha-seats-rise-to-59/articleshow/136334670.cms",
   "candidate filter: collected=2",
   "to write: 2 Salem district candidates (max 2 stories)",
   "round: top 2 of 2 candidates",
   "candidates waiting: 2 Salem; time left 79 min",
-  "try (N) manual=True: https://www.thanthitv.com/news/breaking/yercaud-girls-death-",
-  "try (N) manual=True: https://www.vikatan.com/business/from-one-laptop-to-3-5-cror",
+  "try (N) manual=True: https://tamil.samayam.com/tamil-nadu/news/edappadi-palaniswa",
+  "try (N) manual=True: https://www.dailythanthi.com/news/india/sabarimala-season-sp",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
@@ -22,8 +22,8 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -34,160 +34,168 @@
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok groq/qwen/qwen3.8-27b (3s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok anthropic/claude-haiku-5-5",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (13s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
+  "ok groq/openai/gpt-oss-120b (4s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok groq/qwen/qwen3.8-27b (5s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/qwen/qwen3.8-27b (0s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/qwen/qwen3.8-27b (3s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok groq/qwen/qwen3.8-27b (1s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "சேலத்தில் ஒரே லேப்டாப்பில் தொடங்கிய நிறுவனம்; இன்று ₹3.5 கோடி வருவாய்",
-   "english_headline": "Salem couple started a tech company with one laptop; now ₹3.5 crore turnover and 13 staff",
-   "category": "Business & Prices",
-   "location": "Salem district",
+   "tamil_headline": "தொகுதி மறுசீரமைப்பு மசோதா மக்களவையில் நிறைவேற்றம்: தமிழகத்தின் 39 தொகுதிகள் 59 ஆக உயர்வு",
+   "english_headline": "Delimitation bill passed in Lok Sabha: Tamil Nadu's seats rise from 39 to 59, EPS welcomes it",
+   "category": "Government & Services",
+   "location": "Lok Sabha, New Delhi; Tamil Nadu (Salem district)",
+   "importance": "High",
+   "scope": "",
+   "post_to": "Salem 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "அரசியல் செய்தி",
+    "loc": "தமிழ்நாடு",
+    "hl1": "தமிழக தொகுதிகள் 59 ஆக உயர்வு",
+    "hl2": "39-லிருந்து 59 ஆக அதிகரிப்பு",
+    "slides": [
+     {
+      "title": "மசோதா நிறைவேற்றம்",
+      "lines": [
+       "மத்திய அரசு நவம்பர் <b>30</b> மக்களவையில் மசோதாவைத் தாக்கல் செய்தது",
+       "டிசம்பர் <b>1</b> அன்று மக்களவையில் நிறைவேற்றப்பட்டது",
+       "எடப்பாடி பழனிசாமி மகிழ்ச்சி தெரிவித்துள்ளார்"
+      ]
+     },
+     {
+      "title": "தமிழகத்தின் நிலை",
+      "lines": [
+       "1971 மக்கள் தொகைப்படி 543 தொகுதிகளில் தமிழகத்தில் <b>39</b>",
+       "விகிதாச்சாரம் <b>7.18%</b>",
+       "மறுசீரமைப்பால் சுமார் <b>8</b> தொகுதிகள் இழக்கும் நிலை இருந்தது"
+      ]
+     },
+     {
+      "title": "புதிய எண்ணிக்கை",
+      "lines": [
+       "இழப்பு தடுக்கப்பட்டு விகிதாச்சாரம் <b>7.18%</b> பாதுகாக்கப்பட்டது",
+       "தொகுதிகள் <b>50%</b> உயர்ந்து <b>59</b> ஆக அதிகரித்தன",
+       "பெண்களின் பிரதிநிதித்துவமும் உறுதி செய்யப்பட்டது"
+      ]
+     },
+     {
+      "title": "அதிமுக நிலைப்பாடு",
+      "lines": [
+       "தமிழகத்தின் பிரதிநிதித்துவம் குறையக் கூடாது என அதிமுக",
+       "மத்திய உள்துறை அமைச்சர் நாடாளுமன்றத்தில் உறுதியளித்தார்",
+       "ஆதரவளித்த அனைத்துக் கட்சிகளுக்கும் நன்றி தெரிவிக்கப்பட்டது"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "தமிழகத்தின் மக்களவைத் தொகுதிகள் 39-லிருந்து 59 ஆக உயர்ந்துள்ளன. இதற்கு அடிப்படைவாக்காக, தொகுதி மறுசீரமைப்பு மசோதா மக்களவையில் நிறைவேற்றம் பெற்றுள்ளது. மத்திய அரசு நவம்பர் 30ஆம் தேதி மக்களவையில் இந்த மசோதாவைத் தாக்கல் செய்தது. டிசம்பர் 1ஆம் தேதியான இன்று அது நிறைவேற்றப்பட்டது. இதையடுத்து, அதிமுக பொதுச்செயலாளர் எடப்பாடி பழனிசாமி மகிழ்ச்சி தெரிவித்து அறிக்கை வெளியிட்டுள்ளார். 1971 மக்கள் தொகைக் கணக்கெடுப்பின்படி, 543 மக்களவைத் தொகுதிகளில் தமிழகத்துக்கு 39 தொகுதிகள் இருந்தன. அதன் விகிதாச்சாரம் 7.18 சதவீதம். தற்போதைய மக்கள் தொகையின்படி தொகுதிகள் மறுசீரமைக்கப்பட்டிருந்தால், தமிழகம் சுமார் 8 தொகுதிகளை இழந்திருக்கும். இதனைத் தடுக்க அதிமுக மத்திய அரசிடம் தொடர்ந்து வலியுறுத்தியது. தமிழகத்தின் பிரதிநிதித்துவம் குறைக்கப்படக் கூடாது என்று மத்திய உள்துறை அமைச்சரும் நாடாளுமன்றத்தில் உறுதியளித்தார். இதனால், புதிய மசோதாவின்படி தமிழகத்தின் 7.18 சதவீத விகிதாச்சாரம் பாதுகாக்கப்பட்டுள்ளது. தொகுதிகள் 50 சதவீதம் உயர்த்தப்பட்டு 59 ஆகியுள்ளன. மேலும், பெண்களின் பிரதிநிதித்துவமும் உறுதி செய்யப்பட்டுள்ளது. மசோதாவுக்கு ஆதரவளித்த அனைத்து அரசியல் கட்சிகளுக்கும் எடப்பாடி பழனிசாமி நன்றி தெரிவித்துள்ளார். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 தமிழகத்தின் மக்களவைத் தொகுதிகள் 39-லிருந்து 59 ஆக உயர்வு\n\n📰 முழு விவரம்:\nதொகுதி மறுசீரமைப்பு மசோதாவை மத்திய அரசு நவம்பர் 30ஆம் தேதி மக்களவையில் தாக்கல் செய்து, டிசம்பர் 1ஆம் தேதி நிறைவேற்றியது. இதற்கு அதிமுக பொதுச்செயலாளர் எடப்பாடி பழனிசாமி மகிழ்ச்சி தெரிவித்து அறிக்கை வெளியிட்டுள்ளார்.\n1971 மக்கள் தொகைக் கணக்கெடுப்பின்படி, 543 மக்களவைத் தொகுதிகளில் தமிழகத்தில் 39 தொகுதிகள் (7.18 சதவீதம்) இருந்தன. தற்போதைய மக்கள் தொகைப்படி மறுசீரமைத்திருந்தால் தமிழகம் சுமார் 8 தொகுதிகளை இழந்திருக்கும்.\nஇழப்பைத் தடுக்க அதிமுக மத்திய அரசிடம் தொடர்ந்து வலியுறுத்தியது. தமிழகத்தின் பிரதிநிதித்துவம் குறைக்கப்படக் கூடாது என மத்திய உள்துறை அமைச்சரும் நாடாளுமன்றத்தில் உறுதியளித்தார்.\nஇப்போது தமிழகத்தின் 7.18 சதவீத விகிதாச்சாரம் பாதுகாக்கப்பட்டு, தொகுதிகள் 50 சதவீதம் உயர்த்தப்பட்டு 59 ஆகியுள்ளன. பெண்களின் பிரதிநிதித்துவமும் உறுதி செய்யப்பட்டுள்ளது.\nஇந்த மசோதாவுக்கு ஆதரவளித்த அனைத்து அரசியல் கட்சிகளுக்கும் எடப்பாடி பழனிசாமி நன்றி தெரிவித்துள்ளார்.\n\nTamil Nadu Lok Sabha seats rise from 39 to 59 | Salem news\n📍 தமிழ்நாடு, சேலம் மாவட்டம் | 1 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
+   "prompts": "Inside the Lok Sabha chamber in New Delhi, rows of green-upholstered seats are filled with Members of Parliament seen from behind and from a distance, some raising hands or with papers in hand as the delimitation bill is passed. Above the Speaker's raised dais, the tiered gallery is partly visible, and the wooden desks show scattered documents. The place is the formal parliamentary hall with a tall ceiling and warm, even lighting from overhead fixtures. A few MPs wear white kurtas and dhotis or formal shirts, and one group in the front benches is clapping, all filmed from the public gallery at eye level with a 35 mm lens wide enough to show the full chamber. Daylight filters in faintly through the high windows, suggesting a December afternoon. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a stack of official parliamentary papers and a printed statement lying on a polished wooden desk in the Lok Sabha, with a green-upholstered seat blurred in the background. A slim pen rests on the top sheet beside a folded copy of the bill, and the edge of a microphone stand is just visible. The surface shows the soft sheen of varnished wood under warm overhead light. Only the paper stack and desk surface are sharp; the background MPs are out of focus and seen from behind, with no readable text or faces. Shot at a slight high angle with a 35 mm lens to emphasise the paperwork that carries the 39-to-59 seat change. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://tamil.samayam.com/tamil-nadu/news/edappadi-palaniswami-welcomes-delimitation-bill-as-tamil-nadu-lok-sabha-seats-rise-to-59/articleshow/136334670.cms",
+   "published": "2026-12-01T19:31:37+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 11 ('இந்த மசோதாவிற்கு ஆதரவளித்த அனைத்து அரசியல் கட்சிகளுக்கும் என'); 12 ('இந்த மசோதாவிற்கு ஆதரவளித்த அனைத்து அரசியல் கட்சிகளுக்கும் என')",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 12 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796137485/salem360/o08vp1kplmlpjgb0mehs.jpg",
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796137488/salem360/nd3roljfrahxgtnv2nsk.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "சபரிமலை சீசன்: சேலம் வழியாக பெங்களூருவிலிருந்து மங்களூருவுக்கு சிறப்பு ரெயில்",
+   "english_headline": "Sabarimala season: special train from Bengaluru to Mangaluru via Salem and Tiruppur to ease passenger crowding",
+   "category": "Roads & Transport",
+   "location": "Salem town, Salem district",
    "importance": "Medium",
    "scope": "district",
    "post_to": "Salem 360",
    "slides_spec": {
     "v": 3,
-    "cat": "வெற்றிக் கதை",
+    "cat": "சிறப்பு ரெயில்",
     "loc": "சேலம்",
-    "hl1": "சேலம்: ஒரே லேப்டாப்பில் தொடக்கம்",
-    "hl2": "இன்று ₹3.5 கோடி வருவாய்",
+    "hl1": "சேலம் வழியாக சிறப்பு ரெயில்",
+    "hl2": "டிச. 2 மாலை 5",
     "slides": [
      {
-      "title": "எப்படித்",
+      "title": "எப்போது?",
       "lines": [
-       "2019ஆம் ஆண்டு நிறுவனம் தொடங்கப்பட்டது",
-       "வீட்டின் ஒரு சிறிய அறையில் தொடக்கம்",
-       "₹3,000 தவணையில் வாங்கிய ஒரே லேப்டாப்"
+       "நாளை <b>டிச. 2</b> மாலை <b>5 மணி</b>க்கு புறப்படும்",
+       "பெங்களூரு - மங்களூரு சென்டிரல் சிறப்பு ரெயில் (06573)",
+       "மங்களூரு சென்டிரல் <b>காலை 9.50 மணி</b>க்கு சென்றடையும்"
       ]
      },
      {
-      "title": "இன்றைய நிலை",
+      "title": "எந்த வழி?",
       "lines": [
-       "சுமார் <b>2,000</b> வாடிக்கையாளர்கள்",
-       "<b>13</b> பணியாளர்கள் பணியாற்றுகின்றனர்",
-       "வெளிநாடுகளிலும் வாடிக்கையாளர்கள் உள்ளனர்"
+       "ஒயிட் பீல்டு, <b>சேலம்</b>, ஈரோடு, திருப்பூர் வழியாக",
+       "போத்தனூர், பாலக்காடு, ஷோரனூர் வழியாக",
+       "கோழிக்கோடு, கண்ணூர், காசர்கோடு வழியாக செல்லும்"
       ]
      },
      {
-      "title": "கணவருடன் இணைந்து",
+      "title": "ஏன் இந்த ரெயில்?",
       "lines": [
-       "குழந்தைப் பேறுக்குப் பின் இந்துமோள் இணைந்தார்",
-       "கணவர் சதாம் ஹூசைன் ஊக்கம் அளித்தார்",
-       "இருவரும் இணை நிறுவனர்களாகச் செயல்படுகின்றனர்"
-      ]
-     },
-     {
-      "title": "விருதுகள்",
-      "lines": [
-       "தமிழ்நாடு Startup போட்டியில் 2nd Runner-up",
-       "SIWAA விருதில் சிறந்த பெண் தொழில்முறையாளர்",
-       "சிறிய நகரங்களிலும் தொழில் தொடங்கலாம்"
+       "சபரிமலை சீசனில் கூட்ட நெரிசலைத் தவிர்க்க",
+       "தென்மேற்கு ரெயில்வே இதை அறிவித்துள்ளது",
+       "இந்த ரெயிலில் <b>18 பெட்டிகள்</b> உள்ளன"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "சேலத்தைச் சேர்ந்த தம்பதி, ஒரே ஒரு லேப்டாப்பில் தொடங்கிய நிறுவனம் இன்று ₹3.5 கோடி வருவாய் எட்டியுள்ளது. 2019ஆம் ஆண்டு வீட்டின் ஒரு சிறிய அறையில் இந்த நிறுவனம் தொடங்கப்பட்டது. சதாம் ஹூசைன் ₹3,000 தவணையில் வாங்கிய லேப்டாப்புடன் பணியைத் தொடங்கினார். இன்று இந்த நிறுவனத்தில் 13 பேர் பணியாற்றுகின்றனர். சுமார் 2,000 வாடிக்கையாளர்களுக்கு வணிகத் தகவல் தொடர்பு சேவைகளை வழங்குகின்றனர். குழந்தைப் பேறுக்குப் பிறகு, கணவரின் ஊக்கத்தால் இந்துமோள் இணை நிறுவனராக இணைந்தார். இருவரும் சேர்ந்து நிறுவனத்தை நடத்துகின்றனர். தமிழ்நாடு Startup போட்டியில் இரண்டாம் இடம் பெற்றனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚀 சேலம்: ஒரே லேப்டாப்பில் தொடங்கிய நிறுவனம், இன்று ₹3.5 கோடி வருவாய்\n\n📰 முழு விவரம்:\n₹3,000 தவணையில் வாங்கிய ஒரே லேப்டாப்பில் 2019ஆம் ஆண்டு வீட்டின் ஒரு சிறிய அறையில் Inspire Innovation Technologies நிறுவனம் தொடங்கப்பட்டது.\nசேலத்தைச் சேர்ந்த சதாம் ஹூசைன், கன்னியாகுமரியைச் சேர்ந்த இந்துமோள் இருவரும் பொறியியல் பட்டதாரிகள். இந்துமோள் IT துறையில் பணியாற்றியவர்; குழந்தைப் பேறுக்குப் பின் கணவரின் ஊக்கத்தால் நிறுவனத்தில் இணை நிறுவனராக இணைந்தார்.\nதற்போது சுமார் 2,000 வாடிக்கையாளர்களும் 13 பணியாளர்களும் உள்ளனர். வணிக நிறுவனங்களுக்குத் தேவையான Bulk SMS, Promotional மற்றும் Transactional SMS, OTP, WhatsApp Business API, Voice Call, IVR, AI Voice சேவைகளை வழங்குகின்றனர். இதற்காக Draft4SMS என்ற தளத்தை உருவாக்கியுள்ளனர். வாடிக்கையாளர் தரவுகள் Encryption முறையில் பாதுகாக்கப்படுகின்றன.\nதமிழ்நாடு, குஜராத் உள்ளிட்ட மாநில அரசுத் திட்டங்களிலும் பணியாற்றியுள்ளனர். தமிழ்நாடு Startup போட்டியில் Second Runner-up ஆகத் தேர்வானதுடன், 2026ஆம் ஆண்டு SIWAA விருதில் Outstanding Professional Woman விருதும் பெற்றார் இந்துமோள்.\nதற்போதைய இலக்கு, எதிர்காலத்தில் 100-க்கும் மேற்பட்ட பணியாளர்களைக் கொண்ட நிறுவனமாக வளர்ப்பதும், சேலம் மற்றும் கிராமப்புற இளைஞர்கள், பெண்களுக்கு வேலைவாய்ப்பு உருவாக்குவதும் ஆகும்.\n\nSalem couple startup from one laptop | Salem news\n📍 சேலம் மாவட்டம் | 1 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம் #Startup",
-   "prompts": "A young Tamil couple, a husband and wife co-founders of a small Salem tech startup, work together at a compact office desk, the wife's hand resting on a laptop while the husband points at a glowing monitor showing message dashboards. The setting is a modest room in a Salem city home-turned-office, with a plain wall, a few chairs, a small table and a window letting in daylight. Seen from slightly behind and at a distance, they wear everyday Tamil clothes, the husband in a shirt and the wife in a saree. A single laptop sits open on the desk among a few other computer screens showing bulk SMS and chat interfaces with no readable text. Daylight from the window, early afternoon. Camera at eye level, 35 mm, wide enough to show the room and both people. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a single laptop on a plain wooden desk in a small Salem home office, its screen glowing with a blurred, unreadable messaging dashboard of rows and colored bars suggesting bulk SMS and client communication. Beside it lie a small stack of printed papers, a pen and a cup of tea on a coaster. A soft hand, belonging to a person seen from behind and out of focus, rests near the keyboard. The background is a simple room with a window and daylight falling across the desk. No readable text or logos. Camera slightly high, 35 mm macro-style detail with shallow depth of field. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.vikatan.com/business/from-one-laptop-to-3-5-crore-turnover-salem-couples-success-story",
-   "published": "2026-12-01T08:59:16Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has English words (Startup) - the voice cannot read them; write them in Tamil letters; slide 1 line 3 is cut off mid-phrase ('வாங்கிய ஒரே லேப்டாப்') - write a complete short phrase; reel_script must have no English letters (write English words and abbreviations in Tamil script); reel_script has 70 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block); reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area; known issue english_in_voice: voice script has English words the voice skips (Startup) - rewrite so it does not happen again; known issue card_cut_mid_phrase: card cut off mid-phrase ('ில் வாங்கிய ஒரே லேப்டாப்') - rewrite so it does not happen again",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 7 validator problem(s)",
+   "reel_script": "சேலம் வழியாக பெங்களூருவிலிருந்து மங்களூருவுக்கு சிறப்பு ரெயில் இயக்கப்படுகிறது. சபரிமலை சீசனையொட்டி பயணிகளின் கூட்ட நெரிசலைத் தவிர்க்க இந்த ஏற்பாடு செய்யப்பட்டுள்ளது. பெங்களூரு - மங்களூரு சென்டிரல் சிறப்பு ரெயில், வண்டி எண் 06573, நாளை டிசம்பர் 2ஆம் தேதி மாலை 5 மணிக்கு பெங்களூருவில் புறப்படும். அடுத்த நாள் வியாழக்கிழமை காலை 9 மணி 50 நிமிடத்துக்கு மங்களூரு சென்டிரலை சென்றடையும். 18 பெட்டிகள் கொண்ட இந்த ரெயில் ஒயிட் பீல்டு, சேலம், ஈரோடு, திருப்பூர், போத்தனூர் உள்ளிட்ட நிலையங்களில் நின்று செல்லும். பாலக்காடு, ஷோரனூர், திரூர், கோழிக்கோடு, மாஹே, தலச்சேரி, கண்ணூர், காசர்கோடு ஆகிய நிலையங்களிலும் நின்று செல்லும். தென்மேற்கு ரெயில்வே இதனைத் தெரிவித்துள்ளது. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚆 சேலம் வழியாக பெங்களூரு - மங்களூரு சிறப்பு ரெயில்: நாளை மாலை 5 மணிக்குப் புறப்பாடு\n\n📰 முழு விவரம்:\nசபரிமலை சீசனில் பயணிகளின் கூட்ட நெரிசலைத் தவிர்க்க, பெங்களூருவிலிருந்து சேலம், திருப்பூர் வழியாக மங்களூருவுக்கு சிறப்பு ரெயில் இயக்கப்படுகிறது என்று தென்மேற்கு ரெயில்வே தெரிவித்துள்ளது.\nஎஸ்.எம்.வி.டி. பெங்களூருவிலிருந்து நாளை (டிச. 2) மாலை 5 மணிக்குப் புறப்படும் பெங்களூரு - மங்களூரு சென்டிரல் சிறப்பு ரெயில் (வண்டி எண் 06573), அடுத்த நாள் வியாழக்கிழமை காலை 9.50 மணிக்கு மங்களூரு சென்டிரலை சென்றடையும்.\n18 பெட்டிகள் கொண்ட இந்த ரெயில் ஒயிட் பீல்டு, சேலம், ஈரோடு, திருப்பூர், போத்தனூர், பாலக்காடு, ஷோரனூர், திரூர், கோழிக்கோடு, மாஹே, தலச்சேரி, கண்ணூர், காசர்கோடு ஆகிய நிலையங்களில் நின்று செல்லும்.\n\n🕔 புறப்பாடு: டிச. 2, மாலை 5 மணி (பெங்களூரு)\n🛤️ வழி: ஒயிட் பீல்டு, சேலம், ஈரோடு, திருப்பூர், போத்தனூர் உள்ளிட்ட நிலையங்கள்\n🏁 சென்றடையும் நேரம்: டிச. 3, காலை 9.50 மணி (மங்களூரு சென்டிரல்)\n\nBengaluru Mangaluru special train via Salem | Salem news\n📍 சேலம் மாவட்டம் | 1 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
+   "prompts": "A long 18-coach special train stands at Salem Junction railway station platform as passengers board with bags and bundles. The station is a busy railway hub in Salem city, with platforms, overhead footbridge, and rail tracks stretching into the distance. Several travellers, men in shirts and trousers and women in sarees and salwar, are seen from behind or far away, carrying backpacks and luggage toward the coaches. A railway staff member in uniform stands near the train doors. The scene is an early evening light, with the train lit inside and warm platform lights on. Some faint hills of the Shevaroy range can be seen far in the background beyond the station. Shot at eye level, 35 mm lens, wide enough to show the platform, train length and crowd. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the side of a railway coach at the platform edge, its doorway open with a few travellers' bags and a suitcase resting near the step. The steel body and door handle of the coach fill much of the frame, with the platform edge and yellow safety line visible below. Behind, a blurred view of other passengers boarding from behind, and the rail tracks run along the platform. Early evening light with lit coach interior glowing softly; slight shallow depth of field, 35 mm lens, eye level. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dailythanthi.com/news/india/sabarimala-season-special-train-bangalore-to-mangalore",
+   "published": "2026-12-01T12:57:11Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796123046/salem360/pmwsfwizrzlzw1mewpid.jpg",
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796123051/salem360/tzluynlknx7mfadijzsp.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "ஏற்காடு சிறுமி மரண வழக்கு: போஸ்ட்மார்ட்டம் அறிக்கையில் அதிர்ச்சித் தகவல்",
-   "english_headline": "Yercaud girl's death case: shocking details revealed in the post-mortem report",
-   "category": "Crime & Safety",
-   "location": "Yercaud, Salem district",
-   "importance": "High",
-   "scope": "local",
-   "post_to": "Salem 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "சிறுமி மரண வழக்கு",
-    "loc": "ஏற்காடு",
-    "hl1": "ஏற்காடு சிறுமி மரண வழக்கில் அதிர்ச்சி",
-    "hl2": "போஸ்ட்மார்ட்டம் அறிக்கை",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "ஏற்காட்டில் ஒரு சிறுமி மரணம் அடைந்தார்",
-       "இது தொடர்பான வழக்கு நடைபெறுகிறது",
-       "போஸ்ட்மார்ட்டம் அறிக்கையில் அதிர்ச்சித் தகவல்"
-      ]
-     },
-     {
-      "title": "அறிக்கையில் என்ன?",
-      "lines": [
-       "போஸ்ட்மார்ட்டம் அறிக்கை வெளியாகியுள்ளது",
-       "அதில் திடுக்கிடும் விவரங்கள் உள்ளன",
-       "முழு விவரங்கள் செய்தியில் உள்ளன"
-      ]
-     },
-     {
-      "title": "மேலும் விவரம்",
-      "lines": [
-       "ஏற்காடு சிறுமி மரண வழக்கு குறித்து தொடர்ந்து தகவல்",
-       "மேலும் செய்திகளுக்குப் பின்தொடருங்கள்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "ஏற்காட்டில் சிறுமியின் மரண வழக்கில் போஸ்ட்மார்ட்டம் அறிக்கையில் அதிர்ச்சித் தகவல் வெளியாகியுள்ளது. இந்த வழக்கு தொடர்பான போஸ்ட்மார்ட்டம் ரிப்போர்ட்டில் திடுக்கிடும் விவரங்கள் இடம்பெற்றுள்ளன. ஏற்காடு சிறுமி மரண வழக்கு குறித்த முழு விவரங்களை செய்தியில் காணலாம். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 ஏற்காடு சிறுமி மரண வழக்கு: போஸ்ட்மார்ட்டம் அறிக்கையில் அதிர்ச்சித் தகவல்\n\n📰 முழு விவரம்:\nஏற்காட்டில் நடந்த சிறுமியின் மரண வழக்கில் போஸ்ட்மார்ட்டம் அறிக்கை வெளியாகியுள்ளது.\nஅந்த அறிக்கையில் திடுக்கிடும் விவரங்கள் இடம்பெற்றுள்ளன.\nஇந்த வழக்கு தொடர்பான மேலும் தகவல்களை தொடர்ந்து பின்தொடருங்கள்.\n\nYercaud girl death case: shocking post-mortem details | Salem news\n📍 ஏற்காடு, சேலம் மாவட்டம்\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Yercaud #SalemNews #சேலம்",
-   "prompts": "A police officer in khaki uniform stands outside a government hospital mortuary gate in Yercaud, the hill station of Salem district, as a post-mortem case is being processed. A few relatives and onlookers stand at a distance, seen from behind, in a plain Tamil Nadu hospital compound with a low white building and a tiled roof. Their clothes are sarees and shirts with veshti, and they are quietly waiting in a small group near the entrance. Nothing is shown inside the building and no body is visible. Surroundings include a few pine and eucalyptus trees typical of Yercaud, with misty green Shevaroy hills rising far behind. Time is late morning in overcast daylight, with soft diffused light and a slightly cool hill-station feel. Camera at eye level, 35 mm, wide enough to show the gate, the building and the hills, with the people kept small and blurred. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a police case file folder and a few loose papers resting on a wooden table in a Yercaud police station room, with a khaki-uniformed officer's sleeve and hand visible at the edge of the frame. The papers are plain, unreadable and face downward so no text shows, and a black ballpoint pen lies across them. Behind the table, a window lets in soft grey daylight from the hills outside, and a few green hills are faintly visible through the glass. The wall is painted pale cream and a wooden almirah stands in the background, slightly out of focus. The mood is quiet and official, with no people's faces visible. Time is mid-morning, overcast light, cool and muted tones. Camera slightly high, 35 mm macro-leaning framing, shallow depth of field to isolate the file and pen. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.thanthitv.com/news/breaking/yercaud-girls-death-case-shocking-findings-in-the-post-mortem-report",
-   "published": "",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 33 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block); not grounded: only 47% of the words come from the article (e.g. அறிக்கையில், வெளியாகியுள்ளது, இந்த, தொடர்பான, விவரங்கள்); use the article's own words and facts",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 2 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796123060/salem360/hatfcsffs3czmquatazt.jpg",
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796123063/salem360/zvt56qqiss63a9mfrvel.jpg"
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796137500/salem360/gwih0sckevpc6fnh4nud.jpg",
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796137504/salem360/wbpbfdsd9p6nbk6bzapq.jpg"
    ]
   }
  ]
