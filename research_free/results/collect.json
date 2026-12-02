@@ -3,12 +3,12 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/12-kg-silver-abyss-to-the-person-arriving-by-omni-bus/4392353",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/missing-young-girls/4392366",
   "candidate filter: collected=1",
   "to write: 1 Salem district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Salem; time left 79 min",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/12-kg-silver-",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/missing-young",
   "auto images: 1 of 1 stories ({'pollinations': 2})",
   "posting job started at once",
   "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
@@ -25,81 +25,83 @@
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
+  "ok groq/openai/gpt-oss-120b (7s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "dead for this round: groq/openai/gpt-oss-120b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok groq/qwen/qwen3.8-27b (4s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok groq/qwen/qwen3.8-27b (0s)",
-  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (3s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "not available on this plan: groq/qwen/qwen3.8-27b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "ஆம்னி பஸ்சில் வந்த வெள்ளி வியாபாரியிடம் 12 கிலோ வெள்ளி திருட்டு",
-   "english_headline": "12 kg silver stolen from trader travelling in omni bus; police questioning four women",
+   "tamil_headline": "சேலத்தில் இளம்பெண்கள் இருவர் மாயம்: போலீசார் தேடுதல்",
+   "english_headline": "Two young women go missing in Salem; police searching",
    "category": "Crime & Safety",
-   "location": "Omalur, Salem district",
-   "importance": "Medium",
-   "scope": "local",
+   "location": "Salem city - Suramangalam and Kondalampatti police areas, Salem district",
+   "importance": "High",
+   "scope": "",
    "post_to": "Salem 360",
    "slides_spec": {
     "v": 3,
-    "cat": "திருட்டு",
-    "loc": "ஓமலூர்",
-    "hl1": "ஓமலூரில் பஸ்சில் வெள்ளி திருட்டு",
-    "hl2": "12 கிலோ வெள்ளி மாயம்",
+    "cat": "மாயம்",
+    "loc": "சேலம்",
+    "hl1": "சேலத்தில் இளம்பெண்கள் இருவர் மாயம்",
+    "hl2": "போலீசார் தேடுகின்றனர்",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "முதல் சம்பவம்",
       "lines": [
-       "ஓமலூர் அருகே ஆம்னி பஸ்சில் 12 கிலோ வெள்ளி திருட்டு",
-       "வெள்ளி வியாபாரியின் மதிப்பு <b>12.5 லட்சம் ரூபாய்</b>",
-       "போலீசார் விசாரணை நடத்துகின்றனர்"
+       "நேற்று (டிச. 1) காலை வெளியே சென்ற <b>22 வயது</b> கீர்த்தி",
+       "இரவு வரை வீடு திரும்பவில்லை",
+       "சூரமங்கலம் போலீசார் விசாரணை"
       ]
      },
      {
-      "title": "எப்படி நடந்தது?",
+      "title": "இரண்டாம் சம்பவம்",
       "lines": [
-       "ஹைதராபாதில் நகைகளை விற்று <b>12.487 கிலோ</b> வெள்ளி வாங்கினார்",
-       "நவ. 30 இரவு 7:30 மணிக்கு பஸ்சில் சேலம் புறப்பட்டார்",
-       "ஓமலூர் ஹோட்டலில் பஸ் நின்றபோது கழிப்பறைக்கு சென்றார்"
+       "கடந்த மாதம் <b>29</b>ஆம் தேதி வெளியே சென்ற <b>32 வயது</b> புவனேஸ்வரி",
+       "இதுவரை வீடு திரும்பவில்லை",
+       "கொண்டலாம்பட்டி போலீசார் தேடுகின்றனர்"
       ]
      },
      {
-      "title": "போலீஸ் நடவடிக்கை",
+      "title": "போலீசாரின் நிலை",
       "lines": [
-       "திரும்பி வந்தபோது வெள்ளி கட்டிகள் காணவில்லை",
-       "பஸ்சில் கண்காணிப்பு கேமரா வேலை செய்யவில்லை",
-       "அதே பஸ்சில் வந்த <b>4 பெண்களிடம்</b> விசாரணை"
+       "இருவரும் காணாமல் போனதாகப் புகார்",
+       "இருவரையும் தேடும் பணி நடைபெறுகிறது",
+       "தகவல் தெரிந்தால் போலீசுக்குத் தெரிவியுங்கள்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "ஓமலூர் அருகே ஆம்னி பஸ்சில் வந்த வெள்ளி வியாபாரியிடம் 12 கிலோ வெள்ளி திருட்டுப் போனது. வெள்ளி வியாபாரியின் பெயர் சுரேஷ், வயது 31. அவர் சேலம் மாவட்டம் மேட்டுப்பட்டி தாதனூரைச் சேர்ந்தவர். சுரேஷ் ஹைதராபாதில் கொலுசு, மெட்டி போன்ற நகைகளை விற்று, அதற்கு பதிலாக 12.487 கிலோ வெள்ளி கட்டிகளை வாங்கினார். நவம்பர் 30ஆம் தேதி இரவு 7:30 மணிக்கு, தனியார் டிராவல்ஸ் பஸ்சில் சேலம் புறப்பட்டார். நேற்று முன்தினம் காலை, ஓமலூர் ஆர் சி செட்டிப்பட்டி பைபாஸ் ஹோட்டலில் பஸ் நின்றது. சுரேஷ் கழிப்பறைக்கு சென்று திரும்பி வந்தபோது, வெள்ளி கட்டிகள் காணவில்லை. அவற்றின் மதிப்பு 12.5 லட்சம் ரூபாய். சுரேஷின் புகாரின் பேரில் ஓமலூர் போலீசார் ஹோட்டலில் சோதனை செய்தனர். பஸ்சில் இருந்த கண்காணிப்பு கேமரா வேலை செய்யவில்லை என்பது தெரியவந்தது. சந்தேகத்தின் பேரில், அதே பஸ்சில் வந்த நான்கு பெண்களை போலீசார் ஸ்டேஷனுக்கு அழைத்து வந்து விசாரிக்கின்றனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 ஓமலூரில் பஸ்சில் 12 கிலோ வெள்ளி திருட்டு: 4 பெண்களிடம் போலீஸ் விசாரணை\n\n📰 முழு விவரம்:\nசேலம் மாவட்டம் மேட்டுப்பட்டி தாதனூரைச் சேர்ந்த வெள்ளி வியாபாரி சுரேஷ் (31 வயது), ஹைதராபாதில் நகைகளை விற்று 12.487 கிலோ வெள்ளி கட்டிகளை வாங்கினார். நவம்பர் 29ஆம் தேதி ஹைதராபாத் சென்ற அவர், நவம்பர் 30ஆம் தேதி இரவு 7:30 மணிக்கு தனியார் டிராவல்ஸ் பஸ்சில் சேலம் புறப்பட்டார்.\nடிசம்பர் 1ஆம் தேதி காலை ஓமலூர் ஆர்.சி.செட்டிப்பட்டி பைபாஸ் ஹோட்டலில் பஸ் நின்றபோது, சுரேஷ் கழிப்பறைக்கு சென்றார். திரும்பி வந்தபோது வெள்ளி கட்டிகள் காணவில்லை. அவற்றின் மதிப்பு 12.5 லட்சம் ரூபாய்.\n🔎 சுரேஷின் புகாரின் பேரில் ஓமலூர் போலீசார் ஹோட்டலில் சோதனை செய்தனர். பஸ்சில் இருந்த கண்காணிப்பு கேமரா வேலை செய்யவில்லை.\n👮 சந்தேகத்தின் பேரில், அதே பஸ்சில் வந்த நான்கு பெண்களைப் பிடித்து ஸ்டேஷனுக்கு அழைத்து வந்து போலீசார் விசாரிக்கின்றனர்.\n\nOmalur silver theft from bus | Salem news\n📍 ஓமலூர், சேலம் மாவட்டம் | 2 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Omalur #SalemNews #சேலம்",
-   "prompts": "A private omni bus stands parked at a highway bypass hotel stop on the Omalur road in Salem district, its door open in the early morning daylight. Four women in sarees and salwar are being escorted by two police constables in khaki uniform toward a waiting police jeep parked nearby, seen from behind at a distance. A roadside hotel with a plain front and a few parked two-wheelers sits beside the bus, and a dusty highway shoulder with tall roadside trees stretches into the background. The scene feels tense and quiet, with no visible text or signboards. Camera at eye level, 35 mm, wide enough to show the bus, the hotel and the police jeep. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail of a small pile of heavy silver ingots, dull grey-white bars with uneven edges, placed on the worn cushioned seat of an omni bus next to a crumpled cloth bag. Behind the seat, the empty aisle and a dark, unlit camera housing on the bus ceiling hint that the surveillance camera was not working. Soft early morning daylight comes through the bus window, and the blurred khaki sleeve of a police constable is visible at the edge of the frame. Camera at slightly high angle, 35 mm, shallow depth of field with the silver bars in sharp focus. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-news/12-kg-silver-abyss-to-the-person-arriving-by-omni-bus/4392353",
-   "published": "2026-12-02T19:00:40+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "சேலத்தில் இரண்டு இளம்பெண்கள் காணாமல் போனதாகப் புகார் வந்துள்ளது. முதல் சம்பவத்தில், குரங்குச்சாவடியைச் சேர்ந்த 22 வயது கீர்த்தி நேற்று டிசம்பர் 1ஆம் தேதி காலை வெளியே சென்றார். இரவு வெகு நேரமாகியும் அவர் வீடு திரும்பவில்லை. அவரது தந்தை சத்யா, 38 வயது, புகார் அளித்தார். சூரமங்கலம் போலீசார் விசாரணை நடத்துகின்றனர். இரண்டாம் சம்பவத்தில், கொண்டலாம்பட்டி, குருநாதன் கோவில் கரட்டூரைச் சேர்ந்த 32 வயது புவனேஸ்வரி கடந்த மாதம் 29ஆம் தேதி வெளியே சென்றார். அவர் இதுவரை வீடு திரும்பவில்லை. தறித்தொழிலாளியான அவரது கணவர் பூபதி புகார் அளித்தார். கொண்டலாம்பட்டி போலீசார் அவரைத் தேடுகின்றனர். இருவரையும் தேடும் பணி நடைபெறுகிறது. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 சேலத்தில் இளம்பெண்கள் இருவர் மாயம்: போலீசார் தேடுதல்\n\n📰 முழு விவரம்:\nசேலம், குரங்குச்சாவடியைச் சேர்ந்த சத்யா, 38 வயது. இவரது மகள் கீர்த்தி, 22 வயது. மாமாங்கத்தில் உள்ள தனியார் கல்லூரியில் எம்.ஏ. 2ஆம் ஆண்டு படிக்கிறார். நேற்று (டிசம்பர் 1) காலை வெளியே சென்ற கீர்த்தி, இரவு வெகு நேரமாகியும் வீடு திரும்பவில்லை. எங்கு தேடியும் கிடைக்காததால் சத்யா அளித்த புகாரின்படி சூரமங்கலம் போலீசார் விசாரிக்கின்றனர்.\nகொண்டலாம்பட்டி, குருநாதன் கோவில் கரட்டூரைச் சேர்ந்த தறித்தொழிலாளி பூபதியின் மனைவி புவனேஸ்வரி, 32 வயது. கடந்த மாதம் 29ஆம் தேதி வெளியே சென்ற அவர் வீடு திரும்பவில்லை. எங்கு தேடியும் கிடைக்காததால் பூபதி அளித்த புகாரின்படி கொண்டலாம்பட்டி போலீசார் தேடுகின்றனர்.\n📍 இடம்: சேலம் நகரம்\n🗓️ நாள்: டிசம்பர் 1 (கீர்த்தி), நவம்பர் 29 (புவனேஸ்வரி)\n👮 நடவடிக்கை: சூரமங்கலம், கொண்டலாம்பட்டி போலீசார் விசாரணை\nஇருவரைப் பற்றி தகவல் தெரிந்தவர்கள் அருகிலுள்ள போலீஸ் நிலையத்தில் தெரிவியுங்கள்.\n\nTwo young women missing in Salem, police search | Salem news\n📍 சேலம் | 2 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
+   "prompts": "A Tamil Nadu police officer in khaki uniform stands at the gate of a police station in Salem city, questioning a middle-aged woman in a cotton saree whose back is turned to the camera, while a missing-persons complaint is being filed. The setting is a Salem city street in the Suramangalam area with two-wheelers parked along the road, a few autorickshaws passing, and dim street lamps glowing in the early night. The complainant and the police are seen from behind or at a distance, with faces not visible. Light is soft evening light mixed with yellow street lamps. Shot at eye level, 35 mm lens, wide enough to show the police station gate, the road and the parked two-wheelers. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail of a folded paper complaint form and a pen resting on a wooden table inside a police station room in Salem city, with a khaki police cap and a steel tumbler of water placed beside it. Behind the table, a blurred figure in khaki stands at a distance, and a woman's dupatta-draped shoulder is partly visible out of focus. The table surface shows the registration paper and a worn ledger, with no readable text. Warm tube light from the ceiling falls on the table during the night. Shot at slightly high angle, 35 mm lens, shallow depth of field to focus on the complaint form and pen. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-news/missing-young-girls/4392366",
+   "published": "2026-12-02T19:11:03+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796223830/salem360/dfm9jbdmqm3osbmx2i3i.jpg",
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796223840/salem360/dod5grx9ipvo0kibr0mq.jpg"
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796231313/salem360/iuijk7xnxnlyugpoqhpk.jpg",
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796231321/salem360/qzcpjwsxqjcqhcwjnowp.jpg"
    ]
   }
  ]
