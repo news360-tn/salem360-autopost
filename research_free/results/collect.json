@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/dharna-without-permission-368-disabled-arrested/4391779",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/cheating-on-a-girl-pocso-on-peru/4391786",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/the-camera-was-returned-and-the-money-was-stolen/4391790",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/case-against-child-marriage-worker/4391788",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/woman-stabs-labourer-to-death/4391797",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/transport-workers-stage-protest/4391798",
   "candidate filter: collected=3",
   "to write: 3 Salem district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -13,251 +13,261 @@
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min",
   "filed: 3 Salem district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "dead for this round: groq/openai/gpt-oss-120b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok groq/qwen/qwen3.8-27b (1s)",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "மேட்டூரில் வீட்டின் பூட்டை உடைத்து ரூ.8,000 திருட்டு",
-   "english_headline": "Mettur: house locks broken, Rs 8,000 stolen; police investigating",
+   "tamil_headline": "மேச்சேரியில் பெண்ணை கத்தியால் குத்திய தொழிலாளிக்கு போலீஸ் வலை",
+   "english_headline": "Labourer who stabbed woman in Mecheri sought by police",
    "category": "Crime & Safety",
-   "location": "Mettur, Salem district",
-   "importance": "Medium",
+   "location": "Mecheri, Mettur taluk, Salem district",
+   "importance": "High",
    "scope": "local",
    "post_to": "Salem 360",
    "slides_spec": {
     "v": 3,
-    "cat": "திருட்டு",
-    "loc": "மேட்டூர்",
-    "hl1": "மேட்டூரில் பூட்டை உடைத்து பணம் திருட்டு",
-    "hl2": "ரூ.8,000 திருட்டு",
+    "cat": "குற்றச் செய்தி",
+    "loc": "மேச்சேரி",
+    "hl1": "மேச்சேரியில் பெண்ணை தொழிலாளி தலைமறைவு",
+    "hl2": "மணி தேடப்படுகிறார்",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "மேட்டூர் அரசு போக்குவரத்து கழக பணிமனை அருகே வீடுகளில்",
-       "இரண்டு நாட்கள் வெளியூர் சென்றிருந்தபோது திருட்டு நடந்தது",
-       "வீட்டின் பூட்டுகள் உடைக்கப்பட்டிருந்தன"
+       "மேச்சேரி சந்தைப்பேட்டையில் பெண்ணை கத்தியால் குத்த முயற்சி",
+       "தடுக்க முயன்ற தீபனாவின் வலது கை மணிக்கட்டில் ரத்த காயம்",
+       "மேல் சிகிச்சைக்கு சேலத்தில் தனியார் மருத்துவமனையில் அனுமதி"
       ]
      },
      {
-      "title": "எவ்வளவு திருட்டு?",
+      "title": "யார்? எப்போது?",
       "lines": [
-       "முனியன் வீட்டில் <b>ரூ.5,000</b> திருடுபோனது",
-       "பெருமாள் ரமணி வீட்டில் <b>ரூ.3,000</b> திருடுபோனது",
-       "பீரோவும் உடைக்கப்பட்டிருந்தது"
+       "கூலித்தொழிலாளி மணி (35 வயது), சம்பவத்தின் பின்னணி",
+       "நேற்று முன்தினம் இரவு <b>7:30 மணி</b>க்கு நடந்தது",
+       "ஐயப்பன் கோவில் அருகே நடந்த சம்பவம்"
       ]
      },
      {
-      "title": "போலீஸ் விசாரணை",
+      "title": "ஏன்?",
       "lines": [
-       "முனியன் அளித்த புகார்படி மேட்டூர் போலீசார் விசாரிக்கின்றனர்",
-       "வீட்டில் வைத்திருந்த கேமரா திருப்பி வைக்கப்பட்டிருந்தது",
-       "பொதுமக்கள் வெளியூர் செல்லும்போது கவனமாக இருங்கள்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "மேட்டூரில் இரண்டு வீடுகளில் பூட்டை உடைத்து ரூ.8,000 பணம் திருடப்பட்டுள்ளது. மேட்டூர் அரசு போக்குவரத்து கழக பணிமனை அருகே வசிக்கும் பெருமாள் ரமணி, 60 வயது முதியவர். அவரது வீட்டில் 48 வயதான முனியன் வாடகைக்கு வசித்து வருகிறார். இருவரும் வீட்டைப் பூட்டிவிட்டு இரண்டு நாட்கள் வெளியூர் சென்றிருந்தனர். நேற்று காலை முனியன் வீட்டுக்குச் சென்றபோது பூட்டு உடைக்கப்பட்டிருந்ததைக் கண்டார். உள்ளே சென்று பார்த்தபோது பீரோவும் உடைக்கப்பட்டிருந்தது. முனியன் வீட்டில் ரூ.5,000 திருடுபோனது. பெருமாள் ரமணி வீட்டிலும் பூட்டு உடைக்கப்பட்டிருந்தது. அங்கு ரூ.3,000 திருடுபோனது. மேலும் வீட்டில் வைத்திருந்த கேமரா திருப்பி வைக்கப்பட்டிருந்தது. முனியன் அளித்த புகார்படி மேட்டூர் போலீசார் விசாரிக்கின்றனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 மேட்டூரில் பூட்டை உடைத்து ரூ.8,000 பணம் திருட்டு\n\n📰 முழு விவரம்:\nமேட்டூர் அரசு போக்குவரத்து கழக பணிமனை அருகே இரண்டு வீடுகளில் பூட்டை உடைத்து திருட்டு நடந்துள்ளது. வீட்டுக்காரர் பெருமாள் ரமணி (60 வயது), மற்றும் வாடகைக்கு வசிக்கும் முனியன் (48 வயது), இருவரும் இரண்டு நாட்கள் வெளியூர் சென்றிருந்தனர். முனியன் வீட்டில் ரூ.5,000, பெருமாள் ரமணி வீட்டில் ரூ.3,000 திருடுபோனது. வீட்டில் வைத்திருந்த கேமரா திருப்பி வைக்கப்பட்டிருந்தது. முனியன் அளித்த புகார்படி மேட்டூர் போலீசார் விசாரிக்கின்றனர்.\n📍 இடம்: மேட்டூர் அரசு போக்குவரத்து கழக பணிமனை அருகே\n👮 நடவடிக்கை: முனியன் புகார்படி மேட்டூர் போலீசார் விசாரிக்கின்றனர்\n\nMettur house theft Rs 8,000 | Salem news\n📍 மேட்டூர், சேலம் மாவட்டம் | 2 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Mettur #திருட்டு #SalemNews",
-   "prompts": "A broken house lock and an open, damaged cupboard are visible inside a residential room in Mettur. The location is a house near the TNSTC office in Mettur, Salem district, with simple interior walls and a concrete floor. No people are present in the immediate frame, but the scene implies the recent arrival of the owners. The main objects are the forced entry points: a metal door lock with visible damage and a wooden cupboard with its door ajar and hinges broken. A small security camera is mounted on the wall, slightly tilted or displaced from its original position. The lighting is natural daylight entering through a window, casting shadows on the floor. The camera is at eye level, 35 mm, focusing on the interior damage to show the crime scene without showing any faces or readable text. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a broken metal house lock on a wooden door frame in Mettur. The lock mechanism is visibly pried open, with metal shavings and damage to the keyhole area. The door is slightly ajar, revealing a dark interior. The surrounding wall is painted a light color, typical of residential buildings in Salem district. No people are visible. The focus is sharp on the damaged lock to highlight the forced entry. The lighting is bright daylight, creating high contrast on the metal surface. The camera is slightly high, looking down at the lock, 35 mm, ensuring the damage is the central subject without any readable text or logos. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/the-camera-was-returned-and-the-money-was-stolen/4391790",
-   "published": "2026-12-02T07:05:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: numbers not found in the article: 8, 8000",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261202/a424395ca166cd34.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261202/322e0f5bcce49d4a.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "ஆத்தூரில் 11 வயது சிறுமியிடம் அத்துமீறல்: 65 வயது முதியவர் மீது போக்சோ வழக்கு",
-   "english_headline": "Attur: 65-year-old man booked under POCSO for harassing 11-year-old girl",
-   "category": "Crime & Safety",
-   "location": "Attur town, Salem district",
-   "importance": "High",
-   "scope": "",
-   "post_to": "Salem 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "போக்சோ வழக்கு",
-    "loc": "ஆத்தூர்",
-    "hl1": "ஆத்தூரில் சிறுமியிடம் அத்துமீறல்",
-    "hl2": "முதியவர் மீது போக்சோ வழக்கு",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "சில நாட்களுக்கு முன் 11 வயது சிறுமியிடம் பாலியல் ரீதியான",
-       "தலைவாசலில் பொம்மை தயாரிக்கும் நிறுவனத்தில் பணிபுரிபவர்",
-       "சிறுமி நேற்று தன் பெற்றோரிடம் தெரிவித்தார்"
-      ]
-     },
-     {
-      "title": "என்ன நடவடிக்கை?",
-      "lines": [
-       "சிறுமியின் உறவினர்கள் முதியவரைத் தாக்கினர்",
-       "காயமடைந்த <b>65 வயது</b> முதியவர் ஆத்தூர் அரசு",
-       "ஆத்தூர் மகளிர் போலீசார் போக்சோ வழக்கு பதிந்து விசாரணை"
-      ]
-     },
-     {
-      "title": "பெற்றோர் கவனிக்க",
-      "lines": [
-       "சிறுமியின் பெற்றோர் புகாரின் அடிப்படையில் வழக்கு",
-       "இச்செய்தியின் விவரங்களை போலீசார் விசாரித்து வருகின்றனர"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "ஆத்தூரில் 11 வயது சிறுமியிடம் அத்துமீறிய 65 வயது முதியவர் மீது போக்சோ வழக்கு பதிவாகியுள்ளது. சில நாட்களுக்கு முன் அந்த முதியவர் சிறுமியிடம் பாலியல் ரீதியான தொந்தரவு அளித்ததாகக் கூறப்படுகிறது. முதியவர் தர்மபுரியைச் சேர்ந்தவர். சேலம் மாவட்டம் தலைவாசலில் பொம்மை தயாரிக்கும் நிறுவனத்தில் இரண்டு ஆண்டுகளாகக் கூலித் தொழிலாளியாகப் பணிபுரிகிறார். நேற்று சிறுமி தன் பெற்றோரிடம் இதைத் தெரிவித்தார். இதையறிந்த சிறுமியின் உறவினர்கள் முதியவரைத் தாக்கினர். காயமடைந்த அவர் ஆத்தூர் அரசு மருத்துவமனையில் அனுமதிக்கப்பட்டார். சிறுமியின் பெற்றோர் அளித்த புகாரின் அடிப்படையில் ஆத்தூர் மகளிர் போலீசார் போக்சோ வழக்குப் பதிவு செய்து விசாரித்து வருகின்றனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 ஆத்தூரில் சிறுமியிடம் அத்துமீறல்: 65 வயது முதியவர் மீது போக்சோ வழக்கு\n\n📰 முழு விவரம்:\nஆத்தூரில் 11 வயது சிறுமியிடம் பாலியல் ரீதியான தொந்தரவு அளித்ததாக 65 வயது முதியவர் மீது போக்சோ வழக்கு பதிவாகியுள்ளது. சில நாட்களுக்கு முன் நடந்த இச்சம்பவத்தை நேற்று சிறுமி தன் பெற்றோரிடம் தெரிவித்தார். இதையறிந்த சிறுமியின் உறவினர்கள் முதியவரைத் தாக்கினர். காயமடைந்த அவர் ஆத்தூர் அரசு மருத்துவமனையில் அனுமதிக்கப்பட்டார். சிறுமியின் பெற்றோர் புகாரின் அடிப்படையில் ஆத்தூர் மகளிர் போலீசார் வழக்குப் பதிவு செய்து விசாரித்து வருகின்றனர்.\n👴 முதியவர்: தர்மபுரியைச் சேர்ந்த 65 வயது கூலித் தொழிலாளி, தலைவாசலில் பொம்மை தயாரிக்கும் நிறுவனத்தில் பணிபுரிகிறார்\n🎂 சிறுமி வயது: 11\n👮 நடவடிக்கை: ஆத்தூர் மகளிர் போலீசார் போக்சோ வழக்குப் பதிவு செய்து விசாரணை\n🏥 முதியவர் ஆத்தூர் அரசு மருத்துவமனையில் சிகிச்சையில் உள்ளார்\n\nAttur POCSO case against 65-year-old man | Salem news\n📍 ஆத்தூர், சேலம் மாவட்டம் | 2 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Attur #போக்சோ #SalemNews",
-   "prompts": "Outside the Attur government hospital entrance in Attur town, Salem district, a woman police constable in khaki uniform stands near the hospital gate with a file folder held against her chest, seen from behind and at a distance, while a small group of relatives in plain shirts and sarees waits quietly on the steps under the hospital's concrete portico. The gate has no readable signs, and the people are shown only from the back or as soft silhouettes, with no faces visible. Behind them a few two-wheelers and an autorickshaw are parked along the road, and the hospital's pale-painted walls and tiled entrance are visible. It is daylight, with a flat overcast sky and soft even light. Shot at eye level with a 35 mm lens, wide enough to show the hospital façade, the gate and the waiting group, with a calm and serious mood. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a green-and-white painted wooden bench inside a police station in Attur town, Salem district, with a plain brown cardboard file folder and a black ballpoint pen resting on a worn wooden table beside it, under a ceiling fan. In the soft background, slightly out of focus, a woman police constable in khaki stands at a distance with her back to the camera, reading papers near a window with a metal grille. No readable text, labels or signboards appear anywhere in the frame. The light is indoor daylight coming through the window, and the mood is quiet and procedural. Shot at a close, slightly high angle with a 35 mm lens to focus on the file and the table surface, with the officer softly blurred behind. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/cheating-on-a-girl-pocso-on-peru/4391786",
-   "published": "2026-12-02T07:03:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261202/a71f4fbc00bff40f.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261202/d79703e2eef6fa58.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "அனுமதியின்றி தர்ணா: 368 மாற்றுத்திறனாளிகள் கைது",
-   "english_headline": "368 differently abled persons arrested for protest without permission in front of Salem collector's office",
-   "category": "Crime & Safety",
-   "location": "Salem collector's office, Salem district",
-   "importance": "High",
-   "scope": "district",
-   "post_to": "Salem 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "போராட்டம்",
-    "loc": "சேலம் கலெக்டர் அலுவலகம்",
-    "hl1": "சேலத்தில் தர்ணா: 368 பேர் கைது",
-    "hl2": "அனுமதியின்றி போராட்டம்",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "சேலம் கலெக்டர் அலுவலகம் எதிரே தர்ணா போராட்டம்",
-       "நேற்று நடந்தது; தலைவி அமலாராணி தலைமை",
-       "உதவித்தொகை <b>6,000 ரூபாய்</b> ஆக உயர்த்தக் கோரிக்கை"
-      ]
-     },
-     {
-      "title": "போராட்டத்தின்",
-      "lines": [
-       "ஆந்திராவில் <b>6,000 முதல் 15,000 ரூபாய்</b> வரை உதவித்தொகை",
-       "தமிழகத்தில் <b>1,500 முதல் 2,000 ரூபாய்</b> மட்டும்",
-       "உதவித்தொகையை உயர்த்த கோரிக்கை"
+       "மனைவியுடன் குடும்பத் தகராறு ஏற்பட்டு இருவரும் பேசாமல்",
+       "தீபனாவை தன் மனைவியுடன் சேர்த்து வைக்க வற்புறுத்தினார்",
+       "அவர் மறுத்ததால் ஆத்திரமடைந்து தாக்க முயன்றார்"
       ]
      },
      {
       "title": "போலீஸ் நடவடிக்கை",
       "lines": [
-       "அனுமதியின்றி தடை செய்யப்பட்ட பகுதியில் போராட்டம்",
-       "போலீசார், அதிகாரிகள் பேச்சு நடத்தியும் ஏற்கவில்லை",
-       "<b>152 பெண்கள் உள்பட 368 பேர்</b> கைது"
+       "மேச்சேரி போலீசார் மணியை தேடி வருகின்றனர்",
+       "குற்றவாளி கைது செய்யப்படவில்லை",
+       "தீபனாவை மிரட்டிவிட்டு மணி தப்பியோடினார்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "சேலம் கலெக்டர் அலுவலகம் எதிரே அனுமதியின்றி தர்ணா நடத்திய 368 மாற்றுத்திறனாளிகள் கைது செய்யப்பட்டனர். தமிழ்நாடு அனைத்துவகை மாற்றுத்திறனாளிகள் மற்றும் பாதுகாப்போர் உரிமைகளுக்கான சங்கம் சார்பில் நேற்று இந்தப் போராட்டம் நடைபெற்றது. மாவட்டத் தலைவி அமலாராணி தலைமை வகித்தார். மாதாந்திர உதவித்தொகையை 6,000 ரூபாயாக உயர்த்தி வழங்கக் கோரி ஏராளமான மாற்றுத்திறனாளிகள் கோஷம் எழுப்பினர். மாவட்டச் செயலர் குணசேகரன் பேசுகையில், ஆந்திர மாநிலத்தில் 6,000 முதல் 15,000 ரூபாய் வரை உதவித்தொகை வழங்கப்படுவதாகக் கூறினார். தமிழகத்தில் 1,500 முதல் 2,000 ரூபாய் வரை மட்டுமே கிடைப்பதாகவும், உதவித்தொகையை உயர்த்த வேண்டும் என்றும் அவர் வலியுறுத்தினார். அனுமதியின்றி, தடை செய்யப்பட்ட பகுதியில் நடந்த இந்தப் போராட்டத்தை முடிக்க போலீசாரும் துறை அதிகாரிகளும் பேச்சு நடத்தினர். ஆனால் மாற்றுத்திறனாளிகள் அதை ஏற்க மறுத்து போராட்டத்தைத் தொடர்ந்தனர். இதையடுத்து வேறு வழியின்றி 152 பெண்கள் உள்பட 368 மாற்றுத்திறனாளிகளை போலீசார் கைது செய்தனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 சேலத்தில் அனுமதியின்றி தர்ணா: 368 மாற்றுத்திறனாளிகள் கைது\n\n📰 முழு விவரம்:\nசேலம் கலெக்டர் அலுவலகம் எதிரே தமிழ்நாடு அனைத்துவகை மாற்றுத்திறனாளிகள் மற்றும் பாதுகாப்போர் உரிமைகளுக்கான சங்கம் சார்பில் நேற்று தர்ணா போராட்டம் நடைபெற்றது. மாவட்டத் தலைவி அமலாராணி தலைமை வகித்தார்.\nமாதாந்திர உதவித்தொகையை 6,000 ரூபாயாக உயர்த்தக் கோரி ஏராளமான மாற்றுத்திறனாளிகள் கோஷம் எழுப்பினர். ஆந்திராவில் 6,000 முதல் 15,000 ரூபாய் வரை உதவித்தொகை வழங்கப்படுவதாகவும், தமிழகத்தில் 1,500 முதல் 2,000 ரூபாய் வரை மட்டுமே கிடைப்பதாகவும் மாவட்டச் செயலர் குணசேகரன் கூறினார்.\nஅனுமதியின்றி, தடை செய்யப்பட்ட பகுதியில் நடந்த போராட்டத்தை முடிக்கப் போலீசாரும் துறை அதிகாரிகளும் பேச்சு நடத்தினர். அதை ஏற்க மறுத்து போராட்டத்தைத் தொடர்ந்ததால், 152 பெண்கள் உள்பட 368 மாற்றுத்திறனாளிகள் கைது செய்யப்பட்டனர்.\n\nSalem differently abled protest arrested | Salem news\n📍 சேலம் கலெக்டர் அலுவலகம், சேலம் மாவட்டம் | 2 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
-   "prompts": "Inside a Salem district government office compound in front of the Collector's office, a large group of differently abled persons sits in a dharna on the roadway, some in wheelchairs and others with walking sticks, while Tamil Nadu police in khaki stand in a line and begin to lead them away to waiting police vans. The area is a busy road outside a government building in Salem city, with a few parked two-wheelers and an autorickshaw at the edge of the frame and a tall concrete government building behind. Several women in sarees and men in shirts and veshti sit closely together, with some raising hands in slogans, seen from behind and at a distance. Police in khaki stand around the seated crowd, and a white police van is parked a short distance away. It is daytime under bright, even daylight, and the camera is at eye level with a 35 mm wide view to show the whole protest and the Collector's office building behind it. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a row of wheelchairs and walking sticks left on the road in front of the Collector's office gate in Salem, with a few placards lying face-down on the tarmac beside them. Behind the objects, a blurred line of police in khaki stands near the compound wall, and a white police van is partly visible at the edge of the frame. The surface is a dusty tarmac road with a concrete kerb, the wall of a government building in the background, and the light is bright daylight. The camera is slightly high and close, 35 mm, with the foreground objects in sharp focus and the people blurred and seen only from behind. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/dharna-without-permission-368-disabled-arrested/4391779",
-   "published": "2026-12-02T06:59:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'சேலம் கலெக்டர் அலுவலகம்', e.g. 'சேலம் கலெக்டர் அலுவலகம்: ...' or 'சேலம் கலெக்டர் அலுவலகம்-இல் ...' - viewers share news of their own area",
+   "reel_script": "மேச்சேரியில் பெண்ணை கத்தியால் குத்த முயன்ற தொழிலாளி தப்பி ஓடிவிட்டார். நேற்று முன்தினம் இரவு 7:30 மணிக்கு மேச்சேரி சந்தைப்பேட்டை ஐயப்பன் கோவில் அருகே சம்பவம் நடந்தது. கூலித்தொழிலாளி மணி (35 வயது), தீபனா (26 வயது), என்ற பெண்ணை கத்தியால் குத்த முயன்றார். மணியின் மனைவியும் தீபனாவும் தோழிகள். மணிக்கும் அவரது மனைவிக்கும் குடும்பத் தகராறு ஏற்பட்டு இருவரும் பேசாமல் இருந்தனர். தன் மனைவியை பேசி, தன்னுடன் சேர்த்து வைக்க வேண்டும் என்று மணி தீபனாவிடம் கூறினார். அவர் மறுத்ததால் ஆத்திரமடைந்த மணி, கத்தியால் குத்த முயன்றார். தடுக்க முயன்ற தீபனாவின் வலது கை மணிக்கட்டில் கத்திக் குத்து விழுந்து ரத்தக் காயம் ஏற்பட்டது. பின் தீபனாவை மிரட்டிவிட்டு மணி ஓடிவிட்டார். மேல் சிகிச்சைக்காக சேலத்தில் உள்ள தனியார் மருத்துவமனையில் தீபனா அனுமதிக்கப்பட்டார். மேச்சேரி போலீசார் மணியை தேடி வருகின்றனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 மேச்சேரியில் பெண்ணை கத்தியால் குத்த முயன்ற தொழிலாளி தலைமறைவு\n\n📰 முழு விவரம்:\nமேச்சேரி சாம்ராஜ்பேட்டையை சேர்ந்த கூலித்தொழிலாளி மணி (35 வயது), அதே வீதியில் வசிக்கும் குமரேசனின் மனைவி தீபனா (26 வயது), என்ற பெண்ணை கத்தியால் குத்த முயன்றார். மணியின் மனைவியும் தீபனாவும் தோழிகள்; மணிக்கும் அவரது மனைவிக்கும் குடும்பத் தகராறு ஏற்பட்டு இருவரும் பேசாமல் இருந்தனர். நேற்று முன்தினம் இரவு 7:30 மணிக்கு மேச்சேரி சந்தைப்பேட்டை ஐயப்பன் கோவில் அருகே தீபனா நடந்து சென்றபோது, தன் மனைவியை பேசி தன்னுடன் சேர்த்து வைக்குமாறு மணி கூறினார். தீபனா மறுத்ததால் ஆத்திரமடைந்த மணி கத்தியால் குத்த முயன்றார்.\n📍 இடம்: மேச்சேரி சந்தைப்பேட்டை, ஐயப்பன் கோவில் அருகே\n🕖 நேரம்: நேற்று முன்தினம் இரவு 7:30 மணி\n🩸 காயம்: தடுக்க முயன்ற தீபனாவின் வலது கை மணிக்கட்டில் கத்திக் குத்து, ரத்தக் காயம்\n🏥 சிகிச்சை: சேலத்தில் உள்ள தனியார் மருத்துவமனையில் அனுமதி\n👮 நடவடிக்கை: மேச்சேரி போலீசார் மணியை தேடி வருகின்றனர்\n\nMecheri woman stabbed, labourer sought by police | Salem news\n📍 மேச்சேரி, மேட்டூர் வட்டம், சேலம் மாவட்டம் | 02 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Mettur #குற்றச்செய்தி #SalemNews",
+   "prompts": "A Tamil Nadu police constable in khaki uniform stands guard at the roadside outside a small Ayyappan temple in Santhaipettai, Mecheri, as the police jeep parked nearby waits with its light on. The narrow market street is lined with small shops with closed shutters, a few two-wheelers parked along the edge, and an autorickshaw passing slowly. Two local men in shirts and veshti stand at a distance, seen from behind, talking quietly in a small group. The scene is at night around 7:30 pm, lit by yellow street lamps and the glow of shop lights, with a damp evening feel. Shot at eye level on a 35 mm lens, wide enough to show the temple gate, the police jeep and the street, with the subjects small in the frame and no faces visible. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a white police jeep's front bumper and a folded khaki cap resting on the bonnet of a police vehicle parked on a Mecheri market street at night. Behind it, a shuttered shop wall and a small temple gopuram edge are faintly lit by a street lamp. A two-wheeler is parked at the side, slightly blurred. The light is warm and low, the time is night, and the air looks still and quiet. Shot at slightly high angle on a 35 mm lens to show the jeep, the cap and the narrow street, with no readable signboards or text anywhere in the frame. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/woman-stabs-labourer-to-death/4391797",
+   "published": "2026-12-02T07:10:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261202/bef10e10b3b1f595.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261202/498eec2128a51204.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "சேலத்தில் போக்குவரத்து பணியாளர்கள் ஆர்ப்பாட்டம்: ஓய்வூதியம், பணப்பலன் கோரிக்கை",
+   "english_headline": "Transport workers protest in Salem demanding pension, retirement benefits and heir appointments",
+   "category": "Government & Services",
+   "location": "Ramakrishna Road, Salem city, Salem district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Salem 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "போக்குவரத்து பணியாளர்",
+    "loc": "சேலம் ராமகிருஷ்ணா சாலை",
+    "hl1": "சேலத்தில் பணியாளர் ஆர்ப்பாட்டம்",
+    "hl2": "3 முக்கிய கோரிக்கைகள்",
+    "slides": [
+     {
+      "title": "எங்கே, எப்போது?",
+      "lines": [
+       "சேலம் ராமகிருஷ்ணா சாலையில்",
+       "நேற்று <b>டிசம்பர் 1</b> ஆம் தேதி ஆர்ப்பாட்டம் நடைபெற்றது",
+       "போக்குவரத்து பணியாளர் சம்மேளனம் சார்பில் நடந்தது"
+      ]
+     },
+     {
+      "title": "கோரிக்கைகள்",
+      "lines": [
+       "2003 ஏப்ரல் 1க்கு பின் சேர்ந்தவர்களுக்கு 1998 விதிப்படி",
+       "2026 ஏப்ரல் முதல் நவம்பர் வரை ஓய்வு பெற்றவர்களுக்கு",
+       "வாரிசு பணி நியமனத்தை தகுதிக்கு ஏற்ப விரைவாக வழங்க வேண்டும்"
+      ]
+     },
+     {
+      "title": "தலைமை வகித்தவர்",
+      "lines": [
+       "மாநிலத் தலைவர் மனோகரன் தலைமை வகித்தார்",
+       "மாநில செயலர் ராஜாஜி, பொருளாளர் ராமசாமி பங்கேற்றனர்",
+       "மாவட்ட செயலர் செந்தில்குமார் உள்பட உறுப்பினர்கள் பலர்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "சேலத்தில் போக்குவரத்து பணியாளர்கள் ஆர்ப்பாட்டம் நடத்தினர். நேற்று டிசம்பர் 1ஆம் தேதி சேலம் ராமகிருஷ்ணா சாலையில் உள்ள தமிழ்நாடு அரசு போக்குவரத்துக் கழக சேலம் கோட்டத் தலைமையகம் முன்பு இந்த ஆர்ப்பாட்டம் நடைபெற்றது. போக்குவரத்து பணியாளர் சம்மேளனம் சார்பில் இது நடத்தப்பட்டது. மாநிலத் தலைவர் மனோகரன் தலைமை வகித்தார். 2003 ஏப்ரல் 1ஆம் தேதிக்குப் பின் பணியில் சேர்ந்தவர்களுக்கு 1998ஆம் ஆண்டு விதிகளின்படி ஓய்வூதியம் வழங்க வேண்டும் என்று கோரினர். 2026 ஏப்ரல் முதல் நவம்பர் வரை ஓய்வு பெற்ற பணியாளர்களுக்கு உரிய பணப்பலன்களை வழங்க வேண்டும் என்றும் வலியுறுத்தினர். வாரிசு பணி நியமனத்தை தகுதிக்கு ஏற்ப விரைவாக வழங்க வேண்டும் என்றும் கேட்டுக்கொண்டனர். மாநில செயலர் ராஜாஜி, பொருளாளர் ராமசாமி, மாவட்ட செயலர் செந்தில்குமார் உள்ளிட்ட உறுப்பினர்கள் பலர் பங்கேற்றனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚌 சேலத்தில் போக்குவரத்து பணியாளர்கள் ஆர்ப்பாட்டம்: ஓய்வூதியம், பணப்பலன் கோரிக்கை\n\n📰 முழு விவரம்:\nநேற்று (டிசம்பர் 1) சேலம் ராமகிருஷ்ணா சாலையில் உள்ள தமிழ்நாடு அரசு போக்குவரத்துக் கழக சேலம் கோட்டத் தலைமையகம் முன்பு போக்குவரத்து பணியாளர் சம்மேளனம் சார்பில் ஆர்ப்பாட்டம் நடைபெற்றது.\n2003 ஏப்ரல் 1ஆம் தேதிக்குப் பின் சேர்ந்தவர்களுக்கு 1998 விதிகளின்படி ஓய்வூதியம் வழங்க வேண்டும் என்று வலியுறுத்தப்பட்டது.\n2026 ஏப்ரல் முதல் நவம்பர் வரை ஓய்வு பெற்ற பணியாளர்களுக்கு உரிய பணப்பலன்களை வழங்க வேண்டும் என்றும், வாரிசு பணி நியமனத்தை தகுதிக்கு ஏற்ப விரைவாக வழங்க வேண்டும் என்றும் கோரிக்கை விடுக்கப்பட்டது.\nமாநிலத் தலைவர் மனோகரன் தலைமை வகித்தார். மாநில செயலர் ராஜாஜி, பொருளாளர் ராமசாமி, மாவட்ட செயலர் செந்தில்குமார் உள்ளிட்ட உறுப்பினர்கள் பலர் பங்கேற்றனர்.\n\nSalem transport workers protest pension demand | Salem news\n📍 ராமகிருஷ்ணா சாலை, சேலம் மாவட்டம் | 2 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
+   "prompts": "A group of transport corporation workers in shirts and trousers, some in veshti, stands in a protest demonstration outside the Tamil Nadu State Transport Corporation Salem division headquarters on Ramakrishna Road in Salem city. Seen from behind and at a distance, the workers raise their arms and hold up placards, with a few holding a banner above the crowd. The crowd stands on the road in front of the office building, with a row of parked TNSTC town buses and a few two-wheelers along the kerb. A couple of Tamil Nadu police personnel in khaki stand near the gate watching. It is a bright daytime scene with clear sky and ordinary city light. Camera at eye level, slightly high, 35 mm lens, wide enough to show the office building, the buses and the crowd together. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a stack of protest placards and a rolled banner held by workers at a TNSTC Salem division office gate on Ramakrishna Road, Salem city. Hands gripping the wooden poles of the placards are visible from behind, with the blurred blue-and-white front of a government transport corporation bus parked just beyond. The placard boards are blank and unreadable, with no text or logos. Some worker sleeves and shirt fabric are in the frame, and the background shows a few men in shirts and veshti standing close together. Bright daytime light, shallow depth of field, camera at waist height, 35 mm lens. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/transport-workers-stage-protest/4391798",
+   "published": "2026-12-02T07:11:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'சேலம் ராமகிருஷ்ணா சாலை', e.g. 'சேலம் ராமகிருஷ்ணா சாலை: ...' or 'சேலம் ராமகிருஷ்ணா சாலை-இல் ...' - viewers share news of their own area",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261202/1015002d7ea0d329.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261202/0f7790bdcaa39225.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "தாரமங்கலத்தில் 18 வயது மாணவியை திருமணம் செய்த தொழிலாளி மீது வழக்கு",
+   "english_headline": "Case filed against 31-year-old construction worker in Tharamangalam for child marriage of 18-year-old college student; he is being searched for",
+   "category": "Crime & Safety",
+   "location": "Tharamangalam, Salem district",
+   "importance": "High",
+   "scope": "",
+   "post_to": "Salem 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "குழந்தை திருமணம்",
+    "loc": "தாரமங்கலம்",
+    "hl1": "தாரமங்கலத்தில் குழந்தை திருமண வழக்கு",
+    "hl2": "தொழிலாளி தேடப்படுகிறார்",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "தாரமங்கலம் அருகே தனியார் கல்லூரி மாணவி காணாமல் போனார்",
+       "கடந்த <b>28</b> ஆம் தேதி காணாமல் போனார்",
+       "பெற்றோர் புகாரில் தொளசம்பட்டி போலீசார் விசாரித்தனர்"
+      ]
+     },
+     {
+      "title": "மாணவி சொன்னது",
+      "lines": [
+       "<b>29</b> ஆம் தேதி இரவு தாரமங்கலம் போலீசில் தஞ்சமடைந்தார்",
+       "பிளஸ் 2 படித்தபோது கட்டட தொழிலாளி கந்தசாமியுடன்",
+       "<b>29</b> ஆம் தேதி விருப்பமின்றி கந்தசாமி திருமணம் செய்ததாக புகார்"
+      ]
+     },
+     {
+      "title": "வழக்கு, நடவடிக்கை",
+      "lines": [
+       "குழந்தை திருமணம் செய்ததாக கந்தசாமி மீது வழக்குப் பதிவு",
+       "கந்தசாமியை போலீசார் தேடுகின்றனர்",
+       "சிறுமியை ஓமலூர் காப்பகத்துக்கு அனுப்பி வைத்தனர்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "தாரமங்கலம் அருகே குழந்தை திருமண வழக்கில் கட்டட தொழிலாளி மீது போலீசார் வழக்குப் பதிவு செய்துள்ளனர். தாரமங்கலம் அருகே உள்ள தனியார் கல்லூரியில் முதலாண்டு படித்து வந்த 18 வயது மாணவி கடந்த 28ஆம் தேதி காணாமல் போனார். மறுநாள் அவரது பெற்றோர் கொடுத்த புகாரின்படி தொளசம்பட்டி போலீசார் விசாரணை நடத்தினர். 29ஆம் தேதி இரவு அந்த மாணவி தாரமங்கலம் போலீசில் தஞ்சமடைந்தார். பிளஸ் 2 படித்தபோது கட்டட தொழிலாளி கந்தசாமியுடன் பழகியதாக அவர் கூறினார். 29ஆம் தேதி விருப்பம் இல்லாமல் கந்தசாமி தனக்குத் திருமணம் செய்ததாக மாணவி தெரிவித்தார். இதையடுத்து 31 வயது கந்தசாமி மீது குழந்தை திருமணம் செய்ததாக நேற்று முன்தினம் வழக்குப் பதிவு செய்யப்பட்டது. போலீசார் அவரைத் தேடி வருகின்றனர். மாணவி ஓமலூர் காப்பகத்துக்கு அனுப்பி வைக்கப்பட்டார். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 தாரமங்கலத்தில் குழந்தை திருமணம்: கட்டட தொழிலாளி மீது வழக்கு, தேடுதல் தீவிரம்\n\n📰 முழு விவரம்:\nதாரமங்கலம் அருகே தனியார் கல்லூரியில் முதலாண்டு படித்து வந்த 18 வயது மாணவி கடந்த 28ஆம் தேதி காணாமல் போனார். மறுநாள் அவரது பெற்றோர் கொடுத்த புகாரின்படி தொளசம்பட்டி போலீசார் விசாரணை நடத்தினர்.\n29ஆம் தேதி இரவு மாணவி தாரமங்கலம் போலீசில் தஞ்சமடைந்தார். பிளஸ் 2 படித்தபோது 31 வயது கட்டட தொழிலாளி கந்தசாமியுடன் பழகியதாகவும், 29ஆம் தேதி விருப்பமின்றி அவர் திருமணம் செய்துகொண்டதாகவும் அவர் கூறினார்.\nஇதையடுத்து குழந்தை திருமணம் செய்ததாக கந்தசாமி மீது நேற்று முன்தினம் வழக்குப் பதிவு செய்யப்பட்டது. போலீசார் அவரைத் தேடி வருகின்றனர். சிறுமி ஓமலூர் காப்பகத்துக்கு அனுப்பப்பட்டார்.\n\nChild marriage case Tharamangalam | Salem news\n📍 தாரமங்கலம், சேலம் மாவட்டம் | 2 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Tharamangalam #SalemNews #சேலம்",
+   "prompts": "A Tamil Nadu police sub-inspector in khaki uniform stands at the gate of a small police station in Tharamangalam town, Salem district, as a police jeep is parked at the entrance. Behind him, a young woman in a saree sits quietly on a plastic chair in a dimly lit office corridor, seen from the back and slightly blurred, her face not visible. The town street outside is lined with shops with their shutters half down and a few two-wheelers parked along the roadside. Two other constables in khaki stand near a wall with a file in hand. The scene is at night, lit by yellow streetlights and the warm glow from the station window, with a faint haze over the town. Photographed at eye level with a 35 mm lens, wide enough to show the station gate, the jeep and the street. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a wooden table inside a police station room in Tharamangalam, with a stack of case files and a folded written complaint sheet lying on top, a ballpoint pen placed beside them. In the background, out of focus, a police constable in khaki sits at a desk and an empty chair stands near the window. The lighting is a single tube light overhead, giving a cool white tone, with the table in sharp focus and the room softly blurred. There are no readable words in the frame. Photographed slightly high with a 35 mm lens, focusing on the papers and pen to show the documentation of the case. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/case-against-child-marriage-worker/4391788",
+   "published": "2026-12-02T07:04:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261202/0142aac024e8c5dc.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261202/7e9fb2993a54bfa6.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261202/151da509159351d1.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261202/a79cb7c3e00cbc87.jpg"
    ]
   }
  ]
