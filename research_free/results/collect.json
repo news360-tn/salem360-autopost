@@ -3,13 +3,13 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/missing-young-girls/4392366",
+  "manual link added: https://tamil.samayam.com/tamil-nadu/news/20-kg-heroin-seized-in-salem-by-directorate-of-revenue-intelligence-on-dec-02/articleshow/136383787.cms",
   "candidate filter: collected=1",
   "to write: 1 Salem district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Salem; time left 79 min",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/missing-young",
-  "auto images: 1 of 1 stories ({'pollinations': 2})",
+  "try (N) manual=True: https://tamil.samayam.com/tamil-nadu/news/20-kg-heroin-seize",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
   "filed: 1 Salem district stories (target 1), reels only",
@@ -18,90 +18,91 @@
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "ok groq/openai/gpt-oss-120b (7s)",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
-  "ok groq/qwen/qwen3.8-27b (4s)",
+  "ok groq/openai/gpt-oss-120b (6s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "ok groq/qwen/qwen3.8-27b (1s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "சேலத்தில் இளம்பெண்கள் இருவர் மாயம்: போலீசார் தேடுதல்",
-   "english_headline": "Two young women go missing in Salem; police searching",
+   "tamil_headline": "சேலத்தில் 20 கிலோ ஹெராயின் பறிமுதல்; வருவாய் புலனாய்வு அதிகாரிகள் அதிரடி",
+   "english_headline": "DRI officers seize 20 kg heroin in Salem in a surprise raid",
    "category": "Crime & Safety",
-   "location": "Salem city - Suramangalam and Kondalampatti police areas, Salem district",
+   "location": "Salem city, Salem district",
    "importance": "High",
-   "scope": "",
+   "scope": "district",
    "post_to": "Salem 360",
    "slides_spec": {
     "v": 3,
-    "cat": "மாயம்",
+    "cat": "போதைப்பொருள் பறிமுதல்",
     "loc": "சேலம்",
-    "hl1": "சேலத்தில் இளம்பெண்கள் இருவர் மாயம்",
-    "hl2": "போலீசார் தேடுகின்றனர்",
+    "hl1": "சேலத்தில் 20 கிலோ ஹெராயின் பறிமுதல்",
+    "hl2": "DRI அதிகாரிகள் அதிரடி சோதனை",
     "slides": [
      {
-      "title": "முதல் சம்பவம்",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "நேற்று (டிச. 1) காலை வெளியே சென்ற <b>22 வயது</b> கீர்த்தி",
-       "இரவு வரை வீடு திரும்பவில்லை",
-       "சூரமங்கலம் போலீசார் விசாரணை"
+       "சேலத்தில் <b>20 கிலோ</b> ஹெராயின் பறிமுதல்",
+       "வருவாய் புலனாய்வு இயக்குநரக (DRI) அதிகாரிகள் நடவடிக்கை",
+       "சட்டவிரோதமாகப் பதுக்கி வைக்கப்பட்டிருந்தது"
       ]
      },
      {
-      "title": "இரண்டாம் சம்பவம்",
+      "title": "விசாரணை",
       "lines": [
-       "கடந்த மாதம் <b>29</b>ஆம் தேதி வெளியே சென்ற <b>32 வயது</b> புவனேஸ்வரி",
-       "இதுவரை வீடு திரும்பவில்லை",
-       "கொண்டலாம்பட்டி போலீசார் தேடுகின்றனர்"
+       "கடத்தலில் தொடர்புடைய நபர்கள் யார் என்று விசாரணை",
+       "போதைப்பொருள் எங்கிருந்து வந்தது என்று விசாரணை",
+       "எங்கு கடத்தப்பட இருந்தது என்றும் விசாரணை"
       ]
      },
      {
-      "title": "போலீசாரின் நிலை",
+      "title": "பின்னணி",
       "lines": [
-       "இருவரும் காணாமல் போனதாகப் புகார்",
-       "இருவரையும் தேடும் பணி நடைபெறுகிறது",
-       "தகவல் தெரிந்தால் போலீசுக்குத் தெரிவியுங்கள்"
+       "நவம்பரில் சென்னையில் <b>70 கிலோ</b> ஹெராயின் பறிமுதல்",
+       "2 மாதங்களில் 6 முக்கிய DRI சோதனைகள்",
+       "சேலத்தில் ரகசியத் தகவலின் அடிப்படையில் சோதனை"
+      ]
+     },
+     {
+      "title": "மதிப்பு குறித்து",
+      "lines": [
+       "கோடி ரூபாய் மதிப்புள்ள போதைப்பொருள்",
+       "தமிழகத்தில் போதைப்பொருள் தடுப்பு நடவடிக்கைகள் தொடர்கின்றன"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "சேலத்தில் இரண்டு இளம்பெண்கள் காணாமல் போனதாகப் புகார் வந்துள்ளது. முதல் சம்பவத்தில், குரங்குச்சாவடியைச் சேர்ந்த 22 வயது கீர்த்தி நேற்று டிசம்பர் 1ஆம் தேதி காலை வெளியே சென்றார். இரவு வெகு நேரமாகியும் அவர் வீடு திரும்பவில்லை. அவரது தந்தை சத்யா, 38 வயது, புகார் அளித்தார். சூரமங்கலம் போலீசார் விசாரணை நடத்துகின்றனர். இரண்டாம் சம்பவத்தில், கொண்டலாம்பட்டி, குருநாதன் கோவில் கரட்டூரைச் சேர்ந்த 32 வயது புவனேஸ்வரி கடந்த மாதம் 29ஆம் தேதி வெளியே சென்றார். அவர் இதுவரை வீடு திரும்பவில்லை. தறித்தொழிலாளியான அவரது கணவர் பூபதி புகார் அளித்தார். கொண்டலாம்பட்டி போலீசார் அவரைத் தேடுகின்றனர். இருவரையும் தேடும் பணி நடைபெறுகிறது. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 சேலத்தில் இளம்பெண்கள் இருவர் மாயம்: போலீசார் தேடுதல்\n\n📰 முழு விவரம்:\nசேலம், குரங்குச்சாவடியைச் சேர்ந்த சத்யா, 38 வயது. இவரது மகள் கீர்த்தி, 22 வயது. மாமாங்கத்தில் உள்ள தனியார் கல்லூரியில் எம்.ஏ. 2ஆம் ஆண்டு படிக்கிறார். நேற்று (டிசம்பர் 1) காலை வெளியே சென்ற கீர்த்தி, இரவு வெகு நேரமாகியும் வீடு திரும்பவில்லை. எங்கு தேடியும் கிடைக்காததால் சத்யா அளித்த புகாரின்படி சூரமங்கலம் போலீசார் விசாரிக்கின்றனர்.\nகொண்டலாம்பட்டி, குருநாதன் கோவில் கரட்டூரைச் சேர்ந்த தறித்தொழிலாளி பூபதியின் மனைவி புவனேஸ்வரி, 32 வயது. கடந்த மாதம் 29ஆம் தேதி வெளியே சென்ற அவர் வீடு திரும்பவில்லை. எங்கு தேடியும் கிடைக்காததால் பூபதி அளித்த புகாரின்படி கொண்டலாம்பட்டி போலீசார் தேடுகின்றனர்.\n📍 இடம்: சேலம் நகரம்\n🗓️ நாள்: டிசம்பர் 1 (கீர்த்தி), நவம்பர் 29 (புவனேஸ்வரி)\n👮 நடவடிக்கை: சூரமங்கலம், கொண்டலாம்பட்டி போலீசார் விசாரணை\nஇருவரைப் பற்றி தகவல் தெரிந்தவர்கள் அருகிலுள்ள போலீஸ் நிலையத்தில் தெரிவியுங்கள்.\n\nTwo young women missing in Salem, police search | Salem news\n📍 சேலம் | 2 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
-   "prompts": "A Tamil Nadu police officer in khaki uniform stands at the gate of a police station in Salem city, questioning a middle-aged woman in a cotton saree whose back is turned to the camera, while a missing-persons complaint is being filed. The setting is a Salem city street in the Suramangalam area with two-wheelers parked along the road, a few autorickshaws passing, and dim street lamps glowing in the early night. The complainant and the police are seen from behind or at a distance, with faces not visible. Light is soft evening light mixed with yellow street lamps. Shot at eye level, 35 mm lens, wide enough to show the police station gate, the road and the parked two-wheelers. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail of a folded paper complaint form and a pen resting on a wooden table inside a police station room in Salem city, with a khaki police cap and a steel tumbler of water placed beside it. Behind the table, a blurred figure in khaki stands at a distance, and a woman's dupatta-draped shoulder is partly visible out of focus. The table surface shows the registration paper and a worn ledger, with no readable text. Warm tube light from the ceiling falls on the table during the night. Shot at slightly high angle, 35 mm lens, shallow depth of field to focus on the complaint form and pen. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-news/missing-young-girls/4392366",
-   "published": "2026-12-02T19:11:03+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "reel_script": "சேலத்தில் 20 கிலோ ஹெராயின் போதைப்பொருள் பறிமுதல் செய்யப்பட்டுள்ளது. வருவாய் புலனாய்வு இயக்குநரக அதிகாரிகள் இந்த அதிரடிச் சோதனையை நடத்தினர். தமிழகத்தில் தொடர்ந்து நடைபெற்று வரும் போதைப்பொருள் கடத்தல் தடுப்பு நடவடிக்கையின் ஒரு பகுதியாக இந்தச் சோதனை நடைபெற்றது. தமிழகத்துக்குள் சர்வதேச போதைப்பொருள் கடத்தல் கும்பலின் நடமாட்டம் அதிகரித்து வருவதாக ரகசியத் தகவல் கிடைத்தது. இதன் அடிப்படையில், சேலத்தில் குறிப்பிட்ட இடங்களில் அதிகாரிகள் தீவிர கண்காணிப்பு மற்றும் சோதனையில் ஈடுபட்டனர். சட்டவிரோதமாகப் பதுக்கி வைக்கப்பட்டிருந்த சுமார் 20 கிலோ எடையுள்ள உயர்தர ஹெராயின் கண்டறியப்பட்டுப் பறிமுதல் செய்யப்பட்டது. இந்தக் கடத்தலில் தொடர்புடையவர்கள் யார், போதைப்பொருள் எங்கிருந்து கொண்டு வரப்பட்டது, எங்குக் கடத்தப்பட இருந்தது என்பது குறித்து அதிகாரிகள் தீவிர விசாரணை நடத்தி வருகின்றனர். முன்னதாக, கடந்த நவம்பர் மாதம் சென்னையில் நடந்த சோதனையில் சுமார் 70 கிலோ ஹெராயின் பறிமுதல் செய்யப்பட்டது. கடந்த 2 மாதங்களில் தமிழகத்தில் 6 முக்கிய டி ஆர் ஐ சோதனைகள் நடைபெற்றுள்ளன. சேலத்தில் பறிமுதல் செய்யப்பட்ட ஹெராயினின் சர்வதேச சந்தை மதிப்பு குறித்து அதிகாரப்பூர்வத் தகவல் எதுவும் வெளியிடப்படவில்லை. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 சேலத்தில் 20 கிலோ ஹெராயின் பறிமுதல்: DRI அதிகாரிகள் அதிரடி\n\n📰 முழு விவரம்:\nதமிழகத்தில் தொடரும் போதைப்பொருள் கடத்தல் தடுப்பு நடவடிக்கையின் ஒரு பகுதியாக, வருவாய் புலனாய்வு இயக்குநரக (DRI) அதிகாரிகள் சேலத்தில் சோதனை நடத்தினர். சட்டவிரோதமாகப் பதுக்கி வைக்கப்பட்டிருந்த சுமார் 20 கிலோ உயர்தர ஹெராயின் பறிமுதல் செய்யப்பட்டது.\nதமிழகத்துக்குள் சர்வதேச போதைப்பொருள் கடத்தல் கும்பலின் நடமாட்டம் அதிகரித்து வருவதாக ரகசியத் தகவல் கிடைத்ததைத் தொடர்ந்து சேலத்தில் குறிப்பிட்ட இடங்களில் தீவிர கண்காணிப்பும் சோதனையும் நடைபெற்றன.\nஇந்தக் கடத்தலில் தொடர்புடையவர்கள் யார், போதைப்பொருள் எங்கிருந்து கொண்டு வரப்பட்டது, எங்குக் கடத்தப்பட இருந்தது என்பது குறித்து அதிகாரிகள் தீவிர விசாரணை நடத்தி வருகின்றனர்.\n\n🔎 பின்னணி:\nகடந்த நவம்பர் மாதம் சென்னையில் DRI அதிகாரிகள் நடத்திய சோதனையில் சுமார் 70 கிலோ ஹெராயின் பறிமுதல் செய்யப்பட்டது.\n2 மாதங்களில் தமிழகத்தில் 6 முக்கிய DRI சோதனைகள் நடைபெற்றுள்ளன:\n1. நாகப்பட்டினம்: அக். 16, 17 தேதிகளில் 137 கிலோ மெத்தம்பெட்டமைன் பறிமுதல்\n2. சென்னை துறைமுகம்: நவ. 11 அன்று 12.87 டன் செம்மரம் பறிமுதல்\n3. தமிழகம்: நவ. 12 அன்று 17.74 கிலோ தங்கம் பறிமுதல்\n4. மாமல்லபுரம், சென்னை: நவ. 18 அன்று 71.24 கிலோ ஹெராயின் பறிமுதல்\n5. கிருஷ்ணகிரி, புதுக்கோட்டை: நவ. 22 அன்று 1.75 கிலோ தங்கம் பறிமுதல்\n6. சேலம்: டிச. 2 அன்று 20 கிலோ ஹெராயின் பறிமுதல்\n\n\nSalem 20 kg heroin seized by DRI | Salem news\n📍 சேலம் மாவட்டம் | 3 டிசம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்.\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
+   "prompts": "COVER: DRI officers in khaki uniforms stand around a table where 20 kg of seized heroin is displayed. The scene is set in a dimly lit room or warehouse in Salem city, with concrete walls and a plain floor. Several officers, seen from behind or at a distance, are inspecting the goods and taking notes. The heroin is packed in multiple white or brown packets, stacked neatly on the table. The atmosphere is serious and official. Daylight filters in from a window or door, casting soft shadows. The camera is at eye level, 35 mm, capturing the officers and the seized drugs in a wide shot that emphasizes the scale of the seizure. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nDETAIL: A close-up of the seized heroin packets on the table. The packets are white or brown, sealed, and stacked in a pile. The texture of the packaging is visible, and the weight of the drugs is implied by the size of the pile. The background is blurred, showing the khaki uniforms of the DRI officers standing nearby. The lighting is bright, highlighting the details of the packets. The camera is slightly high, 35 mm, focusing on the objects that tell the story of the seizure. Photorealistic press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://tamil.samayam.com/tamil-nadu/news/20-kg-heroin-seized-in-salem-by-directorate-of-revenue-intelligence-on-dec-02/articleshow/136383787.cms",
+   "published": "2026-12-02T22:11:42+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area; known issue meta_article: caption talks about the article instead of the news ('தகவல் வெளியிடப்படவில்லை') - rewrite so it does not happen again",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796231313/salem360/iuijk7xnxnlyugpoqhpk.jpg",
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796231321/salem360/qzcpjwsxqjcqhcwjnowp.jpg"
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796238049/salem360/smwgatl8szd7a7p4ee1e.jpg",
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796238053/salem360/t9yt5rwdnrmwx0wbwhmx.jpg"
    ]
   }
  ]
