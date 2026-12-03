@@ -1,4 +1,4 @@
-writing [N]: Lorry | salem | police | லாரியை மடக்கய  போலீஸ்   உள்ளே திறந்
+writing [N]: பாதிரியார் மொபைல் எண்ணை ‘ேஹக்’ செய்து பண மோசடி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -6,6 +6,22 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+writing [N]: 195 மாற்றுத்திறனாளிகள் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -16,117 +32,104 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: ‘நெடுஞ்சாலை உணவகங்களில் விரைவில் ‘ஸ்கேனர்’ அமைக்கப்படும்’
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-ok groq/qwen/qwen3.8-27b (1s)
-attempt 1 groq/qwen/qwen3.8-27b: 9 problems
-  missing key: tamil_headline
-  missing key: english_headline
-  missing key: category
-  missing key: location
-  missing key: importance
-  missing key: slides_spec
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
+dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  slides must have 3 or 4 items
-  reel_script has 43 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-  known issue meta_article: cards talks about the article instead of the news ('தகவல் இல்லை') - rewrite so it does not happen again
+  slide 1 line 1 is cut off mid-phrase ('னின் மொபைல் எண் ஹேக்') - write a complete short phrase
+  reel_script must tell how the story ENDED, as the article's last lines say ('பாதிரியார் மொபைல் எண்ணை ‘ேஹக்’ செய்து பண மோசடி') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 73 ('ஆத்தூர்: சேலம் மாவட்டம், ஆத்தூர், ராணிப்பேட்டை புனித ஜெயராக்')
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('ளப்பனின் மொபைல் எண் ஹேக்') - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'குரங்குச்சாவடி', e.g. 'குரங்குச்சாவடி: ...' or 'குரங்குச்சாவடி-இல் ...' - viewers share news of their own area
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script writes ages as newspaper shorthand (திறந்ததும், 50,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 45 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
-  known issue meta_article: cards talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  slides must have 3 or 4 items
-  reel_script has 33 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 49% of the words come from the article (e.g. சேலத்தில், ஒன்றை, அதன், செய்தனர், கதவைத்); use the article's own words and facts
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-  known issue meta_article: cards talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-real photo: no picture on the source page -> AI pictures
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 44 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  reel_script says the 15.17 lakh aid was given at the event 'near Kurangu Chavadi' (fine), but the reel_script's 'Dec 3 today' date phrasing is not in the article beyond 'இன்று (டிச.,3)', which is acceptable; however, the slide 'விழாவில் உதவி' says 80 people got aid, which matches the article.
-  slides_spec 'அரசு பஸ்களில் இல்லாத ஸ்டெப்னி டயர்கள் உடனே வைக்கப்படும்' is a garbled Tamil sentence: the article says spare tyres (ஸ்டெப்னி) are not on some government buses and action was taken to fit them immediately; the wording reverses the meaning ('the spare tyres that are missing will be placed immediately' is ambiguous, and 'இல்லாத' describes the tyres rather than the buses).
-  slides_spec 'பொருட்களை MRP விலையில் விற்க வேண்டும்' is an invented instruction: the article only says goods were found being sold at MRP price and that action will be taken if sold above it, not that shops must sell at MRP.
-  The reel_script omits the article's key result of the inspection: that shops selling above MRP will face action (it is included) but it omits that the minister is the transport minister's statement context; more importantly the reel_script states 'அனைத்து உணவகங்களில்' scanners will be installed as 'விரைவில்' but the slide says ratings via scanners in all restaurants, consistent; the main missing fact is the minister's name/role framing as transport minister, which is mentioned only in the reel.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: reel_script says the 15.17 lakh aid was given at the event 'near Kurangu Chavadi' (fine), but the reel_script's 'Dec 3 today' date phrasing is not in the article beyond 'இன்று (டிச.,3)', which is acceptable; however, the slide 'விழாவில் உதவி' says 80 people got aid, which matches the article.
-  fact-check: slides_spec 'அரசு பஸ்களில் இல்லாத ஸ்டெப்னி டயர்கள் உடனே வைக்கப்படும்' is a garbled Tamil sentence: the article says spare tyres (ஸ்டெப்னி) are not on some government buses and action was taken to fit them immediately; the wording reverses the meaning ('the spare tyres that are missing will be placed immediately' is ambiguous, and 'இல்லாத' describes the tyres rather than the buses).
-  fact-check: slides_spec 'பொருட்களை MRP விலையில் விற்க வேண்டும்' is an invented instruction: the article only says goods were found being sold at MRP price and that action will be taken if sold above it, not that shops must sell at MRP.
-  fact-check: The reel_script omits the article's key result of the inspection: that shops selling above MRP will face action (it is included) but it omits that the minister is the transport minister's statement context; more importantly the reel_script states 'அனைத்து உணவகங்களில்' scanners will be installed as 'விரைவில்' but the slide says ratings via scanners in all restaurants, consistent; the main missing fact is the minister's name/role framing as transport minister, which is mentioned only in the reel.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 44 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Police stop a lorry in Salem and find a '
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generati
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 400: {"error":{"message":"Failed to generate JSON. Ple
 ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-2031","first":"RN-512"}
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  reel_script says the priest is 'ஆத்தூர் ராணிப்பேட்டை' — the article places Ranipettai as the name of the church location (ராணிப்பேட்டை புனித ஜெயராக்கினி அன்னை ஆலயம்), so the place reference is garbled/mixed with Attur.
+  reel_script and slides say 'சிலரிடமிருந்து' 50,000 ரூபாய் சென்றது / 'திறந்ததும் 50,000 ரூபாய் சிலரிடமிருந்து சென்றது', while the article says the money went out after the message was opened; the draft's slide wording 'சிலரிடமிருந்து' implies multiple people paid 50,000 each or a total that is not stated, which is ambiguous and not supported.
+  The caption says 'இன்று (டிச. 3)' and the reel says 'டிசம்பர் 3ஆம் தேதி' — consistent with the article, so not a problem; however the caption's '📍' footer is excluded per rules.
+  reel_script omits the fact that the 'ஏ கேபி பைல்' was opened by some recipients and that a number of recipients asked which number to send money to; it states that some asked, which is present, so this is fine.
+  The caption says 'Attur priest phone hacked' in English and the article identifies the officer's complaint; the caption states the 'Attur Town police' are investigating, which matches the article.
+  The reel_script states 'யாரும் பணம் அனுப்ப வேண்டாம் என அருளப்பன் எச்சரித்துள்ளார்' — matches the article's statement that he said not to send money.
+claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: reel_script says the priest is 'ஆத்தூர் ராணிப்பேட்டை' — the article places Ranipettai as the name of the church location (ராணிப்பேட்டை புனித ஜெயராக்கினி அன்னை ஆலயம்), so the place reference is garbled/mixed with Attur.
+  fact-check: reel_script and slides say 'சிலரிடமிருந்து' 50,000 ரூபாய் சென்றது / 'திறந்ததும் 50,000 ரூபாய் சிலரிடமிருந்து சென்றது', while the article says the money went out after the message was opened; the draft's slide wording 'சிலரிடமிருந்து' implies multiple people paid 50,000 each or a total that is not stated, which is ambiguous and not supported.
+  fact-check: The caption says 'இன்று (டிச. 3)' and the reel says 'டிசம்பர் 3ஆம் தேதி' — consistent with the article, so not a problem; however the caption's '📍' footer is excluded per rules.
+  fact-check: reel_script omits the fact that the 'ஏ கேபி பைல்' was opened by some recipients and that a number of recipients asked which number to send money to; it states that some asked, which is present, so this is fine.
+  fact-check: The caption says 'Attur priest phone hacked' in English and the article identifies the officer's complaint; the caption states the 'Attur Town police' are investigating, which matches the article.
+  fact-check: The reel_script states 'யாரும் பணம் அனுப்ப வேண்டாம் என அருளப்பன் எச்சரித்துள்ளார்' — matches the article's statement that he said not to send money.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok groq/qwen/qwen3.8-27b (8s)
+proofread by groq/qwen/qwen3.8-27b: 2 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  reel_script has 89 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('195 மாற்றுத்திறனாளிகள் கைது') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  hl1 (the first headline on screen) must name the place 'மேற்கு அரபிக்கடல்', e.g. 'மேற்கு அரபிக்கடல்: ...' or 'மேற்கு அரபிக்கடல்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 100 ('கடந்த ஓராண்டில் இந்திய பெருங்கடல் பகுதியில் 100 போர் கப்பல்க'); 49 ('செங்கடல் பகுதியில் கடந்த 2023 அக்டோபர் முதல் 49க்கும் மேற்பட'); 492 ('செங்கடல் பகுதியில் கடந்த 2023 அக்டோபர் முதல் 49க்கும் மேற்பட'); 169 ('இதுவரை 169 போர் கப்பல்களை பணியில் ஈடுபடுத்தி, 3,900 சரக்கு க'); 3,900 ('இதுவரை 169 போர் கப்பல்களை பணியில் ஈடுபடுத்தி, 3,900 சரக்கு க'); 2 ('நவம்பர் 2ம் தேதி, கடற்கொள்ளையர்களால் கைப்பற்றப்பட்ட 'அசினி' ')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script writes ages as newspaper shorthand (ஈடுபட்டு, 3,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  reel_script must tell how the story ENDED, as the article's last lines say ('195 மாற்றுத்திறனாளிகள் கைது') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+ok groq/qwen/qwen3.8-27b (1s)
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  reel_script writes ages as newspaper shorthand (ஈடுபட்டு, 3,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  reel_script must tell how the story ENDED, as the article's last lines say ('195 மாற்றுத்திறனாளிகள் கைது') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  hl1 (the first headline on screen) must name the place 'மேற்கு அரபிக் கடல்', e.g. 'மேற்கு அரபிக் கடல்: ...' or 'மேற்கு அரபிக் கடல்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 100 ('கடந்த ஓராண்டில் இந்திய பெருங்கடல் பகுதியில் 100 போர் கப்பல்க'); 49 ('செங்கடல் பகுதியில் கடந்த 2023 அக்டோபர் முதல் 49க்கும் மேற்பட'); 492 ('செங்கடல் பகுதியில் கடந்த 2023 அக்டோபர் முதல் 49க்கும் மேற்பட'); 169 ('இதுவரை 169 போர் கப்பல்களை பணியில் ஈடுபடுத்தி, 3,900 சரக்கு க'); 3,900 ('இதுவரை 169 போர் கப்பல்களை பணியில் ஈடுபடுத்தி, 3,900 சரக்கு க'); 2 ('நவம்பர் 2ம் தேதி, கடற்கொள்ளையர்களால் கைப்பற்றப்பட்ட 'அசினி' ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (4s)
+proofread rejected (3 problems)
+  reel_script writes ages as newspaper shorthand (ஈடுபட்டு, 3,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  reel_script must tell how the story ENDED, as the article's last lines say ('195 மாற்றுத்திறனாளிகள் கைது') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  hl1 (the first headline on screen) must name the place 'மேற்கு அரபிக்கடல்', e.g. 'மேற்கு அரபிக்கடல்: ...' or 'மேற்கு அரபிக்கடல்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 44 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 44 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Attur priest's mobile hacked; Rs 50,000 '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-2232","first":"RN-514"}
 posting job started at once
-real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
-real photo: vision check out of free quota
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 44 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 44 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Rs 15.17 lakh welfare aid for 80 differe'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-2032","first":"RN-513"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.thanthitv.com/news/tamilnadu/lorry-salem-police-police-intercepted-a-lorrywhat-did-they-find-inside-that-left-them-shocked
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/scanner-to-be-set-up-in-highway-restaurants-soon/4393767
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/the-priest-s-mobile-number-was-hacked-and-the-money-was-embezzled/4393906
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/195-persons-with-disabilities-arrested/4392624
 candidate filter: collected=2
 to write: 2 Salem district candidates (max 2 stories)
 round: top 2 of 2 candidates
+daily maximum 30: 29 written today - this round writes at most 1
 candidates waiting: 2 Salem; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/scanner-to-be
-try (N) manual=True: https://www.thanthitv.com/news/tamilnadu/lorry-salem-police-
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/the-priest-s-
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
-filed: 2 Salem district stories (target 2), reels only
+NOT filed (N) 195 மாற்றுத்திறனாளிகள் கைது: not Salem district news (the story's first lines name another place and no Salem place)
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 1}, time left 75 min
+filed: 1 Salem district stories (target 2), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 2
+stories: 1
