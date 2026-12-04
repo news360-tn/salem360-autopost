@@ -451,7 +451,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-04T10:27:20.684474+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-04T12:26:28.671446+05:30"
   },
   "Cba83ecd": {
    "id": "Cba83ecd",
@@ -476,7 +477,8 @@
    "category": "மழை / வானிலை",
    "score": 10.0,
    "power_cut": false,
-   "listed_at": "2026-12-04T12:23:35.643829+05:30"
+   "listed_at": "2026-12-04T12:23:35.643829+05:30",
+   "picked_at": "2026-12-04T12:26:28.671449+05:30"
   },
   "C136b64d": {
    "id": "C136b64d",
@@ -488,7 +490,8 @@
    "category": "பொது",
    "score": 9.82,
    "power_cut": false,
-   "listed_at": "2026-12-04T12:23:35.643829+05:30"
+   "listed_at": "2026-12-04T12:23:35.643829+05:30",
+   "picked_at": "2026-12-04T12:26:28.671452+05:30"
   }
  },
  "rounds": {
@@ -1412,8 +1415,20 @@
    ],
    "sent": false,
    "deadline": "2026-12-04T13:23:35.643829+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 28 by insights",
+    "ids": [
+     "C26ef86a",
+     "C757062a",
+     "C136b64d"
+    ],
+    "at": "2026-12-04T12:26:28.671432+05:30"
+   },
+   "written": [
+    "C136b64d",
+    "C26ef86a",
+    "C757062a"
+   ]
   }
  },
  "retry": {
