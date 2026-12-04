@@ -1,36 +1,13 @@
-14:32:14 hold lifted: RN-2 - not grounded: location 'பகுதிகள்' is not in the article - the location IS in the article (checked again)
-14:32:23 hold lifted: RN-106 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-14:32:32 3 held news to fix: ['RN-499', 'RN-516', 'RN-524']
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.6-flash (17s)
+17:11:54 hold lifted: RN-2 - not grounded: location 'பகுதிகள்' is not in the article - the location IS in the article (checked again)
+17:12:03 hold lifted: RN-106 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+17:12:11 2 held news to fix: ['RN-516', 'RN-524']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3.6-flash (15s)
-factcheck by gemini/gemini-3.6-flash: 1 problems
-  The main headline fact of the article about CPI road blockade (இ.கம்யூ., சாலை மறியல்) is missing from the reel_script
-attempt 1 gemini/gemini-3.6-flash: 1 problems
-  fact-check: The main headline fact of the article about CPI road blockade (இ.கம்யூ., சாலை மறியல்) is missing from the reel_script
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3.6-flash (15s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3.6-flash (6s)
-factcheck by gemini/gemini-3.6-flash: 1 problems
-  The claim that CPI party members conducted a road blockade to protest the encroachment removal is not mentioned in the article body (invented detail/unsupported claim).
-attempt 2 gemini/gemini-3.6-flash: 1 problems
-  fact-check: The claim that CPI party members conducted a road blockade to protest the encroachment removal is not mentioned in the article body (invented detail/unsupported claim).
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-ok gemini/gemini-3.5-flash (14s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -40,25 +17,6 @@ fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage
 poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-ok groq/qwen/qwen3.8-27b (1s)
-factcheck by groq/qwen/qwen3.8-27b: 2 problems
-  The headline and caption mention 'கடைகள்' (shops) being removed, but the article only lists small constructions, sheds, huts, and billboards; it does not explicitly state that shops were removed.
-  The reel_script states 'வாகனங்கள் சிரமமின்றிச் செல்கின்றன' (vehicles move without difficulty), whereas the article says 'வாகன ஓட்டிகள் சிரமமின்றி பயணிக்க முடிகிறது' (drivers can travel without difficulty); the subject of the action is slightly altered.
-attempt 3 gemini/gemini-3.5-flash: 2 problems
-  fact-check: The headline and caption mention 'கடைகள்' (shops) being removed, but the article only lists small constructions, sheds, huts, and billboards; it does not explicitly state that shops were removed.
-  fact-check: The reel_script states 'வாகனங்கள் சிரமமின்றிச் செல்கின்றன' (vehicles move without difficulty), whereas the article says 'வாகன ஓட்டிகள் சிரமமின்றி பயணிக்க முடிகிறது' (drivers can travel without difficulty); the subject of the action is slightly altered.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-14:34:48 RN-499 NOT fixed (try 2 of 2 ): all free models failed: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-14:34:49 RN-516 NOT fixed (try 1 of 2 ): all free models failed: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-14:34:50 RN-524 NOT fixed (try 1 of 2 ): all free models failed: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request 
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+17:13:12 RN-516 NOT fixed - the free AI writers are busy; tried again in a later run (this try is not counted): all free models failed: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request 
