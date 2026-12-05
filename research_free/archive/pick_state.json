@@ -238,7 +238,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-05T06:29:14.891165+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-05T06:45:19.641127+05:30"
   },
   "Cb0898ff": {
    "id": "Cb0898ff",
@@ -251,7 +252,8 @@
    "score": 11.0,
    "power_cut": false,
    "listed_at": "2026-12-05T06:29:14.891165+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-05T06:45:19.641129+05:30"
   },
   "C1b328b8": {
    "id": "C1b328b8",
@@ -433,7 +435,8 @@
    "score": 12.5,
    "power_cut": false,
    "late_listed": true,
-   "listed_at": "2026-12-05T06:44:39.134120+05:30"
+   "listed_at": "2026-12-05T06:44:39.134120+05:30",
+   "picked_at": "2026-12-05T06:45:19.641125+05:30"
   }
  },
  "rounds": {
@@ -1440,8 +1443,20 @@
    ],
    "sent": false,
    "deadline": "2026-12-05T07:44:39.134120+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 27 by insights",
+    "ids": [
+     "Cafef354",
+     "Ce9f24a5",
+     "Cb0898ff"
+    ],
+    "at": "2026-12-05T06:45:19.641113+05:30"
+   },
+   "written": [
+    "Cafef354",
+    "Cb0898ff",
+    "Ce9f24a5"
+   ]
   }
  },
  "retry": {},
