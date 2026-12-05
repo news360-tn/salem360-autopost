@@ -208,7 +208,8 @@
    "score": 10.0,
    "power_cut": false,
    "listed_at": "2026-12-05T06:29:14.891165+05:30",
-   "writer_retries": 2
+   "writer_retries": 2,
+   "picked_at": "2026-12-05T12:29:20.458661+05:30"
   },
   "C1504073": {
    "id": "C1504073",
@@ -221,7 +222,8 @@
    "score": 10.0,
    "power_cut": false,
    "listed_at": "2026-12-05T06:29:14.891165+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-05T12:29:20.458664+05:30"
   },
   "Cac2696d": {
    "id": "Cac2696d",
@@ -482,7 +484,8 @@
    "category": "ரயில்",
    "score": 10.0,
    "power_cut": false,
-   "listed_at": "2026-12-05T12:26:57.686840+05:30"
+   "listed_at": "2026-12-05T12:26:57.686840+05:30",
+   "picked_at": "2026-12-05T12:29:20.458656+05:30"
   },
   "Cb034537": {
    "id": "Cb034537",
@@ -1611,8 +1614,20 @@
    ],
    "sent": false,
    "deadline": "2026-12-05T13:26:57.686840+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 35 by insights",
+    "ids": [
+     "Ce611bbf",
+     "C1b328b8",
+     "C1504073"
+    ],
+    "at": "2026-12-05T12:29:20.458635+05:30"
+   },
+   "written": [
+    "C1504073",
+    "C1b328b8",
+    "Ce611bbf"
+   ]
   }
  },
  "retry": {
