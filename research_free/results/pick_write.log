@@ -1,6 +1,6 @@
-writing [N]: மனைவிக்கு கொலை மிரட்டல்: கணவா் கைது
+writing [N]: மேட்டூர் அணை நீர்மட்டம் 63 அடியை எட்டியது - Dinakaran - Dina
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,12 +11,6 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (15s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 38 ('திருமணமாகி பிரிந்து வசித்து வந்த இருவா், கீரிப்பட்டி அங்காளம')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -24,77 +18,135 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
+writing [N]: வழிப்பறி கும்பல் சிக்கியது காவலில் எடுக்க நடவடிக்கை
+writing [N]: துரோணா 3ம் கண் யோகா மாணவர்கள் சாதனை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok groq/qwen/qwen3.8-27b (3s)
+attempt 1 groq/qwen/qwen3.8-27b: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 63 ('மேட்டூர் அணை நீர்மட்டம் 63 அடியை எட்டியது - Dinakaran - Dina')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (1s)
-factcheck by groq/qwen/qwen3.8-27b: 3 problems
-  Headline and caption incorrectly identify Prabhu as the 'husband' (கணவர்) of the complainant, whereas the article states he was her second partner (இரண்டாவதாக சேர்ந்து வாழ்ந்து வந்தார்) and they were separated; the article title uses 'கணவா்' but the body clarifies the relationship context which the draft simplifies incorrectly by implying a current marital status or ignoring the separation detail in the headline context.
-  Reel script states 'இரண்டாவதாக இணைந்து வாழ்ந்தனர்' (they lived together for the second time) without specifying that this was with Prabhu, which is grammatically ambiguous and potentially misleading as it could imply they were previously married to each other (which is not stated; she was married to someone else before).
-  Slide 3 line 1 is incomplete: 'வீட்டில் இருந்த கார், டிவி, வாட்டர் பில்டர், இருசக்கர' is missing the word 'வாகனங்களை' (vehicles) to complete the list of damaged items.
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: Headline and caption incorrectly identify Prabhu as the 'husband' (கணவர்) of the complainant, whereas the article states he was her second partner (இரண்டாவதாக சேர்ந்து வாழ்ந்து வந்தார்) and they were separated; the article title uses 'கணவா்' but the body clarifies the relationship context which the draft simplifies incorrectly by implying a current marital status or ignoring the separation detail in the headline context.
-  fact-check: Reel script states 'இரண்டாவதாக இணைந்து வாழ்ந்தனர்' (they lived together for the second time) without specifying that this was with Prabhu, which is grammatically ambiguous and potentially misleading as it could imply they were previously married to each other (which is not stated; she was married to someone else before).
-  fact-check: Slide 3 line 1 is incomplete: 'வீட்டில் இருந்த கார், டிவி, வாட்டர் பில்டர், இருசக்கர' is missing the word 'வாகனங்களை' (vehicles) to complete the list of damaged items.
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (1s)
-factcheck by groq/qwen/qwen3.8-27b: 2 problems
-  Headline and caption incorrectly identify the arrested person as 'husband' (கணவர்), whereas the article states he is the second partner (prabu) with whom she was living, not her legal husband (who is named Babu).
-  Reel script and caption incorrectly state that the woman filed a complaint against her 'former husband' (முன்னாள் துணை), whereas the article identifies the accused as her second partner (Prabu), distinct from her first husband (Babu).
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: Headline and caption incorrectly identify the arrested person as 'husband' (கணவர்), whereas the article states he is the second partner (prabu) with whom she was living, not her legal husband (who is named Babu).
-  fact-check: Reel script and caption incorrectly state that the woman filed a complaint against her 'former husband' (முன்னாள் துணை), whereas the article identifies the accused as her second partner (Prabu), distinct from her first husband (Babu).
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 38 ('ஓமலூர்: சேலம், கொண்டாலம்பட்டியை சேர்ந்தவர் லோகநாதன், 38.'); 33, ('ஓமலூர் போலீசார் விசாரிக்கின்றனர்.இந்நிலையில் கிருஷ்ணகிரி மாவ'); 20, ('இந்த வழக்கில், ராயக்கோட்டை போலீசார் விசாரித்து, தர்மபுரி, அண'); 23, ('இந்த வழக்கில், ராயக்கோட்டை போலீசார் விசாரித்து, தர்மபுரி, அண'); 22, ('இந்த வழக்கில், ராயக்கோட்டை போலீசார் விசாரித்து, தர்மபுரி, அண')
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generati
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 400: {"error":{"message":"Failed to generate JSON. Ple
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('ஒகேனக்கல் காவிரியில் 3வது நாளாக நேற்றும் நீர்வரத்து 3 ஆயிரம்')
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  reel_script says 'கொலை மிரட்டல் விடுத்ததாக பிரபு கைது' is fine, but reel_script and slides say பிரபு was arrested for death threat to wife — article says arrest was on complaint, acceptable; however caption and slides present 'மருத்துவர்' and ages without issue; main problem: reel_script states 'வெள்ளிக்கிழமை இரவு பிரபு ஐஸ்வர்யாவின் வீட்டுக்கு சுவர் ஏறி குதித்து வந்தார்' while the article says பிரபு came over the wall, which is consistent; the real error is that the reel_script and slides say 'பிரபு ஒருமையில் பேசியதாகவும் கூறப்படுகிறது' and the reel_script says 'கூறப்படுகிறது' only for the police-speaking claim, which is faithful; the reel_script omits that the threat was the reason for the complaint details? No clear problem there.
-  Caption and reel_script say the complaint was 'அளித்த புகாரின் பேரில்' but the reel_script wrongly states that the case was registered 'பிரபு நீதிமன்றக் காவலுக்கு அனுப்பப்பட்டார்' — this matches the article; the reel_script states 'ஐஸ்வர்யா வீட்டை விட்டு வெளியேறி போலீசுக்குத் தகவல் தெரிவித்தார்' which matches as well.
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: reel_script says 'கொலை மிரட்டல் விடுத்ததாக பிரபு கைது' is fine, but reel_script and slides say பிரபு was arrested for death threat to wife — article says arrest was on complaint, acceptable; however caption and slides present 'மருத்துவர்' and ages without issue; main problem: reel_script states 'வெள்ளிக்கிழமை இரவு பிரபு ஐஸ்வர்யாவின் வீட்டுக்கு சுவர் ஏறி குதித்து வந்தார்' while the article says பிரபு came over the wall, which is consistent; the real error is that the reel_script and slides say 'பிரபு ஒருமையில் பேசியதாகவும் கூறப்படுகிறது' and the reel_script says 'கூறப்படுகிறது' only for the police-speaking claim, which is faithful; the reel_script omits that the threat was the reason for the complaint details? No clear problem there.
-  fact-check: Caption and reel_script say the complaint was 'அளித்த புகாரின் பேரில்' but the reel_script wrongly states that the case was registered 'பிரபு நீதிமன்றக் காவலுக்கு அனுப்பப்பட்டார்' — this matches the article; the reel_script states 'ஐஸ்வர்யா வீட்டை விட்டு வெளியேறி போலீசுக்குத் தகவல் தெரிவித்தார்' which matches as well.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (3s)
-proofread by groq/qwen/qwen3.8-27b: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (1s)
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  slide 2 line 2 longer than 60 characters
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 1 problems
+  The tamil_headline, reel_script, slides_spec and caption say the water level 'reached 63 feet' (63 அடி), but the article says it rose to 62.96 feet, which is not 63 feet.
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: The tamil_headline, reel_script, slides_spec and caption say the water level 'reached 63 feet' (63 அடி), but the article says it rose to 62.96 feet, which is not 63 feet.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('ஒகேனக்கல் காவிரியில் 3வது நாளாக நேற்றும் நீர்வரத்து 3 ஆயிரம்'); 63 ('மேட்டூர் அணை நீர்மட்டம் 63 அடியை எட்டியது - Dinakaran - Dina')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (3s)
-real photo skipped (photo uploaded 2026-11-14 (older than the news)): https://media.dinamani.com/dinamani/2026-11-14/3zpfxwhp/%E0%AE%95%E0%AF%88%E0%AE%A4%E0%AF%
-real photo skipped (photo uploaded 2026-11-14 (older than the news)): https://media.dinamani.com/dinamani/2026-11-14/3zpfxwhp/கைது.jfif?w=1200&h=675&auto=format
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2xrr0edj82ech8tq0xtz4` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1502. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 33, ('ஓமலூர் போலீசார் விசாரிக்கின்றனர்.இந்நிலையில் கிருஷ்ணகிரி மாவ'); 20, ('இந்த வழக்கில், ராயக்கோட்டை போலீசார் விசாரித்து, தர்மபுரி, அண'); 23, ('இந்த வழக்கில், ராயக்கோட்டை போலீசார் விசாரித்து, தர்மபுரி, அண'); 22, ('இந்த வழக்கில், ராயக்கோட்டை போலீசார் விசாரித்து, தர்மபுரி, அண')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2xrr0edj82ech8tq0xtz4` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1502. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok groq/qwen/qwen3.8-27b (2s)
+ok anthropic/claude-haiku-5-5
+real photo: no picture on the source page -> AI pictures
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 52 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  Reel_script says the event was held 'in Azhagapuram' while the article says 'Salem, Azhagapuram' — acceptable, but slides_spec 'loc' and headline are consistent; no problem there.
+  Reel_script and slides say the students were 'மாணவர்கள்' only, omitting that the article says 'மாணவ, மாணவியர்' (boys and girls); this drops part of who took part.
+  Reel_script and slides_spec list 'பரதநாட்டியம், டைப்ரைட்டிங், செஸ், துப்பாக்கி சுடுதல், ஸ்கேட்டிங்' but the caption adds 'சிறு படங்கள் வரைதல், கிரிக்கெட்' which the article lists; the caption is fine but the reel and slides omit them — not an error, but the reel_script claims the activities are 'அடங்கும்' only partially, so the list is incomplete relative to the article.
+  Slide 'சான்றிதழ்' states 'நிகழ்ச்சியில் பலர் பங்கேற்றனர்' and reel omits the leaders: the reel_script omits that the event was led by யோகா பயிற்சி மைய நிறுவனர் அருள்முருகன் and D.R.O. ரவிக்குமார, and the guest attendees, which is an important fact of who presided.
+  Caption says 'சேலம் அழகாபுரத்தில் நேற்று' and the article says 'சேலம், அழகாபுரத்தில்' — consistent; however the caption's 'உலக சாதனை நிகழ்ச்சி' and 'Students set world record' are supported by the article's 'உலக சாதனை' heading, so no problem there.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: Reel_script says the event was held 'in Azhagapuram' while the article says 'Salem, Azhagapuram' — acceptable, but slides_spec 'loc' and headline are consistent; no problem there.
+  fact-check: Reel_script and slides say the students were 'மாணவர்கள்' only, omitting that the article says 'மாணவ, மாணவியர்' (boys and girls); this drops part of who took part.
+  fact-check: Reel_script and slides_spec list 'பரதநாட்டியம், டைப்ரைட்டிங், செஸ், துப்பாக்கி சுடுதல், ஸ்கேட்டிங்' but the caption adds 'சிறு படங்கள் வரைதல், கிரிக்கெட்' which the article lists; the caption is fine but the reel and slides omit them — not an error, but the reel_script claims the activities are 'அடங்கும்' only partially, so the list is incomplete relative to the article.
+  fact-check: Slide 'சான்றிதழ்' states 'நிகழ்ச்சியில் பலர் பங்கேற்றனர்' and reel omits the leaders: the reel_script omits that the event was led by யோகா பயிற்சி மைய நிறுவனர் அருள்முருகன் and D.R.O. ரவிக்குமார, and the guest attendees, which is an important fact of who presided.
+  fact-check: Caption says 'சேலம் அழகாபுரத்தில் நேற்று' and the article says 'சேலம், அழகாபுரத்தில்' — consistent; however the caption's 'உலக சாதனை நிகழ்ச்சி' and 'Students set world record' are supported by the article's 'உலக சாதனை' heading, so no problem there.
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 52 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Death threat to woman: Prabu arrested in'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0334","first":"RN-563"}
+images made: 2 for 'Omalur robbery gang caught; police to ta'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0429","first":"RN-564"}
 posting job started at once
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2xrr0edj82ech8tq0xtz4` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1502. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (1s)
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
+real photo: vision check out of free quota
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 52 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 52 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Salem Azhagapuram: students set a world '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0429","first":"RN-565"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/06/மனைவிக்கு-கொலை-மிரட்டல்-கணவா்-கைது-3
-candidate filter: collected=1
-to write: 1 Salem district candidates (max 1 stories)
-round: top 1 of 1 candidates
-candidates waiting: 1 Salem; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/gang-of-thieves-busted-action-taken/4396649
+manual link added: https://www.dinakaran.com/news/mettur_dam_water_level_reached
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/drona-3-eye-yoga-students-achieve-feat/4396637
+candidate filter: collected=3
+to write: 3 Salem district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Salem; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+try (N) manual=True: https://www.dinakaran.com/news/mettur_dam_water_level_reache
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+NOT filed (N) மேட்டூர் அணை நீர்மட்டம் 63 அடியை எட்டியது - Dinaka: duplicate after write
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min
-filed: 1 Salem district stories (target 1), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
+filed: 2 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":0} 
-stories: 1
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 2
