@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-06 | `526621d` | Tests: the owner hashtag regression test follows the 5-tag rule |
+| 2026-12-06 | `8865792` | stories shared / Instagram pause |
 | 2026-12-06 | `aac1754` | Hashtags: the same 5 tags on every page |
 | 2026-12-06 | `dd97e20` | stories shared / Instagram pause |
 | 2026-12-06 | `1617526` | stories shared / Instagram pause |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-06 | `643eb93` | pick: written and posted |
 | 2026-12-06 | `d57fcd7` | pick: picked news saved |
 | 2026-12-06 | `48e8cb9` | pick: picked news saved |
-| 2026-12-06 | `29d1423` | pick: list sent |
-| 2026-12-06 | `fe11ef2` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
