@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-05 | `c90dafc` | Improve image prompts with city look and named places |
-| 2026-12-05 | `1231afb` | stories shared / Instagram pause |
-| 2026-12-05 | `8e7856a` | stories shared / Instagram pause |
-| 2026-12-05 | `7f0b264` | Sheet status Expired for news older than 24 h (Apps Script expire action) |
-| 2026-12-05 | `4dbd881` | Power cut news is never dropped by age; e-mail alert when a power cut is not posted 1 hour after filing |
-| 2026-12-05 | `5f070b4` | stories shared / Instagram pause |
-| 2026-12-05 | `da8420a` | stories shared / Instagram pause |
-| 2026-12-05 | `2f2cd5e` | stories shared / Instagram pause |
-| 2026-12-05 | `7c791e0` | stories shared / Instagram pause |
-| 2026-12-05 | `386690c` | stories shared / Instagram pause |
-| 2026-12-05 | `cf63c74` | collect switch: start |
-| 2026-12-05 | `edfc944` | stories shared / Instagram pause |
-| 2026-12-05 | `a1f8f51` | Old news is never posted: filed more than 24 h ago is expired on Instagram, Facebook and YouTube |
-| 2026-12-05 | `8326aed` | stories shared / Instagram pause |
-| 2026-12-05 | `918a9dd` | stories shared / Instagram pause |
-| 2026-12-05 | `f244241` | powercut: notices written |
-| 2026-12-05 | `27e2577` | stories shared / Instagram pause |
-| 2026-12-05 | `aac9997` | stories shared / Instagram pause |
-| 2026-12-05 | `018a018` | pick: written and posted |
-| 2026-12-05 | `e33c1c5` | facebook RN-545 |
-| 2026-12-05 | `38e4a8b` | posted RN-545 |
-| 2026-12-05 | `8a6d36a` | facebook RN-544 |
-| 2026-12-05 | `296c94e` | posted RN-544 |
-| 2026-12-05 | `09128b8` | powercut: notices written |
-| 2026-12-05 | `e0a7d40` | autofix: corrected held news |
-| 2026-12-05 | `5879977` | stories shared / Instagram pause |
-| 2026-12-05 | `8d7e533` | pick: picked news saved |
-| 2026-12-05 | `83f64d0` | pick: picked news saved |
-| 2026-12-05 | `da62123` | pick: list sent |
-| 2026-12-05 | `10f5549` | stories shared / Instagram pause |
+| 2026-12-06 | `4920747` | Use one hashtag rule on Instagram, Facebook and YouTube |
+| 2026-12-06 | `da5006f` | stories shared / Instagram pause |
+| 2026-12-06 | `4608b39` | stories shared / Instagram pause |
+| 2026-12-06 | `c7e6d69` | stories shared / Instagram pause |
+| 2026-12-06 | `93e4070` | autofix: corrected held news |
+| 2026-12-06 | `abbadca` | goldrate posted |
+| 2026-12-06 | `fa754d4` | stories shared / Instagram pause |
+| 2026-12-06 | `b591e05` | stories shared / Instagram pause |
+| 2026-12-06 | `9fc70ce` | stories shared / Instagram pause |
+| 2026-12-06 | `812f905` | stories shared / Instagram pause |
+| 2026-12-06 | `2f58b6c` | stories shared / Instagram pause |
+| 2026-12-06 | `bb67499` | stories shared / Instagram pause |
+| 2026-12-06 | `097fc39` | pick: written and posted |
+| 2026-12-06 | `9d7a15b` | pick: picked news saved |
+| 2026-12-06 | `f886cad` | pick: picked news saved |
+| 2026-12-06 | `a4a864e` | pick: list sent |
+| 2026-12-06 | `d733992` | stories shared / Instagram pause |
+| 2026-12-06 | `1c7573e` | stories shared / Instagram pause |
+| 2026-12-06 | `6422f66` | stories shared / Instagram pause |
+| 2026-12-06 | `b2f3922` | pick: written and posted |
+| 2026-12-06 | `0029ae0` | pick: picked news saved |
+| 2026-12-06 | `1bbe7e5` | pick: picked news saved |
+| 2026-12-06 | `9b90e88` | pick: list sent |
+| 2026-12-06 | `57f0281` | stories shared / Instagram pause |
+| 2026-12-06 | `920b309` | stories shared / Instagram pause |
+| 2026-12-06 | `fd7042e` | stories shared / Instagram pause |
+| 2026-12-06 | `dd1f2b6` | stories shared / Instagram pause |
+| 2026-12-06 | `22c1b15` | stories shared / Instagram pause |
+| 2026-12-06 | `261577e` | stories shared / Instagram pause |
+| 2026-12-06 | `c09ba53` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
