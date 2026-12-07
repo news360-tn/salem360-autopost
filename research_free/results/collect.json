@@ -3,22 +3,22 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/gang-of-thieves-busted-action-taken/4396649",
-  "manual link added: https://www.dinakaran.com/news/mettur_dam_water_level_reached",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/drona-3-eye-yoga-students-achieve-feat/4396637",
+  "manual link added: https://pukaarpetti.dailythanthi.com/amp/road/a-new-tar-road-should-be-constructed-69198",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/15-feet-long-python-caught-on-road/4396642",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/suburban-residents-urge-for-new-building-of-sub-registrars-office-in-panamarathupatti-block/4396630",
   "candidate filter: collected=3",
   "to write: 3 Salem district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Salem; time left 79 min",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale",
-  "try (N) manual=True: https://www.dinakaran.com/news/mettur_dam_water_level_reache",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale",
-  "NOT filed (N) மேட்டூர் அணை நீர்மட்டம் 63 அடியை எட்டியது - Dinaka: duplicate after write",
+  "try (N) manual=True: https://pukaarpetti.dailythanthi.com/amp/road/a-new-tar-road",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min",
-  "filed: 2 Salem district stories (target 3), reels only",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "filed: 3 Salem district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
@@ -29,173 +29,237 @@
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok groq/openai/gpt-oss-120b (7s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok groq/qwen/qwen3.8-27b (2s)",
-  "ok anthropic/claude-haiku-5-5",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (1s)"
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "ஓமலூரில் பணம் பறித்த கும்பல் சிக்கியது: காவலில் எடுக்க நடவடிக்கை",
-   "english_headline": "Omalur robbery gang caught; police to take four into custody",
-   "category": "Crime & Safety",
-   "location": "Omalur, Salem district",
-   "importance": "High",
-   "scope": "",
-   "post_to": "Salem 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "வழிப்பறி கைது",
-    "loc": "ஓமலூர்",
-    "hl1": "ஓமலூரில் பணம் பறித்த கும்பல் சிக்கியது",
-    "hl2": "4 பேரை காவலில் எடுக்க",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "ஓமலூர், சாரதா நகரில் பைக்கில் சென்றவரிடம் பறிப்பு",
-       "கத்தி காட்டி <b>70,000 ரூபாய்</b> பறிக்கப்பட்டது",
-       "4 பேர் கொண்ட கும்பல் தப்பியது"
-      ]
-     },
-     {
-      "title": "பாதிக்கப்பட்டவர்",
-      "lines": [
-       "லோகநாதன் (38 வயது), நிதி நிறுவன வசூல் பிரிவு ஊழியர்",
-       "சேலம், கொண்டாலம்பட்டியைச் சேர்ந்தவர்",
-       "டிசம்பர் 2 மதியம் நடந்த சம்பவம்"
-      ]
-     },
-     {
-      "title": "கைது நடவடிக்கை",
-      "lines": [
-       "கிருஷ்ணகிரி, பாப்பாரப்பட்டியில் <b>54,000 ரூபாய்</b>",
-       "ராயக்கோட்டை போலீசார் கைது செய்தனர்",
-       "ஓமலூர் போலீசார் 4 பேரை காவலில் எடுக்க நடவடிக்கை"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "ஓமலூரில் கத்தி காட்டி 70,000 ரூபாய் பறித்த கும்பல் சிக்கியுள்ளது. சேலம், கொண்டாலம்பட்டியைச் சேர்ந்த லோகநாதன் (38 வயது), நிதி நிறுவனத்தில் வசூல் பிரிவில் பணிபுரிபவர். டிசம்பர் 2 மதியம், ஓமலூர் சாரதா நகரில் அவர் பைக்கில் சென்றபோது, 4 பேர் கத்தி காட்டி அவரிடமிருந்து 70,000 ரூபாயைப் பறித்துக்கொண்டு தப்பினர். ஓமலூர் போலீசார் விசாரித்து வந்தனர். இந்நிலையில், கிருஷ்ணகிரி மாவட்டம் பாப்பாரப்பட்டியில் வசூல் ஏஜன்ட் சந்தோஷ் (33 வயது), என்பவரிடம் கத்தி காட்டி 54,000 ரூபாய் பறிக்கப்பட்டது. அந்த வழக்கில் ராயக்கோட்டை போலீசார் விசாரித்து, 4 பேரைக் கைது செய்தனர். இவர்கள்தான் லோகநாதனிடம் பணம் பறித்த கும்பல் என ஓமலூர் போலீசார் கண்டறிந்தனர். அவர்களைக் காவலில் எடுத்து விசாரிக்க ஓமலூர் போலீசார் நடவடிக்கை மேற்கொண்டுள்ளனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 ஓமலூரில் பணம் பறித்த கும்பல் சிக்கியது: 4 பேரை காவலில் எடுக்க நடவடிக்கை\n\n📰 முழு விவரம்:\nசேலம், கொண்டாலம்பட்டியைச் சேர்ந்த லோகநாதன் (38 வயது), டிசம்பர் 2 மதியம் ஓமலூர் சாரதா நகரில் பைக்கில் சென்றபோது, 4 பேர் கத்தி காட்டி 70,000 ரூபாயைப் பறித்துச் சென்றனர்.\nகிருஷ்ணகிரி மாவட்டம் பாப்பாரப்பட்டியில் வசூல் ஏஜன்ட் சந்தோஷிடம் 54,000 ரூபாய் பறித்த வழக்கில், ராயக்கோட்டை போலீசார் 4 பேரைக் கைது செய்தனர்.\nஅவர்கள் லோகநாதனிடம் பணம் பறித்த கும்பல் என ஓமலூர் போலீசார் கண்டறிந்து, 4 பேரையும் காவலில் எடுத்து விசாரிக்க நடவடிக்கை மேற்கொண்டுள்ளனர்.\n\n📍 இடம்: ஓமலூர், சாரதா நகர்\n🗓️ நாள்: டிசம்பர் 2\n👮 நடவடிக்கை: 4 பேர் கைது; காவலில் எடுத்து விசாரணை\n\nOmalur robbery gang caught | Salem news\n📍 ஓமலூர், சேலம் மாவட்டம் | 7 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Omalur #க்ரைம் #SalemNews",
-   "prompts": "Tamil Nadu police in khaki stand at the gate of the Omalur police station on a town road in Omalur, Salem district, as a police jeep is parked near the entrance. Four young men, seen only from behind and far away, are being walked toward the station building by two constables, their heads lowered and hands behind their backs. Along the roadside are a few two-wheelers and an autorickshaw, with a small tea shop and low concrete shops lining the street. The scene is in bright afternoon daylight with a clear sky. Shot at eye level, 35 mm, wide enough to show the station building and the road so the viewer understands this is a police custody moment. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nOn a wooden table inside a police station room in Omalur, a small pile of rupee notes in bundles sits beside a heap of seized items, with a pair of two-wheeler keys and a folded cloth bag resting near them. A police officer's khaki sleeve and forearm are visible at the edge of the frame, with a blurred figure seated in the background. Daylight comes through a barred window onto the table. Shot close-up from slightly above, 35 mm, focusing on the cash and the seized goods, with the background softly out of focus. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/gang-of-thieves-busted-action-taken/4396649",
-   "published": "2026-12-07T01:13:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 33, ('ஓமலூர் போலீசார் விசாரிக்கின்றனர்.இந்நிலையில் கிருஷ்ணகிரி மாவ'); 20, ('இந்த வழக்கில், ராயக்கோட்டை போலீசார் விசாரித்து, தர்மபுரி, அண'); 23, ('இந்த வழக்கில், ராயக்கோட்டை போலீசார் விசாரித்து, தர்மபுரி, அண'); 22, ('இந்த வழக்கில், ராயக்கோட்டை போலீசார் விசாரித்து, தர்மபுரி, அண')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796597945/salem360/qozz8997wboiepdladds.jpg",
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796597948/salem360/gixhurqjnh6ssf1xyzca.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "சேலம் அழகாபுரத்தில் மாணவர்கள் உலக சாதனை நிகழ்ச்சி",
-   "english_headline": "Salem Azhagapuram: students set a world record event on girl child protection",
-   "category": "Education",
-   "location": "Azhagapuram, Salem, Salem district",
+   "tamil_headline": "திருப்பத்தூரில் சாலைகள் அடிக்கடி சேதம்: புதிய தார்சாலை கோரிக்கை",
+   "english_headline": "Tirupattur roads repeatedly damaged; residents urge new tar road",
+   "category": "Roads & Transport",
+   "location": "Tirupattur town, Salem district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Salem 360",
    "slides_spec": {
     "v": 3,
-    "cat": "சாதனை நிகழ்ச்சி",
-    "loc": "அழகாபுரம், சேலம்",
-    "hl1": "அழகாபுரத்தில் மாணவர்கள் உலக சாதனை",
-    "hl2": "கண் கட்டி 15க்கும் மேற்பட்ட",
+    "cat": "சாலை சேதம்",
+    "loc": "திருப்பத்தூர்",
+    "hl1": "திருப்பத்தூரில் சாலை அடிக்கடி சேதம்",
+    "hl2": "புதிய தார்சாலை வேண்டும்",
     "slides": [
      {
-      "title": "என்ன நிகழ்ச்சி?",
+      "title": "எங்கே சேதம்?",
       "lines": [
-       "'பெண் குழந்தைகளை பாதுகாப்போம்' தலைப்பில் நிகழ்ச்சி",
-       "துரோணா, 3ம் கண் யோகா பஞ்சபூத குருகுலம், சசி 'ஐ' கேர்",
-       "நேற்று சேலம், அழகாபுரத்தில் நடைபெற்றது"
+       "திருப்பத்தூர்-சேலம் சாலை, தனியார் கல்லூரி எதிரே",
+       "டவுன் போலீஸ் நிலையம் அருகில்",
+       "புதுப்பேட்டை பஸ் நிறுத்தப் பகுதி"
       ]
      },
      {
-      "title": "யார் பங்கேற்றனர்?",
+      "title": "மேலும் சேதம்",
       "lines": [
-       "4 முதல் 13 வயதுக்குட்பட்ட <b>15க்கும் மேற்பட்ட</b> மாணவ, மாணவியர்",
-       "கண்களை கட்டிக்கொண்டு பல செயல்களை செய்து காட்டினர்",
-       "நிகழ்ச்சிக்கு யோகா பயிற்சி மைய நிறுவனர் அருள்முருகன் தலைமை"
+       "திருப்பத்தூர்-கிருஷ்ணகிரி சாலை",
+       "சாலை அடிக்கடி சேதமடைகிறது"
       ]
      },
      {
-      "title": "என்ன செய்தனர்?",
+      "title": "கோரிக்கை",
       "lines": [
-       "பரதநாட்டியம், டைப்ரைட்டிங், செஸ், துப்பாக்கி சுடுதல்",
-       "சிறு படங்கள் வரைதல், கிரிக்கெட், ஸ்கேட்டிங் உள்ளிட்டவை",
-       "'வின்னர்ஸ் புக் ஆப் ரெக்கார்டு' சான்றிதழ் வழங்கப்பட்டது"
+       "சேதமடைந்த சாலையைச் செப்பனிடாமல் புதிய தார்சாலை அமைக்க",
+       "சம்பந்தப்பட்ட துறை அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "சேலம் அழகாபுரத்தில் 4 முதல் 13 வயதுக்குட்பட்ட 15க்கும் மேற்பட்ட மாணவ, மாணவியர் கண்களை கட்டிக்கொண்டு உலக சாதனை படைத்தனர். துரோணா, 3ம் கண் யோகா பஞ்சபூத குருகுலம், சசி 'ஐ' கேர் மருத்துவமனை இணைந்து 'பெண் குழந்தைகளை பாதுகாப்போம்' தலைப்பில் இந்த நிகழ்ச்சியை நேற்று நடத்தின. யோகா பயிற்சி மைய நிறுவனர் அருள்முருகன், மாவட்ட வருவாய் அலுவலர் ரவிக்குமார் தலைமை வகித்தனர். மாணவ, மாணவியர் பரதநாட்டியம், டைப்ரைட்டிங், செஸ், துப்பாக்கி சுடுதல், சிறு படங்கள் வரைதல், கிரிக்கெட், ஸ்கேட்டிங் உள்ளிட்ட பல செயல்களை செய்து காட்டினர். 'வின்னர்ஸ் புக் ஆப் ரெக்கார்டு' சார்பில் மாவட்ட ஒருங்கிணைப்பாளர் சிவராமகிருஷ்ணன் சான்றிதழ் வழங்கினார். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🏆 சேலம் அழகாபுரத்தில் மாணவர்கள் உலக சாதனை நிகழ்ச்சி\n\n📰 முழு விவரம்:\n'பெண் குழந்தைகளை பாதுகாப்போம்' தலைப்பில், துரோணா, 3ம் கண் யோகா பஞ்சபூத குருகுலம், சசி 'ஐ' கேர் மருத்துவமனை இணைந்து நேற்று சேலம், அழகாபுரத்தில் நிகழ்ச்சியை நடத்தின.\n4 முதல் 13 வயதுக்குட்பட்ட 15க்கும் மேற்பட்ட மாணவ, மாணவியர் கண்களை கட்டிக்கொண்டு பரதநாட்டியம், டைப்ரைட்டிங், செஸ், துப்பாக்கி சுடுதல், சிறு படங்கள் வரைதல், கிரிக்கெட், கைச்சித்திரம், கப் பிரமிடு, ஸ்கேட்டிங், வித்வித்தை உள்ளிட்ட செயல்களை செய்து காட்டினர்.\n📍 இடம்: அழகாபுரம், சேலம்\n🗓️ நாள்: நேற்று\n🏅 சான்றிதழ்: 'வின்னர்ஸ் புக் ஆப் ரெக்கார்டு' சார்பில் மாவட்ட ஒருங்கிணைப்பாளர் சிவராமகிருஷ்ணன் வழங்கினார்.\nயோகா பயிற்சி மைய நிறுவனர் அருள்முருகன், டி.ஆர்.ஓ. ரவிக்குமார் தலைமை வகித்தனர். ஓய்வு பெற்ற போலீஸ் துணை கமிஷனர் மாடசாமி, சசி 'ஐ' கேர் மருத்துவமனை நிர்வாக இயக்குனர் சசிகுமார், கணேஷ் இன்ஜினியரிங் கல்லூரி முதல்வர் சீனிவாசன் அப்பாத்துரை முன்னிலை வகித்தனர்.\nதேவைப்படுவோருக்கு Share செய்யுங்கள்.\n\nSalem students world record event Azhagapuram | Salem news\n📍 அழகாபுரம், சேலம் | 7 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
-   "prompts": "A group of over fifteen young students, aged between four and thirteen, stands in a wide circle on the open ground of the Durona Yoga Panchabhuta Gurukulam in Azhagapuram, Salem. The children are actively performing various tasks such as playing chess, typing on machines, and arranging cup pyramids, all while wearing black cloth blindfolds over their eyes. In the background, a small crowd of adults, including officials and parents, watches from a respectful distance, some holding cameras. The setting is a spacious outdoor courtyard typical of a local yoga ashram, with simple concrete flooring and sparse greenery. The students are dressed in casual sportswear or traditional white cotton clothes. The scene is bright with natural daylight, highlighting the concentration on the children's faces despite the blindfolds. The camera is positioned at eye level, 35 mm, capturing the full circle of participants and the attentive audience behind them, emphasizing the scale of the record attempt. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of a young student’s hands skillfully arranging a pyramid of plastic cups on a wooden table, while the child’s face is partially visible in the background, covered by a black blindfold. The student’s fingers are precise and steady, demonstrating the dexterity required for the record event. In the blurred background, other students can be seen engaged in similar activities, such as typing or holding cricket bats, all wearing blindfolds. A certificate from the 'Winners Book of Records' lies on the corner of the table, though the text is not readable. The lighting is natural daylight, casting soft shadows on the table surface. The focus is sharp on the hands and the cup pyramid, with a shallow depth of field that blurs the surrounding activity. This detail shot highlights the specific skill being demonstrated, conveying the discipline and focus of the blindfolded students at the Azhagapuram yoga center. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/drona-3-eye-yoga-students-achieve-feat/4396637",
-   "published": "2026-12-07T01:06:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
+   "reel_script": "திருப்பத்தூரில் பல இடங்களில் சாலைகள் அடிக்கடி சேதமடைந்து வருகின்றன. திருப்பத்தூர்-சேலம் சாலையில் தனியார் கல்லூரி எதிரே, டவுன் போலீஸ் நிலையம் அருகில் மற்றும் புதுப்பேட்டை பஸ் நிறுத்தப் பகுதியில் சாலை அடிக்கடி சேதமடைகிறது. திருப்பத்தூர்-கிருஷ்ணகிரி சாலையில் அரசுப் போக்குவரத்துக் கழகப் பணிமனை அருகிலும் சாலை அடிக்கடி சேதமடைகிறது. சேதமடையும் சாலையைச் செப்பனிடாமல் புதிதாகத் தார்சாலை அமைக்க வேண்டும் என விஜயன் கோரிக்கை விடுத்துள்ளார். சம்பந்தப்பட்ட துறை அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என அவர் வலியுறுத்தியுள்ளார். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🛣️ திருப்பத்தூரில் அடிக்கடி சேதமடையும் சாலைகள்: புதிய தார்சாலை கோரிக்கை\n\n📰 முழு விவரம்:\nதிருப்பத்தூர்-சேலம் சாலையில் தனியார் கல்லூரி எதிரே, டவுன் போலீஸ் நிலையம் அருகில் மற்றும் புதுப்பேட்டை பஸ் நிறுத்தப் பகுதியில் சாலை அடிக்கடி சேதமடைகிறது. திருப்பத்தூர்-கிருஷ்ணகிரி சாலையில் அரசுப் போக்குவரத்துக் கழகப் பணிமனை அருகிலும் சாலை அடிக்கடி சேதமடைகிறது.\nசேதமடையும் சாலையைச் செப்பனிடாமல் புதிய தார்சாலை அமைக்க வேண்டும் என விஜயன் கோரிக்கை விடுத்துள்ளார். சம்பந்தப்பட்ட துறை அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என அவர் வலியுறுத்தியுள்ளார்.\n\n📍 இடம்: திருப்பத்தூர், சேலம் மாவட்டம்\n\nTirupattur road damage, demand for new tar road | Salem news\n📍 திருப்பத்தூர், சேலம் மாவட்டம் | 07 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Tirupattur #SalemNews #சேலம்",
+   "prompts": "A stretch of cracked and potholed tar road in Tirupattur town runs past a row of shops and a government bus depot wall, with a TNSTC town bus and a few two-wheelers slowly passing over the broken surface. Beside the road stands a two-storey building with a shop front and a police station board in Tamil style architecture, and a small bus stop shelter at the edge. Two men in plain shirts stand far off on the footpath, seen from behind, looking at the damaged stretch while a corporation worker in a sleeveless jacket leans on a crowbar. Dry rough tar, puddles and uneven patches fill the foreground. Bright daylight, mild and dusty atmosphere. Camera at eye level, 35 mm, wide enough to show the full road and the shops. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a deeply potholed section of tar road in Tirupattur, the edges crumbling into loose gravel and grey asphalt chunks, with a half-filled patch of fresh black tar that has already started to crack. A pair of worn rubber slippers and a few scattered stones lie at the edge of the hole, and rainwater sits in a shallow dip. In the soft background, a blurred two-wheeler passes slowly on the damaged road under flat daylight. Camera slightly high, 35 mm, focus on the broken surface and the patch, shallow depth of field, earthy grey and black tones, no visible text. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://pukaarpetti.dailythanthi.com/amp/road/a-new-tar-road-should-be-constructed-69198",
+   "published": "2026-12-07T00:50:11+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261207/285ee8159a56bcf5.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261207/a0ce6a80d3ce2de9.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "சாலையில் சென்ற 15 அடி மலைப்பாம்பு பிடிப்பு: ஏற்காட்டில் வனத்தில் விடப்பட்டது",
+   "english_headline": "15-foot python caught on road near Kopaikadu bus stop at Yercaud foothills, released in forest",
+   "category": "Crime & Safety",
+   "location": "Kopaikadu bus stop, Yercaud foothills, Salem district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Salem 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "வனவிலங்கு",
+    "loc": "ஏற்காடு அடிவாரம்",
+    "hl1": "ஏற்காடு 15 அடி மலைப்பாம்பு பிடிப்பு",
+    "hl2": "வனத்துறையிடம் ஒப்படைப்பு",
+    "slides": [
+     {
+      "title": "எங்கே?",
+      "lines": [
+       "ஏற்காடு அடிவாரம், கோப்பைக்காடு பஸ் ஸ்டாப் அருகே",
+       "குரும்பப்பட்டி உயிரியல் பூங்கா செல்லும் பிரதான சாலை",
+       "சேலம் மாவட்டம்"
+      ]
+     },
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "<b>15 அடி</b> நீள மலைப்பாம்பு சாலையில் ஊர்ந்து சென்றது",
+       "மக்கள் தகவல் கொடுத்தனர்",
+       "அழகாபுரம் போலீசார் மக்கள் உதவியுடன் பிடித்தனர்"
+      ]
+     },
+     {
+      "title": "அடுத்து?",
+      "lines": [
+       "போலீசார் சாக்கு பையில் அடைத்தனர்",
+       "வனத்துறையினரிடம் ஒப்படைத்தனர்",
+       "ஏற்காடு மலையில் அடர்ந்த வனப்பகுதியில் விடப்பட்டது"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "ஏற்காடு அடிவாரத்தில் சாலையில் 15 அடி நீள மலைப்பாம்பு ஊர்ந்து சென்றது. சேலம், ஏற்காடு அடிவாரம், குரும்பப்பட்டி உயிரியல் பூங்காவுக்கு செல்லும் பிரதான சாலையில் உள்ள கோப்பைக்காடு பஸ் ஸ்டாப் அருகே இந்த சம்பவம் நடந்தது. நேற்று முன்தினம் இரவு அந்த மலைப்பாம்பு சாலையில் ஊர்ந்தபடி சென்றதை மக்கள் பார்த்தனர். மக்கள் கொடுத்த தகவலின்படி, ரோந்துப் பணியில் இருந்த அழகாபுரம் போலீசார் அங்கு சென்றனர். மக்கள் உதவியுடன் போலீசார் மலைப்பாம்பை பிடித்து சாக்கு பையில் அடைத்தனர். பின்னர் அங்கு வந்த வனத்துறையினரிடம் போலீசார் மலைப்பாம்பை ஒப்படைத்தனர். வனத்துறையினர் அதை ஏற்காடு மலையில் அடர்ந்த வனப்பகுதிக்குள் விட்டனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🐍 ஏற்காடு அடிவாரத்தில் சாலையில் ஊர்ந்த 15 அடி மலைப்பாம்பு பிடிப்பு\n\n📰 முழு விவரம்:\nசேலம், ஏற்காடு அடிவாரம், குரும்பப்பட்டி உயிரியல் பூங்காவுக்கு செல்லும் பிரதான சாலையில் உள்ள கோப்பைக்காடு பஸ் ஸ்டாப் அருகே, நேற்று முன்தினம் இரவு 15 அடி நீள மலைப்பாம்பு ஊர்ந்தபடி சென்றது.\nமக்கள் தகவல் கொடுத்ததையடுத்து, ரோந்துப் பணியில் இருந்த அழகாபுரம் போலீசார் மக்கள் உதவியுடன் மலைப்பாம்பை பிடித்து சாக்கு பையில் அடைத்தனர்.\nபின்னர் அங்கு வந்த வனத்துறையினரிடம் போலீசார் மலைப்பாம்பை ஒப்படைத்தனர். வனத்துறையினர் அதை ஏற்காடு மலையில் அடர்ந்த வனப்பகுதிக்குள் விட்டனர்.\n\n📍 இடம்: கோப்பைக்காடு பஸ் ஸ்டாப் அருகே, ஏற்காடு அடிவாரம், சேலம் மாவட்டம்\n🐍 நீளம்: 15 அடி\n👮 நடவடிக்கை: அழகாபுரம் போலீசார் பிடித்து வனத்துறையிடம் ஒப்படைப்பு\n🌲 விடுவிப்பு: ஏற்காடு மலையில் அடர்ந்த வனப்பகுதி\n\nHuge python caught on road near Yercaud foothills | Salem news\n📍 ஏற்காடு அடிவாரம், சேலம் மாவட்டம் | டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Yercaud #SalemNews #சேலம்",
+   "prompts": "A group of Tamil Nadu police in khaki and a few villagers stand on the main road beside Kopaikadu bus stop at the foothills of Yercaud, Salem district, as a 15-foot python is carefully lifted from the tarmac. The scene is at night under the yellow glow of a roadside street light and the bus stop's small roof. The bus stop is a simple open shelter with a tin roof, and dark tree-covered slopes of the Yercaud hills rise behind it. Two police constables in khaki uniforms crouch low near the road edge, their backs to the camera, one holding a long stick while another gently guides the snake. Two or three villagers stand a few metres away, seen from behind, watching quietly. The road is a narrow tarmac strip with a painted white edge line. Camera at eye level, 35 mm lens, wide enough to show the bus stop, the road, the hill slope and the group of people. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail of a large, heavy white cloth sack lying on the roadside tarmac beside Kopaikadu bus stop, its mouth tied with rope, the long, coiled outline of a 15-foot python visibly bulging inside. Next to it lies a long wooden stick used by police. Behind the sack, out of focus, are the legs of a khaki-uniformed policeman and the edge of the bus stop shelter. The setting is night, lit by a single yellow roadside street light, with dark forest foliage at the edge of the frame. The sack is slightly rough and dusty, and the road surface shows damp patches. Camera at a low angle close to the ground, 50 mm lens, shallow depth of field keeping the sack sharp and the background softly blurred. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/15-feet-long-python-caught-on-road/4396642",
+   "published": "2026-12-07T01:09:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261207/bc58fa8a0206b8e2.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261207/d7679c0f1ef25345.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "பனமரத்துப்பட்டியில் புதிய சார்-பதிவாளர் அலுவலகம் கோரிக்கை",
+   "english_headline": "People demand new sub-registrar office at Panamarathupatti junction on Salem-Namakkal highway",
+   "category": "Government & Services",
+   "location": "Panamarathupatti junction, Salem-Namakkal highway, Salem district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Salem 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "அரசு சேவை",
+    "loc": "பனமரத்துப்பட்டி",
+    "hl1": "பனமரத்துப்பட்டியில் அலுவலகம் கோரிக்கை",
+    "hl2": "புறநகர் மக்கள் வலியுறுத்தல்",
+    "slides": [
+     {
+      "title": "ஏன் கோரிக்கை?",
+      "lines": [
+       "தாதகாப்பட்டி அலுவலகம் <b>40 கி.மீ.</b> தொலைவில் உள்ளது",
+       "ஒரே சார்-பதிவாளர் மாநகர், புறநகர் இரண்டையும் கவனிக்கிறார்",
+       "காலதாமதம், கூடுதல் செலவு ஏற்படுகிறது"
+      ]
+     },
+     {
+      "title": "எங்கே",
+      "lines": [
+       "சேலம்-நாமக்கல் நெடுஞ்சாலை, பனமரத்துப்பட்டி பிரிவில்",
+       "புறநகர் பகுதிகளை தனியாகப் பிரித்து அலுவலகம் திறக்க வேண்டும்",
+       "மக்கள் வலியுறுத்துகின்றனர்"
+      ]
+     },
+     {
+      "title": "முன்பு என்ன",
+      "lines": [
+       "முன்னாள் எம்.எல்.ஏ. ராஜமுத்து சட்டசபையில் கோரிக்கை வைத்தார்",
+       "அரசு புறம்போக்கு நிலத்தை அதிகாரிகளுக்குக் காட்டினார்",
+       "சட்டசபை தேர்தல் வந்ததால் திட்டம் கிடப்பில் போடப்பட்டது"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "பனமரத்துப்பட்டி பிரிவில் புதிய சார்-பதிவாளர் அலுவலகம் அமைக்கக் கோரிக்கை எழுந்துள்ளது. சேலம், தாதகாப்பட்டி சார்-பதிவாளர் அலுவலகம், அம்மாபேட்டையில் சேலம்-சென்னை புறவழிச்சாலையில் உள்ளது. இந்த அலுவலகத்தின் எல்லைக்குள் மாநகராட்சிப் பகுதிகளும் புறநகர்ப் பகுதிகளும் உள்ளன. கம்மாளப்பட்டியிலிருந்து தாதகாப்பட்டி அலுவலகம் 40 கிலோமீட்டர் தொலைவில் உள்ளது. இதனால் பத்திரப்பதிவுக்கு வரும் மக்கள் சிரமத்துக்கு ஆளாகின்றனர். மாநகர், புறநகர் இரண்டுக்கும் ஒரே சார்-பதிவாளர் என்பதால் காலதாமதம், கூடுதல் செலவு, அதிகாரிகளைச் சந்திப்பதில் இடையூறு ஏற்படுகின்றன. இதையடுத்து, புறநகர் பகுதிகளைப் பிரித்து, சேலம்-நாமக்கல் நெடுஞ்சாலை, பனமரத்துப்பட்டி பிரிவில் புதிய அலுவலகம் திறக்க மக்கள் வலியுறுத்துகின்றனர். முன்னாள் வீரபாண்டி தொகுதி சட்டமன்ற உறுப்பினர் ராஜமுத்து, கடந்த ஆட்சியில் சட்டசபையில் இந்தக் கோரிக்கையை வைத்ததாகக் கூறினார். அரசுக்குச் சொந்தமான புறம்போக்கு நிலத்தையும் அதிகாரிகளுக்குக் காட்டினார். சட்டசபைத் தேர்தல் வந்ததால் இந்தத் திட்டம் கிடப்பில் போடப்பட்டது. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏢 பனமரத்துப்பட்டி பிரிவில் புதிய சார்-பதிவாளர் அலுவலகம் அமைக்கக் கோரிக்கை\n\n📰 முழு விவரம்:\nசேலம், தாதகாப்பட்டி சார்-பதிவாளர் அலுவலகம் அம்மாபேட்டையில், சேலம்-சென்னை புறவழிச்சாலையில் உள்ளது. இதன் எல்லைக்குள் மாநகராட்சிப் பகுதிகளும் புறநகர்ப் பகுதிகளும் உள்ளன. கம்மாளப்பட்டியிலிருந்து இந்த அலுவலகம் 40 கி.மீ. தொலைவில் உள்ளது. மாநகர், புறநகர் இரண்டுக்கும் ஒரே சார்-பதிவாளர் என்பதால் காலதாமதம், கூடுதல் செலவு, அலுவலர்களைச் சந்திப்பதில் இடையூறு ஏற்படுகின்றன.\n🏢 புறநகர் பகுதிகளைப் பிரித்து, சேலம்-நாமக்கல் நெடுஞ்சாலை, பனமரத்துப்பட்டி பிரிவில் புதிய சார்-பதிவாளர் அலுவலகம் திறக்க மக்கள் வலியுறுத்தியுள்ளனர்.\n🗣️ முன்னாள் வீரபாண்டி தொகுதி அ.தி.மு.க. எம்.எல்.ஏ. ராஜமுத்து, கடந்த ஆட்சியில் சட்டசபையில் கோரிக்கை வைத்ததாகவும், அரசு புறம்போக்கு நிலத்தை அதிகாரிகளுக்குக் காட்டியதாகவும் தெரிவித்தார். சட்டசபைத் தேர்தல் வந்ததால் திட்டம் கிடப்பில் போடப்பட்டது.\n\nPanamarathupatti new sub-registrar office demand | Salem news\n📍 பனமரத்துப்பட்டி, சேலம் மாவட்டம் | 7 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Panamarathupatti #SalemNews #சேலம்",
+   "prompts": "A group of villagers stands at a highway junction in Panamarathupatti on the Salem-Namakkal road, holding property documents and a bundle of papers as they wait to voice their demand for a new sub-registrar office. The place is an open roadside junction with a black tar highway, a bus stop shelter, two-wheelers and a few passing buses, with a vacant plot of government land beside the road where the office is proposed. Men in shirts and dhotis and women in cotton sarees stand in a loose group, seen from behind and at a distance, some pointing toward the empty plot. Dry scrubland, a few tall palm trees and low hills of the Salem outskirts form the background. Bright daylight, clear sky. Camera at eye level, 35 mm lens, wide enough to show the junction, the road and the empty land. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a stack of property registration documents and a folded sheet of paper resting on the dusty edge of a roadside concrete bench at a highway junction, with a blurred plot of open government land and a passing bus in the background. The papers show no readable text, only faint blank form layouts, held under a villager's hand whose sleeve and fingers are visible. Harsh midday sunlight casts sharp shadows across the dusty surface and the worn concrete. Shallow depth of field, camera slightly high, 35 mm, focus on the documents with the empty roadside land softly out of focus behind. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/suburban-residents-urge-for-new-building-of-sub-registrars-office-in-panamarathupatti-block/4396630",
+   "published": "2026-12-07T01:02:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): ஆட்டையாம்பட்டி ('அதன் எல்லைக்குள், மாநகராட்சியின் அன்னதானப்பட்டி, சீலநாயக்கன்'); அன்னதானப்பட்டி ('அதன் எல்லைக்குள், மாநகராட்சியின் அன்னதானப்பட்டி, சீலநாயக்கன்'); சீலநாயக்கன்பட்டி ('அதன் எல்லைக்குள், மாநகராட்சியின் அன்னதானப்பட்டி, சீலநாயக்கன்')",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796597976/salem360/m4ybw2dmpehf4ldqy7pe.jpg",
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796597979/salem360/jsdfsrvjr8yrw15bmyjo.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261207/e06032f6e4b21d4c.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261207/beda121dc3c7bc5f.jpg"
    ]
   }
  ]

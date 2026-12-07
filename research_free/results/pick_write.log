@@ -1,4 +1,4 @@
-writing [N]: மேட்டூர் அணை நீர்மட்டம் 63 அடியை எட்டியது - Dinakaran - Dina
+writing [N]: புதிய தார்சாலை அமைக்க வேண்டும்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -11,142 +11,159 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+writing [N]: பனமரத்துப்பட்டி பிரிவில் சார் - பதிவாளர் ஆபீஸ் புதிதாக கட்ட 
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-writing [N]: வழிப்பறி கும்பல் சிக்கியது காவலில் எடுக்க நடவடிக்கை
-writing [N]: துரோணா 3ம் கண் யோகா மாணவர்கள் சாதனை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+writing [N]: சாலையில் சென்ற 15 அடி நீள மலைப்பாம்பு பிடிப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok groq/qwen/qwen3.8-27b (3s)
 attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 63 ('மேட்டூர் அணை நீர்மட்டம் 63 அடியை எட்டியது - Dinakaran - Dina')
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 38 ('ஓமலூர்: சேலம், கொண்டாலம்பட்டியை சேர்ந்தவர் லோகநாதன், 38.'); 33, ('ஓமலூர் போலீசார் விசாரிக்கின்றனர்.இந்நிலையில் கிருஷ்ணகிரி மாவ'); 20, ('இந்த வழக்கில், ராயக்கோட்டை போலீசார் விசாரித்து, தர்மபுரி, அண'); 23, ('இந்த வழக்கில், ராயக்கோட்டை போலீசார் விசாரித்து, தர்மபுரி, அண'); 22, ('இந்த வழக்கில், ராயக்கோட்டை போலீசார் விசாரித்து, தர்மபுரி, அண')
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('ஒகேனக்கல் காவிரியில் 3வது நாளாக நேற்றும் நீர்வரத்து 3 ஆயிரம்')
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
+ok groq/openai/gpt-oss-120b (7s)
+attempt 1 groq/openai/gpt-oss-120b: 3 problems
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  slide 2 line 2 longer than 60 characters
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 49 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): அம்மாபேட்டை ('பனமரத்துப்பட்டி: சேலம், தாதகாப்பட்டி சார் - பதிவாளர் அலுவலகம'); ஆட்டையாம்பட்டி ('அதன் எல்லைக்குள், மாநகராட்சியின் அன்னதானப்பட்டி, சீலநாயக்கன்'); அன்னதானப்பட்டி ('அதன் எல்லைக்குள், மாநகராட்சியின் அன்னதானப்பட்டி, சீலநாயக்கன்'); சீலநாயக்கன்பட்டி ('அதன் எல்லைக்குள், மாநகராட்சியின் அன்னதானப்பட்டி, சீலநாயக்கன்')
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The tamil_headline, reel_script, slides_spec and caption say the water level 'reached 63 feet' (63 அடி), but the article says it rose to 62.96 feet, which is not 63 feet.
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The tamil_headline, reel_script, slides_spec and caption say the water level 'reached 63 feet' (63 அடி), but the article says it rose to 62.96 feet, which is not 63 feet.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 4 must have 2-3 lines
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('ஒகேனக்கல் காவிரியில் 3வது நாளாக நேற்றும் நீர்வரத்து 3 ஆயிரம்'); 63 ('மேட்டூர் அணை நீர்மட்டம் 63 அடியை எட்டியது - Dinakaran - Dina')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2xrr0edj82ech8tq0xtz4` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1502. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 33, ('ஓமலூர் போலீசார் விசாரிக்கின்றனர்.இந்நிலையில் கிருஷ்ணகிரி மாவ'); 20, ('இந்த வழக்கில், ராயக்கோட்டை போலீசார் விசாரித்து, தர்மபுரி, அண'); 23, ('இந்த வழக்கில், ராயக்கோட்டை போலீசார் விசாரித்து, தர்மபுரி, அண'); 22, ('இந்த வழக்கில், ராயக்கோட்டை போலீசார் விசாரித்து, தர்மபுரி, அண')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2xrr0edj82ech8tq0xtz4` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1502. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok groq/qwen/qwen3.8-27b (2s)
-ok anthropic/claude-haiku-5-5
-real photo: no picture on the source page -> AI pictures
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 52 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 5 problems
-  Reel_script says the event was held 'in Azhagapuram' while the article says 'Salem, Azhagapuram' — acceptable, but slides_spec 'loc' and headline are consistent; no problem there.
-  Reel_script and slides say the students were 'மாணவர்கள்' only, omitting that the article says 'மாணவ, மாணவியர்' (boys and girls); this drops part of who took part.
-  Reel_script and slides_spec list 'பரதநாட்டியம், டைப்ரைட்டிங், செஸ், துப்பாக்கி சுடுதல், ஸ்கேட்டிங்' but the caption adds 'சிறு படங்கள் வரைதல், கிரிக்கெட்' which the article lists; the caption is fine but the reel and slides omit them — not an error, but the reel_script claims the activities are 'அடங்கும்' only partially, so the list is incomplete relative to the article.
-  Slide 'சான்றிதழ்' states 'நிகழ்ச்சியில் பலர் பங்கேற்றனர்' and reel omits the leaders: the reel_script omits that the event was led by யோகா பயிற்சி மைய நிறுவனர் அருள்முருகன் and D.R.O. ரவிக்குமார, and the guest attendees, which is an important fact of who presided.
-  Caption says 'சேலம் அழகாபுரத்தில் நேற்று' and the article says 'சேலம், அழகாபுரத்தில்' — consistent; however the caption's 'உலக சாதனை நிகழ்ச்சி' and 'Students set world record' are supported by the article's 'உலக சாதனை' heading, so no problem there.
+  reel_script says the Tamil Nadu sub-registrar office in Ammapettai is 'Salem, Thathagapatti sub-registrar office' — fine, but it says the Ammapettai office is 'Thathagapatti' while the article says Thathagapatti office is on Salem-Chennai bypass road, Ammapettai; no mismatch here, however reel_script omits the key result that the former MLA said the project was shelved after the assembly election, which is present; no issue there
+  slides_spec slide 3 title 'புதிய அலுவலக' is an ungrammatical/incomplete title (missing the noun 'அலுவலகம்' phrase, e.g. 'புதிய அலுவலகம்' is fine but the title is cut off), and the line 'அலுவலகம்' is not clearly meaningful as a standalone title
+  caption states the former MLA is 'வீரபாண்டி தொகுதி எம்.எல்.ஏ.' — the article says 'முன்னாள் எம்.எல்.ஏ.' of Veerapandi constituency, consistent; however caption claims the land was shown and 'தேர்தல் வந்ததால் திட்டம் கிடப்பில் போடப்பட்டது' which matches the article, so no issue
+  caption lists 'சேலம், தாதகாப்பட்டி சார்-பதிவாளர் அலுவலகம் சேலம்-சென்னை புறவழிச்சாலை, அம்மாபேட்டையில் உள்ளது' which mixes the office location with its address without a clear separator, making the sentence hard to parse in Tamil
+  reel_script says 'கம்மாளப்பட்டியிலிருந்து தாதகாப்பட்டி அலுவலகம் சுமார் 40 கிலோமீட்டர்' while the article states exactly 40 கி.மீ., so 'சுமார்' (approximately) is an added hedge not in the article, a minor deviation
 claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: Reel_script says the event was held 'in Azhagapuram' while the article says 'Salem, Azhagapuram' — acceptable, but slides_spec 'loc' and headline are consistent; no problem there.
-  fact-check: Reel_script and slides say the students were 'மாணவர்கள்' only, omitting that the article says 'மாணவ, மாணவியர்' (boys and girls); this drops part of who took part.
-  fact-check: Reel_script and slides_spec list 'பரதநாட்டியம், டைப்ரைட்டிங், செஸ், துப்பாக்கி சுடுதல், ஸ்கேட்டிங்' but the caption adds 'சிறு படங்கள் வரைதல், கிரிக்கெட்' which the article lists; the caption is fine but the reel and slides omit them — not an error, but the reel_script claims the activities are 'அடங்கும்' only partially, so the list is incomplete relative to the article.
-  fact-check: Slide 'சான்றிதழ்' states 'நிகழ்ச்சியில் பலர் பங்கேற்றனர்' and reel omits the leaders: the reel_script omits that the event was led by யோகா பயிற்சி மைய நிறுவனர் அருள்முருகன் and D.R.O. ரவிக்குமார, and the guest attendees, which is an important fact of who presided.
-  fact-check: Caption says 'சேலம் அழகாபுரத்தில் நேற்று' and the article says 'சேலம், அழகாபுரத்தில்' — consistent; however the caption's 'உலக சாதனை நிகழ்ச்சி' and 'Students set world record' are supported by the article's 'உலக சாதனை' heading, so no problem there.
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 52 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Omalur robbery gang caught; police to ta'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0429","first":"RN-564"}
-posting job started at once
+  fact-check: reel_script says the Tamil Nadu sub-registrar office in Ammapettai is 'Salem, Thathagapatti sub-registrar office' — fine, but it says the Ammapettai office is 'Thathagapatti' while the article says Thathagapatti office is on Salem-Chennai bypass road, Ammapettai; no mismatch here, however reel_script omits the key result that the former MLA said the project was shelved after the assembly election, which is present; no issue there
+  fact-check: slides_spec slide 3 title 'புதிய அலுவலக' is an ungrammatical/incomplete title (missing the noun 'அலுவலகம்' phrase, e.g. 'புதிய அலுவலகம்' is fine but the title is cut off), and the line 'அலுவலகம்' is not clearly meaningful as a standalone title
+  fact-check: caption states the former MLA is 'வீரபாண்டி தொகுதி எம்.எல்.ஏ.' — the article says 'முன்னாள் எம்.எல்.ஏ.' of Veerapandi constituency, consistent; however caption claims the land was shown and 'தேர்தல் வந்ததால் திட்டம் கிடப்பில் போடப்பட்டது' which matches the article, so no issue
+  fact-check: caption lists 'சேலம், தாதகாப்பட்டி சார்-பதிவாளர் அலுவலகம் சேலம்-சென்னை புறவழிச்சாலை, அம்மாபேட்டையில் உள்ளது' which mixes the office location with its address without a clear separator, making the sentence hard to parse in Tamil
+  fact-check: reel_script says 'கம்மாளப்பட்டியிலிருந்து தாதகாப்பட்டி அலுவலகம் சுமார் 40 கிலோமீட்டர்' while the article states exactly 40 கி.மீ., so 'சுமார்' (approximately) is an added hedge not in the article, a minor deviation
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The caption's date line says 'நேற்று முன்தினம் (டிசம்பர் 5, 2026)', which adds a specific calendar date not stated in the article.
+  The caption's 'நடவடிக்கை' line says the snake was caught by Alagapuram police and handed to the forest department; the article does not say the action was a caught-and-handed-over operation as a formal 'action', so this framing is an added characterization rather than a stated fact (minor), and the 'லாவகமாக' and 'Yercaud news' English tag line in the caption are not part of the article text.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The caption's date line says 'நேற்று முன்தினம் (டிசம்பர் 5, 2026)', which adds a specific calendar date not stated in the article.
+  fact-check: The caption's 'நடவடிக்கை' line says the snake was caught by Alagapuram police and handed to the forest department; the article does not say the action was a caught-and-handed-over operation as a formal 'action', so this framing is an added characterization rather than a stated fact (minor), and the 'லாவகமாக' and 'Yercaud news' English tag line in the caption are not part of the article text.
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2xrr0edj82ech8tq0xtz4` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1415. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok anthropic/claude-haiku-5-5
+real photo: no picture on the source page -> AI pictures
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 57 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): ஆட்டையாம்பட்டி ('அதன் எல்லைக்குள், மாநகராட்சியின் அன்னதானப்பட்டி, சீலநாயக்கன்'); அன்னதானப்பட்டி ('அதன் எல்லைக்குள், மாநகராட்சியின் அன்னதானப்பட்டி, சீலநாயக்கன்'); சீலநாயக்கன்பட்டி ('அதன் எல்லைக்குள், மாநகராட்சியின் அன்னதானப்பட்டி, சீலநாயக்கன்')
+hl1 shortened at a natural break: 'பனமரத்துப்பட்டியில் புதிய சார்-பதிவாளர் அலுவலகம் கோரிக்கை' -> 'பனமரத்துப்பட்டியில் அலுவலகம் கோரிக்கை'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'ஏற்காடு அடிவாரத்தில் 15 அடி மலைப்பாம்பு பிடிப்பு' -> 'ஏற்காடு 15 அடி மலைப்பாம்பு பிடிப்பு'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2xrr0edj82ech8tq0xtz4` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1502. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2xrr0edj82ech8tq0xtz4` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1415. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (1s)
-real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
-real photo: vision check out of free quota
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 52 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Tirupattur roads repeatedly damaged; res'
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0632","first":"RN-566"}
+posting job started at once
+real photo: no picture on the source page -> AI pictures
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 52 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Salem Azhagapuram: students set a world '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0429","first":"RN-565"}
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2xrr0edj82ech8tq0xtz4` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1120. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for '15-foot python caught on road near Kopai'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0632","first":"RN-567"}
+ok anthropic/claude-haiku-5-5
+real photo: no picture on the source page -> AI pictures
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'People demand new sub-registrar office a'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0632","first":"RN-568"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/gang-of-thieves-busted-action-taken/4396649
-manual link added: https://www.dinakaran.com/news/mettur_dam_water_level_reached
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/drona-3-eye-yoga-students-achieve-feat/4396637
+manual link added: https://pukaarpetti.dailythanthi.com/amp/road/a-new-tar-road-should-be-constructed-69198
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/15-feet-long-python-caught-on-road/4396642
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/suburban-residents-urge-for-new-building-of-sub-registrars-office-in-panamarathupatti-block/4396630
 candidate filter: collected=3
 to write: 3 Salem district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Salem; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-try (N) manual=True: https://www.dinakaran.com/news/mettur_dam_water_level_reache
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-NOT filed (N) மேட்டூர் அணை நீர்மட்டம் 63 அடியை எட்டியது - Dinaka: duplicate after write
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/amp/road/a-new-tar-road
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
-filed: 2 Salem district stories (target 3), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 2
+stories: 3
