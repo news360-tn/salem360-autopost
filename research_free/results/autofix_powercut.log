@@ -4,3 +4,57 @@
 04:32:52 hold lifted: RN-2 - not grounded: location 'பகுதிகள்' is not in the article - the location IS in the article (checked again)
 04:33:00 hold lifted: RN-106 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
 04:33:11 0 held news to fix: []
+16:38:56 hold lifted: RN-2 - not grounded: location 'பகுதிகள்' is not in the article - the location IS in the article (checked again)
+16:39:07 hold lifted: RN-106 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+16:39:17 1 held news to fix: ['RN-608 (power cut)']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (28s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  numbers not found in the article: 18
+  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  Krishnagiri is listed as a place affected by the power cut in the draft, but the article lists it as a separate district header (Kallakudi/Krishnagiri district) after the list of Salem district locations, implying it is not part of the Salem district power cut list.
+  The draft caption mentions 'Ammapet' in the English summary, but the article lists 'Ammapettai' (அம்மாபேட்டை); while similar, the specific location name in the article is Ammapettai, and the draft mixes English transliterations that may not match the exact Tamil names provided in the source list (e.g., the article does not provide English names, so the English summary is an interpretation, but the main issue is the inclusion of Krishnagiri in the Tamil text as part of the affected areas list).
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: Krishnagiri is listed as a place affected by the power cut in the draft, but the article lists it as a separate district header (Kallakudi/Krishnagiri district) after the list of Salem district locations, implying it is not part of the Salem district power cut list.
+  fact-check: The draft caption mentions 'Ammapet' in the English summary, but the article lists 'Ammapettai' (அம்மாபேட்டை); while similar, the specific location name in the article is Ammapettai, and the draft mixes English transliterations that may not match the exact Tamil names provided in the source list (e.g., the article does not provide English names, so the English summary is an interpretation, but the main issue is the inclusion of Krishnagiri in the Tamil text as part of the affected areas list).
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 56 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  slides must have 3 or 4 items
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'சேலம் மாநகரம், அஸ்தம்பட்டியில் நாளை மின்தடை' -> 'சேலம் மாநகரம் நாளை மின்தடை'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (2s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
+16:40:11 RN-608 FIXED - posts with the corrected text: சேலம் மாவட்டத்தில் நாளை மின்தடை: சேலம் மாநகரம், அஸ்தம்பட்டி, சூரமங்கலம், அழகாபுர
