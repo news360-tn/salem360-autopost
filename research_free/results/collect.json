@@ -3,19 +3,99 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinakaran.com/news/edappadipalaniswami-announces-removal-nathamviswanathan-spvelumani-partypositions/amp",
   "manual link added: https://www.vikatan.com/amp/story/government-and-politics/edappadi-palaniswami-has-expelled-sp-velumani-from-the-aiadmk-post",
-  "candidate filter: collected=2",
-  "to write: 2 Salem district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "daily cap: 30 stories already written today (cap 30) - only main / important news is written now",
-  "archive round: priority scan only (urgent local news, if any)",
-  "candidates waiting: 0 Salem; time left 79 min",
-  "candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min",
-  "filed: 0 Salem district stories (target 2), reels only",
+  "candidate filter: collected=1",
+  "to write: 1 Salem district candidates (max 1 stories)",
+  "round: top 1 of 1 candidates",
+  "candidates waiting: 1 Salem; time left 79 min",
+  "try (N) manual=True: https://www.vikatan.com/amp/story/government-and-politics/ed",
+  "auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})",
+  "posting job started at once",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
+  "filed: 1 Salem district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":1}"
  ],
- "llm": [],
- "stories": []
+ "llm": [
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/openai/gpt-oss-120b (7s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok groq/openai/gpt-oss-120b (2s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+ ],
+ "stories": [
+  {
+   "tamil_headline": "எஸ்.பி. வேலுமணியின் துணைப் பொதுச் செயலாளர் பதவி நீக்கம்",
+   "english_headline": "EPS removes S.P. Velumani and Natham Viswanathan from AIADMK deputy general secretary posts",
+   "category": "Government & Services",
+   "location": "Tamil Nadu",
+   "importance": "Medium",
+   "scope": "district",
+   "post_to": "Salem 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "அரசியல்",
+    "loc": "தமிழ்நாடு",
+    "hl1": "தமிழ்நாட்டில் வேலுமணி பதவி பறிப்பு",
+    "hl2": "துணைப் பொதுச் செயலாளர்",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "எஸ்.பி. வேலுமணி, நத்தம் விஸ்வநாதன் ஆகியோர் நீக்கம்",
+       "அதிமுக துணைப் பொதுச் செயலாளர் பதவிகளிலிருந்து நீக்கப்பட்டனர்",
+       "பொதுச் செயலாளர் எடப்பாடி பழனிசாமி திடீர் உத்தரவு"
+      ]
+     },
+     {
+      "title": "பின்னணி",
+      "lines": [
+       "சட்டமன்றத் தேர்தலில் அதிமுக மூன்றாம்",
+       "வேலுமணி மாவட்டச் செயலாளர் பதவி கேட்டு",
+       "அவர் துணைப் பொதுச் செயலாளர் பதவியை ஏற்க மறுத்தார்"
+      ]
+     },
+     {
+      "title": "அடுத்து என்ன?",
+      "lines": [
+       "சி.வி. சண்முகம் தொடர்ந்து அதிருப்தியில் உள்ளார்",
+       "அதிமுகவில் சலசலப்பு தொடர்கிறது",
+       "அரசியல் வட்டாரத்தில் பேசுபொருளாகியுள்ளது"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "தமிழ்நாடு அ தி மு க வில் காவல் கண்காணிப்பாளர் வேலுமணி துணைப் பொதுச் செயலாளர் பதவியிலிருந்து நீக்கப்பட்டார். பொதுச் செயலாளர் எடப்பாடி பழனிசாமி இந்த உத்தரவை திடீரென பிறப்பித்துள்ளார். நத்தம் விஸ்வநாதனும் இதே பதவியில் இருந்து நீக்கப்பட்டுள்ளார். சட்டமன்றத் தேர்தலில் அ தி மு க மூன்றாம் இடத்துக்குத் தள்ளப்பட்டது. அதன் பின்னர் மூத்த முன்னாள் அமைச்சர்கள் பலரும் எடப்பாடி பழனிசாமியின் செயல்பாடுகள் மீது அதிருப்தி அடைந்தனர். முன்னதாக வேலுமணியிடமிருந்து மாவட்டச் செயலாளர் பதவி பறிக்கப்பட்டது. சமாதானத்துக்குப் பிறகு அவருக்குத் துணைப் பொதுச் செயலாளர் பதவி வழங்கப்பட்டது. ஆனால் அதை ஏற்க மறுத்த வேலுமணி, மாவட்டச் செயலாளர் பதவியே வேண்டும் என வெளிப்படையாகக் கோரிக்கை விடுத்தார். சி வி சண்முகம் தொடர்ந்து அதிருப்தியில் நீடிக்கிறார். அ தி மு க வில் நிலவும் சலசலப்பு அரசியல் வட்டாரத்தில் பேசுபொருளாகியுள்ளது. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 தமிழ்நாடு: எஸ்.பி. வேலுமணி துணைப் பொதுச் செயலாளர் பதவியிலிருந்து நீக்கம்\n\n📰 முழு விவரம்:\nஅதிமுக துணைப் பொதுச் செயலாளர்கள் எஸ்.பி. வேலுமணி மற்றும் நத்தம் விஸ்வநாதன் ஆகியோரை நீக்கி, பொதுச் செயலாளர் எடப்பாடி பழனிசாமி திடீர் உத்தரவு பிறப்பித்துள்ளார்.\nசட்டமன்றத் தேர்தலில் அதிமுக மூன்றாம் இடத்துக்குத் தள்ளப்பட்டது. அதன் பின்னர் மூத்த முன்னாள் அமைச்சர்கள் பலரும் எடப்பாடி பழனிசாமியின் செயல்பாடுகள் மீது அதிருப்தி அடைந்தனர்.\nமுன்னதாக வேலுமணியிடமிருந்து மாவட்டச் செயலாளர் பதவி பறிக்கப்பட்டது. சமாதானத்துக்குப் பிறகு துணைப் பொதுச் செயலாளர் பதவி வழங்கப்பட்டது. அதை ஏற்க மறுத்த வேலுமணி, மாவட்டச் செயலாளர் பதவியே வேண்டும் என்று கோரினார்.\nசி.வி. சண்முகம் தொடர்ந்து அதிருப்தியில் நீடிக்கிறார். நேற்று முன்தினம் மதுரையில் பேசிய அமைச்சர் நிர்மல் குமார், அம்மா விசுவாசிகள் கையில்தான் அதிமுக உள்ளது என்று தெரிவித்தார்.\n🗳️ தொகுதி மறுவரையறை குறித்து எடப்பாடி பழனிசாமி சட்டமன்றத்தை உடனடியாகக் கூட்ட வேண்டும் என்று கோரியுள்ளார்.\n\nAIADMK Velumani removed as deputy general secretary | Tamil Nadu news\n📍 தமிழ்நாடு | 08 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம் #Tamilnadu",
+   "prompts": "A party official removes two deputy‑general‑secretary nameplates from a wooden table, signalling the revocation of their posts. The action takes place inside the AIADMK party office in Salem, Tamil Nadu, a modest brick building with a clear board at the entrance reading AIADMK in capital letters. From behind, three figures are visible: the party secretary standing at the table, and two senior members watching from the side, all dressed in dark formal attire. On the table lie two generic nameplates, a folder of appointment documents and a pen; no vehicles are present. Daylight filters through large windows, casting even illumination across the room. The shot is taken at eye level with a 35 mm lens, framing the office space and the central action. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up shows a hand lifting a plain nameplate labeled “Deputy General Secretary” from a wooden desk, the other nameplate already set aside. The focus is on the nameplate, the folder of sealed appointment papers and a stamped seal, all lying on the desk surface. The background reveals the same AIADMK office wall with the board, but it is out of focus. No people’s faces are visible; only the blurred shoulders of the official are hinted. The lighting is soft, natural daylight from the window, highlighting the texture of the paper and wood. The camera is positioned slightly above eye level with a 35 mm lens, capturing a tight detail that conveys the removal of the posts. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.vikatan.com/amp/story/government-and-politics/edappadi-palaniswami-has-expelled-sp-velumani-from-the-aiadmk-post",
+   "published": "2026-12-08T14:59:30Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 99 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block); sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('https://tinyurl.com/2b963ppb எஸ்.பி.வேலுமணியின் பதவியை மீண்ட'); 963 ('https://tinyurl.com/2b963ppb எஸ்.பி.வேலுமணியின் பதவியை மீண்ட')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 3 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796756452/salem360/dibmcuxw8ytxdm4qcsm7.jpg",
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796756458/salem360/ziyz1ozdqr8v8cjvfbzr.jpg"
+   ]
+  }
+ ]
 }
