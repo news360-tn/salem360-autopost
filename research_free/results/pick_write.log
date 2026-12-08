@@ -1,10 +1,8 @@
-writing [N]: தவெக அரசு வேகமாக செயல்பட்டு புலியைப் பிடிக்க வேண்டும்: எடப்ப
-writing [N]: சோதனைச் சாவடியில் தகராறு:
-காவலரை தாக்கிய இளைஞா்களை 
-தாக்கிய 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: ஆத்தூர் அருகே இன்று அதிகாலை பயங்கரம் உடலில் மின்சாரம் பாய்ச்
+writing [N]: வேலுமணி, நத்தம் விஸ்வநாதன் கட்சி பதவி பறிப்பு.. எடப்பாடி பழன
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flashgemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
@@ -31,166 +29,95 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: 108 சங்காபிஷேக பூஜை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 79 words; need 85-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('எனவே, தவெக அரசு வேகமாக செயல்பட்டு புலியைப் பிடிக்க வேண்டும் ')
+  hl1 is 58 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 1 line 2 longer than 60 characters
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): பெத்தநாயக்கன்பாளையம் ('இவருக்கு கடந்த ஜூன் மாதம், பெத்தநாயக்கன்பாளையம் பகுதியை சேர்'); பெத்தநாயக்கன்பாளையம் ('அப்போது தான், மனைவி சினேகாவுடன் தொடர்பில் இருந்தது, கள்ளக்க'); 5 ('இச்சூழலில் கடந்த 5 மாதத்திற்கு முன் சினேகாவிற்கு கிருஷ்ணனுடன')
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+switching away from gemini/gemini-3-flash-preview for 10 min
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
+dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('எனவே, தவெக அரசு வேகமாக செயல்பட்டு புலியைப் பிடிக்க வேண்டும் ')
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 3 problems
-  Missing detail: The reel_script omits that the 108 conches in Thammampatti were filled with holy water (புனிதநீர் ஊற்றப்பட்டு) before the abhishekam, stating only that people stood in line with the conches.
-  Missing detail: The reel_script omits that the 108 conches in Salem Sukavaneshwarar temple were placed near the Nandi statue (நந்தி சிலை அருகே) and decorated.
-  Missing detail: The reel_script omits that the 108 conches in Uthamasozhapuram Karapuranathar temple were placed near the Karadi Siddhar shrine (கரடி சித்தர் சன்னதி அருகே) and arranged in the shape of Shivalinga (சிவலிங்க வடிவில்).
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: Missing detail: The reel_script omits that the 108 conches in Thammampatti were filled with holy water (புனிதநீர் ஊற்றப்பட்டு) before the abhishekam, stating only that people stood in line with the conches.
-  fact-check: Missing detail: The reel_script omits that the 108 conches in Salem Sukavaneshwarar temple were placed near the Nandi statue (நந்தி சிலை அருகே) and decorated.
-  fact-check: Missing detail: The reel_script omits that the 108 conches in Uthamasozhapuram Karapuranathar temple were placed near the Karadi Siddhar shrine (கரடி சித்தர் சன்னதி அருகே) and arranged in the shape of Shivalinga (சிவலிங்க வடிவில்).
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('எனவே, தவெக அரசு வேகமாக செயல்பட்டு புலியைப் பிடிக்க வேண்டும் ')
-hl1 shortened at a natural break: 'வண்டலூரில் தப்பிய புலியைப் பிடிக்க வலியுறுத்தல்' -> 'வண்டலூரில் தப்பிய பிடிக்க வலியுறுத்தல்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 8 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  stray Tamil sign 'ே' after 'ி' in «ம் அபிேஷகம»
-  stray Tamil sign 'ே' after 'ி' in «ங்காபிேஷகம»
-  stray Tamil sign 'ே' after 'ி' in «ங்காபிேஷகம»
-  stray Tamil sign 'ே' after 'ி' in «கு அபிேஷகம»
-  stray Tamil sign 'ே' after 'ி' in «ம் அபிேஷகம»
-  stray Tamil sign 'ே' after 'ி' in «ங்காபிேஷகம»
-  stray Tamil sign 'ே' after 'ி' in «ங்காபிேஷகம»
-ok groq/qwen/qwen3.8-27b (3s)
-proofread rejected (2 problems)
-  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('எனவே, தவெக அரசு வேகமாக செயல்பட்டு புலியைப் பிடிக்க வேண்டும் ')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The draft says the 108-conch purified water puja was at the Attur/Thammampatti Kasi Viswanathar temple, which the article supports, but the slides_spec 'loc' and reel_script frame 'தம்மம்பட்டியில்' as the headline location; the article's location is Thammampatti, so this is consistent — however the caption and reel_script state 'ஆத்தூர் தம்மம்பட்டி' combined, which is acceptable.
-  The reel_script says the Salem Sugavaneswarar temple abhishekam was held 'நேற்று காலை' (yesterday morning), but the article does not state the day relative to posting, so the timing claim is an unsupported detail.
-  The reel_script and slides say the Uthamasozhapuram Karapuranathar temple puja used 108 valampuri conches, while the article states this temple's puja was a special yagam with shivalingam-shaped decoration; the 'சிறப்பு யாக பூஜை' wording is present but the reel_script omits the abhishekam of the main deity there, an important fact.
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The draft says the 108-conch purified water puja was at the Attur/Thammampatti Kasi Viswanathar temple, which the article supports, but the slides_spec 'loc' and reel_script frame 'தம்மம்பட்டியில்' as the headline location; the article's location is Thammampatti, so this is consistent — however the caption and reel_script state 'ஆத்தூர் தம்மம்பட்டி' combined, which is acceptable.
-  fact-check: The reel_script says the Salem Sugavaneswarar temple abhishekam was held 'நேற்று காலை' (yesterday morning), but the article does not state the day relative to posting, so the timing claim is an unsupported detail.
-  fact-check: The reel_script and slides say the Uthamasozhapuram Karapuranathar temple puja used 108 valampuri conches, while the article states this temple's puja was a special yagam with shivalingam-shaped decoration; the 'சிறப்பு யாக பூஜை' wording is present but the reel_script omits the abhishekam of the main deity there, an important fact.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok anthropic/claude-haiku-5-5
-real photo skipped (photo uploaded 2026-05-29 (older than the news)): https://media.dinamani.com/dinamani/2026-05-29/x12ffrpv/edappadi-palanisamy.jpg
-real photo skipped (photo uploaded 2026-09-19 (older than the news)): https://media.dinamani.com/dinamani/2026-09-19/vfs8vloi/tiger.jpg
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m7a2xrr0edj82ech8tq0xtz4` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 613, Requested 653. Please try again in 15.96s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Edappadi Palaniswami urges TVK governmen'
-ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1843","first":"RN-612"}
-posting job started at once
-real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
-real photo: vision check out of free quota
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for '108 conch-shell holy water puja at Kasi '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1843","first":"RN-613"}
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 27 ('சோதனைச் சாவடியில் பணியில் இருந்த காவலரை தாக்கி கீழே தள்ளிய ப'); 24 ('சோதனைச் சாவடியில் பணியில் இருந்த காவலரை தாக்கி கீழே தள்ளிய ப')
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 17 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('இச்சூழலில் கடந்த 5 மாதத்திற்கு முன் சினேகாவிற்கு கிருஷ்ணனுடன')
 ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சென்னை' and the news itself, e.g. 'சென்னை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): பெத்தநாயக்கன்பாளையம் ('இவருக்கு கடந்த ஜூன் மாதம், பெத்தநாயக்கன்பாளையம் பகுதியை சேர்'); பெத்தநாயக்கன்பாளையம் ('அப்போது தான், மனைவி சினேகாவுடன் தொடர்பில் இருந்தது, கள்ளக்க')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The draft says the incident happened at Senaipalayam checkpost, but the article says the bus was stopped at Senaipalayam checkpost where the constable was on duty; the bus was travelling from Sankagiri to Salem — the place is consistent, so no issue here
-  The reel_script says the brothers were 'beaten by public' but the caption and headline make no clear distinction; however, the reel_script omits that the constable Lokanathan was injured and admitted to hospital, which is an important fact missing from the reel_script (it mentions hospital admission only generally)
-  The reel_script states the public beat the brothers without mentioning they were beaten after attacking the constable — the cause is present but the sentence joins the attack on the constable and the public beating ambiguously
-  The caption says the brothers were 'சகோதரர்கள் சாந்தகுமார் (27 வயது), ராஜேஷ் (24 வயது) தகராறில் ஈடுபட்டனர்' which is accurate, but the caption's 'இளைஞர்கள் இருவரையும் மீட்டு' correctly reflects the article only partially, as the article says the police rescued the injured constable and the drunk brothers together, which the caption repeats without error
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The draft says the incident happened at Senaipalayam checkpost, but the article says the bus was stopped at Senaipalayam checkpost where the constable was on duty; the bus was travelling from Sankagiri to Salem — the place is consistent, so no issue here
-  fact-check: The reel_script says the brothers were 'beaten by public' but the caption and headline make no clear distinction; however, the reel_script omits that the constable Lokanathan was injured and admitted to hospital, which is an important fact missing from the reel_script (it mentions hospital admission only generally)
-  fact-check: The reel_script states the public beat the brothers without mentioning they were beaten after attacking the constable — the cause is present but the sentence joins the attack on the constable and the public beating ambiguously
-  fact-check: The caption says the brothers were 'சகோதரர்கள் சாந்தகுமார் (27 வயது), ராஜேஷ் (24 வயது) தகராறில் ஈடுபட்டனர்' which is accurate, but the caption's 'இளைஞர்கள் இருவரையும் மீட்டு' correctly reflects the article only partially, as the article says the police rescued the injured constable and the drunk brothers together, which the caption repeats without error
-hl1 shortened at a natural break: 'சேனைப்பாளையத்தில் காவலரைத் தாக்கிய இளைஞர்கள்' -> 'சேனைப்பாளையத்தில் தாக்கிய இளைஞர்கள்'
+ok groq/qwen/qwen3.8-27b (4s)
+proofread rejected (3 problems)
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (2s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 ok anthropic/claude-haiku-5-5
-real photo: vision check resting (free quota busy)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:ge
+real photo: vision check out of free quota
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+imagegen: black-forest-labs/flux.1-schnell 404: {"status":404,"title":"Not Found","detail":"Function id '105fe02c-924b-4dfa-9797-92d89c3936ad' version 'null': Specified function in account 'FquS_Ff0EmnZa2hqoRNoeBVRl923Sx13Li2fKm8B
+imagegen: black-forest-labs/flux.1-dev 404: {"status":404,"title":"Not Found","detail":"Function id '0c474133-6fd2-42f6-be29-8ebbbaeaaeb2' version 'null': Specified function in account 'FquS_Ff0EmnZa2hqoRNoeBVRl923Sx13Li2fKm8Bqp8'
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 48 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Youths who attacked a policeman at Senai'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1844","first":"RN-614"}
+images made: 2 for 'Attur: wife and lover try to electrocute'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-2037","first":"RN-615"}
+posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/08/the-tvk-government-must-act-swiftly-to-capture-the-tiger-edappadi-palaniswami
-manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/07/சோதனைச்-சாவடியில்-தகராறுகாவலரை-தாக்கிய-இளைஞா்களை-தாக்கிய-பொதுமக்கள்
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/108-sankabhisheka-puja/4397599
-candidate filter: collected=3
-to write: 3 Salem district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Salem; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
-try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/08/the-tvk-gover
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+manual link added: https://www.dinakaran.com/news/attur-wife-lover-attempted-kill-husband-subjecting-electricshock
+manual link added: https://tamil.oneindia.com/news/chennai/edappadi-palaniswami-removes-velumani-natham-viswanathan-from-aiadmk-deputy-general-secretary-posts-851843.html
+candidate filter: collected=2
+to write: 2 Salem district candidates (max 2 stories)
+round: top 2 of 2 candidates
+daily maximum 30: 29 written today - this round writes at most 1
+candidates waiting: 2 Salem; time left 79 min
+try (N) manual=True: https://tamil.oneindia.com/news/chennai/edappadi-palaniswami
+try (N) manual=True: https://www.dinakaran.com/news/attur-wife-lover-attempted-ki
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
-filed: 3 Salem district stories (target 3), reels only
+NOT filed (N) வேலுமணி, நத்தம் விஸ்வநாதன் கட்சி பதவி பறிப்பு.. எட: not Salem district news (the story's first lines name another place and no Salem place)
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 1}, time left 77 min
+filed: 1 Salem district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+All News sheet: {"ok":true,"added":2,"updated":0} 
+stories: 1
