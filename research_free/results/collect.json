@@ -3,98 +3,110 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.vikatan.com/amp/story/government-and-politics/edappadi-palaniswami-has-expelled-sp-velumani-from-the-aiadmk-post",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-cuddalore/stopping-salem-passenger-train-on-platform-award-at-railway-station-passengers-suffer/4398151",
   "candidate filter: collected=1",
   "to write: 1 Salem district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Salem; time left 79 min",
-  "try (N) manual=True: https://www.vikatan.com/amp/story/government-and-politics/ed",
-  "auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-cudd",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min",
   "filed: 1 Salem district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":1}"
+  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3.6-flash (16s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3.6-flash (22s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok groq/openai/gpt-oss-120b (5s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/openai/gpt-oss-120b (7s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "ok groq/openai/gpt-oss-120b (2s)",
+  "ok groq/qwen/qwen3.8-27b (5s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "எஸ்.பி. வேலுமணியின் துணைப் பொதுச் செயலாளர் பதவி நீக்கம்",
-   "english_headline": "EPS removes S.P. Velumani and Natham Viswanathan from AIADMK deputy general secretary posts",
-   "category": "Government & Services",
-   "location": "Tamil Nadu",
+   "tamil_headline": "விருத்தாசலம் ரயில் நிலையத்தில் சேலம் பாசஞ்சர் ரயில் நடைமேடை முகப்பில் நிறுத்தம்: பயணிகள் அவதி",
+   "english_headline": "Passengers suffer at Virudhachalam station as Salem passenger train halts at platform entrance",
+   "category": "Roads & Transport",
+   "location": "Virudhachalam railway station, Cuddalore district",
    "importance": "Medium",
-   "scope": "district",
+   "scope": "local",
    "post_to": "Salem 360",
    "slides_spec": {
     "v": 3,
-    "cat": "அரசியல்",
-    "loc": "தமிழ்நாடு",
-    "hl1": "தமிழ்நாட்டில் வேலுமணி பதவி பறிப்பு",
-    "hl2": "துணைப் பொதுச் செயலாளர்",
+    "cat": "ரயில் சேவை",
+    "loc": "விருத்தாசலம்",
+    "hl1": "விருத்தாசலம்: சேலம் முகப்பில் நிறுத்தம்",
+    "hl2": "பயணிகள் 300 மீட்டர்",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "என்ன பிரச்சனை?",
       "lines": [
-       "எஸ்.பி. வேலுமணி, நத்தம் விஸ்வநாதன் ஆகியோர் நீக்கம்",
-       "அதிமுக துணைப் பொதுச் செயலாளர் பதவிகளிலிருந்து நீக்கப்பட்டனர்",
-       "பொதுச் செயலாளர் எடப்பாடி பழனிசாமி திடீர் உத்தரவு"
+       "சேலம் - விருத்தாசலம் பாசஞ்சர் ரயில் நடைமேடை 1 முகப்பிலேயே",
+       "இதனால் பயணிகள் சுமார் <b>300 மீட்டர்</b> நடக்க வேண்டியுள்ளது",
+       "டிக்கெட் கவுன்டரில் இருந்து <b>500 மீட்டர்</b> தொலைவில்"
       ]
      },
      {
-      "title": "பின்னணி",
+      "title": "யார் பாதிப்பு?",
       "lines": [
-       "சட்டமன்றத் தேர்தலில் அதிமுக மூன்றாம்",
-       "வேலுமணி மாவட்டச் செயலாளர் பதவி கேட்டு",
-       "அவர் துணைப் பொதுச் செயலாளர் பதவியை ஏற்க மறுத்தார்"
+       "முதியோர், குழந்தைகளுடன் வரும் பெண்கள்",
+       "கடும் வெயிலில் மிகுந்த சிரமம்",
+       "ரயில்வே ஊழியர்கள் சேலம் கோட்ட உத்தரவு என்கின்றனர்"
       ]
      },
      {
-      "title": "அடுத்து என்ன?",
+      "title": "கோரிக்கை",
       "lines": [
-       "சி.வி. சண்முகம் தொடர்ந்து அதிருப்தியில் உள்ளார்",
-       "அதிமுகவில் சலசலப்பு தொடர்கிறது",
-       "அரசியல் வட்டாரத்தில் பேசுபொருளாகியுள்ளது"
+       "ரயிலை நடைமேடை 1இல் முழுமையாக நிறுத்த வேண்டும்",
+       "தெற்கு ரயில்வே துரித நடவடிக்கை எடுக்க வேண்டும்",
+       "பேட்டரி கார் இயக்க வேண்டும் என கோரிக்கை"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "தமிழ்நாடு அ தி மு க வில் காவல் கண்காணிப்பாளர் வேலுமணி துணைப் பொதுச் செயலாளர் பதவியிலிருந்து நீக்கப்பட்டார். பொதுச் செயலாளர் எடப்பாடி பழனிசாமி இந்த உத்தரவை திடீரென பிறப்பித்துள்ளார். நத்தம் விஸ்வநாதனும் இதே பதவியில் இருந்து நீக்கப்பட்டுள்ளார். சட்டமன்றத் தேர்தலில் அ தி மு க மூன்றாம் இடத்துக்குத் தள்ளப்பட்டது. அதன் பின்னர் மூத்த முன்னாள் அமைச்சர்கள் பலரும் எடப்பாடி பழனிசாமியின் செயல்பாடுகள் மீது அதிருப்தி அடைந்தனர். முன்னதாக வேலுமணியிடமிருந்து மாவட்டச் செயலாளர் பதவி பறிக்கப்பட்டது. சமாதானத்துக்குப் பிறகு அவருக்குத் துணைப் பொதுச் செயலாளர் பதவி வழங்கப்பட்டது. ஆனால் அதை ஏற்க மறுத்த வேலுமணி, மாவட்டச் செயலாளர் பதவியே வேண்டும் என வெளிப்படையாகக் கோரிக்கை விடுத்தார். சி வி சண்முகம் தொடர்ந்து அதிருப்தியில் நீடிக்கிறார். அ தி மு க வில் நிலவும் சலசலப்பு அரசியல் வட்டாரத்தில் பேசுபொருளாகியுள்ளது. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 தமிழ்நாடு: எஸ்.பி. வேலுமணி துணைப் பொதுச் செயலாளர் பதவியிலிருந்து நீக்கம்\n\n📰 முழு விவரம்:\nஅதிமுக துணைப் பொதுச் செயலாளர்கள் எஸ்.பி. வேலுமணி மற்றும் நத்தம் விஸ்வநாதன் ஆகியோரை நீக்கி, பொதுச் செயலாளர் எடப்பாடி பழனிசாமி திடீர் உத்தரவு பிறப்பித்துள்ளார்.\nசட்டமன்றத் தேர்தலில் அதிமுக மூன்றாம் இடத்துக்குத் தள்ளப்பட்டது. அதன் பின்னர் மூத்த முன்னாள் அமைச்சர்கள் பலரும் எடப்பாடி பழனிசாமியின் செயல்பாடுகள் மீது அதிருப்தி அடைந்தனர்.\nமுன்னதாக வேலுமணியிடமிருந்து மாவட்டச் செயலாளர் பதவி பறிக்கப்பட்டது. சமாதானத்துக்குப் பிறகு துணைப் பொதுச் செயலாளர் பதவி வழங்கப்பட்டது. அதை ஏற்க மறுத்த வேலுமணி, மாவட்டச் செயலாளர் பதவியே வேண்டும் என்று கோரினார்.\nசி.வி. சண்முகம் தொடர்ந்து அதிருப்தியில் நீடிக்கிறார். நேற்று முன்தினம் மதுரையில் பேசிய அமைச்சர் நிர்மல் குமார், அம்மா விசுவாசிகள் கையில்தான் அதிமுக உள்ளது என்று தெரிவித்தார்.\n🗳️ தொகுதி மறுவரையறை குறித்து எடப்பாடி பழனிசாமி சட்டமன்றத்தை உடனடியாகக் கூட்ட வேண்டும் என்று கோரியுள்ளார்.\n\nAIADMK Velumani removed as deputy general secretary | Tamil Nadu news\n📍 தமிழ்நாடு | 08 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம் #Tamilnadu",
-   "prompts": "A party official removes two deputy‑general‑secretary nameplates from a wooden table, signalling the revocation of their posts. The action takes place inside the AIADMK party office in Salem, Tamil Nadu, a modest brick building with a clear board at the entrance reading AIADMK in capital letters. From behind, three figures are visible: the party secretary standing at the table, and two senior members watching from the side, all dressed in dark formal attire. On the table lie two generic nameplates, a folder of appointment documents and a pen; no vehicles are present. Daylight filters through large windows, casting even illumination across the room. The shot is taken at eye level with a 35 mm lens, framing the office space and the central action. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up shows a hand lifting a plain nameplate labeled “Deputy General Secretary” from a wooden desk, the other nameplate already set aside. The focus is on the nameplate, the folder of sealed appointment papers and a stamped seal, all lying on the desk surface. The background reveals the same AIADMK office wall with the board, but it is out of focus. No people’s faces are visible; only the blurred shoulders of the official are hinted. The lighting is soft, natural daylight from the window, highlighting the texture of the paper and wood. The camera is positioned slightly above eye level with a 35 mm lens, capturing a tight detail that conveys the removal of the posts. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.vikatan.com/amp/story/government-and-politics/edappadi-palaniswami-has-expelled-sp-velumani-from-the-aiadmk-post",
-   "published": "2026-12-08T14:59:30Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 99 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block); sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('https://tinyurl.com/2b963ppb எஸ்.பி.வேலுமணியின் பதவியை மீண்ட'); 963 ('https://tinyurl.com/2b963ppb எஸ்.பி.வேலுமணியின் பதவியை மீண்ட')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 3 validator problem(s)",
+   "reel_script": "விருத்தாசலம் ரயில் நிலையத்தில் சேலம் பாசஞ்சர் ரயில் நடைமேடை முகப்பிலேயே நிறுத்தப்படுவதால் பயணிகள் அவதியடைகின்றனர். சென்னை - திருச்சி, சேலம் - கடலூர் மார்க்கத்தில் உள்ள விருத்தாசலம் ரயில் நிலையம் முக்கிய சந்திப்பாகும். இங்கு தினசரி 60க்கும் மேற்பட்ட ரயில்கள் செல்கின்றன. இதன் மூலம் விருத்தாசலம், திட்டக்குடி, பண்ருட்டி, நெய்வேலி உள்ளிட்ட பகுதிகளைச் சேர்ந்த 200க்கும் மேற்பட்ட கிராம மக்கள் பயனடைகின்றனர். விருத்தாசலம் - சேலம் பாசஞ்சர் ரயில் நடைமேடை 1இல், முகப்பிலேயே நிறுத்தப்படுகிறது. இதனால் பயணிகள் சுமார் 300 மீட்டர் தொலைவுக்கு நடக்க வேண்டியுள்ளது. முதியோர், குழந்தைகளுடன் வரும் பெண்கள் கடும் வெயிலில் மிகுந்த சிரமம் அடைகின்றனர். ரயில்வே ஊழியர்கள், சேலம் கோட்ட எல்லையில் நிறுத்தி புறப்பட உத்தரவு உள்ளதாகத் தெரிவித்தனர். நடைமேடை 1இல் முழுமையாக நிறுத்தினால் 2 நிமிடம் மட்டுமே கூடுதலாகும் என்றும் அவர்கள் கூறினர். ரயிலை நடைமேடை 1இல் முழுமையாக நிறுத்த வேண்டும் என பயணிகள் கோரிக்கை விடுத்துள்ளனர். தெற்கு ரயில்வே நிர்வாகம் துரித நடவடிக்கை எடுக்க வேண்டும் எனவும் கோரப்பட்டுள்ளது. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚆 விருத்தாசலம்: சேலம் பாசஞ்சர் ரயில் நடைமேடை முகப்பில் நிறுத்தம், பயணிகள் அவதி\n\n📰 முழு விவரம்:\nவிருத்தாசலம் ரயில் நிலையத்தில் சேலம் - விருத்தாசலம் பாசஞ்சர் ரயில் நடைமேடை 1 முகப்பிலேயே நிறுத்தப்படுவதால் பயணிகள் சுமார் 300 மீட்டர் நடக்க வேண்டியுள்ளது. டிக்கெட் கவுன்டரில் இருந்து 500 மீட்டர் தொலைவில் ரயில் நிற்பதால் கூடுதல் அவதி ஏற்படுகிறது.\nசென்னை - திருச்சி, சேலம் - கடலூர் மார்க்கத்தில் உள்ள விருத்தாசலம் ரயில் நிலையம் முக்கிய சந்திப்பாகும். வந்தே பாரத், தேஜாஸ், ஹம்சப்பார், சூப்பர் பாஸ்ட், எக்ஸ்பிரஸ், பாசஞ்சர், சரக்கு ரயில் என தினசரி 60க்கும் மேற்பட்ட ரயில்கள் இவ்வழியாகச் செல்கின்றன.\nஇதன் மூலம் விருத்தாசலம், திட்டக்குடி, பண்ருட்டி, நெய்வேலி, ஸ்ரீமுஷ்ணம் உட்பட பெரம்பலூர், அரியலூர், கள்ளக்குறிச்சி, சேலம் மாவட்ட எல்லையொட்டிய 200க்கும் மேற்பட்ட கிராம மக்கள் பயனடைகின்றனர். அம்ரித் பாரத் திட்டத்தின் கீழ் ரூ.9.50 கோடி செலவில் ரயில் நிலையம் புதுப்பிக்கப்பட்டுள்ளது.\n🕐 விருத்தாசலம் - சேலம் பாசஞ்சர் ரயில் (76815) தினசரி மதியம் 1:15 மணிக்கு வந்து, நடைமேடை 1இல் மதியம் 2:15 மணிக்கு இன்ஜின் மாற்றிப் புறப்படும்.\n🛤️ அங்கிருந்து கோவை, ஈரோடு, பெங்களூரு, மும்பை போன்ற பெருநகரங்களுக்கும் ரயில் சேவை கிடைக்கிறது. இந்த ரயில் விருத்தாசலம், முகாசபரூர், கூத்தக்குடி, புக்கிரவாரி, சிறுவாத்தூர், சின்னசேலம், மேல்நாரியப்பனூர், தலைவாசல், ஆத்தூர், பெத்தநாயக்கன்பாளையம், ஏத்தாப்பூர் ரோடு, வாழப்பாடி கேட், மின்னம்பள்ளி, அயோத்தியாபட்டிணம், சேலம் டவுன், சேலம் மார்க்கெட் வழியாக சேலம் சென்றடைவதால் கிராமப்புற பயணிகள் அதிகம் பயனடைகின்றனர்.\n⚠️ முதியோர், மாற்றுத்திறனாளிகள் 2 நிமிட இடைவெளியில் நிறுத்தப்படும் எக்ஸ்பிரஸ் ரயில்களைத் தவற விடுகின்றனர். பெருநகரங்களைப் போல பேட்டரி கார்கள் இயக்கினால் டிக்கெட் பெற்றதும் நடைமேடைக்கு விரைவாகச் செல்ல முடியும் என கோரிக்கை எழுந்துள்ளது.\nசேலம் - விருத்தாசலம் பாசஞ்சர் ரயிலை நடைமேடை 1இல் முழுமையாக நிறுத்த வேண்டும் என்றும், தெற்கு ரயில்வே துரித நடவடிக்கை எடுக்க வேண்டும் என்றும் பயணிகள் கோருகின்றனர்.\n\nVirudhachalam Salem passenger train platform entrance halt | Salem news\n📍 விருத்தாசலம் ரயில் நிலையம் | 8 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
+   "prompts": "A line of elderly passengers and women with children walk slowly along a long railway platform at Virudhachalam railway station in Cuddalore district, carrying bags and water bottles under harsh midday sun, while a Salem-bound passenger train with a diesel engine and several coaches stands far ahead at the platform entrance end. The platform is a long concrete strip with a tiled canopy and steel pillars, beside parallel railway tracks with gravel ballast, and the station building with its arched front is visible in the background. Passengers are seen from behind and at a distance, some with cloth bundles and a child holding a parent's hand; a few railway staff in blue uniform stand near the tracks. Bright daylight, hot white sky, long shadows on the concrete. Camera at eye level, 35 mm, wide enough to show the full length of the platform and the stopped train. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a worn concrete platform edge at Virudhachalam railway station where a row of passengers' feet and rolling suitcases and cloth bags move along the cracked tiles, with a yellow railway track and gravel ballast beside them, and a passenger train's steel coach wheel and buffer visible at the frame edge. Heat haze rises from the sunlit concrete, a steel water bottle and a small handbag rest on the platform, and the rail tracks stretch into the distance. Harsh midday daylight, strong contrast, no people's faces visible. Camera low and close, 35 mm, focusing on the tiles and rails while showing the long walk ahead. Vivid, colourful, eye-catching Tamil Nadu news photograph from Salem city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-cuddalore/stopping-salem-passenger-train-on-platform-award-at-railway-station-passengers-suffer/4398151",
+   "published": "2026-12-08T22:32:30+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796756452/salem360/dibmcuxw8ytxdm4qcsm7.jpg",
-    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796756458/salem360/ziyz1ozdqr8v8cjvfbzr.jpg"
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796763819/salem360/wyrhu9jh1ppgd9nkpkgg.jpg",
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1796763850/salem360/hlwdgrt42oyhhxprw6fq.jpg"
    ]
   }
  ]
