@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-08 | `66f6422` | Meta AI label: own switch (meta_ai_label, on); rasipalan / gold / top 5 posts labelled too; retry without the label only on a refused parameter |
-| 2026-12-08 | `bd0ba43` | stories shared / Instagram pause |
-| 2026-12-08 | `6a2b1ff` | facebook RN-595 |
-| 2026-12-08 | `d2f2d20` | posted RN-595 |
-| 2026-12-08 | `85ad6fe` | Instagram / Facebook posting: Meta AI info label (is_ai_generated) set at posting time; never stops a post |
-| 2026-12-08 | `588debb` | stories shared / Instagram pause |
-| 2026-12-08 | `d5808dd` | pick: picked news saved |
-| 2026-12-08 | `6fdcfea` | pick: picked news saved |
-| 2026-12-08 | `23bd7fe` | pick: list sent |
-| 2026-12-08 | `63d1b78` | stories shared / Instagram pause |
-| 2026-12-08 | `2afb1d8` | pick: written and posted |
-| 2026-12-08 | `89eabd8` | stories shared / Instagram pause |
-| 2026-12-08 | `613d2e9` | facebook RN-593 |
-| 2026-12-08 | `51a56f4` | posted RN-593 |
-| 2026-12-08 | `1647cab` | stories shared / Instagram pause |
-| 2026-12-08 | `aab9743` | stories shared / Instagram pause |
-| 2026-12-08 | `bd81233` | stories shared / Instagram pause |
-| 2026-12-08 | `2784fea` | facebook RN-592 |
-| 2026-12-08 | `3f9ba95` | posted RN-592 |
-| 2026-12-08 | `c22f689` | stories shared / Instagram pause |
-| 2026-12-08 | `7cf2fc0` | stories shared / Instagram pause |
-| 2026-12-08 | `ac54f7c` | stories shared / Instagram pause |
-| 2026-12-08 | `1ecc35b` | stories shared / Instagram pause |
-| 2026-12-08 | `78bd3cc` | stories shared / Instagram pause |
-| 2026-12-08 | `7ae8a99` | history posted |
-| 2026-12-08 | `0512cf4` | stories shared / Instagram pause |
-| 2026-12-08 | `4499c0e` | facebook RN-594 |
-| 2026-12-08 | `54211d8` | posted RN-594 |
-| 2026-12-08 | `e9fe339` | stories shared / Instagram pause |
-| 2026-12-08 | `d83f5d3` | stories shared / Instagram pause |
+| 2026-12-09 | `09404f6` | stories shared / Instagram pause |
+| 2026-12-09 | `87584bc` | Facebook limit: 6-hour pause; old news sent to the Sheet once |
+| 2026-12-09 | `6cf15df` | pick: picked news saved |
+| 2026-12-09 | `4a5bf2a` | pick: picked news saved |
+| 2026-12-09 | `ffc7e1e` | pick: list sent |
+| 2026-12-09 | `237bea7` | stories shared / Instagram pause |
+| 2026-12-09 | `aaf9daf` | stories shared / Instagram pause |
+| 2026-12-09 | `4b357b5` | pick: written and posted |
+| 2026-12-09 | `803480e` | stories shared / Instagram pause |
+| 2026-12-09 | `95510ab` | facebook RN-633 |
+| 2026-12-09 | `0a18ea0` | posted RN-633 |
+| 2026-12-09 | `3334fb5` | stories shared / Instagram pause |
+| 2026-12-09 | `20760cb` | stories shared / Instagram pause |
+| 2026-12-09 | `ba4ec2c` | stories shared / Instagram pause |
+| 2026-12-09 | `890e5eb` | stories shared / Instagram pause |
+| 2026-12-09 | `a66e4c3` | stories shared / Instagram pause |
+| 2026-12-09 | `c58dfdc` | powercut: notices written |
+| 2026-12-09 | `db438bc` | facebook RN-632 |
+| 2026-12-09 | `d4ba112` | posted RN-632 |
+| 2026-12-09 | `28d05f8` | stories shared / Instagram pause |
+| 2026-12-09 | `f917dfa` | stories shared / Instagram pause |
+| 2026-12-09 | `46f54b6` | stories shared / Instagram pause |
+| 2026-12-09 | `1bb83e6` | powercut: notices written |
+| 2026-12-09 | `63f33b8` | stories shared / Instagram pause |
+| 2026-12-09 | `2ea59b4` | autofix: corrected held news |
+| 2026-12-09 | `d3f137a` | stories shared / Instagram pause |
+| 2026-12-09 | `19f87f6` | facebook RN-634 |
+| 2026-12-09 | `167be27` | posted RN-634 |
+| 2026-12-09 | `1b579fd` | goldrate posted |
+| 2026-12-09 | `3da9086` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
