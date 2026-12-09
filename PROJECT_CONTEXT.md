@@ -87,6 +87,24 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-09 | `968d113` | Rasipalan: one reel per group on Instagram (1 page + 3 collaborators) |
+| 2026-12-09 | `f3cfe2e` | stories shared / Instagram pause |
+| 2026-12-09 | `c879dd7` | stories shared / Instagram pause |
+| 2026-12-09 | `1db778e` | stories shared / Instagram pause |
+| 2026-12-09 | `d094673` | stories shared / Instagram pause |
+| 2026-12-09 | `26dd4ed` | stories shared / Instagram pause |
+| 2026-12-09 | `e330c8f` | stories shared / Instagram pause |
+| 2026-12-09 | `8b809de` | stories shared / Instagram pause |
+| 2026-12-09 | `c75606b` | stories shared / Instagram pause |
+| 2026-12-09 | `8b41cc2` | pick: written and posted |
+| 2026-12-09 | `ae1a920` | pick: picked news saved |
+| 2026-12-09 | `8bc32ee` | pick: picked news saved |
+| 2026-12-09 | `74d1405` | pick: list sent |
+| 2026-12-09 | `dceb300` | Remove the temporary history-reel check job (owner: do not delete the old reels) |
+| 2026-12-09 | `ebd65a5` | stories shared / Instagram pause |
+| 2026-12-09 | `f33afdf` | stories shared / Instagram pause |
+| 2026-12-09 | `6442a27` | temporary: check the old history reels before deleting them (branch only, never merged) |
+| 2026-12-09 | `093879f` | stories shared / Instagram pause |
 | 2026-12-09 | `821c57f` | Remove the history reel (நம்ம ஊர் வரலாறு) completely |
 | 2026-12-09 | `445df6d` | stories shared / Instagram pause |
 | 2026-12-09 | `6f4d9ac` | stories shared / Instagram pause |
@@ -99,22 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-09 | `aa8466b` | stories shared / Instagram pause |
 | 2026-12-09 | `47f55ed` | stories shared / Instagram pause |
 | 2026-12-09 | `b508b42` | pick: written and posted |
-| 2026-12-09 | `aab5c4c` | stories shared / Instagram pause |
-| 2026-12-09 | `379da66` | facebook RN-637 |
-| 2026-12-09 | `c4f8f80` | posted RN-637 |
-| 2026-12-09 | `a507dbc` | stories shared / Instagram pause |
-| 2026-12-09 | `02b14eb` | pick: picked news saved |
-| 2026-12-09 | `e2509ab` | pick: picked news saved |
-| 2026-12-09 | `dc1c35b` | pick: list sent |
-| 2026-12-09 | `181ca60` | stories shared / Instagram pause |
-| 2026-12-09 | `34f7e81` | stories shared / Instagram pause |
-| 2026-12-09 | `9df0e69` | stories shared / Instagram pause |
-| 2026-12-09 | `54a8cbb` | stories shared / Instagram pause |
-| 2026-12-09 | `05e5510` | stories shared / Instagram pause |
-| 2026-12-09 | `26ca80f` | stories shared / Instagram pause |
-| 2026-12-09 | `0f3797f` | stories shared / Instagram pause |
-| 2026-12-09 | `992a864` | stories shared / Instagram pause |
-| 2026-12-09 | `64837cc` | stories shared / Instagram pause |
-| 2026-12-09 | `bd517bf` | stories shared / Instagram pause |
-| 2026-12-09 | `1aaf2f3` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
