@@ -1,11 +1,28 @@
-writing [N]: சங்கீத ஸ்வரங்கள் ஏழே கணக்கா! நார்வேயில் விஜய்! வீடியோவை பகிர
+writing [N]: சேலத்தில் பள்ளி மாணவிக்கு 
+பாலியல் தொந்தரவு: பகுதிநேர இசை ஆச
+writing [N]: ரூ. 3000 லஞ்சம்: கிராம நிா்வாக அலுவலா் கைது
+writing [N]: பணம் கேட்டு தகராறு செய்த இளைஞரை கொன்ற தந்தை, சகோதரன் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -21,38 +38,167 @@ dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 75 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சென்னை' and the news itself, e.g. 'சென்னை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  reel_script has 91 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (3s)
-proofread by groq/qwen/qwen3.8-27b: 2 problems
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok groq/qwen/qwen3.8-27b (2s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  reel_script: The sentence 'நீதிமன்றம் அவரை நீதிமன்றக் காவலுக்கு அனுப்பியது' is ungrammatical in Tamil. The court (நீதிமன்றம்) does not 'send' (அனுப்பியது) the person to custody; the police send the person to the court, and the court grants custody. The article states the police sent him to court custody (நீதிமன்றக் காவலுக்கு அனுப்பினார் - referring to police action or the process).
+  reel_script: The phrase 'ஊழல் தடுப்பு மற்றும் கண்காணிப்புப் போலீசார்' is a direct translation of the department name but is not standard Tamil journalistic phrasing; the article uses 'ஊழல் தடுப்பு மற்றும் கண்காணிப்புப் பிரிவு போலீஸாா்' (Anti-Corruption and Vigilance Branch Police). While minor, the draft's phrasing is slightly awkward compared to the source.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: reel_script: The sentence 'நீதிமன்றம் அவரை நீதிமன்றக் காவலுக்கு அனுப்பியது' is ungrammatical in Tamil. The court (நீதிமன்றம்) does not 'send' (அனுப்பியது) the person to custody; the police send the person to the court, and the court grants custody. The article states the police sent him to court custody (நீதிமன்றக் காவலுக்கு அனுப்பினார் - referring to police action or the process).
+  fact-check: reel_script: The phrase 'ஊழல் தடுப்பு மற்றும் கண்காணிப்புப் போலீசார்' is a direct translation of the department name but is not standard Tamil journalistic phrasing; the article uses 'ஊழல் தடுப்பு மற்றும் கண்காணிப்புப் பிரிவு போலீஸாா்' (Anti-Corruption and Vigilance Branch Police). While minor, the draft's phrasing is slightly awkward compared to the source.
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 71 words; need 73-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  Slide 2, line 2 is ungrammatical and has no clear meaning in Tamil ('ஊழல் தடுப்பு கண்காணிப்புப் பிரிவு போலீசார் புகாரை' is a sentence fragment missing a verb or proper connection).
+  Slide 2, line 1 is ungrammatical and has no clear meaning in Tamil ('பூர்வீக நிலத்தின் அடங்கல், 'அ' பதிவேட்டு நகல் கேட்டவரிடம்' is a fragment that does not form a complete sentence describing the action or context clearly).
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: Slide 2, line 2 is ungrammatical and has no clear meaning in Tamil ('ஊழல் தடுப்பு கண்காணிப்புப் பிரிவு போலீசார் புகாரை' is a sentence fragment missing a verb or proper connection).
+  fact-check: Slide 2, line 1 is ungrammatical and has no clear meaning in Tamil ('பூர்வீக நிலத்தின் அடங்கல், 'அ' பதிவேட்டு நகல் கேட்டவரிடம்' is a fragment that does not form a complete sentence describing the action or context clearly).
+ok gemini/gemini-3.6-flash (27s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (1s)
+ok groq/qwen/qwen3.8-27b (3s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  POCSO news: a person is named (செட்டி) - name NOBODY (not the child, the family, the accused or a witness); say only the role: சிறுமி, மாணவி, உறவினர், இளைஞர், ஆசிரியர்
+  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 66 ('சேலத்தில் உள்ள அரசு உதவிபெறும் பள்ளியில் மாணவிக்கு பாலியல் த')
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The article says the inspector Nallammal (காவல் ஆய்வாளா் நல்லம்மாள்) was hidden and helped catch Anandhan, but the reel_script omits this, which is an important fact of the arrest.
+  The reel_script says the complainant was 'புகார் அளித்தவர்' and that Anandhan tried to collect from him, while the article says he was the one who applied for the documents and was asked for the bribe; the reel_script wording ('புகார் அளித்தவரிடமிருந்து') is consistent with the article, but the slides say 'ஊழல் தடுப்பு, கண்காணிப்புப் பிரிவில் புகார் அளிக்கப்பட்டது' which is fine; however the reel_script sentence 'குடும்பப் பாகப்பிரிவினைப் பத்திரம் பதிவு செய்வதற்காக அந்த நகல்கள் தேவைப்பட்டன' mixes the bribe purpose with the document request in a way not stated as a single fact in the article.
+  The caption says the bribe was demanded from the applicant for 'பாகப்பிரிவினைப் பத்திரம்' and the slides say 'பூர்வீக நிலம் தொடர்பான ஆவண நகல்களுக்கு விண்ணப்பம்', which are consistent, but the slide line 'வியாழக்கிழமை பணம் பெறும்போது கையும் களவுமாகப் பிடிபட்டார்' is acceptable; no invented facts found beyond the omitted inspector detail.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The article says the inspector Nallammal (காவல் ஆய்வாளா் நல்லம்மாள்) was hidden and helped catch Anandhan, but the reel_script omits this, which is an important fact of the arrest.
+  fact-check: The reel_script says the complainant was 'புகார் அளித்தவர்' and that Anandhan tried to collect from him, while the article says he was the one who applied for the documents and was asked for the bribe; the reel_script wording ('புகார் அளித்தவரிடமிருந்து') is consistent with the article, but the slides say 'ஊழல் தடுப்பு, கண்காணிப்புப் பிரிவில் புகார் அளிக்கப்பட்டது' which is fine; however the reel_script sentence 'குடும்பப் பாகப்பிரிவினைப் பத்திரம் பதிவு செய்வதற்காக அந்த நகல்கள் தேவைப்பட்டன' mixes the bribe purpose with the document request in a way not stated as a single fact in the article.
+  fact-check: The caption says the bribe was demanded from the applicant for 'பாகப்பிரிவினைப் பத்திரம்' and the slides say 'பூர்வீக நிலம் தொடர்பான ஆவண நகல்களுக்கு விண்ணப்பம்', which are consistent, but the slide line 'வியாழக்கிழமை பணம் பெறும்போது கையும் களவுமாகப் பிடிபட்டார்' is acceptable; no invented facts found beyond the omitted inspector detail.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 3 problems
+  The draft states that Sivakumar asked his father for money ('பணம் கேட்டு'), but the article only states he quarreled with his father ('தகராறு செய்து'); the specific detail of asking for money is not in the article text.
+  The draft describes Sivakumar as a 'youth' (இளைஞர்) in the headline and caption, but the article identifies him as the son of the father and brother of the other accused, without explicitly using the term 'youth' or 'young man' (though 32 is young, the specific label is an interpretation not strictly in the text, though usually acceptable, the main issue is the money claim).
+  The draft mentions 'Yercaud youth' in the English part of the caption, but the article specifies 'Keezaiyur village, Marangalam Panchayat, Yercaud taluk', so 'Yercaud' is correct, but the 'youth' label is still an interpretation. However, the primary factual error is the 'asking for money' detail which is not in the article.
+proofread rejected (3 problems)
+  fact-check: The draft states that Sivakumar asked his father for money ('பணம் கேட்டு'), but the article only states he quarreled with his father ('தகராறு செய்து'); the specific detail of asking for money is not in the article text.
+  fact-check: The draft describes Sivakumar as a 'youth' (இளைஞர்) in the headline and caption, but the article identifies him as the son of the father and brother of the other accused, without explicitly using the term 'youth' or 'young man' (though 32 is young, the specific label is an interpretation not strictly in the text, though usually acceptable, the main issue is the money claim).
+  fact-check: The draft mentions 'Yercaud youth' in the English part of the caption, but the article specifies 'Keezaiyur village, Marangalam Panchayat, Yercaud taluk', so 'Yercaud' is correct, but the 'youth' label is still an interpretation. However, the primary factual error is the 'asking for money' detail which is not in the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  POCSO news: a person is named (செட்டி) - name NOBODY (not the child, the family, the accused or a witness); say only the role: சிறுமி, மாணவி, உறவினர், இளைஞர், ஆசிரியர்
+  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m7a2xrr0edj82ech8tq0xtz4` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 737, Requested 351. Please try again in 5.279999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2xrr0edj82ech8tq0xtz4` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1528. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+image match: False The image is an AI-generated synthetic illustration containing distorted text on signboards, not an authentic photograph
+image match: False The image is an AI-generated synthetic picture with distorted details (e.g., a headless officer on the right, misspelled
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match: False The image is a generic conceptual illustration showing stacks of cash on a table, rather than an actual photograph of th
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Village Administrative Officer arrested '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-0241","first":"RN-673"}
+posting job started at once
+image match: False The image is AI-generated, featuring gibberish text on the building sign ("WOMEMEN S. ROILE", "GOVERMEN TUN'S POLICE STA
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Part-time music teacher arrested under P'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-0242","first":"RN-674"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 1 for 'Yercaud youth killed in quarrel over mon'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-0242","first":"RN-675"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://tamil.oneindia.com/news/international/cm-vijay-in-norway-edappadi-palaniswami-shares-video-and-criticises-852347.html
-candidate filter: collected=1
-to write: 1 Salem district candidates (max 1 stories)
-round: top 1 of 1 candidates
-candidates waiting: 1 Salem; time left 79 min
-try (N) manual=True: https://tamil.oneindia.com/news/international/cm-vijay-in-no
-NOT filed (N) சங்கீத ஸ்வரங்கள் ஏழே கணக்கா! நார்வேயில் விஜய்! வீட: duplicate after write
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 79 min
-filed: 0 Salem district stories (target 1), reels only
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/10/sexual-harassment-of-a-schoolgirl-in-salem-part-time-music-teacher-arrested
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/10/ரூ-3000-லஞ்சம்-கிராம-நிா்வாக-அலுவலா்-கைது
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/10/பணம்-கேட்டு-தகராறு-செய்த-இளைஞரை-கொன்ற-தந்தை-சகோதரன்-கைது
+candidate filter: collected=3
+to write: 3 Salem district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Salem; time left 79 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+posting job started at once
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 76 min
+filed: 3 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":0} 
-stories: 0
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
