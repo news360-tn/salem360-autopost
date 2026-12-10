@@ -87,6 +87,22 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-10 | `5478363` | Rasipalan and gold rate: no page name, handle or page tag in the caption (one collab post for all pages) |
+| 2026-12-10 | `301d35d` | stories shared / Instagram pause |
+| 2026-12-10 | `89760f1` | stories shared / Instagram pause |
+| 2026-12-10 | `875d90d` | stories shared / Instagram pause |
+| 2026-12-10 | `5d3bebb` | stories shared / Instagram pause |
+| 2026-12-10 | `e57546c` | stories shared / Instagram pause |
+| 2026-12-10 | `dd97e5b` | powercut: notices written |
+| 2026-12-10 | `90c8715` | facebook RN-648 |
+| 2026-12-10 | `8749fd3` | posted RN-648 |
+| 2026-12-10 | `7140e81` | stories shared / Instagram pause |
+| 2026-12-10 | `a0bc7fa` | stories shared / Instagram pause |
+| 2026-12-10 | `4d6bbc8` | stories shared / Instagram pause |
+| 2026-12-10 | `a6549cb` | stories shared / Instagram pause |
+| 2026-12-10 | `599dd94` | pick: written and posted |
+| 2026-12-10 | `a1b5a44` | facebook RN-652 |
+| 2026-12-10 | `b0f462b` | posted RN-652 |
 | 2026-12-10 | `69035cb` | powercut: notices written |
 | 2026-12-10 | `1dd0d02` | Rasipalan and gold reels: group themes, 360 logo, gold collab, news accept |
 | 2026-12-10 | `19f3284` | stories shared / Instagram pause |
@@ -101,20 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-10 | `ba93328` | stories shared / Instagram pause |
 | 2026-12-10 | `1b1fa53` | stories shared / Instagram pause |
 | 2026-12-10 | `e3aaa4c` | stories shared / Instagram pause |
-| 2026-12-10 | `ce9052b` | facebook RN-647 |
-| 2026-12-10 | `5d9edb5` | posted RN-647 |
-| 2026-12-10 | `45b7763` | stories shared / Instagram pause |
-| 2026-12-10 | `05ef407` | stories shared / Instagram pause |
-| 2026-12-10 | `1e102a5` | stories shared / Instagram pause |
-| 2026-12-10 | `cf04f37` | stories shared / Instagram pause |
-| 2026-12-10 | `4d412bf` | stories shared / Instagram pause |
-| 2026-12-10 | `03caff5` | pick: written and posted |
-| 2026-12-10 | `d8d41b7` | stories shared / Instagram pause |
-| 2026-12-10 | `ecb0bd7` | facebook RN-650 |
-| 2026-12-10 | `25dbbba` | posted RN-650 |
-| 2026-12-10 | `fa3aea8` | stories shared / Instagram pause |
-| 2026-12-10 | `c113ff7` | autofix: corrected held news |
-| 2026-12-10 | `dcf87a4` | rasipalan posted |
-| 2026-12-10 | `a9ee0b6` | stories shared / Instagram pause |
-| 2026-12-10 | `669c444` | facebook RN-651 |
 <!-- recent-changes:end -->
