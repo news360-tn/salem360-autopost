@@ -1,26 +1,14 @@
-17:38:59 SKIP RN-2 stale: the power cut was on 12 Nov - over
-17:38:59 SKIP RN-119 stale: published 18 Nov, older than yesterday
-17:38:59 SKIP RN-638 not this district's news (the headline names another district / town)
-17:38:59 SKIP RN-639 not this district's news (the headline names another district / town)
-17:38:59 SKIP RN-644 held: fact-check problems - fact-check: The article says Govindammal's coffee estate is in Kolagoor and she rears goats and hens there
-::warning title=Held from posting RN-644::held: fact-check problems - fact-check: The article says Govindammal's coffee estate is in Kolagoor and she rears goats and hens there
-17:38:59 SKIP RN-653 held: location is only the district - the town from the article is missing
-::warning title=Held from posting RN-653::held: location is only the district - the town from the article is missing
-17:38:59 SKIP RN-654 known issue meta_article: headline talks about the article instead of the news ('கட்டுரை')
-17:38:59 story catch-up off (test run or post_stories false)
-17:38:59 Facebook catch-up salem: RN-661 still waits (Facebook top-news limit 8 a day reached)
-17:38:59   youtube upload: salem: waits (switched off - the channel's Google login was refused (disabled_client); set new YouTube keys to turn it back on)
-17:38:59 8 stories in the queue, ready to post: 1
-17:39:00   keys: ['batch', 'caption', 'category', 'doc', 'email_sent', 'gmail_id', 'headline_en', 'headline_ta', 'images', 'importance', 'location', 'notes', 'notion', 'other_sources', 'post_status', 'post_to', 'posted_at', 'prompts', 'published', 'reel', 'reel_link', 'reel_script', 'researched', 'review', 'review_page', 'row', 'salem_link', 'slides_spec', 'source', 'spare_link', 'story_id', 'verification']
-17:39:00    RN-2 review= 'Auto' images= 98 spec= 686 pages= ['salem'] links= '' '' age_h= 666.5 ready= False set_started= True
-17:39:00    RN-119 review= 'Auto' images= 195 spec= 684 pages= ['salem'] links= '' '' age_h= 535.4 ready= False set_started= True
-17:39:00    RN-636 review= 'Auto' images= 187 spec= 596 pages= ['salem'] links= '' '' age_h= 23.1 ready= True set_started= True
-17:39:00    RN-638 review= 'Auto' images= 195 spec= 848 pages= ['salem'] links= '' '' age_h= 21.1 ready= False set_started= True
-17:39:00    RN-639 review= 'Auto' images= 195 spec= 833 pages= ['salem'] links= '' '' age_h= 19.1 ready= False set_started= True
-17:39:00    RN-644 review= 'Auto' images= 195 spec= 691 pages= ['salem'] links= '' '' age_h= 15.1 ready= False set_started= True
-17:39:00    RN-653 review= 'Auto' images= 187 spec= 795 pages= ['salem'] links= '' '' age_h= 9.1 ready= False set_started= True
-17:39:00    RN-654 review= 'Auto' images= 187 spec= 826 pages= ['salem'] links= '' '' age_h= 7.0 ready= False set_started= True
-17:39:01 publishing quota salem: 25/50
-17:39:03 instagram duplicate check salem: 50 recent posts read
-17:39:03    RN-636 skipped: already on Instagram ['salem']
-17:39:03 nothing new to post now - the ready news is already on Instagram or waits for a limit
+17:48:55 bridge get 'queue' failed (try 1): HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=120)
+17:52:15 bridge get 'queue' failed (try 2): HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=180)
+17:54:55 bridge get 'queue' failed (try 3): HTTP 500
+Traceback (most recent call last):
+  File "/home/runner/work/salem360-autopost/salem360-autopost/poster/post.py", line 3713, in <module>
+    main()
+  File "/home/runner/work/salem360-autopost/salem360-autopost/poster/post.py", line 3443, in main
+    rows = bridge_get("queue")["rows"]
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/salem360-autopost/salem360-autopost/poster/post.py", line 83, in bridge_get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: https://script.google.com/macros/s/AKfycbxlnMXX_8EQtOOrbkk7TMauoZIqi2p2Z8_CEJdV-wBoeTEfwQ2-7NNhmpCAjFxHc-Tf5Q/exec?action=queue&key=salem360-key-8fQ2xL9mZ4pR7tW1vB6n111
