@@ -1462,6 +1462,18 @@ def collab_user():
     return CONFIG.get("collab_username", "")
 
 
+def accept_collab(page, mid):
+    """owner 23 Nov / 10 Dec: the invited page (Rasipuram 360) accepts the collaboration itself so the news shows on both pages.
+    poster/collab.py: Meta accepts it only with the page's Facebook login (FB_PAGE_ID_<PAGE> / FB_TOKEN_<PAGE>); the Instagram
+    login is tried after it. Best effort - never raises; when Meta refuses, the owner accepts it in the page's app."""
+    try:
+        import collab
+        collab.accept(page, mid, ig_token=lambda pg: bridge_get("token", page=pg)["token"])
+        log(f"{LABEL.get(page, page)} accepted the collaboration")
+    except Exception as e:
+        log(f"collaboration not accepted automatically (accept it in the {LABEL.get(page, page)} app):", str(e)[:300])
+
+
 def label_refused(e):
     """owner 8 Dec: Meta refused a parameter (error 100 / 'Invalid parameter' / names is_ai_generated) - only then the same post is
     sent once more without the AI label; every other error is handled exactly as before (never a second try)"""
@@ -2631,6 +2643,8 @@ def run_ready_reel(row, page):
         mid, link, collab_ok, why = publish_reel(token, url, caption, bool(COLLAB), "")
         log("ready reel posted", sid, link)
         record_posted(sid, row, link, "ready reel", mid, caption)      # owner 21 Nov: for the posted report
+        if collab_ok and COLLAB:
+            accept_collab(COLLAB, mid)      # owner 10 Dec
         try:
             publish_story(token, url, "video", row)
         except Exception as e:
@@ -2912,6 +2926,8 @@ def run_story_page(row, page):
                                        "media_urls": urls, "caption": caption, "slides": len(urls), "collab": collab_ok, "checks": note,
                                        "quiet": posted_quiet()})
                 first_comment(token, mid, sid, row)      # owner 19 Nov: the source comment, after the post is recorded (as for reels)
+                if collab_ok and COLLAB:
+                    accept_collab(COLLAB, mid)      # owner 10 Dec: the invited page accepts the picture post too
                 done.append(("carousel", link))
                 if picture_post:      # owner 28 Nov: counted and reported like every posted news
                     record_posted(sid, row, link, "post" if len(urls) == 1 else "carousel", mid, caption)
@@ -2959,6 +2975,8 @@ def run_story_page(row, page):
                                        "media_urls": [localmedia.shown(url) or link], "caption": caption, "voice": voice, "collab": collab_ok, "checks": note,
                                        "quiet": posted_quiet()})
                 done.append(("reel", link))
+                if collab_ok and COLLAB:
+                    accept_collab(COLLAB, mid)      # owner 10 Dec: the invited page (Rasipuram 360) accepts it at once
                 first_comment(token, mid, sid, row)
                 publish_story(token, url, "video", row)
                 try:      # website OFF for now: website.send does nothing without WEBSITE_INGEST_KEY (a website problem never stops posting)

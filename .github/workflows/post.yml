@@ -54,6 +54,8 @@ env:
   SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}      # owner 30 Oct: free writers (skipped until the key is set)
   FB_PAGE_ID_SALEM: ${{ secrets.FB_PAGE_ID_SALEM }}      # owner 2 Nov: the same posts also go to the Facebook page
   FB_TOKEN_SALEM: ${{ secrets.FB_TOKEN_SALEM }}
+  FB_PAGE_ID_RASIPURAM: ${{ secrets.FB_PAGE_ID_RASIPURAM }}      # owner 10 Dec: Rasipuram 360 accepts the Salem news it is invited to (empty if the secret is not added here)
+  FB_TOKEN_RASIPURAM: ${{ secrets.FB_TOKEN_RASIPURAM }}
   # owner 21 Nov: YouTube auto upload - a page uploads only when its 3 YT_* secrets exist
   YT_CLIENT_ID_SALEM: ${{ secrets.YT_CLIENT_ID_SALEM }}
   YT_CLIENT_SECRET_SALEM: ${{ secrets.YT_CLIENT_SECRET_SALEM }}
