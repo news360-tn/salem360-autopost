@@ -1,11 +1,19 @@
-writing [N]: ஏற்காட்டில் 10 ஆடுகளைக் கடித்துக் கொன்ற மர்ம விலங்கை கண்டுபி
+writing [N]: டிச. 27ல் அதிமுக செயற்குழு மற்றும் பொதுக்குழுக் கூட்டம்! இபி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: மாணவியை திருமணம் செய்த இளைஞா் மீது போக்ஸோ வழக்கு
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -16,183 +24,156 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: அம்மாபேட்டையில் நாளை வேலைவாய்ப்பு முகாம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-writing [N]: குழந்தைகள் பாதுகாப்பு ஆபீசில் தற்காலிக பணிக்கு அழைப்பு
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+writing [N]: டிசம்பர் 27-ல் அதிமுக பொதுக்குழ கூட்டம்: எடப்பாட பழனிசாமி அற
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (4s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/openai/gpt-oss-120b (7s)
-attempt 1 groq/openai/gpt-oss-120b: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
+ok groq/qwen/qwen3.8-27b (3s)
+attempt 1 groq/qwen/qwen3.8-27b: 4 problems
+  slides must have 3 or 4 items
+  reel_script has 52 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The slides_spec 'நிறுவனங்கள்' slide lists only Tata Electronics and TVS, omitting Prical and Hudson Agro that the article mentions (not a false claim, but the slide text is incomplete; the reel_script includes all four)
-  The slides_spec 'தகுதி மற்றும்' slide title is truncated/ungrammatical in Tamil and does not clearly convey a meaning
-  The slides_spec 'முகாம் விவரம்' slide line 'சேலம் மாவட்ட வேலைவாய்ப்பு மையம் இணைந்து நடத்துகிறது' is a shortened form of the organiser name, not a factual error but loses the 'தொழில் நெறி வழிகாட்டும்' part
-  The caption and reel_script say 'தொழில் கல்வி' / 'தொழிற்கல்வி' for vocational education, which is consistent with the article, but the caption states 'நாள்: நாளை (டிசம்பர் 12)', a specific date not stated in the article (the article only says 'நாளை')
-  The reel_script states the camp 'தொடங்கும்' at 10 AM and that people 'பங்கேற்கலாம்' tomorrow; the caption's 'டிசம்பர் 12' date claim is not supported by the article
-attempt 1 groq/qwen/qwen3.8-27b: 5 problems
-  fact-check: The slides_spec 'நிறுவனங்கள்' slide lists only Tata Electronics and TVS, omitting Prical and Hudson Agro that the article mentions (not a false claim, but the slide text is incomplete; the reel_script includes all four)
-  fact-check: The slides_spec 'தகுதி மற்றும்' slide title is truncated/ungrammatical in Tamil and does not clearly convey a meaning
-  fact-check: The slides_spec 'முகாம் விவரம்' slide line 'சேலம் மாவட்ட வேலைவாய்ப்பு மையம் இணைந்து நடத்துகிறது' is a shortened form of the organiser name, not a factual error but loses the 'தொழில் நெறி வழிகாட்டும்' part
-  fact-check: The caption and reel_script say 'தொழில் கல்வி' / 'தொழிற்கல்வி' for vocational education, which is consistent with the article, but the caption states 'நாள்: நாளை (டிசம்பர் 12)', a specific date not stated in the article (the article only says 'நாளை')
-  fact-check: The reel_script states the camp 'தொடங்கும்' at 10 AM and that people 'பங்கேற்கலாம்' tomorrow; the caption's 'டிசம்பர் 12' date claim is not supported by the article
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
   hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has numbers without their meaning (415); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 2 problems
-  Slide 3, line 1 is an incomplete sentence fragment ('வனத்துறையினர் தோட்டத்தில் விலங்கின் கால்') and does not convey a clear meaning or complete fact.
-  Slide 3, line 3 is an incomplete sentence fragment ('மர்ம விலங்கைக் கண்டுபிடிக்க வனப்பகுதியில் கேமரா வைத்து') and does not convey a clear meaning or complete fact.
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: Slide 3, line 1 is an incomplete sentence fragment ('வனத்துறையினர் தோட்டத்தில் விலங்கின் கால்') and does not convey a clear meaning or complete fact.
-  fact-check: Slide 3, line 3 is an incomplete sentence fragment ('மர்ம விலங்கைக் கண்டுபிடிக்க வனப்பகுதியில் கேமரா வைத்து') and does not convey a clear meaning or complete fact.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has numbers without their meaning (415); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  hl1 (the first headline on screen) must name the place 'சேலம் நகரம்', e.g. 'சேலம் நகரம்: ...' or 'சேலம் நகரம்-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 19 ('இதுபற்றி இபிஎஸ் வெளியிட்டுள்ள அறிக்கையில் கூறப்பட்டுள்ளதாவது'); 25 ('இதுபற்றி இபிஎஸ் வெளியிட்டுள்ள அறிக்கையில் கூறப்பட்டுள்ளதாவது'); 12 ('இதுபற்றி இபிஎஸ் வெளியிட்டுள்ள அறிக்கையில் கூறப்பட்டுள்ளதாவது')
+ok gemini/gemini-3-flash-preview (15s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  caption needs 5 hashtags (Instagram max), has 6
+  numbers not found in the article: 6
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2xrr0edj82ech8tq0xtz4` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1686. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has numbers without their meaning (415); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2xrr0edj82ech8tq0xtz4` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1686. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has English words (ii, vii) - the voice cannot read them; write them in Tamil letters
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  known issue english_in_voice: voice script has English words the voice skips (ii, vii) - rewrite so it does not happen again
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  Reel script and slides say the camp is at Ammapettai Ganesh College and the article's info matches; however the reel_script omits the article's note that the job opportunity (தகுதியான வேலைவாய்ப்பு) is obtained through the camp - this is present, so no omission; no genuine factual error found except the slide line 'கல்விச் சான்றிதழ், ரேஷன், ஆதார் அட்டை நகல்களுடன் வரலாம்' and reel_script 'ரேஷன் கார்டு' are consistent with article 'ரேஷன்' (acceptable)
-  Caption 'Ammapet job camp tomorrow 10 AM | Salem news' is an English line not present in the article but is a translation-style addition rather than a factual claim; flagged as an invented detail in the caption
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: Reel script and slides say the camp is at Ammapettai Ganesh College and the article's info matches; however the reel_script omits the article's note that the job opportunity (தகுதியான வேலைவாய்ப்பு) is obtained through the camp - this is present, so no omission; no genuine factual error found except the slide line 'கல்விச் சான்றிதழ், ரேஷன், ஆதார் அட்டை நகல்களுடன் வரலாம்' and reel_script 'ரேஷன் கார்டு' are consistent with article 'ரேஷன்' (acceptable)
-  fact-check: Caption 'Ammapet job camp tomorrow 10 AM | Salem news' is an English line not present in the article but is a translation-style addition rather than a factual claim; flagged as an invented detail in the caption
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  POCSO news: a person is named (தமிழரசன்) - name NOBODY (not the child, the family, the accused or a witness); say only the role: சிறுமி, மாணவி, உறவினர், இளைஞர், ஆசிரியர்
+  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 51 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok groq/qwen/qwen3.8-27b (1s)
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  The reel_script says the camp will start at 10 a.m. tomorrow and the caption says 'காலை 10 மணிக்கு நடைபெற உள்ளது'; the article says 10:00 a.m., which matches, so no problem there.
-  The caption's 'தொடர்புக்கு' line says the numbers were given by the collector, which is consistent with the article; no problem there.
-  The reel_script says 'ஆட்களைத் தேர்வு செய்ய உள்ளன' for the companies, matching the article; no problem there.
-  The reel_script says the camp is 'நடைபெறவுள்ளது' and the caption says 'பங்கேற்கலாம்' for 8th standard to degree holders, matching the article.
-  The reel_script and slides omit that the camp is organised by the Salem district employment and career guidance centre as 'சேலம் மாவட்ட வேலைவாய்ப்பு மற்றும் தொழில் நெறி வழிகாட்டும் மையத்துடன் இணைந்து' – this is present, so no omission.
-  The caption's 'Salem job camp at Ammapet Ganesh College | Salem news' line is an English line that is not a Tamil sentence; this is a formatting/language mismatch but not a factual error.
-claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: The reel_script says the camp will start at 10 a.m. tomorrow and the caption says 'காலை 10 மணிக்கு நடைபெற உள்ளது'; the article says 10:00 a.m., which matches, so no problem there.
-  fact-check: The caption's 'தொடர்புக்கு' line says the numbers were given by the collector, which is consistent with the article; no problem there.
-  fact-check: The reel_script says 'ஆட்களைத் தேர்வு செய்ய உள்ளன' for the companies, matching the article; no problem there.
-  fact-check: The reel_script says the camp is 'நடைபெறவுள்ளது' and the caption says 'பங்கேற்கலாம்' for 8th standard to degree holders, matching the article.
-  fact-check: The reel_script and slides omit that the camp is organised by the Salem district employment and career guidance centre as 'சேலம் மாவட்ட வேலைவாய்ப்பு மற்றும் தொழில் நெறி வழிகாட்டும் மையத்துடன் இணைந்து' – this is present, so no omission.
-  fact-check: The caption's 'Salem job camp at Ammapet Ganesh College | Salem news' line is an English line that is not a Tamil sentence; this is a formatting/language mismatch but not a factual error.
-images made: 2 for 'Salem: applications invited for computer'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":1,"reoffered":1,"batch":"B20261211-1206","first":"RN-690"}
-posting job started at once
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The article says the job camp is at Ganesh College in Ammapet, but the reel_script and slides_spec say the camp is held there; this matches. However, the reel_script says 'ஆண், பெண் இருபாலரும்' which is consistent, so no issue there.
-  The caption and reel_script say 'டி வி எஸ்' / 'டி.வி.எஸ்.' with an extra period, which is only formatting and not a factual problem, so it is not listed.
-  The caption adds an English headline line ('Job camp at Ammapet Ganesh College tomorrow 10 AM | Salem news') and the sentence 'தேவைப்படுவோருக்கு Share செய்யுங்கள்', which are not in the article; the English line is an invented addition beyond the article's content.
-  The reel_script's 'ஆண், பெண் இருபாலரும்' and the slide's 'ஆண், பெண்' wording is a restatement of 'இருபாலரும்' and not a new fact, so no problem is reported for it.
-  The tamil_headline says 'முதல் பட்டதாரி வரை பங்கேற்கலாம்', while the article says 'பட்டப்படிப்பு' (degree course); this is a minor wording change and not a factual error.
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The article says the job camp is at Ganesh College in Ammapet, but the reel_script and slides_spec say the camp is held there; this matches. However, the reel_script says 'ஆண், பெண் இருபாலரும்' which is consistent, so no issue there.
-  fact-check: The caption and reel_script say 'டி வி எஸ்' / 'டி.வி.எஸ்.' with an extra period, which is only formatting and not a factual problem, so it is not listed.
-  fact-check: The caption adds an English headline line ('Job camp at Ammapet Ganesh College tomorrow 10 AM | Salem news') and the sentence 'தேவைப்படுவோருக்கு Share செய்யுங்கள்', which are not in the article; the English line is an invented addition beyond the article's content.
-  fact-check: The reel_script's 'ஆண், பெண் இருபாலரும்' and the slide's 'ஆண், பெண்' wording is a restatement of 'இருபாலரும்' and not a new fact, so no problem is reported for it.
-  fact-check: The tamil_headline says 'முதல் பட்டதாரி வரை பங்கேற்கலாம்', while the article says 'பட்டப்படிப்பு' (degree course); this is a minor wording change and not a factual error.
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script has numbers without their meaning ((7); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  numbers not found in the article: 7
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('இதுபற்றி இபிஎஸ் வெளியிட்டுள்ள அறிக்கையில் கூறப்பட்டுள்ளதாவது')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 47 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 20 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 24 ('அதே பகுதியைச் சோ்ந்த கூலித் தொழிலாளி கண்ணனின் மகன் தமிழரசன்')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 44 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  POCSO news: a person is named (தமிழரசன்) - name NOBODY (not the child, the family, the accused or a witness); say only the role: சிறுமி, மாணவி, உறவினர், இளைஞர், ஆசிரியர்
+  hl1 is 57 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  numbers not found in the article: 6
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Job camp at Ammapet Ganesh College tomor'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1207","first":"RN-691"}
-earlier stories still waiting for images: ['RN-688']
+images made: 2 for 'AIADMK general council on December 27 at'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1235","first":"RN-692"}
+posting job started at once
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Youth who married a college student near'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1235","first":"RN-693"}
+earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinakaran.com/district/salem_111226_1
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/tomorrow-employment-camp-at-ammapet/4400227
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/call-for-temporary-work-at-the-office-of-child-protection/4400232
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/10/மாணவியை-திருமணம்-செய்த-இளைஞா்-மீது-போக்ஸோ-வழக்கு
+manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/11/aiadmk-executive-committee-and-general-council-meeting-on-dec-27-eps
+manual link added: https://www.dinakaran.com/news/aiadmk-general-council-meeting-december-27-edappadi-palaniswami-announces
 candidate filter: collected=3
 to write: 3 Salem district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Salem; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-try (N) manual=True: https://www.dinakaran.com/district/salem_111226_1
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+try (N) manual=True: https://www.dinakaran.com/news/aiadmk-general-council-meetin
+try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/11/aiadmk-execut
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
+NOT filed (N) டிச. 27ல் அதிமுக செயற்குழு மற்றும் பொதுக்குழுக் கூ: not Salem district news (the story's first lines name another place and no Salem place)
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
 posting job started at once
-NOT filed (N) ஏற்காட்டில் 10 ஆடுகளைக் கடித்துக் கொன்ற மர்ம விலங்: duplicate after write
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
 candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 77 min
 filed: 2 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
