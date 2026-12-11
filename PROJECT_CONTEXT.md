@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-11 | `8f6b60c` | GitHub safety: posting runs started by the Apps Script timer never wait on a GitHub machine |
-| 2026-12-11 | `67f079d` | stories shared / Instagram pause |
-| 2026-12-11 | `97a8323` | pick: picked news saved |
-| 2026-12-11 | `af65279` | pick: picked news saved |
-| 2026-12-11 | `3268f26` | pick: list sent |
-| 2026-12-11 | `f0a25fc` | stories shared / Instagram pause |
-| 2026-12-11 | `1d1744f` | stories shared / Instagram pause |
-| 2026-12-11 | `77aab94` | facebook RN-691 |
-| 2026-12-11 | `90bdacb` | posted RN-691 |
-| 2026-12-11 | `0e9a22c` | GitHub safety: an early gold run ends at once instead of sleeping for hours |
-| 2026-12-11 | `82b6a40` | stories shared / Instagram pause |
-| 2026-12-11 | `d49e07b` | autofix: corrected held news |
-| 2026-12-11 | `982aaf3` | powercut: notices written |
-| 2026-12-11 | `0438528` | stories shared / Instagram pause |
-| 2026-12-11 | `98b5196` | Realistic news pictures and two writer rules from Kovai Minnal |
-| 2026-12-11 | `87d82fd` | Kovai Minnal's growth strategies on every page (owner 11 Dec): learning engine, one power cut = one reel, dates with நாளை |
-| 2026-12-11 | `2302400` | stories shared / Instagram pause |
-| 2026-12-11 | `5939051` | Power cuts: the posting job's watchdog starts the power-cut check every 50 min, 05:45-22:15 IST (owner 11 Dec: GitHub ran it only 2-6 times a day since 16 Nov, so our power-cut reels went out 6-15 h late) |
-| 2026-12-11 | `7cf2424` | stories shared / Instagram pause |
-| 2026-12-11 | `c20a322` | stories shared / Instagram pause |
-| 2026-12-11 | `870ec5e` | stories shared / Instagram pause |
-| 2026-12-11 | `a2049f5` | stories shared / Instagram pause |
-| 2026-12-11 | `859521c` | Power-cut reels: animated advertise-with-us banner on every page |
-| 2026-12-11 | `a6dc69d` | stories shared / Instagram pause |
-| 2026-12-11 | `ac15d4b` | stories shared / Instagram pause |
-| 2026-12-11 | `009d631` | stories shared / Instagram pause |
-| 2026-12-11 | `c58a16f` | pick: written and posted |
-| 2026-12-11 | `9251b5a` | stories shared / Instagram pause |
-| 2026-12-11 | `c47f661` | facebook RN-693 |
-| 2026-12-11 | `31a7a54` | posted RN-693 |
+| 2026-12-11 | `80c46a2` | Watchdog starts the 09:00 / 18:00 news carousel (GitHub started neither schedule today) |
+| 2026-12-11 | `5fc87e9` | stories shared / Instagram pause |
+| 2026-12-11 | `6ec2118` | stories shared / Instagram pause |
+| 2026-12-11 | `99f4132` | stories shared / Instagram pause |
+| 2026-12-11 | `95d9cc3` | facebook RN-700 |
+| 2026-12-11 | `2bbb6d7` | posted RN-700 |
+| 2026-12-11 | `8b12f92` | stories shared / Instagram pause |
+| 2026-12-11 | `d115656` | pick: picked news saved |
+| 2026-12-11 | `3a48f2a` | pick: picked news saved |
+| 2026-12-11 | `268c10d` | pick: list sent |
+| 2026-12-11 | `a40ac97` | powercut: notices written |
+| 2026-12-11 | `8d2de6f` | stories shared / Instagram pause |
+| 2026-12-11 | `97ed4dc` | stories shared / Instagram pause |
+| 2026-12-11 | `4a08e2f` | stories shared / Instagram pause |
+| 2026-12-11 | `9812e00` | stories shared / Instagram pause |
+| 2026-12-11 | `db70de5` | stories shared / Instagram pause |
+| 2026-12-11 | `14b9358` | autofix: corrected held news |
+| 2026-12-11 | `2e19b21` | stories shared / Instagram pause |
+| 2026-12-11 | `8da44af` | stories shared / Instagram pause |
+| 2026-12-11 | `12e9d3e` | powercut: notices written |
+| 2026-12-11 | `b8c3483` | stories shared / Instagram pause |
+| 2026-12-11 | `c47ed7c` | stories shared / Instagram pause |
+| 2026-12-11 | `8cb8bd0` | stories shared / Instagram pause |
+| 2026-12-11 | `9a1f973` | stories shared / Instagram pause |
+| 2026-12-11 | `3ce66bf` | stories shared / Instagram pause |
+| 2026-12-11 | `7399f70` | pick: written and posted |
+| 2026-12-11 | `73eb1e6` | stories shared / Instagram pause |
+| 2026-12-11 | `7b20cba` | facebook RN-697 |
+| 2026-12-11 | `c251c17` | posted RN-697 |
+| 2026-12-11 | `2d65d48` | facebook RN-699 |
 <!-- recent-changes:end -->
