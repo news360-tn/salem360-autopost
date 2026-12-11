@@ -87,6 +87,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `a3e3be0` | Reels: small 'AI Illustration' label on AI-made news pictures |
+| 2026-12-11 | `ed235a9` | stories shared / Instagram pause |
+| 2026-12-11 | `5f0dfc2` | stories shared / Instagram pause |
+| 2026-12-11 | `4c5a4f4` | stories shared / Instagram pause |
+| 2026-12-11 | `4bbc39a` | stories shared / Instagram pause |
+| 2026-12-11 | `3816c77` | stories shared / Instagram pause |
+| 2026-12-11 | `4ea29b8` | stories shared / Instagram pause |
+| 2026-12-11 | `62e090b` | stories shared / Instagram pause |
+| 2026-12-11 | `29cda8e` | stories shared / Instagram pause |
+| 2026-12-11 | `c37ad8e` | stories shared / Instagram pause |
+| 2026-12-11 | `381a1f4` | stories shared / Instagram pause |
 | 2026-12-11 | `c30c702` | GitHub safety: with the posting timer on, a pick round no longer waits up to 2.5 h on a GitHub machine (the next round checks it and fails loudly); backup timer role |
 | 2026-12-11 | `864fdf0` | powercut: notices written |
 | 2026-12-11 | `fdcb9ab` | stories shared / Instagram pause |
@@ -106,15 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `5fc87e9` | stories shared / Instagram pause |
 | 2026-12-11 | `6ec2118` | stories shared / Instagram pause |
 | 2026-12-11 | `99f4132` | stories shared / Instagram pause |
-| 2026-12-11 | `95d9cc3` | facebook RN-700 |
-| 2026-12-11 | `2bbb6d7` | posted RN-700 |
-| 2026-12-11 | `8b12f92` | stories shared / Instagram pause |
-| 2026-12-11 | `d115656` | pick: picked news saved |
-| 2026-12-11 | `3a48f2a` | pick: picked news saved |
-| 2026-12-11 | `268c10d` | pick: list sent |
-| 2026-12-11 | `a40ac97` | powercut: notices written |
-| 2026-12-11 | `8d2de6f` | stories shared / Instagram pause |
-| 2026-12-11 | `97ed4dc` | stories shared / Instagram pause |
-| 2026-12-11 | `4a08e2f` | stories shared / Instagram pause |
-| 2026-12-11 | `9812e00` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
