@@ -4,18 +4,102 @@
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
   "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/rs-jewellery-store-employee-duped-of-gold-for-8-lakhs-arrested/4401066",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/annually-iti-student-enrolment-slump-offers-are-of-no-avail/4400742",
-  "candidate filter: collected=2",
-  "to write: 2 Salem district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "daily cap: 31 stories already written today (cap 30) - only main / important news is written now",
-  "archive round: priority scan only (urgent local news, if any)",
-  "candidates waiting: 0 Salem; time left 79 min",
-  "candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min",
-  "filed: 0 Salem district stories (target 2), reels only",
+  "candidate filter: collected=1",
+  "to write: 1 Salem district candidates (max 1 stories)",
+  "round: top 1 of 1 candidates",
+  "candidates waiting: 1 Salem; time left 79 min",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/rs-jewellery-",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "posting job started at once",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
+  "filed: 1 Salem district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":1}"
  ],
- "llm": [],
- "stories": []
+ "llm": [
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok groq/qwen/qwen3.8-27b (3s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok groq/qwen/qwen3.8-27b (1s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+ ],
+ "stories": [
+  {
+   "tamil_headline": "சேலம் நகரம்: நகை கடையில் ரூ.8 லட்சம் தங்க மோசடி; ஊழியர் கைது",
+   "english_headline": "Salem city: jewellery shop employee arrested for Rs 8 lakh gold fraud over 3 years",
+   "category": "Crime & Safety",
+   "location": "அம்மாபேட்டை, Salem city (Ammapet area) - Salem district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Salem 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "மோசடி கைது",
+    "loc": "சேலம் நகரம்",
+    "hl1": "சேலம் நகரம்: தங்க மோசடி கைது",
+    "hl2": "ரூ.8.10 லட்சம் மதிப்பு நகை",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "புது பஸ் ஸ்டாண்ட் அருகே நகை கடையில் மோசடி",
+       "ஊழியர் மோகன்ராஜ், <b>49</b>, தங்கம் மறைத்து எடுத்துச் சென்றார்",
+       "மேலாளர் ராஜசேகரன், <b>65</b>, பள்ளப்பட்டி போலீசில் புகார்"
+      ]
+     },
+     {
+      "title": "எவ்வளவு மோசடி?",
+      "lines": [
+       "<b>3 ஆண்டுகளாக</b> சிறிது சிறிதாக மோசடி",
+       "<b>162.08 கிராம்</b> தங்க நாணயங்கள், நகைகள்",
+       "மதிப்பு <b>ரூ.8.10 லட்சம்</b>"
+      ]
+     },
+     {
+      "title": "போலீஸ் நடவடிக்கை",
+      "lines": [
+       "புகார் குறித்து போலீசார் விசாரணை நடத்தினர்",
+       "மோகன்ராஜ் நேற்று கைது செய்யப்பட்டார்",
+       "நம்பிக்கை மோசடி வழக்கு பதிவு"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "சேலம் நகரத்தில் நகை கடை ஊழியர் ரூ.8 லட்சம் மதிப்புள்ள தங்கத்தை மோசடி செய்த வழக்கில் கைது செய்யப்பட்டார். சேலம் புது பஸ் ஸ்டாண்ட் அருகே உள்ள ஒரு நகை கடையில் இந்த மோசடி நடந்துள்ளது. இதையடுத்து, கடையின் ஹெச்.ஆர். மேலாளர் ராஜசேகரன் (65 வயது), பள்ளப்பட்டி போலீசில் புகார் அளித்தார். அம்மாபேட்டை, பரமக்குடி நல்லுசாமி தெருவைச் சேர்ந்த மோகன்ராஜ் (49 வயது), அந்தக் கடையில் ஊழியராகப் பணியாற்றினார். மேலும், மூன்று ஆண்டுகளாக சிறிது சிறிதாக, 162.08 கிராம் தங்க நாணயங்களையும் நகைகளையும் மறைத்து எடுத்துச் சென்றதாகப் புகார் கூறப்பட்டுள்ளது. அவை 8.10 லட்சம் ரூபாய் மதிப்புடையவை. இந்நிலையில், போலீசார் விசாரணை நடத்தி, மோகன்ராஜை நேற்று கைது செய்தனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 சேலம் நகரம்: நகை கடையில் ரூ.8 லட்சம் தங்க மோசடி; ஊழியர் கைது\n\n📰 முழு விவரம்:\nசேலம் புது பஸ் ஸ்டாண்ட் அருகே உள்ள ஒரு நகை கடையின் ஹெச்.ஆர். மேலாளர் ராஜசேகரன் (65 வயது), பள்ளப்பட்டி போலீசில் புகார் அளித்தார்.\nகடையில் ஊழியராகப் பணியாற்றிய அம்மாபேட்டை, பரமக்குடி நல்லுசாமி தெருவைச் சேர்ந்த மோகன்ராஜ் (49 வயது), மூன்று ஆண்டுகளாக சிறிது சிறிதாகத் தங்கத்தை மறைத்து எடுத்துச் சென்று நம்பிக்கை மோசடி செய்ததாகப் புகார் கூறப்பட்டுள்ளது.\nமோசடி செய்யப்பட்ட தங்க நாணயங்கள், நகைகளின் எடை 162.08 கிராம்; மதிப்பு ரூ.8.10 லட்சம்.\nபோலீசார் விசாரணை நடத்தி மோகன்ராஜை நேற்று கைது செய்தனர்.\n\nSalem jewellery shop gold fraud, employee arrested | Salem news\n📍 சேலம் நகரம், சேலம் மாவட்டம் | 11 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Ammapet #SalemNews #சேலம்",
+   "prompts": "Tamil Nadu police officers in khaki uniforms stand behind a table displaying seized gold coins and jewellery chains. The main action is the presentation of the stolen goods recovered from the employee. The location is the exterior of a jewellery shop near the New Bus Stand in Salem, with the busy street and TNSTC buses visible in the background. Two police officers are seen from behind, observing the items. On the table, numerous gold coins and necklaces are arranged neatly. The scene is set during daylight with clear weather. The camera is at eye level, 35 mm, capturing the police and the table of gold in the foreground with the shop entrance behind them. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up shot of a table covered with a white cloth, displaying the seized gold coins and jewellery. The objects are the 162.08 grams of gold coins and necklaces worth Rs 8.10 lakh, which were stolen over three years. The gold items are arranged in rows, showing their weight and quantity. The background is blurred, showing the khaki uniforms of the police officers standing nearby. The lighting is bright daylight, highlighting the shine of the gold. The camera is slightly high, focusing on the texture and arrangement of the gold coins and chains, emphasizing the value of the stolen property. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-news/rs-jewellery-store-employee-duped-of-gold-for-8-lakhs-arrested/4401066",
+   "published": "2026-12-11T21:42:42+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('இவர், 3 ஆண்டுகளாக சிறிது சிறிதாக, 8.10 லட்சம் ரூபாய் மதிப்பி')",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1797016085/salem360/urxudlf6cpbkc4p2exnf.jpg#ai",
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1797016092/salem360/bplsowuj4c8kjbahwbqt.jpg#ai"
+   ]
+  }
+ ]
 }
