@@ -87,6 +87,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `6ae80c2` | News carousel: dry run "as if at" a time for checks |
+| 2026-12-11 | `3043d7f` | facebook RN-682 |
+| 2026-12-11 | `00c8e50` | posted RN-682 |
 | 2026-12-11 | `37a0f03` | News carousel for low-interest news, twice a day |
 | 2026-12-11 | `bd5c6be` | stories shared / Instagram pause |
 | 2026-12-11 | `109354a` | stories shared / Instagram pause |
@@ -114,7 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `62bb3fd` | pick: picked news saved |
 | 2026-12-11 | `e8162ff` | pick: list sent |
 | 2026-12-11 | `45d9f02` | stories shared / Instagram pause |
-| 2026-12-11 | `4685b6e` | facebook RN-677 |
-| 2026-12-11 | `1d10d16` | posted RN-677 |
-| 2026-12-11 | `1228bc1` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
