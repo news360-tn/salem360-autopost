@@ -87,6 +87,18 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `c30c702` | GitHub safety: with the posting timer on, a pick round no longer waits up to 2.5 h on a GitHub machine (the next round checks it and fails loudly); backup timer role |
+| 2026-12-11 | `864fdf0` | powercut: notices written |
+| 2026-12-11 | `fdcb9ab` | stories shared / Instagram pause |
+| 2026-12-11 | `de1d177` | stories shared / Instagram pause |
+| 2026-12-11 | `e69495d` | facebook RN-702 |
+| 2026-12-11 | `d3fd984` | posted RN-702 |
+| 2026-12-11 | `c3abb8b` | stories shared / Instagram pause |
+| 2026-12-11 | `c3a9310` | stories shared / Instagram pause |
+| 2026-12-11 | `20a6cae` | stories shared / Instagram pause |
+| 2026-12-11 | `be5b47c` | stories shared / Instagram pause |
+| 2026-12-11 | `013844a` | stories shared / Instagram pause |
+| 2026-12-11 | `f4aceb7` | stories shared / Instagram pause |
 | 2026-12-11 | `1ef0361` | Timer test: read post.yml as text (the GitHub test machine has no yaml module) |
 | 2026-12-11 | `539ca22` | stories shared / Instagram pause |
 | 2026-12-11 | `e1ed11e` | stories shared / Instagram pause |
@@ -105,16 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `97ed4dc` | stories shared / Instagram pause |
 | 2026-12-11 | `4a08e2f` | stories shared / Instagram pause |
 | 2026-12-11 | `9812e00` | stories shared / Instagram pause |
-| 2026-12-11 | `db70de5` | stories shared / Instagram pause |
-| 2026-12-11 | `14b9358` | autofix: corrected held news |
-| 2026-12-11 | `2e19b21` | stories shared / Instagram pause |
-| 2026-12-11 | `8da44af` | stories shared / Instagram pause |
-| 2026-12-11 | `12e9d3e` | powercut: notices written |
-| 2026-12-11 | `b8c3483` | stories shared / Instagram pause |
-| 2026-12-11 | `c47ed7c` | stories shared / Instagram pause |
-| 2026-12-11 | `8cb8bd0` | stories shared / Instagram pause |
-| 2026-12-11 | `9a1f973` | stories shared / Instagram pause |
-| 2026-12-11 | `3ce66bf` | stories shared / Instagram pause |
-| 2026-12-11 | `7399f70` | pick: written and posted |
-| 2026-12-11 | `73eb1e6` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
