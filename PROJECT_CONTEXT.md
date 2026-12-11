@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `0438528` | stories shared / Instagram pause |
+| 2026-12-11 | `98b5196` | Realistic news pictures and two writer rules from Kovai Minnal |
 | 2026-12-11 | `87d82fd` | Kovai Minnal's growth strategies on every page (owner 11 Dec): learning engine, one power cut = one reel, dates with நாளை |
 | 2026-12-11 | `2302400` | stories shared / Instagram pause |
 | 2026-12-11 | `5939051` | Power cuts: the posting job's watchdog starts the power-cut check every 50 min, 05:45-22:15 IST (owner 11 Dec: GitHub ran it only 2-6 times a day since 16 Nov, so our power-cut reels went out 6-15 h late) |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `073472c` | posted RN-690 |
 | 2026-12-11 | `20caa00` | stories shared / Instagram pause |
 | 2026-12-11 | `2ea63c7` | pick: picked news saved |
-| 2026-12-11 | `59abbe9` | stories shared / Instagram pause |
-| 2026-12-11 | `c6b9947` | pick: picked news saved |
 <!-- recent-changes:end -->
