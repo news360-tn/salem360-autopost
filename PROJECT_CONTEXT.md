@@ -87,6 +87,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `8f6b60c` | GitHub safety: posting runs started by the Apps Script timer never wait on a GitHub machine |
+| 2026-12-11 | `67f079d` | stories shared / Instagram pause |
+| 2026-12-11 | `97a8323` | pick: picked news saved |
+| 2026-12-11 | `af65279` | pick: picked news saved |
+| 2026-12-11 | `3268f26` | pick: list sent |
+| 2026-12-11 | `f0a25fc` | stories shared / Instagram pause |
+| 2026-12-11 | `1d1744f` | stories shared / Instagram pause |
+| 2026-12-11 | `77aab94` | facebook RN-691 |
+| 2026-12-11 | `90bdacb` | posted RN-691 |
 | 2026-12-11 | `0e9a22c` | GitHub safety: an early gold run ends at once instead of sleeping for hours |
 | 2026-12-11 | `82b6a40` | stories shared / Instagram pause |
 | 2026-12-11 | `d49e07b` | autofix: corrected held news |
@@ -108,13 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `9251b5a` | stories shared / Instagram pause |
 | 2026-12-11 | `c47f661` | facebook RN-693 |
 | 2026-12-11 | `31a7a54` | posted RN-693 |
-| 2026-12-11 | `3290397` | facebook RN-692 |
-| 2026-12-11 | `479bc9c` | posted RN-692 |
-| 2026-12-11 | `2376df2` | stories shared / Instagram pause |
-| 2026-12-11 | `7e41f83` | pick: picked news saved |
-| 2026-12-11 | `6c6f2db` | pick: picked news saved |
-| 2026-12-11 | `a0ebeb4` | pick: list sent |
-| 2026-12-11 | `a5fdb75` | stories shared / Instagram pause |
-| 2026-12-11 | `d3f6b09` | stories shared / Instagram pause |
-| 2026-12-11 | `95fdfe1` | pick: written and posted |
 <!-- recent-changes:end -->
