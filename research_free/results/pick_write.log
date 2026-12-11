@@ -1,4 +1,4 @@
-writing [N]: ரூ.8 லட்சத்துக்கு தங்கம் மோசடி நகை கடை ஊழியர் கைது
+writing [N]: சிறுமிக்கு பாலியல் வன்கொடுமை: 3 போ் மீது வழக்குப் பதிவு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -11,11 +11,16 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (10s)
+ok gemini/gemini-3-flash-preview (14s)
 attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  sentence 1 (one-line story) has 18 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
   caption needs 5 hashtags (Instagram max), has 6
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 65 ('சேலம்: சேலம், புது பஸ் ஸ்டாண்ட் அருகே உள்ள, ஒரு நகை கடையின்,')
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('28 அன்று அப்பகுதியைச் சோ்ந்த சிறுமி ஒருவா் இவரது வீட்டுக்கு'); 17 ('28 அன்று அப்பகுதியைச் சோ்ந்த சிறுமி ஒருவா் இவரது வீட்டுக்கு')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (21s)
+attempt 2 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('சிறுமிக்கு பாலியல் வன்கொடுமை செய்த 3 போ் மீது வெள்ளிக்கிழமை')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
@@ -27,46 +32,56 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message"
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('சிறுமிக்கு பாலியல் வன்கொடுமை செய்த 3 போ் மீது வெள்ளிக்கிழமை'); 20 ('28 அன்று அப்பகுதியைச் சோ்ந்த சிறுமி ஒருவா் இவரது வீட்டுக்கு'); 17 ('28 அன்று அப்பகுதியைச் சோ்ந்த சிறுமி ஒருவா் இவரது வீட்டுக்கு')
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  hl1 (the first headline on screen) must name the place 'சேலம் நகரம்', e.g. 'சேலம் நகரம்: ...' or 'சேலம் நகரம்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): அம்மாபேட்டை ('எங்கள் கடையில், அம்மாபேட்டை, பரமக்குடி நல்லுசாமி தெருவை சேர்')
-  known issue meta_article: cards talks about the article instead of the news ('தகவல் வெளியாகவில்லை') - rewrite so it does not happen again
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('சிறுமிக்கு பாலியல் வன்கொடுமை செய்த 3 போ் மீது வெள்ளிக்கிழமை'); 20 ('28 அன்று அப்பகுதியைச் சோ்ந்த சிறுமி ஒருவா் இவரது வீட்டுக்கு'); 17 ('28 அன்று அப்பகுதியைச் சோ்ந்த சிறுமி ஒருவா் இவரது வீட்டுக்கு')
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('இவர், 3 ஆண்டுகளாக சிறிது சிறிதாக, 8.10 லட்சம் ரூபாய் மதிப்பி')
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
+  reel_script must tell how the story ENDED, as the article's last lines say ('சிறுமிக்கு பாலியல் வன்கொடுமை: 3 போ் மீது வழக்குப் பதிவு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('28 அன்று அப்பகுதியைச் சோ்ந்த சிறுமி ஒருவா் இவரது வீட்டுக்கு'); 17 ('28 அன்று அப்பகுதியைச் சோ்ந்த சிறுமி ஒருவா் இவரது வீட்டுக்கு')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-ok groq/qwen/qwen3.8-27b (3s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
+ok groq/openai/gpt-oss-120b (6s)
+proofread rejected (3 problems)
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (1s)
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/openai/gpt-oss-120b (4s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+ok groq/openai/gpt-oss-120b (2s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match: False The image is an AI-generated illustration with garbled text ('WTATON', 'STATO') rather than a real photograph of an actu
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 65 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 65 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Salem city: jewellery shop employee arre'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-0038","first":"RN-703"}
+images made: 2 for 'POCSO case filed against 3 persons for s'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-0238","first":"RN-704"}
 posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/rs-jewellery-store-employee-duped-of-gold-for-8-lakhs-arrested/4401066
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/11/sexual-assault-on-a-minor-girl-case-registered-against-3-individuals
 candidate filter: collected=1
 to write: 1 Salem district candidates (max 1 stories)
 round: top 1 of 1 candidates
 candidates waiting: 1 Salem; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/rs-jewellery-
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min
 filed: 1 Salem district stories (target 1), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":1} 
+All News sheet: {"ok":true,"added":1,"updated":0} 
 stories: 1
