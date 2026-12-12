@@ -1,8 +1,9 @@
-writing [N]: முத்தின வெண்டைக்காய் பிஞ்சு வெண்டைக்காய்.. தொகுதி மறுவரையறை 
-writing [N]: Salem | POCSO | டிவி ரிமோட் வாங்க வந்த சிறுமி - கட்டிப்போட்ட
+writing [N]: லாரி மீது இருசக்கர வாகனம்
+மோதல்: இளைஞா் உயிரிழப்பு
+writing [N]: பாலியல் வன்கொடுமை வழக்கு: 3 போ் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
@@ -29,168 +30,203 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+writing [N]: லாரி மீது பைக் மோதி தொழிலாளி பலி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
 free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
-writing [N]: தூத்துக்குடி, மேட்டூரில் மின் உற்பத்தி பாதிப்பு
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 23 ('சேலம்: சேலம், சிவதாபுரம், பனங்காடை சேர்ந்த, வடிவேல் மகன் கவி')
+ok gemini/gemini-3-flash-preview (9s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your pr
-ok gemini/gemini-3-flash-preview (8s)
-attempt 1 gemini/gemini-3-flash-preview: 4 problems
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The caption says the bike 'hit' the lorry, but the article says the rider was 'going to Bangalore' and hit the lorry from behind — the draft's 'பெங்களூரு நோக்கிச் சென்றபோது விபத்து' is fine, but the reel_script and caption state the rider's own vehicle 'மோதியது' while the caption additionally asserts the accident happened 'in front of' the lorry, which the article does not state.
+  The caption's 'Chinna Seeragapadi bike accident | Salem news' and the caption's 'நாள்: 12 டிசம்பர் 2026 (சனிக்கிழமை)' date line: the article gives no date, so the specific date 12 டிசம்பர் 2026 is an invented detail in the caption body.
+  The reel_script says 'தனது அக்கா வீட்டிற்கு' (his sister's house) — the article says 'அக்கா வீட்டுக்கு', which is consistent, but the reel_script says the injured man was rescued by 'அருகில் இருந்தவர்கள்' (people nearby), which the article only describes as 'அந்த வழியாக வந்தவா்கள்' (people who came along that way) — a minor wording change that is acceptable.
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  fact-check: The caption says the bike 'hit' the lorry, but the article says the rider was 'going to Bangalore' and hit the lorry from behind — the draft's 'பெங்களூரு நோக்கிச் சென்றபோது விபத்து' is fine, but the reel_script and caption state the rider's own vehicle 'மோதியது' while the caption additionally asserts the accident happened 'in front of' the lorry, which the article does not state.
+  fact-check: The caption's 'Chinna Seeragapadi bike accident | Salem news' and the caption's 'நாள்: 12 டிசம்பர் 2026 (சனிக்கிழமை)' date line: the article gives no date, so the specific date 12 டிசம்பர் 2026 is an invented detail in the caption body.
+  fact-check: The reel_script says 'தனது அக்கா வீட்டிற்கு' (his sister's house) — the article says 'அக்கா வீட்டுக்கு', which is consistent, but the reel_script says the injured man was rescued by 'அருகில் இருந்தவர்கள்' (people nearby), which the article only describes as 'அந்த வழியாக வந்தவா்கள்' (people who came along that way) — a minor wording change that is acceptable.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 23 ('சேலம்: சேலம், சிவதாபுரம், பனங்காடை சேர்ந்த, வடிவேல் மகன் கவி')
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
   sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  not grounded: location 'மாநகரம்' is not in the article
-  not grounded: only 28% of the words come from the article (e.g. சேலத்தில், சென்ற, அதிர்ச்சியை, ஏற்படுத்தியுள்ளது, மாநகரப்); use the article's own words and facts
-  hl1 (the first headline on screen) must name the place 'சேலம் மாநகரம்', e.g. 'சேலம் மாநகரம்: ...' or 'சேலம் மாநகரம்-இல் ...' - viewers share news of their own area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 56 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 37% of the words come from the article (e.g. மாநகரில், கொடுமை, நடந்துள்ளது, தாக்கி, கொடுமை); use the article's own words and facts
   known issue meta_article: script talks about the article instead of the news ('விவரங்கள் வெளியிடப்படவில்லை') - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The draft's tamil_headline and reel_script say the Mettur plant outage is 'அனல் மின் நிலையங்களில் பழுது' / 'அனல் மின் நிலையத்தின்', which is fine, but the reel_script states the Mettur outage began 'நேற்று அதிகாலை' and the Thoothukudi one 'நேற்று முன்தினம் இரவு', which matches the article; however, the caption and reel_script say the boiler tube puncture is the cause at Mettur ('காரணம் பாய்லர் டியூப் பஞ்சர்' is stated for Mettur) while the article states the cause of the outage at Mettur only as 'இதே பிரச்னை' (the same problem), so the cause is attributed to Mettur as if it were stated there
-  The caption says the NTPL plant is 'மத்திய அரசின் நெய்வேலி நிலக்கரி நிறுவனமும் தமிழக மின் வாரியமும் இணைந்து அமைத்தது' and the reel_script says it was built jointly by the two bodies, which matches the article, but the reel_script and caption do not mention that the article says the Thoothukudi plant's second unit is the one with the 'பாய்லர் டியூப் பஞ்சர்' cause, which the draft instead presents as 'இதே பிரச்னை' without clearly stating the cause at the Thoothukudi plant
-  The slides_spec title 'தூத்துக்குடியில்?' and line 'நேற்று முன்தினம் இரவு முதல் பாதிப்பு' are consistent, but the slide 'என்ன நடந்தது?' places the 'காரணம்: பாய்லர் டியூப் பஞ்சர்' under the Mettur 600 MW unit, which is the same unverified attribution of cause to Mettur
-  The caption's Tamil sentence 'காரணம் பாய்லர் டியூப் பஞ்சர்' under Mettur and the reel_script's 'காரணம் பாய்லர் டியூப் பஞ்சர் என்று கூறப்படுகிறது' imply the cause is confirmed for Mettur, while the article only says the same problem occurred there (an ambiguous 'இதே பிரச்னை' reference), so the reel_script's hedge 'கூறப்படுகிறது' is only attached to the Mettur cause and the sourcing is unclear
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The draft's tamil_headline and reel_script say the Mettur plant outage is 'அனல் மின் நிலையங்களில் பழுது' / 'அனல் மின் நிலையத்தின்', which is fine, but the reel_script states the Mettur outage began 'நேற்று அதிகாலை' and the Thoothukudi one 'நேற்று முன்தினம் இரவு', which matches the article; however, the caption and reel_script say the boiler tube puncture is the cause at Mettur ('காரணம் பாய்லர் டியூப் பஞ்சர்' is stated for Mettur) while the article states the cause of the outage at Mettur only as 'இதே பிரச்னை' (the same problem), so the cause is attributed to Mettur as if it were stated there
-  fact-check: The caption says the NTPL plant is 'மத்திய அரசின் நெய்வேலி நிலக்கரி நிறுவனமும் தமிழக மின் வாரியமும் இணைந்து அமைத்தது' and the reel_script says it was built jointly by the two bodies, which matches the article, but the reel_script and caption do not mention that the article says the Thoothukudi plant's second unit is the one with the 'பாய்லர் டியூப் பஞ்சர்' cause, which the draft instead presents as 'இதே பிரச்னை' without clearly stating the cause at the Thoothukudi plant
-  fact-check: The slides_spec title 'தூத்துக்குடியில்?' and line 'நேற்று முன்தினம் இரவு முதல் பாதிப்பு' are consistent, but the slide 'என்ன நடந்தது?' places the 'காரணம்: பாய்லர் டியூப் பஞ்சர்' under the Mettur 600 MW unit, which is the same unverified attribution of cause to Mettur
-  fact-check: The caption's Tamil sentence 'காரணம் பாய்லர் டியூப் பஞ்சர்' under Mettur and the reel_script's 'காரணம் பாய்லர் டியூப் பஞ்சர் என்று கூறப்படுகிறது' imply the cause is confirmed for Mettur, while the article only says the same problem occurred there (an ambiguous 'இதே பிரச்னை' reference), so the reel_script's hedge 'கூறப்படுகிறது' is only attached to the Mettur cause and the sourcing is unclear
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 111 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 65 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 28% of the words come from the article (e.g. சேலத்தில், சென்ற, மூவரால், தாக்கப்பட்டார், கடைப்); use the article's own words and facts
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சின்ன சீரகாப்பாடி' and the news itself, e.g. 'சின்ன சீரகாப்பாடி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script and slides_spec call the Mettur 600 MW unit a 'அனல் மின் நிலையம்' and the draft says the Thoothukudi NTPL plant's second unit is the one affected; the article does not say the Mettur unit belongs to the NTPL plant, so the reel_script's first sentence wrongly attributes the Mettur failure to the 'அனல் மின் நிலையம்' name, which is not stated in the article.
-  The reel_script states 'இரண்டு இடங்களிலும் ஒரே பிரச்னை காரணமாக பாதிப்பு ஏற்பட்டுள்ளதாக தகவல்' and the slides say 'தொழில்நுட்பக் கோளாறு குறித்த விவரம் வெளியீடு' and 'மின் நிலைய அதிகாரிகள் பணிகளைச் செய்து வருகின்றனர', which are invented details not in the article.
-  The slide 'எப்போது?' lines and the 'என்ன நடந்தது?' slide mix the Thoothukudi and Mettur facts and the 410 MW allocation (an allocation detail) into a 'when' slide, combining unrelated facts.
-  The reel_script's 'இரண்டு இடங்களிலும் ஒரே பிரச்னை காரணமாக' and the cause slide present the single cause 'பாய்லர் டியூப் பஞ்சர்' inconsistently: the headline slide hl2 names it as the cause for both, which the article only attributes to the Thoothukudi unit as its stated cause and to Mettur as 'இதே பிரச்னை', so the claim is partly inferred rather than stated.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script and slides_spec call the Mettur 600 MW unit a 'அனல் மின் நிலையம்' and the draft says the Thoothukudi NTPL plant's second unit is the one affected; the article does not say the Mettur unit belongs to the NTPL plant, so the reel_script's first sentence wrongly attributes the Mettur failure to the 'அனல் மின் நிலையம்' name, which is not stated in the article.
-  fact-check: The reel_script states 'இரண்டு இடங்களிலும் ஒரே பிரச்னை காரணமாக பாதிப்பு ஏற்பட்டுள்ளதாக தகவல்' and the slides say 'தொழில்நுட்பக் கோளாறு குறித்த விவரம் வெளியீடு' and 'மின் நிலைய அதிகாரிகள் பணிகளைச் செய்து வருகின்றனர', which are invented details not in the article.
-  fact-check: The slide 'எப்போது?' lines and the 'என்ன நடந்தது?' slide mix the Thoothukudi and Mettur facts and the 410 MW allocation (an allocation detail) into a 'when' slide, combining unrelated facts.
-  fact-check: The reel_script's 'இரண்டு இடங்களிலும் ஒரே பிரச்னை காரணமாக' and the cause slide present the single cause 'பாய்லர் டியூப் பஞ்சர்' inconsistently: the headline slide hl2 names it as the cause for both, which the article only attributes to the Thoothukudi unit as its stated cause and to Mettur as 'இதே பிரச்னை', so the claim is partly inferred rather than stated.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 61 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 34% of the words come from the article (e.g. சேலத்தில், மூவரால், கொடுமைக்கு, ஆளாகியுள்ளார், இந்த); use the article's own words and facts
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சின்ன சீரகாபாடி மேம்பாலம்' and the news itself, e.g. 'சின்ன சீரகாபாடி மேம்பாலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 23 ('சேலம்: சேலம், சிவதாபுரம், பனங்காடை சேர்ந்த, வடிவேல் மகன் கவி')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'A. Raja in Salem explains why DMK now su'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-0036","first":"RN-733"}
-posting job started at once
-ok groq/openai/gpt-oss-20b (1s)
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org
-switching away from groq/openai/gpt-oss-20b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 429: {"error":{"message":"Rate limit reached for mod
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script says the Thoothukudi NTPL plant's Unit 2 had production halted 'from the night before yesterday' but then says 'தூத்துக்குடியில் நேற்று முன்தினம் இரவு முதல் உற்பத்தி நின்றுள்ளது' (production stopped), while the article only says production was affected, not fully stopped; wording overstates the outage.
-  The reel_script states 'தூத்துக்குடியில் தலா 500 மெகாவாட் திறன் கொண்ட இரு அலகுகள் உள்ளன' and mixes the allocation fact with the unit capacities in one sentence, combining two different facts; the article gives the 410 MW allocation as a separate fact from the 500 MW unit capacities.
-  The reel_script says the plant was set up 'நெய்வேலி நிலக்கரி நிறுவனம், தமிழக மின் வாரியத்துடன் இணைந்து' but the article says the central government's Neyveli Lignite company set it up jointly with TNEB, so 'மத்திய அரசின்' (central government) is omitted; the phrasing is incomplete rather than clearly wrong.
-  The slides_spec line 'இதே பிரச்னை காரணமாக மேட்டூரிலும் பாதிப்பு' is placed under the allocation slide, mixing an outage fact with the power allocation fact in one slide group.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script says the Thoothukudi NTPL plant's Unit 2 had production halted 'from the night before yesterday' but then says 'தூத்துக்குடியில் நேற்று முன்தினம் இரவு முதல் உற்பத்தி நின்றுள்ளது' (production stopped), while the article only says production was affected, not fully stopped; wording overstates the outage.
-  fact-check: The reel_script states 'தூத்துக்குடியில் தலா 500 மெகாவாட் திறன் கொண்ட இரு அலகுகள் உள்ளன' and mixes the allocation fact with the unit capacities in one sentence, combining two different facts; the article gives the 410 MW allocation as a separate fact from the 500 MW unit capacities.
-  fact-check: The reel_script says the plant was set up 'நெய்வேலி நிலக்கரி நிறுவனம், தமிழக மின் வாரியத்துடன் இணைந்து' but the article says the central government's Neyveli Lignite company set it up jointly with TNEB, so 'மத்திய அரசின்' (central government) is omitted; the phrasing is incomplete rather than clearly wrong.
-  fact-check: The slides_spec line 'இதே பிரச்னை காரணமாக மேட்டூரிலும் பாதிப்பு' is placed under the allocation slide, mixing an outage fact with the power allocation fact in one slide group.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
 ok anthropic/claude-haiku-5-5
-image match: False The image is AI-generated, featuring pseudo-text on signs and the remote, and does not depict a real news event in Salem
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The draft's reel_script and caption say the accident happened at Chinna Seerakapadi flyover, but the article only says the bike hit the lorry while the lorry was ahead, near the approach to the Chinna Seerakapadi flyover; this location placement is largely consistent. However, the slides_spec line 'இளைஞர் ... பெங்களூரில் உள்ள அக்கா' reads as if the sister is the person in Bengaluru, which is a garbled, unclear statement: the article says Kavin was heading to his sister's house in Bengaluru, not that Kavin is the sister.
+  The caption's line 'முழு விவரம்' summary repeats the same facts as the reel_script and slides, but the slides_spec line 'சம்பவம் சனிக்கிழமை அதிகாலை 3 மணி அளவில்' and the caption's time line both give 3 AM, which matches the article; no numeric error found there.
+  The reel_script combines two facts into one sentence: 'மேம்பாலத்தில் ஏறும் பகுதியில், முன்னால் சென்ற லாரி மீது மோதி கீழே விழுந்தார்' places the crash on the flyover approach, which is consistent, but the phrase 'ஆட்டையாம்பட்டி போலீஸார் சம்பவ இடத்துக்குச் சென்று உடலை மீட்டு' is accurate; no clear error there.
+  The reel_script and caption say the place is 'சின்ன சீரகாப்பாடி' while the article's headline and body mention Chinna Seerakapadi flyover, consistent; however the article says Kavin is from Sivathapuram Panangadu Melkadu, and the draft keeps that, so no error.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The draft's reel_script and caption say the accident happened at Chinna Seerakapadi flyover, but the article only says the bike hit the lorry while the lorry was ahead, near the approach to the Chinna Seerakapadi flyover; this location placement is largely consistent. However, the slides_spec line 'இளைஞர் ... பெங்களூரில் உள்ள அக்கா' reads as if the sister is the person in Bengaluru, which is a garbled, unclear statement: the article says Kavin was heading to his sister's house in Bengaluru, not that Kavin is the sister.
+  fact-check: The caption's line 'முழு விவரம்' summary repeats the same facts as the reel_script and slides, but the slides_spec line 'சம்பவம் சனிக்கிழமை அதிகாலை 3 மணி அளவில்' and the caption's time line both give 3 AM, which matches the article; no numeric error found there.
+  fact-check: The reel_script combines two facts into one sentence: 'மேம்பாலத்தில் ஏறும் பகுதியில், முன்னால் சென்ற லாரி மீது மோதி கீழே விழுந்தார்' places the crash on the flyover approach, which is consistent, but the phrase 'ஆட்டையாம்பட்டி போலீஸார் சம்பவ இடத்துக்குச் சென்று உடலை மீட்டு' is accurate; no clear error there.
+  fact-check: The reel_script and caption say the place is 'சின்ன சீரகாப்பாடி' while the article's headline and body mention Chinna Seerakapadi flyover, consistent; however the article says Kavin is from Sivathapuram Panangadu Melkadu, and the draft keeps that, so no error.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 60 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): தலைவாசல் ('புத்தூா் கிராமத்தில் 15 வயது சிறுமிக்கு பாலியல் வன்கொடுமை அள')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 1 for 'Salem: Three men assault minor girl who '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-0036","first":"RN-734"}
+ok groq/allam-2-7b (0s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2xrr0edj82
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'சின்ன சீரகாப்பாடி', e.g. 'சின்ன சீரகாப்பாடி: ...' or 'சின்ன சீரகாப்பாடி-இல் ...' - viewers share news of their own area
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+images made: 2 for 'Tailors worker dies after bike hits lorr'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-0438","first":"RN-736"}
+ok anthropic/claude-haiku-5-5
+posting job started at once
+writing [N]: புகையிலைப் பொருள்கள் 
+பறிமுதல்: 2 போ் கைது
+writing [N]: மதுபாட்டில்களை பதுக்கி விற்றவா் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
+fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2xrr0edj82
+switching away from groq/allam-2-7b for 10 min
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  slide 1 line 3 is cut off mid-phrase ('மூட்டையில் கூல் லிப்') - write a complete short phrase
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('ஒரு மூட்டையில் கூல் லிப்') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 61 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  slide 2 line 3 is cut off mid-phrase ('மூட்டையில் கூல் லிப்') - write a complete short phrase
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('ஒரு மூட்டையில் கூல் லிப்') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script leaves out the headline's key number(s) 5 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  reel_script has 61 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  slide 2 line 3 is cut off mid-phrase ('மூட்டையில் கூல் லிப்') - write a complete short phrase
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('ஒரு மூட்டையில் கூல் லிப்') - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Power generation hit at Thoothukudi and '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-0037","first":"RN-735"}
+images made: 2 for 'Man arrested for hoarding and selling li'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-0438","first":"RN-737"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Two arrested in Mecheri for smuggling ba'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-0438","first":"RN-738"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/power-generation-affected-in-thoothukudi-mettur/4401728
-manual link added: https://www.maalaimalar.com/news/tamilnadu/dmk-supports-delimitation-bill-salem-meeting
-manual link added: https://www.thanthitv.com/news/breaking/salem-pocso-girl-who-came-to-buy-a-tv-remote-tied-up-and-sexually-assaulted-by-3-men-a-horrific-incident
-candidate filter: collected=3
-to write: 3 Salem district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Salem; time left 79 min
-try (N) manual=True: https://www.thanthitv.com/news/breaking/salem-pocso-girl-who
-try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/dmk-supports-deli
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/12/மதுபாட்டில்களை-பதுக்கி-விற்றவா்-கைது
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/12/%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AF%88%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%88%E0%AE%AA%E0%AF%8D-%E0%AE%AA%E0%AF%8A%E0%AE%B0%E0%AF%81%E0%AE%B3%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D-%E0%AE%AA%E0%AE%B1%E0%AE%BF%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D-2-%E0%AE%AA%E0%AF%87%E0%AE%BE%E0%AF%8D-%E0%AE%95%E0%AF%88%E0%AE%A4%E0%AF%81-7
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/12/sexual-assault-case-3-arrested
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/labourer-killed-as-lorry-hits-bike/4401858
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/12/லாரி-மீது-இருசக்கர-வாகனம்மோதல்-இளைஞா்-உயிரிழப்பு
+candidate filter: collected=5
+to write: 5 Salem district candidates (max 5 stories)
+round: top 5 of 5 candidates
+candidates waiting: 5 Salem; time left 79 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
+NOT filed (N) லாரி மீது இருசக்கர வாகனம்
+மோதல்: இளைஞா் உயிரிழப்பு: duplicate after write
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
+NOT filed (N) பாலியல் வன்கொடுமை வழக்கு: 3 போ் கைது: duplicate after write
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Salem district stories (target 3), reels only
+candidate loop ended: left 0, tried={'N': 5}, done={'N': 3}, time left 78 min
+filed: 3 Salem district stories (target 5), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":2} 
+All News sheet: {"ok":true,"added":5,"updated":0} 
 stories: 3
