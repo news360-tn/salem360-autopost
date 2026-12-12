@@ -87,6 +87,24 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-12 | `c92162d` | Facebook on Meta-limited pages (Erode, Karur, Tirupur, Trichy - 368 since 7-8 Dec): only important news (power cut / urgent, best topics, owner news), 5 a day, only today's news, no rasipalan / gold / carousel / top 5; a repeated limit waits up to 48 h (config facebook_limited) |
+| 2026-12-12 | `44e87e6` | stories shared / Instagram pause |
+| 2026-12-12 | `98a3577` | stories shared / Instagram pause |
+| 2026-12-12 | `b8d4e61` | stories shared / Instagram pause |
+| 2026-12-12 | `c6b44de` | stories shared / Instagram pause |
+| 2026-12-12 | `0c72edc` | stories shared / Instagram pause |
+| 2026-12-12 | `25d99ba` | pick: written and posted |
+| 2026-12-12 | `f0d5554` | pick: picked news saved |
+| 2026-12-12 | `98520b1` | pick: picked news saved |
+| 2026-12-12 | `7dd7ce3` | pick: list sent |
+| 2026-12-12 | `af801be` | stories shared / Instagram pause |
+| 2026-12-12 | `04646b9` | autofix: corrected held news |
+| 2026-12-12 | `85fd908` | stories shared / Instagram pause |
+| 2026-12-12 | `9df1637` | stories shared / Instagram pause |
+| 2026-12-12 | `34a51cd` | stories shared / Instagram pause |
+| 2026-12-12 | `2beca34` | powercut: notices written |
+| 2026-12-12 | `d1f5bb6` | stories shared / Instagram pause |
+| 2026-12-12 | `3e3ec00` | stories shared / Instagram pause |
 | 2026-12-12 | `ad3b8ea` | Daily posted-news summary: sent once a day; the watchdog sends it from 00:40 IST when GitHub has not (11 Dec's came at 3:25 PM) |
 | 2026-12-12 | `4e92d60` | stories shared / Instagram pause |
 | 2026-12-12 | `c03c52b` | Stop e-mails the owner does not need (12 Dec): no per-news POSTED e-mail, no YouTube details e-mail, no images-needed reminders; the watchdog no longer starts them |
@@ -99,22 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-12 | `ace808d` | stories shared / Instagram pause |
 | 2026-12-12 | `cb2c52d` | stories shared / Instagram pause |
 | 2026-12-12 | `0acf865` | stories shared / Instagram pause |
-| 2026-12-12 | `01f4335` | powercut: daily report |
-| 2026-12-12 | `af77692` | powercut: notices written |
-| 2026-12-12 | `7fa7ddf` | stories shared / Instagram pause |
-| 2026-12-12 | `960eada` | top5 posted |
-| 2026-12-12 | `5f857b4` | stories shared / Instagram pause |
-| 2026-12-12 | `f48c616` | stories shared / Instagram pause |
-| 2026-12-12 | `7d529b4` | stories shared / Instagram pause |
-| 2026-12-12 | `20ab779` | stories shared / Instagram pause |
-| 2026-12-12 | `3044da4` | stories shared / Instagram pause |
-| 2026-12-12 | `31fe052` | stories shared / Instagram pause |
-| 2026-12-12 | `555a0ff` | facebook RN-731 |
-| 2026-12-12 | `1180101` | posted RN-731 |
-| 2026-12-12 | `822917f` | facebook RN-730 |
-| 2026-12-12 | `bd8f74a` | posted RN-730 |
-| 2026-12-12 | `ca74057` | pick: written and posted |
-| 2026-12-12 | `70e9f5d` | pick: picked news saved |
-| 2026-12-12 | `b7eb67e` | pick: picked news saved |
-| 2026-12-12 | `5adb8db` | pick: list sent |
 <!-- recent-changes:end -->
