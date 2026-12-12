@@ -1,4 +1,4 @@
-writing [N]: ஆப்பரேட்டரிடம் ரூ.2.55 லட்சம் மீட்பு இன்சூரன்ஸ் செலுத்திய அத
+writing [N]: சேலத்தில் கொடூரம்.. 10 ஆம் வகுப்பு மாணவி கூட்டு பலாத்காரம்! 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -11,156 +11,130 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: புகார் மீது நடவடிக்கை இல்லை போலீசை கண்டித்து சாலை மறியல்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: பாதாள சாக்கடை பணி: கலெக்டர் ஆய்வு
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+writing [N]: கிணற்றில் தவறி விழுந்த மூதாட்டி சாவு
+writing [N]: குடிநீர் குழாய் துண்டிப்பால் அவதி நகராட்சி அலுவலகம் முன் தர்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (10s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): ஓமலூர் ('ஓமலூர்: காடையாம்பட்டி ஒன்றியத்தில், 17 ஊராட்சி-களில் பணிபுரி')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 1 problems
-  Missing important fact: The reel_script omits the specific cause of the protest, which is that one party attacked the people involved in the peace talks (சமாதான பேச்சில் ஈடுபட்டவர்களை தாக்கியதாகவும்), stating only that they prevented the festival.
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: Missing important fact: The reel_script omits the specific cause of the protest, which is that one party attacked the people involved in the peace talks (சமாதான பேச்சில் ஈடுபட்டவர்களை தாக்கியதாகவும்), stating only that they prevented the festival.
+  slide 3 must have 2-3 lines
 ok anthropic/claude-haiku-5-5
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  POCSO news: a person is named (குரு) - name NOBODY (not the child, the family, the accused or a witness); say only the role: சிறுமி, மாணவி, உறவினர், இளைஞர், ஆசிரியர்
+  reel_script has 89 words; need 98-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok groq/qwen/qwen3.8-27b (0s)
 factcheck by groq/qwen/qwen3.8-27b: 0 problems
 claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (4s)
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (3s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 89 words; need 98-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 95 words; need 98-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  known issue meta_article: cards talks about the article instead of the news ('விவரம் வெளியிடப்படவில்லை') - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-proofread by groq/qwen/qwen3.8-27b: 0 problems
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The caption's English title line 'Edappadi water pipe cut 10 days no water | Salem news' is not stated in the article (it is an added English translation of the headline, not a claim from the article, so this is minor; however the caption's '👮 நடவடிக்கை' line paraphrases the article's promise accurately)
+  The reel_script and caption say the pipe was cut 'when digging a pit to lay drainage' and that 'officials left without reconnecting' — the article says the pipe was cut and left unconnected by the municipal administration's workers, not specifically 'officials'; the draft attributes the action to 'அதிகாரிகள்' while the article only says 'நகராட்சி நிர்வாகம் சார்பில்' work crews did it
+  The reel_script says the people's complaints about basic facilities (lights, roads, drainage) were made several times and 'இதுவரை நடவடிக்கை எடுக்கப்படவில்லை', which is consistent, but the article says the residents complained about the water issue to officials as well; no clear factual error here
+  The reel_script states the area has '100க்கும் மேற்பட்ட குடும்பங்கள் பாதிக்கப்பட்டுள்ளன' as a result of the cut, whereas the article only says 100+ families live in the area, not that all of them were affected by the water cut
+proofread rejected (4 problems)
+  fact-check: The caption's English title line 'Edappadi water pipe cut 10 days no water | Salem news' is not stated in the article (it is an added English translation of the headline, not a claim from the article, so this is minor; however the caption's '👮 நடவடிக்கை' line paraphrases the article's promise accurately)
+  fact-check: The reel_script and caption say the pipe was cut 'when digging a pit to lay drainage' and that 'officials left without reconnecting' — the article says the pipe was cut and left unconnected by the municipal administration's workers, not specifically 'officials'; the draft attributes the action to 'அதிகாரிகள்' while the article only says 'நகராட்சி நிர்வாகம் சார்பில்' work crews did it
+  fact-check: The reel_script says the people's complaints about basic facilities (lights, roads, drainage) were made several times and 'இதுவரை நடவடிக்கை எடுக்கப்படவில்லை', which is consistent, but the article says the residents complained about the water issue to officials as well; no clear factual error here
+  fact-check: The reel_script states the area has '100க்கும் மேற்பட்ட குடும்பங்கள் பாதிக்கப்பட்டுள்ளன' as a result of the cut, whereas the article only says 100+ families live in the area, not that all of them were affected by the water cut
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
 ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 8 problems
-  The reel_script and caption say the operator 'Velu' was made to pay / his name was used as the source of recovered money, but the article says the union officials collected Rs 2.55 lakh from Velu — this matches; however the caption's 'ஆப்பரேட்டரிடம்' headline and reel_script say 'முறைகேடு செய்த ஆப்பரேட்டர்' (the operator who committed irregularity), which is an interpretive claim not stated outright in the article (article only says the money was not paid and irregularity was confirmed, so this is consistent) — no clear problem there.
-  The slides_spec 'cat' value 'அரசு நடவடிக்கை' and the caption's '👮 நடவடிக்கை' claim is an added framing not in the article, though it is loosely supported by the recovery action.
-  The reel_script states 'அவர் சில மாதங்கள் அந்தத் தொகையைச் செலுத்தவில்லை' — the article says 'சில மாதங்கள் செலுத்தாததும் தெரிந்தது', which matches.
-  The reel_script omits that the operator gave a letter promising to pay (it does include this) — no omission.
-  The caption says 'முறையாக செலுத்தப்படவில்லை' and 'முறைகேடு உறுதியானதால்' — matches article.
-  The slides_spec line 'பணம் செலுத்தாமல் முறைகேடு செய்தது உறுதியானது' is accurate.
-  The slides_spec 'hl2' and caption headline say 'பாக்கி இன்சூரன்ஸ் தொகை செலுத்தப்பட்டது' — consistent with article.
-  The caption's English line 'Omalur insurance dues recovered Rs 2.55 lakh' — consistent.
-claude rewrite 1 anthropic/claude-haiku-5-5: 8 problems
-  fact-check: The reel_script and caption say the operator 'Velu' was made to pay / his name was used as the source of recovered money, but the article says the union officials collected Rs 2.55 lakh from Velu — this matches; however the caption's 'ஆப்பரேட்டரிடம்' headline and reel_script say 'முறைகேடு செய்த ஆப்பரேட்டர்' (the operator who committed irregularity), which is an interpretive claim not stated outright in the article (article only says the money was not paid and irregularity was confirmed, so this is consistent) — no clear problem there.
-  fact-check: The slides_spec 'cat' value 'அரசு நடவடிக்கை' and the caption's '👮 நடவடிக்கை' claim is an added framing not in the article, though it is loosely supported by the recovery action.
-  fact-check: The reel_script states 'அவர் சில மாதங்கள் அந்தத் தொகையைச் செலுத்தவில்லை' — the article says 'சில மாதங்கள் செலுத்தாததும் தெரிந்தது', which matches.
-  fact-check: The reel_script omits that the operator gave a letter promising to pay (it does include this) — no omission.
-  fact-check: The caption says 'முறையாக செலுத்தப்படவில்லை' and 'முறைகேடு உறுதியானதால்' — matches article.
-  fact-check: The slides_spec line 'பணம் செலுத்தாமல் முறைகேடு செய்தது உறுதியானது' is accurate.
-  fact-check: The slides_spec 'hl2' and caption headline say 'பாக்கி இன்சூரன்ஸ் தொகை செலுத்தப்பட்டது' — consistent with article.
-  fact-check: The caption's English line 'Omalur insurance dues recovered Rs 2.55 lakh' — consistent.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 1 for 'Edappadi: residents stage dharna before '
 ok groq/qwen/qwen3.8-27b (0s)
 factcheck by groq/qwen/qwen3.8-27b: 0 problems
 claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-image match: False The photo shows a close-up of a small wheeled testing device on a road curb, not the Salem Collector inspecting undergro
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Salem Collector inspects Rs 100.84 crore'
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-0831","first":"RN-715"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-1040","first":"RN-718"}
+ok anthropic/claude-haiku-5-5
 posting job started at once
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The article says the operator's name is வேலு and the office is 'பி.டி.ஓ.' office; the draft calls it 'வட்டார வளர்ச்சி அலுவலர் அலுவலகம்', which is an equivalent title, so not a problem. However, the draft's reel_script says 'ஓமலூர் அருகே' (near Omalur) while the article places the Kadayampatti union within Omalur — this location wording is an unsupported addition.
-  The caption's footer line is an allowed element, but the caption also adds the English line 'Rs 2.55 lakh recovered from operator, Kadayampatti Omalur | Salem news' and the slides_spec 'loc' value 'ஓமலூர், காடையாம்பட்டி' is acceptable; no further issues beyond the 'ஓமலூர் அருகே' phrasing.
-  The caption says the operator was asked to pay 'ரூ.2.55 லட்சம்' and the draft's 'நிலுவை இன்சூரன்ஸ் தொகை நேற்று செலுத்தப்பட்டது' is supported, but the article says the officials 'வசூலித்து' the money and paid the arrears; the draft's headline 'இன்சூரன்ஸ் தொகை செலுத்தப்பட்டது' is consistent.
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The article says the operator's name is வேலு and the office is 'பி.டி.ஓ.' office; the draft calls it 'வட்டார வளர்ச்சி அலுவலர் அலுவலகம்', which is an equivalent title, so not a problem. However, the draft's reel_script says 'ஓமலூர் அருகே' (near Omalur) while the article places the Kadayampatti union within Omalur — this location wording is an unsupported addition.
-  fact-check: The caption's footer line is an allowed element, but the caption also adds the English line 'Rs 2.55 lakh recovered from operator, Kadayampatti Omalur | Salem news' and the slides_spec 'loc' value 'ஓமலூர், காடையாம்பட்டி' is acceptable; no further issues beyond the 'ஓமலூர் அருகே' phrasing.
-  fact-check: The caption says the operator was asked to pay 'ரூ.2.55 லட்சம்' and the draft's 'நிலுவை இன்சூரன்ஸ் தொகை நேற்று செலுத்தப்பட்டது' is supported, but the article says the officials 'வசூலித்து' the money and paid the arrears; the draft's headline 'இன்சூரன்ஸ் தொகை செலுத்தப்பட்டது' is consistent.
-hl1 shortened at a natural break: 'ஓமலூரில் ஆப்பரேட்டரிடம் ரூ.2.55 லட்சம் மீட்பு' -> 'ஓமலூரில் ரூ.2.55 லட்சம் மீட்பு'
+ok groq/qwen/qwen3.8-27b (3s)
+proofread rejected (3 problems)
+  reel_script has 96 words; need 98-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  known issue meta_article: cards talks about the article instead of the news ('விவரம் வெளியிடப்படவில்லை') - rewrite so it does not happen again
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 1 for 'Elderly woman dies after falling into we'
 ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-1040","first":"RN-719"}
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Road blockade in Attur over police inact'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-0832","first":"RN-716"}
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 1 for 'Omalur: Rs 2.55 lakh recovered from oper'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-0832","first":"RN-717"}
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for '10th-grade girl gang-assaulted in Thalai'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-1040","first":"RN-720"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/officers-paid-rs-255-lakh-recovery-insurance-to-the-operator/4401234
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/no-action-on-police-complaint/4401216
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/underwater-sewerage-works-collector-reviews/4401237
+manual link added: https://tamil.oneindia.com/news/salem/class-10-student-molested-in-salem-police-searching-for-3-suspects-what-happened-852663.html
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/dharna-in-front-of-avadi-municipal-office-due-to-water-tap-cut/4401221
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/woman-falls-into-well-dies/4401218
 candidate filter: collected=3
 to write: 3 Salem district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Salem; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+try (N) manual=True: https://tamil.oneindia.com/news/salem/class-10-student-moles
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
 candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
 filed: 3 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
