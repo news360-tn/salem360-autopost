@@ -87,6 +87,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-12 | `8ba3a8c` | Gold, rasipalan, top-5 reels: page / 360 logo on the right |
+| 2026-12-12 | `9ebe268` | stories shared / Instagram pause |
+| 2026-12-12 | `3185086` | stories shared / Instagram pause |
 | 2026-12-12 | `fecd630` | Stories: no adult ages, family told as relation + count, name only the main person |
 | 2026-12-12 | `99c9fa5` | facebook RN-711 |
 | 2026-12-12 | `a375b21` | posted RN-711 |
@@ -114,7 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-12 | `4b4ce6f` | stories shared / Instagram pause |
 | 2026-12-12 | `bf7fb18` | powercut: notices written |
 | 2026-12-12 | `9185726` | stories shared / Instagram pause |
-| 2026-12-12 | `7c8df48` | facebook RN-712 |
-| 2026-12-12 | `6fff7df` | posted RN-712 |
-| 2026-12-12 | `674fdd6` | pick: written and posted |
 <!-- recent-changes:end -->
