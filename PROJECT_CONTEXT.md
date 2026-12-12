@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-11 | `9721861` | Facebook limit: a repeated limit doubles the pause up to 24 h; the power-cut log says what MyEB gave |
-| 2026-12-11 | `c96ad9a` | stories shared / Instagram pause |
-| 2026-12-11 | `4dc7aa6` | Power-cut sources: News18 galleries back (only while readable), Daily Thanthi / Maalaimalar / Hindu Tamil, MyEB as a signal |
-| 2026-12-11 | `215c896` | Bug sweep: daily-cap waits are not 'not posted', stuck 'Awaiting images' news expires once |
-| 2026-12-11 | `a91df67` | Source links: district guard by link and place, one post per source + event, Source line always, summary pages marked, aggregators refused |
-| 2026-12-11 | `e745bc4` | stories shared / Instagram pause |
-| 2026-12-11 | `8666d39` | Power cuts: read the cut day right, judge duplicates by day + areas, count writer failures, daily report |
-| 2026-12-11 | `db9c1c7` | stories shared / Instagram pause |
-| 2026-12-11 | `ba8a70a` | stories shared / Instagram pause |
-| 2026-12-11 | `bee187b` | facebook RN-703 |
-| 2026-12-11 | `f1aa665` | posted RN-703 |
-| 2026-12-11 | `2ee7ac6` | stories shared / Instagram pause |
-| 2026-12-11 | `c5db36b` | pick: written and posted |
-| 2026-12-11 | `8c5c6c6` | pick: picked news saved |
-| 2026-12-11 | `808f129` | pick: picked news saved |
-| 2026-12-11 | `84ea0ac` | pick: list sent |
-| 2026-12-11 | `5203381` | stories shared / Instagram pause |
-| 2026-12-11 | `12aa892` | stories shared / Instagram pause |
-| 2026-12-11 | `01fafe0` | stories shared / Instagram pause |
-| 2026-12-11 | `ade1157` | stories shared / Instagram pause |
-| 2026-12-11 | `cb11913` | stories shared / Instagram pause |
-| 2026-12-11 | `99ff4bf` | stories shared / Instagram pause |
-| 2026-12-11 | `f1f4403` | stories shared / Instagram pause |
-| 2026-12-11 | `88b7830` | stories shared / Instagram pause |
-| 2026-12-11 | `90d8a7e` | stories shared / Instagram pause |
-| 2026-12-11 | `c8437d7` | stories shared / Instagram pause |
-| 2026-12-11 | `2cd7772` | stories shared / Instagram pause |
-| 2026-12-11 | `d4ff030` | stories shared / Instagram pause |
-| 2026-12-11 | `adce40c` | stories shared / Instagram pause |
-| 2026-12-11 | `1b4d344` | stories shared / Instagram pause |
+| 2026-12-12 | `fecd630` | Stories: no adult ages, family told as relation + count, name only the main person |
+| 2026-12-12 | `99c9fa5` | facebook RN-711 |
+| 2026-12-12 | `a375b21` | posted RN-711 |
+| 2026-12-12 | `d5b9b4c` | stories shared / Instagram pause |
+| 2026-12-12 | `cfa3373` | stories shared / Instagram pause |
+| 2026-12-12 | `629203d` | stories shared / Instagram pause |
+| 2026-12-12 | `766c24f` | stories shared / Instagram pause |
+| 2026-12-12 | `2795490` | facebook RN-701 |
+| 2026-12-12 | `6e8dea1` | posted RN-701 |
+| 2026-12-12 | `12677d2` | stories shared / Instagram pause |
+| 2026-12-12 | `190c326` | stories shared / Instagram pause |
+| 2026-12-12 | `fb3fa1a` | powercut: notices written |
+| 2026-12-12 | `d4cfed0` | stories shared / Instagram pause |
+| 2026-12-12 | `640dcae` | facebook RN-713 |
+| 2026-12-12 | `1776852` | posted RN-713 |
+| 2026-12-12 | `23001a4` | autofix: corrected held news |
+| 2026-12-12 | `70f79e3` | stories shared / Instagram pause |
+| 2026-12-12 | `b5e4fa5` | rasipalan posted |
+| 2026-12-12 | `08fa245` | stories shared / Instagram pause |
+| 2026-12-12 | `9149792` | stories shared / Instagram pause |
+| 2026-12-12 | `e08eb49` | facebook RN-714 |
+| 2026-12-12 | `6464125` | posted RN-714 |
+| 2026-12-12 | `3614d9b` | stories shared / Instagram pause |
+| 2026-12-12 | `3ad4fcb` | stories shared / Instagram pause |
+| 2026-12-12 | `4b4ce6f` | stories shared / Instagram pause |
+| 2026-12-12 | `bf7fb18` | powercut: notices written |
+| 2026-12-12 | `9185726` | stories shared / Instagram pause |
+| 2026-12-12 | `7c8df48` | facebook RN-712 |
+| 2026-12-12 | `6fff7df` | posted RN-712 |
+| 2026-12-12 | `674fdd6` | pick: written and posted |
 <!-- recent-changes:end -->
