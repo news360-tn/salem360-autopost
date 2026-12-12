@@ -3,19 +3,275 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/power-generation-affected-in-thoothukudi-mettur/4401728",
   "manual link added: https://www.maalaimalar.com/news/tamilnadu/dmk-supports-delimitation-bill-salem-meeting",
   "manual link added: https://www.thanthitv.com/news/breaking/salem-pocso-girl-who-came-to-buy-a-tv-remote-tied-up-and-sexually-assaulted-by-3-men-a-horrific-incident",
-  "candidate filter: collected=2",
-  "to write: 2 Salem district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "daily cap: 30 stories already written today (cap 30) - only main / important news is written now",
-  "archive round: priority scan only (urgent local news, if any)",
-  "candidates waiting: 0 Salem; time left 79 min",
-  "candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min",
-  "filed: 0 Salem district stories (target 2), reels only",
+  "candidate filter: collected=3",
+  "to write: 3 Salem district candidates (max 3 stories)",
+  "round: top 3 of 3 candidates",
+  "candidates waiting: 3 Salem; time left 79 min",
+  "try (N) manual=True: https://www.thanthitv.com/news/breaking/salem-pocso-girl-who",
+  "try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/dmk-supports-deli",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "posting job started at once",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "filed: 3 Salem district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":2}"
  ],
- "llm": [],
- "stories": []
+ "llm": [
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
+  "ok gemini/gemini-3-flash-preview (8s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok groq/openai/gpt-oss-20b (1s)",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org",
+  "switching away from groq/openai/gpt-oss-20b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
+  "ok anthropic/claude-haiku-5-5"
+ ],
+ "stories": [
+  {
+   "tamil_headline": "தொகுதி மறுவரையறை மசோதா: சேலத்தில் ஆ. ராசா விளக்கம்",
+   "english_headline": "A. Raja in Salem explains why DMK now supports the delimitation bill",
+   "category": "Government & Services",
+   "location": "Salem city, Salem district",
+   "importance": "Medium",
+   "scope": "district",
+   "post_to": "Salem 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "அரசியல் விளக்கம்",
+    "loc": "சேலம்",
+    "hl1": "சேலம்: சேலத்தில் ஆ. ராசா விளக்கம்",
+    "hl2": "மசோதாவுக்கு திமுக ஆதரவு ஏன்?",
+    "slides": [
+     {
+      "title": "சேலத்தில் கூட்டம்",
+      "lines": [
+       "தொகுதி மறுவரையறை மசோதா குறித்து கூட்டம் நடைபெற்றது",
+       "திமுக மக்களவை எம்.பி ஆ. ராசா பேசினார்",
+       "இப்போது திமுக ஆதரவளித்தது ஏன் என விளக்கினார்"
+      ]
+     },
+     {
+      "title": "முந்தைய நிலை",
+      "lines": [
+       "மசோதா அறிமுகமானபோது கட்சி எதிர்த்தது",
+       "மு.க.ஸ்டாலின் மசோதாவின் நகலை எரித்தார்",
+       "அமித்ஷா <b>1 மணி நேரம்</b> அவகாசம் கேட்டதாக ராசா கூறினார்"
+      ]
+     },
+     {
+      "title": "வெண்டைக்காய் உவமை",
+      "lines": [
+       "நேற்று முத்திய வெண்டைக்காய் என ராசா விளக்கினார்",
+       "இன்று நல்ல பிஞ்சு வெண்டைக்காய் என்பதால் வாங்கினோம்",
+       "அதனால் ஆதரவளித்ததாக ராசா கூறினார்"
+      ]
+     },
+     {
+      "title": "மசோதா தோல்வி",
+      "lines": [
+       "திமுக, காங்கிரஸ் இணைந்து எதிர்த்தன",
+       "மசோதாவை நாடாளுமன்றத்தில் தோற்கடித்ததாக ராசா கூறினார்",
+       "திராவிட முன்னேற்ற கழகம் மட்டுமே பாஜகவை நாடாளுமன்றத்தில்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "சேலத்தில் தொகுதி மறுவரையறை மசோதா குறித்த கூட்டத்தில் தி மு க எம் பி ஆ ராசா பேசினார். மசோதா அறிமுகமானபோது தி மு க கிழித்து எரிந்ததாக அவர் கூறினார். மு க ஸ்டாலின் மசோதாவின் நகலை தீயிட்டு கொளுத்தியதாகவும் தெரிவித்தார். இப்போது ஆதரவளிப்பது ஏன் என்று கேட்பவர்களுக்கு வெண்டைக்காய் உவமையை அவர் சொன்னார். நேற்று முத்திய வெண்டைக்காய் என்பதால் வாங்கவில்லை, இன்று பிஞ்சு வெண்டைக்காய் என்பதால் வாங்கினோம் என்றார். மசோதாவுக்கு எதிராக தி மு க, காங்கிரஸ் இணைந்து எதிர்ப்பு தெரிவித்ததாக ராசா கூறினார். அமித்ஷா 1 மணி நேரம் அவகாசம் கேட்டதாகவும், இடங்களை 50 சதவீதம் வரை அதிகரிப்பதாகக் கூறியதாகவும் அவர் தெரிவித்தார். ஆனால் அதை ஏற்காமல் நாடாளுமன்றத்தில் மசோதாவைத் தோற்கடித்ததாக அவர் பேசினார். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏛️ சேலத்தில் தொகுதி மறுவரையறை மசோதா குறித்து திமுக எம்.பி ஆ. ராசா விளக்கம்\n\n📰 முழு விவரம்:\nசேலத்தில் நடைபெற்ற கூட்டத்தில் தொகுதி மறுவரையறை மசோதாவுக்கு இப்போது திமுக ஏன் ஆதரவளித்துள்ளது என்று மக்களவை எம்.பி ஆ. ராசா விளக்கினார்.\nமசோதா நாடாளுமன்றத்தில் அறிமுகமானபோது திமுக அதைக் கிழித்து எரித்ததாக அவர் கூறினார். மக்கள் தொகை அடிப்படையிலான மசோதாவின் நகலை மு.க.ஸ்டாலின் தீயிட்டு கொளுத்தினார் என்றும் தெரிவித்தார்.\nநேற்று முத்திய வெண்டைக்காயை வாங்காமல், இன்று நல்ல பிஞ்சு வெண்டைக்காயை வாங்கியது போல என்று உவமையால் விளக்கினார்.\nதிமுக, காங்கிரஸ் இணைந்து எதிர்த்தபோது, அமித்ஷா 1 மணி நேரம் அவகாசம் கேட்டு, தொகுதி இடங்களை 50 சதவீதம் வரை அதிகரிப்பதாகக் கூறினார். ஆனால் அதை ஏற்காமல் நாடாளுமன்றத்தில் மசோதாவைத் தோற்கடித்ததாக ராசா கூறினார்.\n\nA. Raja in Salem on delimitation bill | Salem news\n📍 சேலம் | 12 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
+   "prompts": "A DMK party meeting in Salem city is under way: an MP speaks at a podium with a microphone while party cadres and supporters sit in rows of white plastic chairs in a hall, explaining the party's stance on the delimitation bill. The venue is a party auditorium in Salem with a raised stage, red and black DMK flags hanging on the side walls, and a banner area behind the dais, though no lettering is shown. Around 100 to 150 people sit facing the stage, seen from behind and slightly blurred, men in white shirts and dhotis and a few women in cotton saris. The speaker stands at the podium, one arm raised, his face not shown. The room is lit by tube lights with afternoon daylight through open side doors. The camera sits at eye level from the back of the hall, 35 mm, wide enough to show the stage, the crowd and the flags. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the podium at the DMK meeting in Salem: a wooden lectern with a black microphone on a stand, a water bottle and a stack of papers on the top, with red and black party flags tied to the stage pillar behind it. In the soft blur of the background, the backs of seated cadres in white shirts are visible in the first rows. The light is warm tube light mixed with daylight from the hall doors. Camera at slightly high eye level, 35 mm, shallow depth of field keeping the microphone and papers sharp. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.maalaimalar.com/news/tamilnadu/dmk-supports-delimitation-bill-salem-meeting",
+   "published": "2026-12-12T16:05:28Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1797102384/salem360/nxyxczbvofyy9yhkznee.jpg#ai",
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1797102387/salem360/ltiqbokgkd2yrcou2w0s.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "சேலத்தில் டிவி ரிமோட் வாங்க வந்த சிறுமிக்கு கொடுமை: 3 பேர் மீது வழக்கு",
+   "english_headline": "Salem: Three men assault minor girl who came to buy a TV remote",
+   "category": "Crime & Safety",
+   "location": "Salem city, Salem district",
+   "importance": "High",
+   "scope": "local",
+   "post_to": "Salem 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "குற்றச் செய்தி",
+    "loc": "சேலம்",
+    "hl1": "சேலம்: சேலத்தில் சிறுமிக்கு கொடுமை",
+    "hl2": "3 பேர் மீது வழக்கு",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "டிவி ரிமோட் வாங்க வந்த சிறுமி",
+       "3 பேர் சேர்ந்து தாக்கி கொடுமை செய்தனர்",
+       "சேலம் மாவட்டத்தில் நடந்த சம்பவம்"
+      ]
+     },
+     {
+      "title": "எப்படி நடந்தது?",
+      "lines": [
+       "சிறுமியை கட்டிப்போட்டு கொடுமை செய்தனர்",
+       "இந்த கொடூரத்தில் 3 பேர் ஈடுபட்டனர்",
+       "சிறுமி பாதிக்கப்பட்ட நிலையில் உள்ளார்"
+      ]
+     },
+     {
+      "title": "அடுத்து என்ன?",
+      "lines": [
+       "போக்சோ சட்டத்தின் கீழ் விசாரணை",
+       "குற்றவாளிகள் மீது வழக்கு பதிவு",
+       "மேலும் தகவல்கள் வரும்போது பகிரப்படும்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "சேலத்தில் டிவி ரிமோட் வாங்க வந்த சிறுமி மூவரால் கொடுமைக்கு ஆளாகியுள்ளார். இந்த சம்பவம் சேலம் மாவட்டத்தில் நடந்துள்ளது. டிவி ரிமோட் வாங்க சென்ற சிறுமியை கட்டிப்போட்டு மூன்று பேர் சேர்ந்து சீரழித்துள்ளனர். இது மிகக் கொடூரமான குற்றமாகும். சிறுமி தற்போது பாதுகாப்பான இடத்தில் உள்ளார். போக்சோ சட்டத்தின் கீழ் வழக்கு பதிவு செய்யப்பட்டு விசாரணை நடைபெறுகிறது. குற்றவாளிகள் மீது கடும் நடவடிக்கை எடுக்கப்பட வேண்டும் என பொதுமக்கள் வலியுறுத்துகின்றனர். மேலும் தகவல்கள் வரும்போது தெரிவிக்கப்படும். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 சேலத்தில் டிவி ரிமோட் வாங்க வந்த சிறுமிக்கு கொடுமை: 3 பேர் மீது வழக்கு\n\n📰 முழு விவரம்:\nடிவி ரிமோட் வாங்க வந்த சிறுமியை 3 பேர் சேர்ந்து கட்டிப்போட்டு சீரழித்த சம்பவம் சேலத்தில் நடந்துள்ளது. இது குறித்து போக்சோ சட்டத்தின் கீழ் வழக்குப் பதிவு செய்யப்பட்டு விசாரணை நடைபெறுகிறது.\n\n📍 இடம்: சேலம், சேலம் மாவட்டம்\n👮 நடவடிக்கை: போக்சோ சட்டத்தின் கீழ் வழக்குப் பதிவு, விசாரணை\nℹ️ மக்கள் கவனத்திற்கு: இது போன்ற சம்பவங்கள் குறித்து உடனடியாக காவல் துறைக்குத் தகவல் தெரிவியுங்கள்.\n\nSalem POCSO case, three accused | Salem news\n📍 சேலம், சேலம் மாவட்டம் | 13 டிசம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
+   "prompts": "A tense scene unfolds on a narrow shop street in Salem city, where three men in casual clothing are seen grabbing a minor girl in a school uniform. The shop’s wooden counter and faded posters hint at a local electronics stall where the incident occurred. The men’s faces are obscured from behind, and the girl’s body language shows distress as she is pulled away from the counter. The background shows a few passers‑by, their silhouettes blurred by the midday light. The camera is positioned at eye level, capturing the immediate confrontation in a wide frame that includes the shop’s doorway and the surrounding street.\n\nA close‑up of a TV remote lies on the shop counter, its plastic body and black buttons clearly visible. The remote, the object the girl had come to purchase, sits amid a few scattered electronic parts and a dusty shelf. The background shows the shop’s interior with a faded sign and a small display case. The scene is lit by natural daylight streaming through a nearby window, creating soft shadows on the counter. The camera is focused tightly on the remote, emphasizing its significance in the assault narrative. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.thanthitv.com/news/breaking/salem-pocso-girl-who-came-to-buy-a-tv-remote-tied-up-and-sexually-assaulted-by-3-men-a-horrific-incident",
+   "published": "",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 61 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block); not grounded: only 34% of the words come from the article (e.g. சேலத்தில், மூவரால், கொடுமைக்கு, ஆளாகியுள்ளார், இந்த); use the article's own words and facts; reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 3 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1797102411/salem360/r8aez8n0zac8oqhbx1ho.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "தூத்துக்குடி, மேட்டூரில் மின் உற்பத்தி பாதிப்பு",
+   "english_headline": "Power generation hit at Thoothukudi and Mettur plants after boiler tube puncture",
+   "category": "Government & Services",
+   "location": "Mettur, Salem district",
+   "importance": "High",
+   "scope": "district",
+   "post_to": "Salem 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "மின் உற்பத்தி",
+    "loc": "மேட்டூர்",
+    "hl1": "மேட்டூரில் மின் உற்பத்தி பாதிப்பு",
+    "hl2": "பாய்லர் டியூப் பஞ்சர் காரணம்",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "மேட்டூரில் 600 மெகாவாட் அலகில் உற்பத்தி பாதிப்பு",
+       "நேற்று அதிகாலை முதல் உற்பத்தி பாதிக்கப்பட்டுள்ளது",
+       "காரணம்: <b>பாய்லர் டியூப் பஞ்சர்</b>"
+      ]
+     },
+     {
+      "title": "தூத்துக்குடியில்?",
+      "lines": [
+       "தூத்துக்குடி என்.டி.பி.எல். அனல் மின் நிலையம்",
+       "இரண்டாவது அலகில் உற்பத்தி பாதிப்பு",
+       "நேற்று முன்தினம் இரவு முதல் பாதிப்பு"
+      ]
+     },
+     {
+      "title": "மின் ஒதுக்கீடு",
+      "lines": [
+       "தமிழகத்துக்கு தினமும் <b>410 மெகாவாட்</b> ஒதுக்கீடு",
+       "இரு அலகுகளும் தலா 500 மெகாவாட் திறன் உடையவை",
+       "இதே பிரச்னை காரணமாக மேட்டூரிலும் பாதிப்பு"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "மேட்டூரில் 600 மெகாவாட் மின் அலகின் உற்பத்தி நேற்று அதிகாலை முதல் பாதிக்கப்பட்டுள்ளது. பாய்லர் டியூப் பஞ்சர் காரணமாக இந்தப் பாதிப்பு ஏற்பட்டுள்ளது. இதே பிரச்னையால் தூத்துக்குடி மாவட்டத்தில் என் டி பி எல் அனல் மின் நிலையத்தின் இரண்டாவது அலகிலும் உற்பத்தி பாதிக்கப்பட்டுள்ளது. தூத்துக்குடியில் நேற்று முன்தினம் இரவு முதல் உற்பத்தி நின்றுள்ளது. இந்த மின் நிலையம் நெய்வேலி நிலக்கரி நிறுவனம், தமிழக மின் வாரியத்துடன் இணைந்து அமைத்தது. தூத்துக்குடியில் தலா 500 மெகாவாட் திறன் கொண்ட இரு அலகுகள் உள்ளன. அதில் தமிழகத்துக்கு தினமும் 410 மெகாவாட் ஒதுக்கப்பட்டுள்ளது. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "⚡ மேட்டூரில் மின் உற்பத்தி பாதிப்பு: பாய்லர் டியூப் பஞ்சர் காரணம்\n\n📰 முழு விவரம்:\nமேட்டூரில் 600 மெகாவாட் அலகில் நேற்று அதிகாலை முதல் உற்பத்தி பாதிக்கப்பட்டுள்ளது. இதே பிரச்னை காரணமாக தூத்துக்குடி மாவட்டம் என்.டி.பி.எல். அனல் மின் நிலையத்தின் இரண்டாவது அலகில் நேற்று முன்தினம் இரவு முதல் உற்பத்தி பாதிக்கப்பட்டுள்ளது. காரணம்: பாய்லர் டியூப் பஞ்சர்.\n📍 இடம்: மேட்டூர், சேலம் மாவட்டம்; தூத்துக்குடி மாவட்டம் (என்.டி.பி.எல்.)\n🕘 நேரம்: நேற்று அதிகாலை (மேட்டூர்); நேற்று முன்தினம் இரவு (தூத்துக்குடி)\n⚡ ஒதுக்கீடு: தூத்துக்குடியில் தலா 500 மெகாவாட் திறன் கொண்ட இரு அலகுகளில் தமிழகத்துக்கு தினமும் 410 மெகாவாட் ஒதுக்கப்பட்டுள்ளது.\n\nMettur power generation hit by boiler tube puncture | Salem news\n📍 மேட்டூர், சேலம் மாவட்டம் | 13 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Mettur #SalemNews #சேலம்",
+   "prompts": "A row of TNEB engineers in work clothes walks past the boiler house of the Mettur thermal power station, with its tall chimneys and grey steam rising into a clear daylight sky. The plant is on the Kaveri river bank near the Mettur dam area of Salem district, and a pale steam plume drifts from a pipe while the turbine hall stands in the background. Seen from behind and far away, the staff look towards the boiler, which has been shut down after a tube puncture cut generation from early morning. High-voltage transmission towers and lines run out from the switchyard across the open ground. Shot in bright daylight at eye level from a distance, 35 mm, wide enough to show the whole power station. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a damaged boiler water tube inside a thermal power plant, its metal surface split and wet at the puncture point, with a few engineers' tools lying on a steel platform in the foreground. Behind it the boiler structure and pipework of the Mettur power unit are out of focus, with a faint trace of steam in the air. The tube is the one object that explains the outage, a boiler tube puncture stopping the 600 MW unit. Soft daylight from a high industrial window, shot at eye level, 35 mm, tight on the tube and tools. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/power-generation-affected-in-thoothukudi-mettur/4401728",
+   "published": "2026-12-12T20:46:20+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: fact-check: The reel_script says the Thoothukudi NTPL plant's Unit 2 had production halted 'from the night before yesterday' but then says 'தூத்துக்குடியில் நேற்று முன்தினம் இரவு முதல் உற்பத்தி நின்றுள்ளது' (production stopped), while the article only says production was affected, not fully stopped; wording overstates the outage.; fact-check: The reel_script states 'தூத்துக்குடியில் தலா 500 மெகாவாட் திறன் கொண்ட இரு அலகுகள் உள்ளன' and mixes the allocation fact with the unit capacities in one sentence, combining two different facts; the article gives the 410 MW allocation as a separate fact from the 500 MW unit capacities.; fact-check: The reel_script says the plant was set up 'நெய்வேலி நிலக்கரி நிறுவனம், தமிழக மின் வாரியத்துடன் இணைந்து' but the article says the central government's Neyveli Lignite company set it up jointly with TNEB, so 'மத்திய அரசின்' (central government) is omitted; the phrasing is incomplete rather than clearly wrong.; fact-check: The slides_spec line 'இதே பிரச்னை காரணமாக மேட்டூரிலும் பாதிப்பு' is placed under the allocation slide, mixing an outage fact with the power allocation fact in one slide group.",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 4 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1797102418/salem360/ujo2fknlpjarjm6srkqy.jpg#ai",
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1797102422/salem360/g6cjdu18z9v5fq6s9zuv.jpg#ai"
+   ]
+  }
+ ]
 }
