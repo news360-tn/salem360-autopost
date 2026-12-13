@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `1fd2265` | Power cuts (owner 13 Dec 22:21): an article laid out by DISTRICT (Samayam 136694710: Salem, Coimbatore, Tiruppur, Pudukkottai) - each page writes only its own district's section; main area from the page's own place lists |
+| 2026-12-13 | `fee2d0b` | stories shared / Instagram pause |
 | 2026-12-13 | `122e859` | Source links without their #fragment in captions, the Facebook text and the source comment (owner 13 Dec: '#district-section' showed as a hashtag) |
 | 2026-12-13 | `d48e11f` | stories shared / Instagram pause |
 | 2026-12-13 | `432c26d` | stories shared / Instagram pause |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `9f1e261` | powercut: notices written |
 | 2026-12-13 | `10647e0` | stories shared / Instagram pause |
 | 2026-12-13 | `2117357` | facebook RN-752 |
-| 2026-12-13 | `e887a8f` | posted RN-752 |
-| 2026-12-13 | `aa15c60` | pick: written and posted |
 <!-- recent-changes:end -->
