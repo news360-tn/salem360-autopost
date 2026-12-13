@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `a7124a0` | Power-cut share headline keeps a big-town lead (most-shared cuts of 14 days opened with a big town) |
+| 2026-12-13 | `0ab7596` | stories shared / Instagram pause |
 | 2026-12-13 | `5de8ad6` | Power cuts written for shares: area count, மாநகரம், district cover, share line, one story per cut day, late today-cut fix (owner 13 Dec) |
 | 2026-12-13 | `01a9e7c` | stories shared / Instagram pause |
 | 2026-12-13 | `75e2eb4` | stories shared / Instagram pause |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `9b20194` | stories shared / Instagram pause |
 | 2026-12-13 | `867900b` | powercut: notices written |
 | 2026-12-13 | `0f27f5b` | stories shared / Instagram pause |
-| 2026-12-13 | `516dc0a` | stories shared / Instagram pause |
-| 2026-12-13 | `ec8dc56` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
