@@ -1,29 +1,16 @@
-writing [N]: என்கவுன்ட்டரில் சுட்டுக் கொல்லப்பட்ட இளைஞரின் உடல் ஒப்படைப்ப
-writing [N]: கல்லூரிக்கு செல்ல பிடிக்காததால்.. மாணவர் எடுத்த விபரீத முடிவ
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: மேட்டூர் அணைக்கு நீர்வரத்து 482 கன அடியாக சரிவு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-writing [N]: கிணற்றில் விழுந்த காட்டெருமை மீட்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.6-flash (16s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
-  place opening: reel_script starts with the small place 'வெள்ளகோவில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே வெள்ளகோவில்', 'CITY வெள்ளகோவில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-ok gemini/gemini-3.6-flash (36s)
-attempt 1 gemini/gemini-3.6-flash: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.5-flash (22s)
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+writing [N]: பேன் மருந்து சாப்பிட்டதில் மேலும் ஒரு சிறுமி பலி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
@@ -31,198 +18,102 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-ok gemini/gemini-3-flash-preview (21s)
-factcheck by gemini/gemini-3-flash-preview: 3 problems
-  The reel script and caption state that Vellakoil is near Mettur, but they are in different districts (Tiruppur and Salem) and are not near each other.
-  The Slide 1 headline incorrectly states the tragedy happened 'near Mettur', whereas it occurred in Vellakoil, Tiruppur district.
-  Slide 3 mentions that the body was handed over at the hospital, which is an invented detail not found in the article.
-attempt 2 gemini/gemini-3.5-flash: 3 problems
-  fact-check: The reel script and caption state that Vellakoil is near Mettur, but they are in different districts (Tiruppur and Salem) and are not near each other.
-  fact-check: The Slide 1 headline incorrectly states the tragedy happened 'near Mettur', whereas it occurred in Vellakoil, Tiruppur district.
-  fact-check: Slide 3 mentions that the body was handed over at the hospital, which is an invented detail not found in the article.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (14s)
-attempt 3 gemini/gemini-3-flash-preview: 4 problems
-  place opening: tamil_headline starts with the small place 'வெள்ளகோவிலில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே வெள்ளகோவிலில்', 'CITY வெள்ளகோவிலில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  place opening: reel_script starts with the small place 'வெள்ளகோவில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே வெள்ளகோவில்', 'CITY வெள்ளகோவில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  place opening: hl1 starts with the small place 'வெள்ளகோவிலில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே வெள்ளகோவிலில்', 'CITY வெள்ளகோவிலில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  caption needs 5 hashtags (Instagram max), has 6
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (16s)
-attempt 1 gemini/gemini-3-flash-preview: 4 problems
-  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
-  place opening: tamil_headline starts with the small place 'சின்னசேலம்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே சின்னசேலம்', 'CITY சின்னசேலம்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  place opening: reel_script starts with the small place 'சின்னசேலம்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே சின்னசேலம்', 'CITY சின்னசேலம்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  place opening: hl1 starts with the small place 'சின்னசேலம்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே சின்னசேலம்', 'CITY சின்னசேலம்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (30s)
-attempt 2 gemini/gemini-3-flash-preview: 3 problems
-  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
-  place opening: hl1 starts with the small place 'சின்னசேலம்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே சின்னசேலம்', 'CITY சின்னசேலம்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (11s)
-attempt 2 gemini/gemini-3-flash-preview: 2 problems
-  caption needs 5 hashtags (Instagram max), has 6
-  not grounded: location 'எடப்பாடி' is not in the article
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (14s)
-attempt 3 gemini/gemini-3-flash-preview: 3 problems
-  place opening: tamil_headline starts with the small place 'சின்னசேலம்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே சின்னசேலம்', 'CITY சின்னசேலம்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  place opening: reel_script starts with the small place 'சின்னசேலம்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே சின்னசேலம்', 'CITY சின்னசேலம்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  place opening: hl1 starts with the small place 'சின்னசேலம்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே சின்னசேலம்', 'CITY சின்னசேலம்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
 free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
-ok gemini/gemini-3-flash-preview (23s)
-attempt 4 gemini/gemini-3-flash-preview: 2 problems
-  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  reel_script says the incident took place in a house near Vellakoil, Tiruppur district, but the article's place of death is the house in Lakkamanayakkanpatti, Angalamman Nagar near Vellakoil — that part is consistent; however the draft's opening line 'Salem district Mettur near' conflates the student's home area with the incident location, implying the death occurred near Mettur
-  slides_spec and caption state the student is from Ayyampudur near Mettur and died in a house near Vellakoil, mixing the family's previous residence with the place of death in one sentence
-  slides_spec line 'கல்லூரிக்கு செல்ல பிடிக்கவில்லை என்று கூறியிருந்தார்' is attached to a location sentence, merging two unrelated facts (location and the student's statement) into one line
-  caption says the father found the son hanging 'மதியம்' and then says the body was taken to hospital where he 'ஏற்கனவே உயிரிழந்ததாக' - the article says the father rescued him with neighbours' help and doctors confirmed death; the caption omits that the neighbours helped and the father rescued him, which is an omitted fact of who did what
-  reel_script omits that the father rescued the son with neighbours' help and transported him by ambulance, an important who-did-what detail of the article
-  caption claims the student 'கூறியதால்' (said so) led to psychiatric treatment, a causal link the article does not state; the article says the father took him to a psychiatrist after he said he did not want to attend college, which is a sequence, not a stated cause
-claude rewrite 1 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: reel_script says the incident took place in a house near Vellakoil, Tiruppur district, but the article's place of death is the house in Lakkamanayakkanpatti, Angalamman Nagar near Vellakoil — that part is consistent; however the draft's opening line 'Salem district Mettur near' conflates the student's home area with the incident location, implying the death occurred near Mettur
-  fact-check: slides_spec and caption state the student is from Ayyampudur near Mettur and died in a house near Vellakoil, mixing the family's previous residence with the place of death in one sentence
-  fact-check: slides_spec line 'கல்லூரிக்கு செல்ல பிடிக்கவில்லை என்று கூறியிருந்தார்' is attached to a location sentence, merging two unrelated facts (location and the student's statement) into one line
-  fact-check: caption says the father found the son hanging 'மதியம்' and then says the body was taken to hospital where he 'ஏற்கனவே உயிரிழந்ததாக' - the article says the father rescued him with neighbours' help and doctors confirmed death; the caption omits that the neighbours helped and the father rescued him, which is an omitted fact of who did what
-  fact-check: reel_script omits that the father rescued the son with neighbours' help and transported him by ambulance, an important who-did-what detail of the article
-  fact-check: caption claims the student 'கூறியதால்' (said so) led to psychiatric treatment, a causal link the article does not state; the article says the father took him to a psychiatrist after he said he did not want to attend college, which is a sequence, not a stated cause
-ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  slides_spec slide 3 title 'பாசனத்துக்குத்' is an incomplete/ungrammatical word with no clear meaning
+  slides_spec slide 3 line 'விவசாயிகள் பாசனத்துக்குத் தண்ணீர் பெறுகின்றனர்' (farmers receive irrigation water) is an invented detail not stated in the article
+  slides_spec slide 1 line 'கர்நாடக காவிரி நீர்ப்பிடிப்பு மழையைப் பொறுத்து நீர்வரத்து' is an ungrammatical fragment with no clear verb and mixes two causes (rain and dam releases) into one line, dropping the dam releases mentioned in the article
 claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  place opening: reel_script starts with the small place 'வெள்ளகோவில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே வெள்ளகோவில்', 'CITY வெள்ளகோவில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  place opening: hl1 starts with the small place 'வெள்ளகோவில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே வெள்ளகோவில்', 'CITY வெள்ளகோவில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): மேட்டூர் ('.கல்லூரி மாணவர்சேலம் மாவட்டம் மேட்டூர் அய்யம்புதூர் அருகே உள')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 117 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  place opening: reel_script starts with the small place 'வெள்ளகோவில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே வெள்ளகோவில்', 'CITY வெள்ளகோவில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'மேட்டூர்' and the news itself, e.g. 'மேட்டூர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-hl1 shortened at a natural break: 'கல்லூரி செல்ல பிடிக்காததால் மாணவர் உயிரிழப்பு' -> 'கல்லூரி செல்ல மாணவர் உயிரிழப்பு'
-place opening fixed: ['reel_script']
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
+  fact-check: slides_spec slide 3 title 'பாசனத்துக்குத்' is an incomplete/ungrammatical word with no clear meaning
+  fact-check: slides_spec slide 3 line 'விவசாயிகள் பாசனத்துக்குத் தண்ணீர் பெறுகின்றனர்' (farmers receive irrigation water) is an invented detail not stated in the article
+  fact-check: slides_spec slide 1 line 'கர்நாடக காவிரி நீர்ப்பிடிப்பு மழையைப் பொறுத்து நீர்வரத்து' is an ungrammatical fragment with no clear verb and mixes two causes (rain and dam releases) into one line, dropping the dam releases mentioned in the article
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  POCSO news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
+  missing key: english_headline
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-ok anthropic/claude-haiku-5-5
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+
+viral: caption - சேலம் மாவட்டத்தில்... 
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
 free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script and slides_spec mix two separate incidents (the wild gaur rescue and the cow falling into a septic tank pipe) into one story without clearly separating them, though this is presented as a continuation; the cow incident is not a wild-animal rescue.
-  The reel_script omits the peacock death near Ondikkadai (an important fact of the article), which is covered only in the caption.
-  The slides_spec 'loc' field says 'ஏற்காடு' and the slide 'என்ன நடந்தது?' lines say the gaur fell 'நேற்று இரவு 8:30 மணிக்கு' — consistent with the article, but the slide 'எப்படி மீட்டனர்?' states the forest department 'உருவாக்கி காட்டெருமை வனப்பகுதிக்குள் ஓடியது' with a dangling grammatical structure that lacks clear meaning in Tamil.
-  The reel_script states the cow fell into a well-like structure 'காலியாக இருந்த செப்டிங் டேங்க் குழாயில்' while the reel says 'இதேபோல்', implying a similar well rescue; the article describes a septic tank pipe, not a well, so the comparison is inaccurate.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script and slides_spec mix two separate incidents (the wild gaur rescue and the cow falling into a septic tank pipe) into one story without clearly separating them, though this is presented as a continuation; the cow incident is not a wild-animal rescue.
-  fact-check: The reel_script omits the peacock death near Ondikkadai (an important fact of the article), which is covered only in the caption.
-  fact-check: The slides_spec 'loc' field says 'ஏற்காடு' and the slide 'என்ன நடந்தது?' lines say the gaur fell 'நேற்று இரவு 8:30 மணிக்கு' — consistent with the article, but the slide 'எப்படி மீட்டனர்?' states the forest department 'உருவாக்கி காட்டெருமை வனப்பகுதிக்குள் ஓடியது' with a dangling grammatical structure that lacks clear meaning in Tamil.
-  fact-check: The reel_script states the cow fell into a well-like structure 'காலியாக இருந்த செப்டிங் டேங்க் குழாயில்' while the reel says 'இதேபோல்', implying a similar well rescue; the article describes a septic tank pipe, not a well, so the comparison is inaccurate.
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for '19-year-old engineering student dies by '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-1640","first":"RN-749"}
-posting job started at once
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 58 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
-
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - மேட்டூர் அணைக்கு நீர்வரத்து 482 கன அடியாகச் சரிவு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 43 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 43 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for ''
 ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-2039","first":"RN-752"}
+posting job started at once
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Wild gaur rescued after falling into a w'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-1640","first":"RN-750"}
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 43 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 43 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Mettur dam inflow falls to 482 cusecs fr'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-2040","first":"RN-753"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dailythanthi.com/news/tamilnadu/student-makes-bizarre-decision-because-he-doesnt-like-going-to-college
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/bison-falls-into-well-rescued/4401875
-manual link added: https://www.hindutamil.in/news/tamilnadu/body-of-youth-shot-dead-in-police-encounter-handed-over
-candidate filter: collected=3
-to write: 3 Salem district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Salem; time left 79 min
-try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/body-of-youth-shot-
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/another-girl-dies-after-consuming-lice/4402495
+manual link added: https://www.dailythanthi.com/news/tamilnadu/mettur-dam-water-inflow-drops-to-482-cubic-feet
+candidate filter: collected=2
+to write: 2 Salem district candidates (max 2 stories)
+round: top 2 of 2 candidates
+candidates waiting: 2 Salem; time left 79 min
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/mettur-dam-water
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/student-makes-bi
-NOT filed (N) என்கவுன்ட்டரில் சுட்டுக் கொல்லப்பட்ட இளைஞரின் உடல்: not Salem district news (the story's first lines name another place and no Salem place)
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 76 min
-filed: 2 Salem district stories (target 3), reels only
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
+filed: 2 Salem district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
+All News sheet: {"ok":true,"added":2,"updated":0} 
 stories: 2
