@@ -87,6 +87,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `8447c7b` | Power cuts use the owner's pictures: 5 per reel, cover turning with the story (owner 13 Dec) |
+| 2026-12-13 | `3d9cd8f` | stories shared / Instagram pause |
+| 2026-12-13 | `7727166` | stories shared / Instagram pause |
+| 2026-12-13 | `8778665` | stories shared / Instagram pause |
+| 2026-12-13 | `22c05f2` | autofix: corrected held news |
+| 2026-12-13 | `b597e44` | stories shared / Instagram pause |
+| 2026-12-13 | `aa1e8a6` | stories shared / Instagram pause |
+| 2026-12-13 | `58254e6` | powercut: notices written |
+| 2026-12-13 | `134d4ee` | facebook RN-735 |
+| 2026-12-13 | `c101bc8` | posted RN-735 |
 | 2026-12-13 | `db9c932` | Popular place first (headline, voice sentence 1, cover hl1) + power cuts open with the district; role abbreviations inside names not expanded |
 | 2026-12-13 | `a9f3418` | Sources fix 13 Dec: Dinakaran district links changed to name-ddmmyy-n (listing gave 0 links), pick logs a 0-link listing, panchangam/horoscope pages are not news |
 | 2026-12-13 | `1c6696e` | stories shared / Instagram pause |
@@ -107,14 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `b5fce5a` | powercut: notices written |
 | 2026-12-13 | `ca29617` | stories shared / Instagram pause |
 | 2026-12-13 | `59d0260` | stories shared / Instagram pause |
-| 2026-12-13 | `d31aa08` | stories shared / Instagram pause |
-| 2026-12-13 | `95a937f` | stories shared / Instagram pause |
-| 2026-12-13 | `5b359e1` | stories shared / Instagram pause |
-| 2026-12-13 | `6313bd3` | stories shared / Instagram pause |
-| 2026-12-13 | `2d88f8b` | stories shared / Instagram pause |
-| 2026-12-13 | `780d38f` | powercut: notices written |
-| 2026-12-13 | `c3953c7` | stories shared / Instagram pause |
-| 2026-12-13 | `4a19e8e` | facebook RN-746 |
-| 2026-12-13 | `9b9076f` | posted RN-746 |
-| 2026-12-13 | `ba7eff6` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
