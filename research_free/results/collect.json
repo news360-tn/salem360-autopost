@@ -3,16 +3,16 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/student-raped-by-3-youths-arrested/4402101",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/motor-seized-down-punch-warning/4401873",
-  "manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/12/பாா்சல்-அலுவலகங்களில்-மோப்ப-நாய்-உதவியுடன்-தீவிர-சோதனை",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/additional-director-advises-not-to-let-rainwater-stagnate/4401860",
+  "manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/12/பாட்னா-எா்ணாகுளம்-விரைவு-ரயிலில்-10-கிலோ-கஞ்சா-பறிமுதல்",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/liquor-seized-backup-for-merchants/4401872",
   "candidate filter: collected=3",
   "to write: 3 Salem district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Salem; time left 79 min",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale",
   "try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/student-raped",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
@@ -31,37 +31,38 @@
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
   "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
-  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
   "ok anthropic/claude-haiku-5-5",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org",
-  "switching away from groq/openai/gpt-oss-20b for 10 min",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
@@ -70,203 +71,197 @@
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "சேலம் அருகே பார்சல் அலுவலகங்களில் மோப்ப நாய் உதவியுடன் போலீஸ் தீவிர சோதனை",
-   "english_headline": "Police search parcel and courier offices near Salem with sniffer dog for drugs",
+   "tamil_headline": "பாட்னா - எர்ணாகுளம் ரயிலில் 10 கிலோ கஞ்சா பறிமுதல்",
+   "english_headline": "10 kg ganja seized from Patna-Ernakulam express train between Katpadi and Salem",
    "category": "Crime & Safety",
-   "location": "Mallur police limits, Salem district",
+   "location": "Katpadi-Salem stretch of railway line, Salem district",
    "importance": "High",
-   "scope": "",
+   "scope": "district",
    "post_to": "Salem 360",
    "slides_spec": {
     "v": 3,
-    "cat": "போதைப் பொருள் தடுப்பு",
-    "loc": "மல்லூர், சேலம் மாவட்டம்",
-    "hl1": "மல்லூர் பகுதியில் அலுவலகங்களில் சோதனை",
-    "hl2": "மோப்ப நாய் உதவியுடன் போலீஸ்",
+    "cat": "கஞ்சா பறிமுதல்",
+    "loc": "காட்பாடி - சேலம் இடையே",
+    "hl1": "ரயிலில் 10 கிலோ கஞ்சா பறிமுதல்",
+    "hl2": "சனிக்கிழமை சோதனையில்",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "போதைப் பொருள் தடுப்பு நடவடிக்கையாக போலீஸ் தீவிர சோதனை",
-       "மோப்ப நாய் உதவியுடன் சனிக்கிழமை சோதனை நடைபெற்றது",
-       "சேலம் மல்லூர் காவல் எல்லைக்குள் சோதனை"
+       "பாட்னா - எர்ணாகுளம் விரைவு ரயிலில் <b>10 கிலோ</b> கஞ்சா பறிமுதல்",
+       "போதைப் பொருள் தடுப்புப் பிரிவு போலீசார் சோதனை நடத்தினர்",
+       "ரயில்வே போலீசாருடன் இணைந்து சோதனை நடைபெற்றது"
       ]
      },
      {
-      "title": "எங்கே சோதனை?",
+      "title": "எங்கே கிடைத்தது?",
       "lines": [
-       "நிலவாரப்பட்டியில் தனியார் பார்சல் அலுவலகம், கூரியர் அலுவலகம்",
-       "மல்லூர் ஆறாங்கல்திட்டு பகுதியில் மற்றொரு பார்சல் அலுவலகம்",
-       "ஒவ்வொரு பார்சலையும் பிரித்துப் பார்த்து சோதனை"
+       "காட்பாடி - சேலம் இடையே நடந்த சோதனையில் கண்டுபிடிப்பு",
+       "பின்புற பொதுப் பெட்டியில் கழிவறை அருகே கேட்பாரற்று கிடந்தது",
+       "பையை எடுத்து வந்தது யார் என தெரியவில்லை"
       ]
      },
      {
-      "title": "ஏன் சோதனை?",
+      "title": "அடுத்து என்ன?",
       "lines": [
-       "வட மாநிலங்கள், பெங்களூரில் இருந்து கஞ்சா, புகையிலைப் பொருள்",
-       "கடத்தி வந்து சிலர் சேலத்தில் விற்பனை செய்வதாகத் தகவல்",
-       "விற்பவர்களைக் கைது செய்ய போலீஸ் தொடர் நடவடிக்கை"
-      ]
-     },
-     {
-      "title": "அறிவுறுத்தல்",
-      "lines": [
-       "சந்தேகப்படும்படியான பார்சல் வந்தால் போலீஸுக்குத் தகவல்",
-       "பார்சல் அலுவலக ஊழியர்களுக்கு அறிவுறுத்தல்",
-       "மாவட்டக் காவல் கண்காணிப்பாளர் குத்தாலிங்கம் உத்தரவின்"
+       "சக பயணிகளிடம் தனிப்படையினர் விசாரணை நடத்தினர்",
+       "கஞ்சா சேலம் ரயில்வே காவல் நிலையத்தில் ஒப்படைக்கப்பட்டது",
+       "ரயில்களில் கஞ்சா கடத்தலைத் தடுக்க சோதனைகள் நடைபெறுகின்றன"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "சேலம் மல்லூர் பகுதியில் பார்சல் அலுவலகங்களில் போலீஸ் தீவிர சோதனை நடத்தினர். மோப்ப நாய் உதவியுடன் சனிக்கிழமை இந்தச் சோதனை நடைபெற்றது. போதைப் பொருள் தடுப்பு நடவடிக்கையின் ஒரு பகுதியாக இந்தச் சோதனை நடத்தப்பட்டது. வட மாநிலங்கள் மற்றும் பெங்களூரில் இருந்து கஞ்சா, புகையிலைப் பொருட்கள் சேலத்துக்குக் கடத்தி வரப்படுவதாகவும், சிலர் அவற்றை விற்பனை செய்வதாகவும் போலீசார் தெரிவித்தனர். மாவட்டக் காவல் கண்காணிப்பாளர் குத்தாலிங்கம் உத்தரவின் பேரில், பார்சல் மற்றும் கூரியர் அலுவலகங்கள், கிடங்குகளில் சோதனை நடத்தப்பட்டது. நிலவாரப்பட்டியில் உள்ள தனியார் பார்சல் அலுவலகம் மற்றும் கூரியர் அலுவலகத்தில் ஒவ்வொரு பார்சலையும் பிரித்துப் பார்த்து சோதனை செய்யப்பட்டது. மல்லூர் ஆறாங்கல்திட்டு பகுதியில் உள்ள மற்றொரு தனியார் பார்சல் அலுவலகம் மற்றும் கிடங்கிலும் சோதனை நடைபெற்றது. சந்தேகப்படும்படியான பார்சல்கள் வந்தால் உடனடியாகப் போலீசுக்குத் தகவல் தெரிவிக்குமாறு ஊழியர்களுக்கு அறிவுறுத்தப்பட்டது. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 சேலம் மல்லூர் பகுதியில் பார்சல் அலுவலகங்களில் மோப்ப நாய் உதவியுடன் தீவிர சோதனை\n\n📰 முழு விவரம்:\nபோதைப் பொருள் தடுப்பு நடவடிக்கையாக, மோப்ப நாய் உதவியுடன் போலீசார் சனிக்கிழமை தீவிர சோதனை நடத்தினர். வட மாநிலங்கள் மற்றும் பெங்களூரில் இருந்து கஞ்சா, புகையிலைப் பொருட்கள் சேலத்துக்குக் கடத்தி வரப்பட்டு சிலர் விற்பனை செய்வதாக போலீசார் தெரிவித்தனர். இதைத் தடுக்கவும், விற்பனை செய்வோரைக் கைது செய்யவும் தொடர் நடவடிக்கை எடுக்கப்படுகிறது.\n👮 மாவட்டக் காவல் கண்காணிப்பாளர் குத்தாலிங்கம் உத்தரவின் பேரில், மல்லூர் காவல் ஆய்வாளர் அம்சவள்ளி தலைமையிலான போலீசார் சோதனை நடத்தினர்.\n📍 இடங்கள்: நிலவாரப்பட்டியில் உள்ள தனியார் பார்சல் அலுவலகம், கூரியர் அலுவலகம்; மல்லூர் ஆறாங்கல்திட்டு பகுதியில் உள்ள தனியார் பார்சல் அலுவலகம், கிடங்கு\n🔍 ஒவ்வொரு பார்சலையும் பிரித்துப் பார்த்து போதைப் பொருள் உள்ளதா என சோதிக்கப்பட்டது.\nℹ️ மக்கள் கவனத்திற்கு: சந்தேகப்படும்படியான பார்சல்கள் வந்தால் உடனடியாகப் போலீசுக்குத் தகவல் தெரிவிக்க வேண்டும்.\n\nSalem Mallur parcel office drug search with sniffer dog | Salem news\n📍 மல்லூர், சேலம் மாவட்டம்\n\nஇதுபோன்ற செய்திகளை Share செய்யுங்கள்.\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
-   "prompts": "A police sub-inspector in khaki uniform and a dog handler stand with a sniffer dog beside a stacked pile of brown cardboard parcels inside a private courier office in Mallur police limits near Salem, Tamil Nadu. The dog, a black-and-tan Labrador-type breed with a leather lead, sniffs at the parcel boxes on a concrete floor while a parcel office staff member in a plain shirt watches from a short distance. Behind them, shelves hold more packed cartons and a few metal racks, and a roll-up shutter stands half open to a daylight street. The room is a plain functional warehouse with a tiled or concrete floor, fluorescent tube lights on the ceiling and a white wall. It is a Saturday afternoon with soft daylight from the entrance. Camera: eye level, 35 mm, wide enough to show the office and the officers. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a police officer's gloved hands opening a brown cardboard parcel on a wooden table in a private courier office near Salem, Tamil Nadu. Inside the box lie folded packets and sealed plastic bags, and the officer carefully lifts the flap with a pair of latex gloves. A khaki uniform sleeve and a black belt are visible at the edge of the frame, with a metal rack of stacked parcels blurred in the background. The light is from overhead tube lamps with a daylight window at one side. Shot at eye level, 35 mm, shallow depth of field so the parcels stay sharp while the background softens. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/12/பாா்சல்-அலுவலகங்களில்-மோப்ப-நாய்-உதவியுடன்-தீவிர-சோதனை",
-   "published": "2026-12-13T02:12:27+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "reel_script": "பாட்னா - எர்ணாகுளம் விரைவு ரயிலில் 10 கிலோ கஞ்சா பறிமுதல் செய்யப்பட்டது. போதைப் பொருள் தடுப்புப் பிரிவு போலீசார் சனிக்கிழமை இந்தச் சோதனையை நடத்தினர். ரயில்வே போலீசாருடன் இணைந்து இந்தச் சோதனை நடைபெற்றது. காட்பாடி - சேலம் இடையே நடந்த சோதனையின்போது, ரயிலின் பின்புற பொதுப் பெட்டியில் கழிவறை அருகே கேட்பாரற்று கிடந்த 10 கிலோ கஞ்சா கண்டுபிடிக்கப்பட்டது. சக பயணிகளிடம் தனிப்படையினர் விசாரணை நடத்தினர். ஆனால் பையை எடுத்து வந்தது யார் என்று தெரியவில்லை. பின்னர் கஞ்சா சேலம் ரயில்வே காவல் நிலையத்தில் ஒப்படைக்கப்பட்டது. ரயில்களில் கஞ்சா கடத்தலைத் தடுக்க சோதனைகள் நடைபெறுகின்றன. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 பாட்னா - எர்ணாகுளம் ரயிலில் 10 கிலோ கஞ்சா பறிமுதல்\n\n📰 முழு விவரம்:\nபாட்னா - எர்ணாகுளம் விரைவு ரயிலில் 10 கிலோ கஞ்சாவை போதைப் பொருள் தடுப்புப் பிரிவு போலீசார் சனிக்கிழமை பறிமுதல் செய்தனர். ரயில்வே போலீசாருடன் இணைந்து நடத்தப்பட்ட சோதனையில், காட்பாடி - சேலம் இடையே ரயிலின் பின்புற பொதுப் பெட்டியில் கழிவறை அருகே கேட்பாரற்றுக் கிடந்த 10 கிலோ கஞ்சா கண்டுபிடிக்கப்பட்டது. சக பயணிகளிடம் தனிப்படையினர் விசாரணை நடத்தியும், பையை எடுத்து வந்தது யார் என தெரியவில்லை. கஞ்சா சேலம் ரயில்வே காவல் நிலையத்தில் ஒப்படைக்கப்பட்டது.\n📍 இடம்: காட்பாடி - சேலம் இடையே ரயில்\n🗓️ நாள்: சனிக்கிழமை\n👮 நடவடிக்கை: கஞ்சா சேலம் ரயில்வே காவல் நிலையத்தில் ஒப்படைக்கப்பட்டது\nரயில்களில் கஞ்சா கடத்துவதைத் தடுக்கும் வகையில் சோதனைகள் நடைபெறுகின்றன.\n\nPatna-Ernakulam train 10 kg ganja seized | Salem news\n📍 சேலம் மாவட்டம் | 13 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
+   "prompts": "A Tamil Nadu anti-narcotics police officer in khaki, with railway police, stands beside a bag of seized ganja inside the rear general coach of the Patna-Ernakulam express train near the toilet area, passengers seated in the background. The coach is a worn Indian railway general compartment with metal seats and a narrow aisle, with daylight coming through the windows. Several officers in khaki uniform look over the unclaimed bag while a few passengers in plain clothes sit at a distance, seen from behind. The bag is a large dark sack, with ten kilograms of cannabis packets visible inside it. The scene is shot at eye level, 35 mm, wide enough to show the full coach and the officers. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a large dark cloth bag of seized ganja, around 10 kg, lying on the floor of an Indian railway general coach beside a toilet door, with the grey metal floor and a worn steel handrail visible. Packets of dried green cannabis spill slightly from the open mouth of the bag, under the light from the coach window. A police boot in khaki trousers is at the edge of the frame, and the blurred back of a passenger sits further away. The photo is taken from slightly high, 35 mm, focused on the bag and the cannabis. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/12/பாட்னா-எா்ணாகுளம்-விரைவு-ரயிலில்-10-கிலோ-கஞ்சா-பறிமுதல்",
+   "published": "2026-12-13T02:10:57+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'காட்பாடி - சேலம் இடையே', e.g. 'காட்பாடி - சேலம் இடையே: ...' or 'காட்பாடி - சேலம் இடையே-இல் ...' - viewers share news of their own area",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261213/d0b4608cc532add2.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261213/64541bf975789160.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261213/b96494247e1c6ae0.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261213/c815da9d11083ae1.jpg#ai"
    ]
   },
   {
-   "tamil_headline": "ஆத்தூர்: மாணவி வன்கொடுமை வழக்கில் 3 வாலிபர்கள் கைது",
-   "english_headline": "Three youths arrested in Attur for sexually assaulting a 15-year-old girl",
+   "tamil_headline": "சேலத்தில் சந்துக்கடை நடத்திய 3 பேர் கைது: 110 மதுபாட்டில்கள் பறிமுதல்",
+   "english_headline": "Three arrested for illegal liquor sales in Salem, Annadanapatti and Thalaivasal; 110 bottles seized",
    "category": "Crime & Safety",
-   "location": "Attur, Salem district",
-   "importance": "High",
+   "location": "Kondalampatti, Salem city; Annadanapatti; Tharamangalam; Thalaivasal, Salem district",
+   "importance": "Medium",
    "scope": "local",
    "post_to": "Salem 360",
    "slides_spec": {
     "v": 3,
-    "cat": "குற்றம் & பாதுகாப்பு",
-    "loc": "ஆத்தூர்",
-    "hl1": "ஆத்தூரில் மாணவி வன்கொடுமை: 3 பேர் கைது",
-    "hl2": "போக்சோ வழக்கில் கைது",
+    "cat": "மதுபான வேட்டை",
+    "loc": "கொண்டலாம்பட்டி, சேலம்",
+    "hl1": "கொண்டலாம்பட்டியில் சந்துக்கடை கைது",
+    "hl2": "75 பாட்டில்கள் பறிமுதல்",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "சிவதாபுரம் சோதனை",
       "lines": [
-       "தலைவாசலைச் சேர்ந்த 15 வயது மாணவி",
-       "மூன்று பேரால் கூட்டு பாலியல் வன்கொடுமைக்கு ஆளானார்",
-       "ஒரே நாளில் இந்தச் சம்பவம் நடந்ததாக போலீசார் தெரிவித்தனர்"
+       "கொண்டலாம்பட்டி போலீசார் ரோந்துப் பணியில் ஈடுபட்டனர்",
+       "சிவதாபுரம், முத்து நாயக்கர் காலனியில் சந்துக்கடை நடத்திய",
+       "டாஸ்மாக் கடையில் வாங்கிய <b>75 மதுபாட்டில்கள்</b> பறிமுதல்"
       ]
      },
      {
-      "title": "குற்றவாளிகள் யார்?",
+      "title": "அன்னதானப்பட்டி",
       "lines": [
-       "சர்வேஸ்வரன், பாலிடெக்னிக் மாணவர்",
-       "16 வயது பாலிடெக்னிக் மாணவர்",
-       "17 வயது அரசு கல்லூரி முதலாமாண்டு மாணவர்"
+       "அன்னதானப்பட்டி, தாகூர் தெருவில் வீட்டருகே மது விற்ற",
+       "<b>25 பாட்டில்கள்</b> பறிமுதல்"
       ]
      },
      {
-      "title": "நடவடிக்கை",
+      "title": "பவளத்தானூர்",
       "lines": [
-       "ஆத்தூர் மகளிர் போலீசார் போக்சோ வழக்குப் பதிவு செய்தனர்",
-       "மூவரையும் நேற்று கைது செய்தனர்",
-       "கனிமொழி, அன்புமணி ஆகியோர் கடும் கண்டனம்"
+       "பவளத்தானூரில் மது விற்ற <b>லட்சுமி, 65</b> கைது",
+       "<b>10 பாட்டில்கள்</b> பறிமுதல், பின்னர் ஜாமினில் விடுவிப்பு"
+      ]
+     },
+     {
+      "title": "தலைவாசல் வீடியோ",
+      "lines": [
+       "வீட்டில் மது விற்ற வீடியோ பரவியதை அடுத்து விசாரணை",
+       "<b>மாலதி, 45</b> மீது <b>40 வழக்குகள்</b> உள்ளன",
+       "வீட்டுக்கு சீல் வைக்க கலெக்டருக்கு போலீசார் கடிதம்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "ஆத்தூரில் 15 வயது மாணவி கூட்டு பாலியல் வன்கொடுமைக்கு ஆளான சம்பவத்தில் மூவர் கைது செய்யப்பட்டனர். தலைவாசலைச் சேர்ந்த அந்த மாணவி பத்தாம் வகுப்பு படிக்கிறார். பாலிடெக்னிக் மாணவர் சர்வேஸ்வரன், பாலிடெக்னிக் மாணவர் மற்றும் அரசு கல்லூரி முதலாமாண்டு மாணவர் ஆகியோர் இந்தச் செயலில் ஈடுபட்டதாக போலீசார் தெரிவித்தனர். ஒரே நாளில் மூவரும் இந்தக் குற்றத்தைச் செய்ததாக போலீசார் கூறினர். ஆத்தூர் மகளிர் போலீசார் நேற்று முன்தினம் மூவர் மீதும் போக்சோ சட்டத்தில் வழக்குப் பதிவு செய்தனர். நேற்று சர்வேஸ்வரன் உட்பட மூவரையும் போலீசார் கைது செய்தனர். இந்தச் சம்பவத்துக்கு தி மு க நாடாளுமன்ற உறுப்பினர் கனிமொழி மற்றும் பா ம க தலைவர் அன்புமணி ஆகியோர் கடும் கண்டனம் தெரிவித்துள்ளனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 ஆத்தூரில் 15 வயது மாணவி கூட்டு வன்கொடுமை: 3 பேர் போக்சோவில் கைது\n\n📰 முழு விவரம்:\nதலைவாசலைச் சேர்ந்த 15 வயது மாணவி பத்தாம் வகுப்பு படிக்கிறார். ஒரே நாளில் சர்வேஸ்வரன், பாலிடெக்னிக் மாணவர், 16 வயது பாலிடெக்னிக் மாணவர், 17 வயது அரசு கல்லூரி முதலாமாண்டு மாணவர் ஆகிய மூவரும் அவரை பாலியல் வன்கொடுமை செய்ததாக போலீசார் தெரிவித்தனர். ஆத்தூர் மகளிர் போலீசார் மூவர் மீதும் போக்சோ சட்டத்தில் வழக்குப் பதிவு செய்து நேற்று கைது செய்தனர்.\n👮 நடவடிக்கை: மூவர் கைது; போக்சோ வழக்கு\n📞 இச்சம்பவத்துக்கு தி.மு.க. எம்.பி. கனிமொழி, பா.ம.க. தலைவர் அன்புமணி ஆகியோர் கடும் கண்டனம்.\n\nAttur girl gang-raped, 3 arrested under POCSO | Salem news\n📍 ஆத்தூர், சேலம் மாவட்டம் | 13 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Attur #SalemNews #சேலம்",
-   "prompts": "A pair of Tamil Nadu women police constables in khaki uniform walk a young man in a plain shirt toward a police vehicle on a busy street in Attur town, Salem district. Two other young men in casual shirts and trousers walk behind them with their heads lowered, their faces turned away from the camera. The street is lined with low concrete shops, a parked two-wheeler and an autorickshaw at the kerb, with a few bystanders standing at a distance. Daylight, mild overcast weather. Shot from behind and at a distance at eye level, 35 mm lens, wide enough to show the street and the police presence, all faces hidden or blurred so no one is identifiable. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a women's police station desk in Attur, with a thick case file folder, a pen and a stack of official forms on a wooden table, and a khaki police cap resting beside them. Behind the table, a blurred figure in khaki uniform sits at a distance, out of focus. The room has plain white walls, a tubelight and a metal almirah in the background. Daylight from a window at the side. Shot at slightly high eye level, 35 mm lens, shallow focus on the case file, the desk and paperwork sharp and everything else softened. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-news/student-raped-by-3-youths-arrested/4402101",
-   "published": "2026-12-13T06:37:10+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
+   "reel_script": "சேலம் மாவட்டத்தில் மூன்று பேர் சட்டவிரோத மது விற்பனையில் கைது செய்யப்பட்டனர். கொண்டலாம்பட்டி போலீசார் நேற்று ரோந்துப் பணியில் ஈடுபட்டனர். சிவதாபுரம், முத்து நாயக்கர் காலனியில் சந்துக்கடை நடத்திய ராமசாமி (65 வயது), கைது செய்யப்பட்டார். அவரிடமிருந்து 75 மதுபாட்டில்கள் பறிமுதல் செய்யப்பட்டன. அன்னதானப்பட்டி, தாகூர் தெருவில் மது விற்ற தனலட்சுமி, கைது செய்யப்பட்டார். அவரிடமிருந்து 25 பாட்டில்கள் பறிமுதல் செய்யப்பட்டன. தாரமங்கலம் போலீசார் பவளத்தானூரில் நடத்திய சோதனையில் லட்சுமி (65 வயது), கைது செய்யப்பட்டார். அவரிடமிருந்து 10 பாட்டில்கள் பறிமுதல் செய்யப்பட்டன. பின்னர் அவர் ஜாமினில் விடுவிக்கப்பட்டார். தலைவாசல், தேவியாக்குறிச்சியில் வீட்டில் மது விற்ற வீடியோ பரவியது. விசாரணையில் மாலதி, மீது 40 வழக்குகள் உள்ளன என்பது தெரியவந்தது. வீட்டுக்கு சீல் வைக்க கலெக்டருக்கு போலீசார் கடிதம் அனுப்பியுள்ளனர். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 கொண்டலாம்பட்டியில் சந்துக்கடை கைது: 75 மதுபாட்டில்கள் பறிமுதல்\n\n📰 முழு விவரம்:\nகொண்டலாம்பட்டி போலீசார் நேற்று ரோந்துப் பணியில் ஈடுபட்டனர். சிவதாபுரம், முத்து நாயக்கர் காலனியில் சந்துக்கடை நடத்திய சித்தானூர், தளவாய்பட்டியைச் சேர்ந்த ராமசாமி (65 வயது), கைது செய்யப்பட்டார். அவர் அரசு டாஸ்மாக் கடையில் மதுபாட்டில்களை மொத்தமாக வாங்கி கூடுதல் விலைக்கு விற்றது தெரியவந்தது. அவரிடமிருந்து 75 மதுபாட்டில்கள் பறிமுதல் செய்யப்பட்டன.\nஅன்னதானப்பட்டி, தாகூர் தெருவில் வீட்டருகே அரசு மதுபானங்களை விற்ற தனலட்சுமி, கைது செய்யப்பட்டார்; 25 பாட்டில்கள் பறிமுதல்.\nதாரமங்கலம் போலீசார் பவளத்தானூரில் நடத்திய ரோந்தில் லட்சுமி (65 வயது), மதுபாட்டில் விற்றது தெரியவந்தது; அவரிடமிருந்து 10 பாட்டில்கள் பறிமுதல் செய்யப்பட்டு, பின்னர் ஸ்டேஷன் ஜாமினில் விடுவிக்கப்பட்டார்.\nதலைவாசல், தேவியாக்குறிச்சியில் வீட்டில் மது விற்கும் வீடியோ பரவியதை அடுத்து விசாரணை நடத்தப்பட்டது. நாவலூரைச் சேர்ந்த மாலதி, மீது 40 வழக்குகள் உள்ளன. வாடகை வீட்டில் மது விற்றதால் வீட்டுக்கு சீல் வைக்க கலெக்டருக்கு போலீசார் கடிதம் அனுப்பியுள்ளனர். அவர் உடல்நலம் பாதிக்கப்பட்டுள்ளதால் கைது செய்ய முடியாத நிலை உள்ளதாக போலீசார் தெரிவித்தனர்.\n\nSalem liquor seizure 110 bottles arrested | Salem news\n📍 கொண்டலாம்பட்டி, சேலம் மாவட்டம் | 13 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
+   "prompts": "Police in khaki stand beside a seized heap of liquor bottles on a table outside a police station in Salem city, as a Tamil Nadu police jeep is parked nearby on a street. Around 110 government liquor bottles, stacked in open cardboard cases and loose on a plain table, are arranged in rows in bright daylight, with a few corrugated shutters and an old two-storey building behind the station gate. Two uniformed police officers stand a few steps back, seen from behind and slightly blurred, while a corporation worker and a two-wheeler are visible at the roadside. Eye-level camera, 35 mm lens, wide enough to show the police jeep, the station gate and the table of seized bottles, daylight, no readable text or labels on the bottles. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a row of seized liquor bottles stacked in open cardboard cases on a plain wooden table, with a khaki police sleeve and cap edge visible at the left frame. Behind the table, a narrow residential lane in a Tamil Nadu colony shows a plain house doorway and a stone step, with a two-wheeler parked at the edge. Bright daylight, shallow depth of field, 35 mm lens, camera at table height, no readable text, numbers or brand names on any bottle or box. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/liquor-seized-backup-for-merchants/4401872",
+   "published": "2026-12-13T01:06:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script leaves out the headline's key number(s) 110 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead; numbers not found in the article: 110",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261213/49288fe5583464db.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261213/d5da4c4438d69ee5.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "சேலம் மாநகராட்சியில் டெங்கு தடுப்பு முகாம்: மழைநீர் தேங்கக்கூடாது",
+   "english_headline": "Salem Corporation one-week dengue prevention camp runs 9 to 15 December; officer urges no rainwater stagnation",
+   "category": "Health",
+   "location": "Salem Corporation, Salem district",
+   "importance": "High",
+   "scope": "district",
+   "post_to": "Salem 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "டெங்கு தடுப்பு",
+    "loc": "சேலம் மாநகராட்சி",
+    "hl1": "சேலம் மாநகராட்சியில் டெங்கு முகாம்",
+    "hl2": "டிசம்பர் 15 வரை நடக்கும்",
+    "slides": [
+     {
+      "title": "எப்போது?",
+      "lines": [
+       "சேலம் மாவட்டத்தில் <b>டிசம்பர் 9</b> முதல் <b>15</b> வரை",
+       "ஒரு வார கால சிறப்பு டெங்கு தடுப்பு முகாம்",
+       "நடந்து வருகிறது"
+      ]
+     },
+     {
+      "title": "என்ன பணி?",
+      "lines": [
+       "60 வார்டுகளிலும் <b>700</b> களப்பணியாளர்கள் வீடுகள்தோறும்",
+       "கொசுப்புழு ஒழிப்பு, அபேட் மருந்து கலத்தல்",
+       "தேவையற்ற பொருட்கள் அகற்றம்"
+      ]
+     },
+     {
+      "title": "கொசு மருந்து",
+      "lines": [
+       "<b>4</b> வாகனங்கள், <b>22</b> கையடக்க இயந்திரங்கள் மூலம் தினமும் அடிப்பு",
+       "கொசுப்புழு உற்பத்தி இடங்களுக்கு நோட்டீஸ்",
+       "ரெட்டியூர், பழைய சூரமங்கலம் பகுதிகளிலும் பணி"
+      ]
+     },
+     {
+      "title": "அதிகாரி அறிவுரை",
+      "lines": [
+       "பொது சுகாதாரத்துறை கூடுதல் இயக்குனர் தேவபார்த்தசாரதி ஆய்வு",
+       "வீடு, சுற்றுப்புறங்களில் மழைநீர் தேங்காமல் பார்க்க அறிவுரை",
+       "வீட்டை தூய்மையாக வைத்திருங்கள்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "சேலம் மாநகராட்சியில் டிசம்பர் 15ஆம் தேதி வரை டெங்கு தடுப்பு முகாம் நடந்து வருகிறது. டிசம்பர் 9ஆம் தேதி தொடங்கிய இந்த ஒரு வார கால சிறப்பு முகாமில் 60 வார்டுகளிலும் 700 களப்பணியாளர்கள் வீடுகள்தோறும் சென்று பணியாற்றுகின்றனர். அவர்கள் கொசுப்புழு ஒழிப்பு, அபேட் மருந்து கலத்தல் மற்றும் தேவையற்ற பொருட்களை அகற்றும் பணிகளில் ஈடுபட்டுள்ளனர். 4 வாகனங்கள், 22 கையடக்க இயந்திரங்கள் மூலம் தினமும் கொசு மருந்து அடிக்கப்படுகிறது. கொசுப்புழு உற்பத்தி கண்டறியப்படும் இடங்களுக்கு நோட்டீஸ் வழங்கப்படுகிறது. ரெட்டியூர், பழைய சூரமங்கலம் நகர்புற ஆரம்ப சுகாதார நிலையங்கள் மற்றும் 3, 21ஆவது வார்டுகளில் டெங்கு ஒழிப்புப் பணிகளை பொது சுகாதாரத்துறை கூடுதல் இயக்குனர் தேவபார்த்தசாரதி ஆய்வு செய்தார். வீடு மற்றும் சுற்றுப்புறங்களில் மழைநீர் தேங்காமல் தூய்மையாக வைத்துக்கொள்ள அவர் மக்களுக்கு அறிவுறுத்தினார். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🦟 சேலம் மாநகராட்சியில் டெங்கு தடுப்பு முகாம்: மழைநீர் தேங்கக்கூடாது\n\n📰 முழு விவரம்:\nசேலம் மாவட்டத்தில் டிசம்பர் 9 முதல் 15 வரை ஒரு வார கால சிறப்பு டெங்கு தடுப்பு முகாம் நடந்து வருகிறது. மாநகராட்சியின் 60 வார்டுகளிலும் 700 களப்பணியாளர்கள் வீடுகள்தோறும் சென்று கொசுப்புழு ஒழிப்பு, அபேட் மருந்து கலத்தல், தேவையற்ற பொருட்களை அகற்றும் பணிகளில் ஈடுபட்டுள்ளனர். 4 வாகனங்கள், 22 கையடக்க இயந்திரங்கள் மூலம் தினமும் கொசு மருந்து அடிக்கப்படுகிறது. கொசுப்புழு உற்பத்தி கண்டறியப்படும் இடங்களுக்கு நோட்டீஸ் வழங்கப்படுகிறது.\nரெட்டியூர், பழைய சூரமங்கலம் நகர்புற ஆரம்ப சுகாதார நிலையங்கள், 3, 21ஆவது வார்டு பகுதிகளில் நடக்கும் பணிகளை பொது சுகாதாரத்துறை கூடுதல் இயக்குனர் தேவபார்த்தசாரதி ஆய்வு செய்தார். வீடு, சுற்றுப்புறங்களில் மழைநீர் தேங்காமல் தூய்மையாக வைத்துக்கொள்ள மக்களுக்கு அறிவுறுத்தினார்.\n🗓️ நாள்: டிசம்பர் 9 முதல் 15 வரை\n👥 பணியாளர்கள்: 700 களப்பணியாளர்கள்\nℹ️ மக்கள் கவனத்திற்கு: வீடு, சுற்றுப்புறங்களில் மழைநீர் தேங்காமல் பார்த்துக்கொள்ளுங்கள்.\n\nSalem Corporation dengue prevention camp | Salem news\n📍 சேலம் மாநகராட்சி, சேலம் மாவட்டம் | 13 டிசம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம்",
+   "prompts": "A Salem Corporation field worker in a white uniform and cap sprays anti-mosquito fogging from a handheld machine in a narrow residential lane of Salem city, while a green corporation fogging vehicle idles at the lane's end. The lane has small concrete houses with tiled roofs, water pots and plastic buckets lined along the walls, and a cement drain running beside the road. Two residents stand in their doorways at a distance, seen from behind, and a health officer in a light shirt walks ahead with a clipboard. Daylight, a clear morning sky, camera at eye level, 35 mm, wide enough to show the whole lane and houses. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a plastic bucket and an open cement water tank on the terrace of a Salem house, with a small field worker's hand pouring a measured dose of white Abate larvicide powder into the water, and a discarded tyre and broken pot lying nearby on the floor. Behind them, a blurred corporation worker in a white uniform stands next to a handheld fogging machine. Daylight, neutral background of cement walls, camera slightly high, 35 mm, shallow depth of field to keep the water and larvicide sharp. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/additional-director-advises-not-to-let-rainwater-stagnate/4401860",
+   "published": "2026-12-13T00:58:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has numbers without their meaning (3); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261213/924391372b9d547b.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261213/2964998cb4df97cd.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "பனமரத்துப்பட்டியில் மோட்டார் மூலம் குடிநீர் எடுத்தால் பறிமுதல்",
-   "english_headline": "Motor-based drinking water theft in Panamarathupatti town panchayat to face seizure and disconnection",
-   "category": "Civic Issues",
-   "location": "Panamarathupatti town panchayat, Namakkal district",
-   "importance": "High",
-   "scope": "local",
-   "post_to": "Salem 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "குடிநீர் எச்சரிக்கை",
-    "loc": "பனமரத்துப்பட்டி",
-    "hl1": "பனமரத்துப்பட்டியில் பறிமுதல் எச்சரிக்கை",
-    "hl2": "குடிநீர் இணைப்பும்",
-    "slides": [
-     {
-      "title": "என்ன எச்சரிக்கை?",
-      "lines": [
-       "மோட்டார் மூலம் குடிநீர் எடுக்கக்கூடாது",
-       "குடிநீரை உறிஞ்ச பயன்படுத்தும் மோட்டார் பறிமுதல்",
-       "குடிநீர் இணைப்பும் துண்டிக்கப்படும்"
-      ]
-     },
-     {
-      "title": "எங்கே?",
-      "lines": [
-       "பனமரத்துப்பட்டி டவுன் பஞ்சாயத்து",
-       "15 வார்டுகளில் <b>1,400</b>க்கும் மேற்பட்ட இணைப்புகள்",
-       "பல இடங்களில் புகார் எழுந்துள்ளது"
-      ]
-     },
-     {
-      "title": "சோதனை எப்போது?",
-      "lines": [
-       "தினமும் குடிநீர் வினியோகிக்கும் நேரத்தில் சோதனை",
-       "வார்டு வாரியாக பணியாளர்கள் ஈடுபடுகின்றனர்",
-       "டவுன் பஞ்சாயத்து நிர்வாகம் எச்சரிக்கை"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "பனமரத்துப்பட்டி டவுன் பஞ்சாயத்தில் மோட்டார் மூலம் குடிநீர் எடுத்தால் பறிமுதல் செய்யப்படும். குடிநீரை உறிஞ்ச பயன்படுத்தும் மோட்டார் பறிமுதல் செய்யப்படும் என டவுன் பஞ்சாயத்து நிர்வாகம் எச்சரித்துள்ளது. குடிநீர் இணைப்பும் துண்டிக்கப்படும். பனமரத்துப்பட்டி டவுன் பஞ்சாயத்தில் 15 வார்டுகளில் 1,400க்கும் மேற்பட்ட வீட்டு குடிநீர் இணைப்புகள் உள்ளன. பல இடங்களில் மோட்டார் வைத்து குடிநீர் எடுத்து பிற பயன்பாட்டுக்குப் பயன்படுத்தப்படுவதாகப் புகார் எழுந்துள்ளது. தினமும் குடிநீர் வினியோகிக்கும் நேரத்தில் டவுன் பஞ்சாயத்து பணியாளர்கள் வார்டு வாரியாகச் சோதனையில் ஈடுபட்டு வருகின்றனர். பொதுமக்கள் இதற்கு ஒத்துழைக்க வேண்டும். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚰 பனமரத்துப்பட்டியில் மோட்டார் மூலம் குடிநீர் எடுத்தால் பறிமுதல்\n\n📰 முழு விவரம்:\nபனமரத்துப்பட்டி டவுன் பஞ்சாயத்தில் 15 வார்டுகளில் 1,400க்கும் மேற்பட்ட வீட்டு குடிநீர் இணைப்புகள் உள்ளன. பல இடங்களில் மோட்டார் வைத்து குடிநீர் எடுத்து பிற பயன்பாட்டுக்குப் பயன்படுத்துவதாகப் புகார் எழுந்துள்ளது.\nஇதையடுத்து, மோட்டார் மூலம் குடிநீர் எடுக்கக்கூடாது என டவுன் பஞ்சாயத்து நிர்வாகம் எச்சரித்துள்ளது. குடிநீரை உறிஞ்ச பயன்படுத்தப்படும் மோட்டார் பறிமுதல் செய்யப்படும். குடிநீர் இணைப்பும் துண்டிக்கப்படும்.\n🔍 தினமும் குடிநீர் வினியோகிக்கும் நேரத்தில், பணியாளர்கள் வார்டு வாரியாக சோதனையில் ஈடுபடுகின்றனர்.\n\nWater motor seizure warning, Panamarathupatti | Salem news\n📍 பனமரத்துப்பட்டி, நாமக்கல் மாவட்டம் | 13 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Panamarathupatti #குடிநீர் #SalemNews",
-   "prompts": "A pair of town panchayat workers in plain shirts and lungis inspects a residential street in Panamarathupatti town panchayat during the daily drinking water supply hour, seen from behind at a distance. One worker crouches beside a house's water pipe connection near the compound wall, where a black electric motor pump is fixed onto the pipe, while the other stands beside him holding a notebook. The street has low tiled-roof houses, concrete compound walls, plastic water pots placed on the roadside, and a few residents standing at their gates watching from a distance. It is bright daylight with soft natural light and a clear sky. Shot at eye level, 35 mm lens, wide enough to show the street and the houses on both sides. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a black electric motor pump fixed onto a household drinking water pipe connection at the base of a house compound wall in a residential street of Panamarathupatti town panchayat. The grey PVC pipe runs from the ground into the motor, with a tap and a plastic water pot nearby on a concrete floor. A pair of worn rubber slippers and a corner of a khaki-shirted panchayat worker's arm are visible at the edge of the frame, the worker seen from behind and out of focus. Daylight, soft shadows, dusty ground. Shot slightly high, 50 mm lens, showing the motor and pipe clearly as the detail that tells the story. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/motor-seized-down-punch-warning/4401873",
-   "published": "2026-12-13T01:07:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261213/f4db27a2386e6d11.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261213/bc173f029b47a02c.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261213/f2dd0dc56498a0db.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261213/2c010b7591a7c719.jpg#ai"
    ]
   }
  ]
