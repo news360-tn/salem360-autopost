@@ -1,2 +1,102 @@
-22:27:12 hold lifted: RN-2 - not grounded: location 'பகுதிகள்' is not in the article - the location IS in the article (checked again)
-22:27:12 0 held news to fix: []
+12:23:13 hold lifted: RN-2 - not grounded: location 'பகுதிகள்' is not in the article - the location IS in the article (checked again)
+12:23:13 2 held news to fix: ['RN-737', 'RN-735']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  slides_spec line 'தகவல் கிடைத்தால் போலீசுக்கு தெரிவியுங்கள்' (tell police if you get information) is an invented call-to-action not in the article
+  reel_script says the police inspector's order (உத்தரவின்பேரில்) led the search, but the article only says the inspector received the information, not that he ordered the search
+  reel_script says 'சசிகுமார் நபர் இதில் ஈடுபட்டார்' which is a vague/ungrammatical phrasing mixing the name with the generic word 'நபர்' (person), creating unclear meaning
+  slides_spec 'என்ன நடந்தது' line says 'மேட்டூர் கூலி லைன் பகுதியில் ஒருவர் கைது' without the name, and 'அவற்றை வீட்டில் வைத்து விற்றதாக புகார்' describes a complaint, which the article does not mention (the article describes information received, not a complaint)
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: slides_spec line 'தகவல் கிடைத்தால் போலீசுக்கு தெரிவியுங்கள்' (tell police if you get information) is an invented call-to-action not in the article
+  fact-check: reel_script says the police inspector's order (உத்தரவின்பேரில்) led the search, but the article only says the inspector received the information, not that he ordered the search
+  fact-check: reel_script says 'சசிகுமார் நபர் இதில் ஈடுபட்டார்' which is a vague/ungrammatical phrasing mixing the name with the generic word 'நபர்' (person), creating unclear meaning
+  fact-check: slides_spec 'என்ன நடந்தது' line says 'மேட்டூர் கூலி லைன் பகுதியில் ஒருவர் கைது' without the name, and 'அவற்றை வீட்டில் வைத்து விற்றதாக புகார்' describes a complaint, which the article does not mention (the article describes information received, not a complaint)
+hl1 shortened at a natural break: 'மேட்டூரில் மதுபாட்டில் பதுக்கி விற்றவர் கைது' -> 'மேட்டூரில் மதுபாட்டில் விற்றவர் கைது'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+
+12:23:40 RN-737 FIXED - posts with the corrected text: மேட்டூரில் மதுபாட்டில் பதுக்கி விற்றவர் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  stray Tamil sign 'ா' after 'ு' in «துாத்த»
+  stray Tamil sign 'ா' after 'ு' in «து. துாத்த»
+  stray Tamil sign 'ா' after 'ு' in «ர். துாத்த»
+  stray Tamil sign 'ா' after 'ு' in «ம்:
+துாத்த»
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The reel_script says the Mettur problem was also caused by 'பாய்லர் டியூப் பஞ்சர்' (boiler tube puncture); the article does not state a cause for the Mettur outage.
+  The slides_spec hl2 headline and the 'காரணம் என்ன?' slide state that the boiler tube puncture caused the problem, including the Mettur problem; the article gives this cause only for the Thoothukudi unit.
+  The reel_script says 'இங்கு தலா 500 மெகாவாட் திறன் கொண்ட இரு அலகுகள் உள்ளன' and the slides say each unit has 500 MW, which is consistent, but the slide 'எங்கே பாதிப்பு?' places the Thoothukudi NTPL plant 'இரண்டாவது' unit without the 'அலகில்' context, a minor ambiguity; more importantly the slide 'தமிழகத்திற்கு' has an unclosed <b> tag with the number 410 lacking its unit (மெகாவாட்).
+  The caption's first line and headline mix two facts into one: 'பாய்லர் டியூப் பஞ்சர் காரணம்' is presented as the cause of the Mettur outage, which the article does not support.
+  The reel_script and slides say Mettur's 600 MW unit outage began 'நேற்று அதிகாலை', which matches the article, but the reel_script also says 'தூத்துக்குடி மாவட்டத்திலும் இதே பிரச்னையால்' attributing both outages to the same cause, which is an unsupported linkage.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The reel_script says the Mettur problem was also caused by 'பாய்லர் டியூப் பஞ்சர்' (boiler tube puncture); the article does not state a cause for the Mettur outage.
+  fact-check: The slides_spec hl2 headline and the 'காரணம் என்ன?' slide state that the boiler tube puncture caused the problem, including the Mettur problem; the article gives this cause only for the Thoothukudi unit.
+  fact-check: The reel_script says 'இங்கு தலா 500 மெகாவாட் திறன் கொண்ட இரு அலகுகள் உள்ளன' and the slides say each unit has 500 MW, which is consistent, but the slide 'எங்கே பாதிப்பு?' places the Thoothukudi NTPL plant 'இரண்டாவது' unit without the 'அலகில்' context, a minor ambiguity; more importantly the slide 'தமிழகத்திற்கு' has an unclosed <b> tag with the number 410 lacking its unit (மெகாவாட்).
+  fact-check: The caption's first line and headline mix two facts into one: 'பாய்லர் டியூப் பஞ்சர் காரணம்' is presented as the cause of the Mettur outage, which the article does not support.
+  fact-check: The reel_script and slides say Mettur's 600 MW unit outage began 'நேற்று அதிகாலை', which matches the article, but the reel_script also says 'தூத்துக்குடி மாவட்டத்திலும் இதே பிரச்னையால்' attributing both outages to the same cause, which is an unsupported linkage.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  reel_script says the Thoothukudi NTPL unit's production was affected 'இங்கு' / in this plant 410 MW is allocated and units are 'இரு அலகுகள்' — the article says 410 MW is allocated to Tamil Nadu daily, which the draft states but the cause ('பாய்லர் டியூப் பஞ்சர்', boiler tube puncture) is missing from reel_script
+  reel_script and slides_spec describe the Thoothukudi plant as a 'second unit' problem but the slides_spec 'எப்போது?' slide and caption omit that the Mettur 600 MW unit and NTPL second unit are both affected by the same boiler tube puncture issue, so the cause is missing
+  caption and slides_spec label the Mettur unit as '600 மெகாவாட் அலகில்' while the Thoothukudi plant units are described as 'தலா 500 மெகாவாட்', but the reel_script mixes these two plants' facts in consecutive sentences without clearly separating them, making the sentence about the second unit ambiguous
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: reel_script says the Thoothukudi NTPL unit's production was affected 'இங்கு' / in this plant 410 MW is allocated and units are 'இரு அலகுகள்' — the article says 410 MW is allocated to Tamil Nadu daily, which the draft states but the cause ('பாய்லர் டியூப் பஞ்சர்', boiler tube puncture) is missing from reel_script
+  fact-check: reel_script and slides_spec describe the Thoothukudi plant as a 'second unit' problem but the slides_spec 'எப்போது?' slide and caption omit that the Mettur 600 MW unit and NTPL second unit are both affected by the same boiler tube puncture issue, so the cause is missing
+  fact-check: caption and slides_spec label the Mettur unit as '600 மெகாவாட் அலகில்' while the Thoothukudi plant units are described as 'தலா 500 மெகாவாட்', but the reel_script mixes these two plants' facts in consecutive sentences without clearly separating them, making the sentence about the second unit ambiguous
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+
+12:24:09 RN-735 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - fact-check: reel_script says the Thoothukudi NTPL unit's production was affected 'இங்கு' / in this plant 410 MW is allocated and units are 'இரு அலகுகள்' — the a
