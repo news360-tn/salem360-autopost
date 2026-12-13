@@ -1,4 +1,4 @@
-writing [N]: மேட்டூர் அணைக்கு நீர்வரத்து 482 கன அடியாக சரிவு
+writing [N]: கொளத்தூரில் மானை வேட்டையாடிய சிறுத்தை!
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -6,18 +6,17 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-writing [N]: பேன் மருந்து சாப்பிட்டதில் மேலும் ஒரு சிறுமி பலி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+writing [N]: சாலையில் ஓடும் கழிவுநீர்
+writing [N]: சீரமைக்கப்படாத சாலை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -27,93 +26,172 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message"
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 52 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('சாலையில் ஓடும் கழிவுநீர்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
+ok gemini/gemini-3-flash-preview (16s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  caption needs 5 hashtags (Instagram max), has 6
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 3 problems
-  slides_spec slide 3 title 'பாசனத்துக்குத்' is an incomplete/ungrammatical word with no clear meaning
-  slides_spec slide 3 line 'விவசாயிகள் பாசனத்துக்குத் தண்ணீர் பெறுகின்றனர்' (farmers receive irrigation water) is an invented detail not stated in the article
-  slides_spec slide 1 line 'கர்நாடக காவிரி நீர்ப்பிடிப்பு மழையைப் பொறுத்து நீர்வரத்து' is an ungrammatical fragment with no clear verb and mixes two causes (rain and dam releases) into one line, dropping the dam releases mentioned in the article
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: slides_spec slide 3 title 'பாசனத்துக்குத்' is an incomplete/ungrammatical word with no clear meaning
-  fact-check: slides_spec slide 3 line 'விவசாயிகள் பாசனத்துக்குத் தண்ணீர் பெறுகின்றனர்' (farmers receive irrigation water) is an invented detail not stated in the article
-  fact-check: slides_spec slide 1 line 'கர்நாடக காவிரி நீர்ப்பிடிப்பு மழையைப் பொறுத்து நீர்வரத்து' is an ungrammatical fragment with no clear verb and mixes two causes (rain and dam releases) into one line, dropping the dam releases mentioned in the article
+  The reel_script says the roads in Salemthampatti are unrepaired, and the article says the roads are in Meenvayan Road / Kallarkadu area under Salemthampatti and Thalavaipatti panchayats; the reel_script's first sentence says Salemthampatti generally, which is acceptable, but the caption's 'Salemthampatti road unrepaired 12 years' footer line is an English summary not present in the article (minor), and the slides_spec 'hl1' headline is fine.
+  The reel_script says the roads are 'குண்டும் குழியுமாக' and that people complained 'பலமுறை' but the article states complaints were made 'பலமுறை' while the caption/reel describe rain standing water; this matches the article, so no issue there.
+  The reel_script's first sentence states all roads in Salemthampatti have been unrepaired for 12 years, while the article says the roads of the Meenvayan Road / Kallarkadu area have been unrepaired for 12 years; this generalizes the scope of the claim beyond the article.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script says the roads in Salemthampatti are unrepaired, and the article says the roads are in Meenvayan Road / Kallarkadu area under Salemthampatti and Thalavaipatti panchayats; the reel_script's first sentence says Salemthampatti generally, which is acceptable, but the caption's 'Salemthampatti road unrepaired 12 years' footer line is an English summary not present in the article (minor), and the slides_spec 'hl1' headline is fine.
+  fact-check: The reel_script says the roads are 'குண்டும் குழியுமாக' and that people complained 'பலமுறை' but the article states complaints were made 'பலமுறை' while the caption/reel describe rain standing water; this matches the article, so no issue there.
+  fact-check: The reel_script's first sentence states all roads in Salemthampatti have been unrepaired for 12 years, while the article says the roads of the Meenvayan Road / Kallarkadu area have been unrepaired for 12 years; this generalizes the scope of the claim beyond the article.
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  missing key: english_headline
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
-
-viral: caption - சேலம் மாவட்டத்தில்... 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
 free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 55 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'சேலத்தாம்பட்டியில் 12 ஆண்டுகளாக சாலை சீரமைக்கப்படவில்லை' -> 'சேலத்தாம்பட்டியில் 12 ஆண்டுகளாக சாலை'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: caption - மேட்டூர் அணைக்கு நீர்வரத்து 482 கன அடியாகச் சரிவு
+viral: caption - சேலத்தாம்பட்டியில் 12 ஆண்டுகளாக சீரமைக்கப்படாத சாலை: மக்கள் கடும் அவதி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 43 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 43 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for ''
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-2039","first":"RN-752"}
-posting job started at once
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The reel_script says the leopard hunted the deer in the garden 'at Palamalai foothills' but the article says the hunt was at the Chinnamangan (70) estate; the owner's age is not an issue, but the reel_script omits that the leopard was at the estate of Chinnamangan, an important fact.
+  The caption states 'சின்னமங்கான் (70 வயது)' — the article gives the age 70 for Chinnamangan, which matches, so no error there; however the reel_script wording 'பாலமலை அடிவாரத்தில் உள்ள தோட்டத்தில்' with no owner named is a missing detail rather than an error.
+  The slides_spec and reel_script say the forest team is only 'investigating', while the article says the forest department is taking action to trap the leopard with cages; the reel_script does not mention that the Mettur forest range officer Sengottaiyan leads the operation (minor omission).
+  The slides_spec line 'விவசாயிகள் ஆடு, மாடு, கோழிகளை பாதுகாக்க வேண்டும்' is an advisory added by the draft that is not stated in the article.
+  The caption's 'ℹ️ கிராம மக்கள் கவனமாக இருங்கள்; கால்நடைகளை பாதுகாப்பாக வையுங்கள்.' is an invented public advisory not in the article.
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The reel_script says the leopard hunted the deer in the garden 'at Palamalai foothills' but the article says the hunt was at the Chinnamangan (70) estate; the owner's age is not an issue, but the reel_script omits that the leopard was at the estate of Chinnamangan, an important fact.
+  fact-check: The caption states 'சின்னமங்கான் (70 வயது)' — the article gives the age 70 for Chinnamangan, which matches, so no error there; however the reel_script wording 'பாலமலை அடிவாரத்தில் உள்ள தோட்டத்தில்' with no owner named is a missing detail rather than an error.
+  fact-check: The slides_spec and reel_script say the forest team is only 'investigating', while the article says the forest department is taking action to trap the leopard with cages; the reel_script does not mention that the Mettur forest range officer Sengottaiyan leads the operation (minor omission).
+  fact-check: The slides_spec line 'விவசாயிகள் ஆடு, மாடு, கோழிகளை பாதுகாக்க வேண்டும்' is an advisory added by the draft that is not stated in the article.
+  fact-check: The caption's 'ℹ️ கிராம மக்கள் கவனமாக இருங்கள்; கால்நடைகளை பாதுகாப்பாக வையுங்கள்.' is an invented public advisory not in the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+
+viral: caption - சேலம் நரசோதிப்பட்டியில் சாலையில் கழிவுநீர்: ஒரு மாதமாக துர்நாற்றம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The draft's tamil_headline and reel_script say the leopard hunted a deer in Kolathur, but the article places the deer hunt at Mulakadai (மூலக்கடை) area within Kolathur union; the headline's 'Salem' location is not stated in the article (it only says Mettur forest range and Kolathur union), though Kolathur is in Salem district in reality, so this is not an article claim.
+  The reel_script says 'மேட்டூர் கொளத்தூரில்' (Mettur Kolathur), which merges two places: the article mentions Mettur forest range (மேட்டூர் வனச்சரகம்) and Kolathur union (கொளத்தூர் ஒன்றியம்), but does not say the village itself is in Mettur; this conflates location names.
+  The slide 'இடம்: பாலமலை அடிவாரத்தில் சின்னமங்கான் (70 வயது) தோட்டம்' and the reel_script state the owner's age (70), which the article gives, so that is consistent; however the reel_script also says 'சனிக்கிழமை அதிகாலை மூலக்கடை பகுதியில், பாலமலை அடிவாரத்தில்' which is consistent with the article.
+  The caption and reel_script say the leopard left the remains 'மீதியை அங்கேயே விட்டுச் சென்றுள்ளது' correctly, but the caption's English line 'forest dept sets 4 cages' and the slide 'பிடிக்க 4 கூண்டுகள் தயார்' are consistent with the article; no invented facts found in the English line apart from the word 'Salem news' which is a page label rather than a claim.
+  The slide heading 'எங்கே சுற்றுகிறது?' lists 'பெண் சிறுத்தை குட்டியுடன் உலவுகிறது' which matches the article; no problem there.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The draft's tamil_headline and reel_script say the leopard hunted a deer in Kolathur, but the article places the deer hunt at Mulakadai (மூலக்கடை) area within Kolathur union; the headline's 'Salem' location is not stated in the article (it only says Mettur forest range and Kolathur union), though Kolathur is in Salem district in reality, so this is not an article claim.
+  fact-check: The reel_script says 'மேட்டூர் கொளத்தூரில்' (Mettur Kolathur), which merges two places: the article mentions Mettur forest range (மேட்டூர் வனச்சரகம்) and Kolathur union (கொளத்தூர் ஒன்றியம்), but does not say the village itself is in Mettur; this conflates location names.
+  fact-check: The slide 'இடம்: பாலமலை அடிவாரத்தில் சின்னமங்கான் (70 வயது) தோட்டம்' and the reel_script state the owner's age (70), which the article gives, so that is consistent; however the reel_script also says 'சனிக்கிழமை அதிகாலை மூலக்கடை பகுதியில், பாலமலை அடிவாரத்தில்' which is consistent with the article.
+  fact-check: The caption and reel_script say the leopard left the remains 'மீதியை அங்கேயே விட்டுச் சென்றுள்ளது' correctly, but the caption's English line 'forest dept sets 4 cages' and the slide 'பிடிக்க 4 கூண்டுகள் தயார்' are consistent with the article; no invented facts found in the English line apart from the word 'Salem news' which is a page label rather than a claim.
+  fact-check: The slide heading 'எங்கே சுற்றுகிறது?' lists 'பெண் சிறுத்தை குட்டியுடன் உலவுகிறது' which matches the article; no problem there.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+image match: False The image is AI-generated and does not depict an actual photograph of Meenvayan Road in Salemthampatti.
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The reel_script and slides_spec say the leopard hunted the deer in Kolathur village union area generally, but the article says it was in Moolakadai area near Palamalai foothills; the draft places the event correctly in the reel script (Moolakadai) so no issue there.
+  The slides_spec gives the owner's age as '70 வயது' (70 years old), while the article states the age in parentheses after the name; this matches, so no issue.
+  The caption says 'கொளத்தூர் ஒன்றியம் கண்ணாமூச்சி, செட்டியூர், மூலக்கடை சுற்றுவட்டாரப் பகுதிகளில் பெண் சிறுத்தை தனது குட்டியுடன் உலவுகிறது' which is grammatically awkward: it attributes the wandering areas to the union without clear sentence structure, but meaning is preserved, so no problem.
+  The slides_spec 'hl2' says 'பிடிக்க 4 கூண்டுகள்' and the 'வனத் துறை' slide says 'சிறுத்தையைப் பிடிக்க 4 கூண்டுகள் தயார்நிலையில்' - consistent with the article.
+  The reel_script says 'மேட்டூர் வனச்சரகர்' (forest range officer), matching the article's 'மேட்டூா் வனச்சரகா்'; no problem.
+  The caption's English line 'Leopard hunts deer in Kolathur, forest dept sets cages | Salem news' is a footer-like English line not clearly part of the excluded footer, but it makes no claim beyond the article.
+claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The reel_script and slides_spec say the leopard hunted the deer in Kolathur village union area generally, but the article says it was in Moolakadai area near Palamalai foothills; the draft places the event correctly in the reel script (Moolakadai) so no issue there.
+  fact-check: The slides_spec gives the owner's age as '70 வயது' (70 years old), while the article states the age in parentheses after the name; this matches, so no issue.
+  fact-check: The caption says 'கொளத்தூர் ஒன்றியம் கண்ணாமூச்சி, செட்டியூர், மூலக்கடை சுற்றுவட்டாரப் பகுதிகளில் பெண் சிறுத்தை தனது குட்டியுடன் உலவுகிறது' which is grammatically awkward: it attributes the wandering areas to the union without clear sentence structure, but meaning is preserved, so no problem.
+  fact-check: The slides_spec 'hl2' says 'பிடிக்க 4 கூண்டுகள்' and the 'வனத் துறை' slide says 'சிறுத்தையைப் பிடிக்க 4 கூண்டுகள் தயார்நிலையில்' - consistent with the article.
+  fact-check: The reel_script says 'மேட்டூர் வனச்சரகர்' (forest range officer), matching the article's 'மேட்டூா் வனச்சரகா்'; no problem.
+  fact-check: The caption's English line 'Leopard hunts deer in Kolathur, forest dept sets cages | Salem news' is a footer-like English line not clearly part of the excluded footer, but it makes no claim beyond the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+
+viral: caption - கொளத்தூரில் மானை வேட்டையாடிய சிறுத்தை: பிடிக்க 4 கூண்டுகள் தயார்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' fo
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 43 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 43 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Mettur dam inflow falls to 482 cusecs fr'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-2040","first":"RN-753"}
+ok anthropic/claude-haiku-5-5
+images made: 2 for 'Meenvayan Road in Salemthampatti unrepai'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0038","first":"RN-754"}
+posting job started at once
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 43 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 43 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Sewage flowing on road for a month in Na'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0038","first":"RN-755"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 43 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 43 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Leopard hunts deer in Kolathur near Mett'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0038","first":"RN-756"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/another-girl-dies-after-consuming-lice/4402495
-manual link added: https://www.dailythanthi.com/news/tamilnadu/mettur-dam-water-inflow-drops-to-482-cubic-feet
-candidate filter: collected=2
-to write: 2 Salem district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Salem; time left 79 min
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/mettur-dam-water
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+manual link added: https://pukaarpetti.dailythanthi.com/road/news-69330
+manual link added: https://pukaarpetti.dailythanthi.com/sewage/news-69323
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/12/a-leopard-hunted-a-deer-in-kolathur
+candidate filter: collected=3
+to write: 3 Salem district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Salem; time left 79 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/sewage/news-69323
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/road/news-69330
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
-filed: 2 Salem district stories (target 2), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 2
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
