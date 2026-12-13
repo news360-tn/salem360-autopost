@@ -87,6 +87,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `3acf416` | Voice numbers (owner 13 Dec, Tirupur RN-717 'same words heard again and again'): phone / landline / toll-free / 6+ digit codes read digit by digit; clock minutes 'இரண்டு மணி இரண்டு நிமிடம்' (was 'இரண்டு இரண்டு'); two-digit decimals as a number (7.44 -> ஏழு புள்ளி நாற்பத்து நான்கு); a failed voice try never leaves an old line; contact numbers stay in the caption (rules.md + validator) |
+| 2026-12-13 | `4f7dcdf` | stories shared / Instagram pause |
+| 2026-12-13 | `f3f1be2` | powercut: notices written |
+| 2026-12-13 | `592374f` | stories shared / Instagram pause |
+| 2026-12-13 | `8a3ba62` | stories shared / Instagram pause |
+| 2026-12-13 | `aab62df` | goldrate posted |
+| 2026-12-13 | `da00877` | stories shared / Instagram pause |
+| 2026-12-13 | `ed6ab26` | stories shared / Instagram pause |
 | 2026-12-13 | `7301452` | Captions like Kovai Minnal (owner 13 Dec): news body, English search line, the page's 5 tags from reach.hashtag_profiles (page tag last), then the 📰 Source line; no 🔎 keyword line (hashtag_rule null, keywords false) |
 | 2026-12-13 | `5b4d897` | stories shared / Instagram pause |
 | 2026-12-13 | `46593cf` | AI Illustration label (owner 13 Dec 09:34/09:36): back to its original size and look on every reel with an AI picture (the night's small style undone, same place); the carousel's slides and cover now carry it too when their picture is AI-made |
@@ -109,12 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `58d50c3` | facebook RN-739 |
 | 2026-12-13 | `dc4adfc` | posted RN-739 |
 | 2026-12-13 | `9f8adb8` | facebook RN-740 |
-| 2026-12-13 | `ed0b180` | posted RN-740 |
-| 2026-12-13 | `aa3aa5d` | stories shared / Instagram pause |
-| 2026-12-13 | `1cc4456` | pick: written and posted |
-| 2026-12-13 | `9819971` | pick: picked news saved |
-| 2026-12-13 | `9085f78` | stories shared / Instagram pause |
-| 2026-12-13 | `da167c3` | pick: picked news saved |
-| 2026-12-13 | `4b0955e` | pick: list sent |
-| 2026-12-13 | `4d1a3e4` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
