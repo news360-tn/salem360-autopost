@@ -1797,7 +1797,7 @@ class ReachPlan29Oct(unittest.TestCase):
     def test_five_focused_hashtags(self):
         tags = [l for l in post.final_caption(dict(self.ROW)).strip().split("\n") if l.startswith("#")][-1].split()
         self.assertEqual(5, len(tags))
-        for t in ("#Salem360", "#Salem", "#Hasthampatti", "#SalemNews", "#சேலம்"):      # owner 2 Nov pattern
+        for t in ("#Salem360", "#Salem", "#Hasthampatti", "#SalemAccident", "#சேலம்"):      # owner 2 Nov pattern; 13 Dec: #<City><Topic> (an accident)
             self.assertIn(t, tags)
         self.assertNotIn("#தீபுறம்போக்கு", tags)      # junk tag from the writer is dropped
 
