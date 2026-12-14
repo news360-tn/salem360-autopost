@@ -1,58 +1,238 @@
 writing [N]: 18 நாளாகியும் விலகாத மர்மம்.. ஏற்காடு சிறுமி வழக்கில் துலங்க
+writing [N]: சேலத்தில் பரபரப்பு.. திமுகவினரால் குவியும் போலீஸ் படைகள் - எ
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: விபத்தில் ஆம்புலன்ஸ் டிரைவர் பலி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (51s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 28 ('மேட்டூர்: கிருஷ்ணகிரி மாவட்டம் காவேரிப்பட்டணம், மில்மேட்டை ச')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (55s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('என்பதைக் கண்டறியவும் ஏற்கனவே 5 தனிப்படைகள் அமைத்து மாவட்ட போ'); 3 ('என்பதைக் கண்டறியவும் ஏற்கனவே 5 தனிப்படைகள் அமைத்து மாவட்ட போ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+ok gemini/gemini-3.5-flash (37s)
+attempt 1 gemini/gemini-3.5-flash: 1 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம் மாநகரம்' and the news itself, e.g. 'சேலம் மாநகரம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (44s)
+attempt 2 gemini/gemini-3.6-flash: 2 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('விபத்தில் ஆம்புலன்ஸ் டிரைவர் பலி') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 28 ('மேட்டூர்: கிருஷ்ணகிரி மாவட்டம் காவேரிப்பட்டணம், மில்மேட்டை ச')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+ok gemini/gemini-3.5-flash (31s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.5-flash (24s)
+attempt 2 gemini/gemini-3.5-flash: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+ok gemini/gemini-3.5-flash (20s)
+attempt 3 gemini/gemini-3.5-flash: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('என்பதைக் கண்டறியவும் ஏற்கனவே 5 தனிப்படைகள் அமைத்து மாவட்ட போ'); 3 ('என்பதைக் கண்டறியவும் ஏற்கனவே 5 தனிப்படைகள் அமைத்து மாவட்ட போ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (11s)
+attempt 4 gemini/gemini-3-flash-preview: 3 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption needs 5 hashtags (Instagram max), has 6
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (12s)
+attempt 5 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 15 ('இந்நிலையில், தர்மபுரி மாவட்டம் பாப்பிரெட்டிப்பட்டி அருகே 30 '); 5 ('என்பதைக் கண்டறியவும் ஏற்கனவே 5 தனிப்படைகள் அமைத்து மாவட்ட போ'); 3 ('என்பதைக் கண்டறியவும் ஏற்கனவே 5 தனிப்படைகள் அமைத்து மாவட்ட போ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('விபத்தில் ஆம்புலன்ஸ் டிரைவர் பலி') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script must tell how the story ENDED, as the article's last lines say ('விபத்தில் ஆம்புலன்ஸ் டிரைவர் பலி') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  hl1 (the first headline on screen) must name the place 'மேச்சேரி - தொப்பூர் நெடுஞ்சாலை', e.g. 'மேச்சேரி - தொப்பூர் நெடுஞ்சாலை: ...' or 'மேச்சேரி - தொப்பூர் நெடுஞ்சாலை-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script must tell how the story ENDED, as the article's last lines say ('விபத்தில் ஆம்புலன்ஸ் டிரைவர் பலி') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 28 ('மேட்டூர்: கிருஷ்ணகிரி மாவட்டம் காவேரிப்பட்டணம், மில்மேட்டை ச'); மேட்டூர் ('மேட்டூர்: கிருஷ்ணகிரி மாவட்டம் காவேரிப்பட்டணம், மில்மேட்டை ச')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: voice send line, caption - மேட்டூர் அருகே சாலை விபத்தில் ஆம்புலன்ஸ் டிரைவர் பலி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' fo
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script and caption say the Salem Congress office effigy was torn by DMK youth wing members, which the article supports; however the caption says the effigies were 'கிழித்தும், தொங்கவிட்டும்' by DMK members generally, which is consistent, but the reel_script says 'உதயநிதி ஸ்டாலின் வேண்டுகோள் விடுத்துள்ளார்' while the article says he is 'எதிர்க்கட்சி தலைவர' (Leader of Opposition) in the caption/slides, whereas the article calls Udhayanidhi 'எதிர்க்கட்சித் தலைவர்' only in the Chennai sentence; the slides and caption call him an opposition leader, which is not a stated role for him in the article's Udhayanidhi context and conflicts with the article's framing of Rahul Gandhi as Lok Sabha opposition leader
+  The caption and slides state the DMK protest was against Congress leaders' effigies being hung in Salem, but the article says DMK cadres tore Manickam Tagore's effigy at the Salem Congress office, and the reel_script omits that the effigies were torn at the Salem district office by DMK youth wing functionaries as the main event, while the caption states a posting date '14 டிசம்பர் 2026' which is exempt; the reel_script says 'சேலம் காங்கிரஸ் அலுவலகம் முன் திமுக இளைஞரணியினர் உருவ பொம்மையை கிழித்து' but omits that the torn effigy was of Manickam Tagore, leaving the victim unnamed
+  The reel_script says the effigies were hung 'இதைத் தொடர்ந்து' after the Salem office incident, but the article says the hanging started from the night of the day before the report ('நேற்று இரவு முதல'), while the reel_script drops the timing, so the sequence is not clearly accurate
+  The caption says 'போலீஸ் பாதுகாப்பு போடப்பட்டு, பொம்மைகள் அகற்றப்பட்டு வருகின்றன' and the slides say 'போலீசார் பொம்மைகளை அகற்றி வருகின்றனர', which matches the article, but the reel_script omits that the Congress office was given police protection, a key fact from the article
+attempt 2 gemini/gemini-3.5-flash: 4 problems
+  fact-check: The reel_script and caption say the Salem Congress office effigy was torn by DMK youth wing members, which the article supports; however the caption says the effigies were 'கிழித்தும், தொங்கவிட்டும்' by DMK members generally, which is consistent, but the reel_script says 'உதயநிதி ஸ்டாலின் வேண்டுகோள் விடுத்துள்ளார்' while the article says he is 'எதிர்க்கட்சி தலைவர' (Leader of Opposition) in the caption/slides, whereas the article calls Udhayanidhi 'எதிர்க்கட்சித் தலைவர்' only in the Chennai sentence; the slides and caption call him an opposition leader, which is not a stated role for him in the article's Udhayanidhi context and conflicts with the article's framing of Rahul Gandhi as Lok Sabha opposition leader
+  fact-check: The caption and slides state the DMK protest was against Congress leaders' effigies being hung in Salem, but the article says DMK cadres tore Manickam Tagore's effigy at the Salem Congress office, and the reel_script omits that the effigies were torn at the Salem district office by DMK youth wing functionaries as the main event, while the caption states a posting date '14 டிசம்பர் 2026' which is exempt; the reel_script says 'சேலம் காங்கிரஸ் அலுவலகம் முன் திமுக இளைஞரணியினர் உருவ பொம்மையை கிழித்து' but omits that the torn effigy was of Manickam Tagore, leaving the victim unnamed
+  fact-check: The reel_script says the effigies were hung 'இதைத் தொடர்ந்து' after the Salem office incident, but the article says the hanging started from the night of the day before the report ('நேற்று இரவு முதல'), while the reel_script drops the timing, so the sequence is not clearly accurate
+  fact-check: The caption says 'போலீஸ் பாதுகாப்பு போடப்பட்டு, பொம்மைகள் அகற்றப்பட்டு வருகின்றன' and the slides say 'போலீசார் பொம்மைகளை அகற்றி வருகின்றனர', which matches the article, but the reel_script omits that the Congress office was given police protection, a key fact from the article
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-claude rewrite failed: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go
-::error title=Claude backup cannot write::anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits - the news is kept for the next round
-writing [N]: நகை கடைகளில் முதலீடு செலுத்தி ஏமாற்றம் அடைந்தோர் புகார் தரலா
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: விபத்தில் ஆம்புலன்ஸ் டிரைவர் பலி
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  reel_script leaves out the headline's key number(s) 8 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  reel_script has 125 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  known issue meta_article: script talks about the article instead of the news ('விவரம் தெரியவரும்') - rewrite so it does not happen again
+image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('என்பதைக் கண்டறியவும் ஏற்கனவே 5 தனிப்படைகள் அமைத்து மாவட்ட போ'); 3 ('என்பதைக் கண்டறியவும் ஏற்கனவே 5 தனிப்படைகள் அமைத்து மாவட்ட போ')
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  Caption states Udhayanidhi Stalin's effigy was disrespected by Congress members 'in Chennai' and the reel says 'உதயநிதி ஸ்டாலின் உருவ பொம்மை அவமரியாதை செய்யப்பட்டதற்கு எதிர்ப்பாக' without attribution issue; however the reel_script omits that Udhayanidhi said Congress was unlikely responsible for placing the effigies (a key point of his statement)
+  Reel_script and slides say Udhayanidhi Stalin asked DMK cadres to abandon protests, but the article says he appealed to 'கழக உடன்பிறப்புகள்' and youth wing members - acceptable, but the caption's claim that he said the effigy placement was 'உருவ பொம்மை வைத்ததில் காங்கிரஸ் கட்சியினருக்கு வாய்ப்பில்லை' is an accurate paraphrase; no error here
+  Caption headline says 'போலீஸ் பாதுகாப்பு போடப்பட்டது' and the reel says the effigies were hung 'நேற்று இரவு முதல்' only in the caption; the reel_script omits the time reference, which is minor
+  Caption states the effigies were torn 'கிழித்து' by DMK cadres across Tamil Nadu, which the article supports, but the caption also says 'ராகுல் காந்தி, மாணிக்கம் தாகூர் உருவ பொம்மைகளை கிழித்து' in an unclear sentence structure mixing two different locations/actions
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: Caption states Udhayanidhi Stalin's effigy was disrespected by Congress members 'in Chennai' and the reel says 'உதயநிதி ஸ்டாலின் உருவ பொம்மை அவமரியாதை செய்யப்பட்டதற்கு எதிர்ப்பாக' without attribution issue; however the reel_script omits that Udhayanidhi said Congress was unlikely responsible for placing the effigies (a key point of his statement)
+  fact-check: Reel_script and slides say Udhayanidhi Stalin asked DMK cadres to abandon protests, but the article says he appealed to 'கழக உடன்பிறப்புகள்' and youth wing members - acceptable, but the caption's claim that he said the effigy placement was 'உருவ பொம்மை வைத்ததில் காங்கிரஸ் கட்சியினருக்கு வாய்ப்பில்லை' is an accurate paraphrase; no error here
+  fact-check: Caption headline says 'போலீஸ் பாதுகாப்பு போடப்பட்டது' and the reel says the effigies were hung 'நேற்று இரவு முதல்' only in the caption; the reel_script omits the time reference, which is minor
+  fact-check: Caption states the effigies were torn 'கிழித்து' by DMK cadres across Tamil Nadu, which the article supports, but the caption also says 'ராகுல் காந்தி, மாணிக்கம் தாகூர் உருவ பொம்மைகளை கிழித்து' in an unclear sentence structure mixing two different locations/actions
+image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
+images made: 2 for 'Ambulance driver killed in road accident'
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  hl1 is 51 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 118 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 8 ('இதனையடுத்து சிறுமியை அடையாளம் காணவும், கொலையாளியை பிடிக்கவும'); 8 ('தமிழகம் முழுவதும் உள்ள காவல் நிலையங்களில் காணாமல் போன சிறுமி'); 8 ('இந்நிலையில், தருமபுரி மாவட்டம் பாப்பிரெட்டிப்பட்டி அருகே சும')
+  known issue meta_article: caption talks about the article instead of the news ('விவரம் தெரியவரும்') - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+
+viral: caption - சேலம் ஏற்காடு சிறுமி வழக்கு: தருமபுரியில் இளைஞரைத் தேடும் போலீஸ்
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'சேலம் மாநகரம்', e.g. 'சேலம் மாநகரம்: ...' or 'சேலம் மாநகரம்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-1600","first":"RN-766"}
+posting job started at once
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+free fact-check unavailable, using Claude: no free model answered: None
+image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script and caption say the DMK cadres' protest against the Chennai incident was held in Tamil Nadu-wide protests, which matches the article, but the reel_script says the Udhayanidhi Stalin effigy was 'அவமரியாதை செய்யப்பட்டதற்கு எதிர்ப்பு' — acceptable; however the caption states the Congress workers insulted the effigy, which the article does state, so no issue there. Main problem: the caption's 'நாள்: டிசம்பர் 14, 2026' is a posting date and exempt, so not counted.
+  The caption and reel_script state the effigies of Rahul Gandhi and Manickam Tagore were hung in Salem but the article does not say they were hung by DMK; the reel_script omits that the Udhayanidhi Stalin effigy insult was by Congress workers, which is an important fact of who did what, and the caption also drops the note that the Opposition leader called on DMK cadres to withdraw protests.
+  The reel_script's 'போலீஸ் பாதுகாப்பு போடப்பட்டது' for the Salem Congress office is supported, but the reel_script's claim that police deployment aims to prevent 'மோதல்' between DMK and Congress matches the article; the caption's headline claim that police protection was 'போடப்பட்டது' across Salem is slightly broader than the article's 'பல்வேறு பகுதிகளில்' phrasing and is acceptable.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script and caption say the DMK cadres' protest against the Chennai incident was held in Tamil Nadu-wide protests, which matches the article, but the reel_script says the Udhayanidhi Stalin effigy was 'அவமரியாதை செய்யப்பட்டதற்கு எதிர்ப்பு' — acceptable; however the caption states the Congress workers insulted the effigy, which the article does state, so no issue there. Main problem: the caption's 'நாள்: டிசம்பர் 14, 2026' is a posting date and exempt, so not counted.
+  fact-check: The caption and reel_script state the effigies of Rahul Gandhi and Manickam Tagore were hung in Salem but the article does not say they were hung by DMK; the reel_script omits that the Udhayanidhi Stalin effigy insult was by Congress workers, which is an important fact of who did what, and the caption also drops the note that the Opposition leader called on DMK cadres to withdraw protests.
+  fact-check: The reel_script's 'போலீஸ் பாதுகாப்பு போடப்பட்டது' for the Salem Congress office is supported, but the reel_script's claim that police deployment aims to prevent 'மோதல்' between DMK and Congress matches the article; the caption's headline claim that police protection was 'போடப்பட்டது' across Salem is slightly broader than the article's 'பல்வேறு பகுதிகளில்' phrasing and is acceptable.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+
+viral: caption - சேலத்தில் ராகுல் காந்தி, மாணிக்கம் தாகூர் உருவப் பொம்மைகள் தொங்கவிடப்பட்டதால் பர
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+images made: 2 for 'Salem Yercaud girl case: police search f'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-1600","first":"RN-767"}
+ok anthropic/claude-haiku-5-5
+imagegen: cloudflare black-forest-labs/flux-1-schnell 400: {"errors":[{"message":"AiError: AiError: Input prompt contains NSFW content. (89dc8618-6ca7-4971-b45a-fb8e922c20a2)","code":8007}],"success":false,"result":{},"messages":[
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: fal fal-ai/flux/schnell 403: {"detail":"User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+imagegen: fal fal-ai/flux/dev 403: {"detail":"User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+image NOT made for 'Tension in Salem as effigies of Rahul Ga': all image models failed: fal fal-ai/flux/dev 403: {"detail":"User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261214-1600","first":"RN-768"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://tamil.abplive.com/news/salem/dmk-congress-conflict-rahul-gandhi-manickam-tagore-effigy-udhayanidhi-281849
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/ambulance-driver-killed-in-accident/4402923
 manual link added: https://tamil.oneindia.com/news/salem/yercaud-12-year-old-girl-murder-case-identity-still-unknown-after-18-days-8-special-police-teams-i-853191.html
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/people-who-are-disappointed-with-their-investments-in-jewellery-stores-can-file-a-complaint/4402912
 candidate filter: collected=3
 to write: 3 Salem district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Salem; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
 try (N) manual=True: https://tamil.oneindia.com/news/salem/yercaud-12-year-old-gi
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-NOT filed (N) 18 நாளாகியும் விலகாத மர்மம்.. ஏற்காடு சிறுமி வழக்க: all free models failed: no usable answer from the models; claude: anthropic 400 {"type":"error","error":
-NOT filed (N) நகை கடைகளில் முதலீடு செலுத்தி ஏமாற்றம் அடைந்தோர் ப: all free models failed: no free model answered: None
-NOT filed (N) விபத்தில் ஆம்புலன்ஸ் டிரைவர் பலி: all free models failed: no free model answered: None
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 0}, time left 79 min
-filed: 0 Salem district stories (target 3), reels only
+try (N) manual=True: https://tamil.abplive.com/news/salem/dmk-congress-conflict-r
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+posting job started at once
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto image failed for 'Tension in Salem as effigies of Rahul Ga': all image models failed: fal fal-ai/flux/dev 403: {"detail":"User is locked. Reason: Exhausted balance. Top up your bala -> posting job retries
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 74 min
+filed: 3 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":1,"updated":2} 
-stories: 0
+stories: 3
