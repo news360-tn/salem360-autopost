@@ -1,136 +1,119 @@
-writing [N]: மேட்டூர் அணை நீர்வரத்து: டிச. 14 நிலவரம்!
+writing [N]: தினமணி செய்தி எதிரொலி:
+தம்மம்பட்டி பேருந்து நிலையத்தில்
+குடி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+writing [N]: அரசுப்பள்ளியில் தரமற்ற குடிநீர், உணவு வழங்கல் மேலாண்குழு தலை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: நகை கடைகளில் முதலீடு செலுத்தி ஏமாற்றம் அடைந்தோர் புகார் தரலா
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (52s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  caption needs 5 hashtags (Instagram max), has 6
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~20231 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~20231 tokens, model takes 4096 - not sent
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok gemini/gemini-3-flash-preview (16s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2600 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2600 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The reel_script and slides claim the decline in inflow is due to reduced rainfall in the Cauvery catchment areas ('காவிரி நீர்ப்பிடிப்பு பகுதிகளில் மழை குறைந்ததால்'), but the article gives no cause for the drop in inflow.
-  The reel_script states the 401 cusec figure is for 'இன்று' and 'நேற்று' 482 is 'நேற்று' (yesterday), but the article says the drop was from 482 to 401 cusecs between the 8 AM readings on the same day (Dec 14), not from the previous day.
-attempt 2 gemini/gemini-3-flash-preview: 2 problems
-  fact-check: The reel_script and slides claim the decline in inflow is due to reduced rainfall in the Cauvery catchment areas ('காவிரி நீர்ப்பிடிப்பு பகுதிகளில் மழை குறைந்ததால்'), but the article gives no cause for the drop in inflow.
-  fact-check: The reel_script states the 401 cusec figure is for 'இன்று' and 'நேற்று' 482 is 'நேற்று' (yesterday), but the article says the drop was from 482 to 401 cusecs between the 8 AM readings on the same day (Dec 14), not from the previous day.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~19682 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~19682 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The reel_script says inflow fell 'from 482 to 401' but the article says the inflow was 401 cusecs as of Monday's reading, and the 482 to 401 drop is stated as happening at 8 AM today (Dec 14); the reel script's dating of the 8 AM reading as Dec 14 is consistent, but it claims the 401 figure is the current level of 'the dam' which is fine - however the reel_script says 'நீர்வரத்து 482 கன அடியிலிருந்து குறைந்தது' without the 401 figure in that sentence, which is acceptable; main issue: the article's wording 'திங்கள்கிழமை நிலவரப்படி' vs. caption '2026 (திங்கட்கிழமை)' adds a year (2026) that is not stated in the article
-  The caption and posting date line 'டிசம்பர் 14, 2026' includes the year 2026, which is not in the article; the article gives only 'டிச. 14' without a year
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The reel_script says inflow fell 'from 482 to 401' but the article says the inflow was 401 cusecs as of Monday's reading, and the 482 to 401 drop is stated as happening at 8 AM today (Dec 14); the reel script's dating of the 8 AM reading as Dec 14 is consistent, but it claims the 401 figure is the current level of 'the dam' which is fine - however the reel_script says 'நீர்வரத்து 482 கன அடியிலிருந்து குறைந்தது' without the 401 figure in that sentence, which is acceptable; main issue: the article's wording 'திங்கள்கிழமை நிலவரப்படி' vs. caption '2026 (திங்கட்கிழமை)' adds a year (2026) that is not stated in the article
-  fact-check: The caption and posting date line 'டிசம்பர் 14, 2026' includes the year 2026, which is not in the article; the article gives only 'டிச. 14' without a year
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  source/outlet name or link appears: தினமணி, dinamani
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  slide 2 line 2 longer than 60 characters
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 36 ('சேலம்: சேலம் மாவட்டம், இடைப்பாடி, சித்தூரை அடுத்த புளியம்பட்')
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 56 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 43 words; need 45-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-too large for groq/allam-2-7b - skipped for 30 min
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The tamil_headline says the inflow 'சரிந்தது' (fell sharply), which overstates the article's 'குறைந்துள்ளது' (decreased); the article only reports a drop from 482 to 401 cusecs.
-  The reel_script says the water is released 'காவிரி டெல்டா பாசனத்துக்காகவும், குடிநீருக்காகவும்' and then 'அணை, சுரங்க மின் நிலையம் வழியாக' — the article's 'அணை, சுரங்க மின் நிலையம்' phrasing describes the route for both purposes, but the sentence 'அணை, சுரங்க மின் நிலையம் வழியாக விநாடிக்கு 1,000 கன அடி வீதம் தண்ணீர் திறக்கப்படுகிறது' mixes the release rate with the route in a way that is not clearly supported; the 'the 1,000 cusecs release' is stated as current and is not in the article as a separate fact in the slides, which is acceptable, but the reel_script drops the 'குடிநீருக்காக' route detail in the same sentence.
-  The slides_spec line 'குடிநீருக்காக அணை, சுரங்க மின் நிலையம் வழியாகத் திறப்பு' attaches the drinking-water purpose to the dam and power-station route, mixing two facts into one line relative to the article's description.
-  The caption's 'Mettur Dam inflow drops to 401 cusecs' English line is an unverified English rendering and the caption's first line 'அணை நீர்வரத்து விநாடிக்கு 401 கன அடியாகக் குறைந்தது' is consistent, but the English headline 'drops' again overstates the article's neutral 'decreased' wording.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The tamil_headline says the inflow 'சரிந்தது' (fell sharply), which overstates the article's 'குறைந்துள்ளது' (decreased); the article only reports a drop from 482 to 401 cusecs.
-  fact-check: The reel_script says the water is released 'காவிரி டெல்டா பாசனத்துக்காகவும், குடிநீருக்காகவும்' and then 'அணை, சுரங்க மின் நிலையம் வழியாக' — the article's 'அணை, சுரங்க மின் நிலையம்' phrasing describes the route for both purposes, but the sentence 'அணை, சுரங்க மின் நிலையம் வழியாக விநாடிக்கு 1,000 கன அடி வீதம் தண்ணீர் திறக்கப்படுகிறது' mixes the release rate with the route in a way that is not clearly supported; the 'the 1,000 cusecs release' is stated as current and is not in the article as a separate fact in the slides, which is acceptable, but the reel_script drops the 'குடிநீருக்காக' route detail in the same sentence.
-  fact-check: The slides_spec line 'குடிநீருக்காக அணை, சுரங்க மின் நிலையம் வழியாகத் திறப்பு' attaches the drinking-water purpose to the dam and power-station route, mixing two facts into one line relative to the article's description.
-  fact-check: The caption's 'Mettur Dam inflow drops to 401 cusecs' English line is an unverified English rendering and the caption's first line 'அணை நீர்வரத்து விநாடிக்கு 401 கன அடியாகக் குறைந்தது' is consistent, but the English headline 'drops' again overstates the article's neutral 'decreased' wording.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-viral: caption - சேலத்தில் நகைக் கடை மோசடி: புகார் அளிக்கலாம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  source/outlet name or link appears: தினமணி, dinamani
+hl1 shortened at a natural break: 'தம்மம்பட்டியில் குடிநீர் குழாய் சீரமைப்பு' -> 'தம்மம்பட்டியில் குழாய் சீரமைப்பு'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
+proofread skipped: no free model answered: None
+viral: voice send line, caption - தம்மம்பட்டி பேருந்து நிலையத்தில் குடிநீர் குழாய் உடைப்பு சீரமைப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 36 ('சேலம்: சேலம் மாவட்டம், இடைப்பாடி, சித்தூரை அடுத்த புளியம்பட்')
+ok groq/allam-2-7b (0s)
+image brief failed, using the writer's image prompt: 'list' object has no attribute 'get'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  reel_script says the 1,000 cusec release is 'சுரங்க மின் நிலையம் வழியாக' only by a grammatically unclear phrasing that merges the dam, power station and irrigation/drinking water uses into one sentence, mixing two facts (the release purposes and the tunnel power station route) into one sentence
-  reel_script says the 401 cusec inflow 'அணைக்கு வரும் நீர்வரத்து' is the day's figure but the article's 401 cusec figure is the 8 am reading; the draft's 'திங்கள்கிழமை நிலவரப்படி' phrasing in slides_spec and caption is consistent with the article, so no issue there, but the caption adds the date as 'திங்கள்கிழமை (டிசம்பர் 14)' which the article gives only as 'டிச. 14' and does not explicitly state as Monday in the body beyond 'திங்கள்கிழமை நிலவரப்படி'
-  slides_spec line 'தகவல்: மேட்டூர் அணை நிலவரம்' and 'நீர்வரத்து நிலவரம் தொடர்ந்து மாறலாம்' contains an invented claim that the inflow may keep changing, which is not in the article
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: reel_script says the 1,000 cusec release is 'சுரங்க மின் நிலையம் வழியாக' only by a grammatically unclear phrasing that merges the dam, power station and irrigation/drinking water uses into one sentence, mixing two facts (the release purposes and the tunnel power station route) into one sentence
-  fact-check: reel_script says the 401 cusec inflow 'அணைக்கு வரும் நீர்வரத்து' is the day's figure but the article's 401 cusec figure is the 8 am reading; the draft's 'திங்கள்கிழமை நிலவரப்படி' phrasing in slides_spec and caption is consistent with the article, so no issue there, but the caption adds the date as 'திங்கள்கிழமை (டிசம்பர் 14)' which the article gives only as 'டிச. 14' and does not explicitly state as Monday in the body beyond 'திங்கள்கிழமை நிலவரப்படி'
-  fact-check: slides_spec line 'தகவல்: மேட்டூர் அணை நிலவரம்' and 'நீர்வரத்து நிலவரம் தொடர்ந்து மாறலாம்' contains an invented claim that the inflow may keep changing, which is not in the article
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl2 longer than 28 characters
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 36 ('சேலம்: சேலம் மாவட்டம், இடைப்பாடி, சித்தூரை அடுத்த புளியம்பட்')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: caption - மேட்டூர் அணை நீர்மட்டம் 62.88 அடி: நீர்வரத்து 401 கன அடியாகக் குறைந்தது
+viral: caption - இடைப்பாடி அருகே அரசுப்பள்ளியில் தரமற்ற குடிநீர், உணவு: மேலாண்குழு தலைவி புகார்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Salem jewellery shop investment fraud: v'
+images made: 2 for 'Water pipe burst at Thammampatti bus sta'
 ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-2039","first":"RN-772"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-2358","first":"RN-773"}
 posting job started at once
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Edappadi govt school: School management '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-2359","first":"RN-774"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/people-who-are-disappointed-with-their-investments-in-jewellery-stores-can-file-a-complaint/4402912
-manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/14/water-inflow-to-mettur-dam-dec-14
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/complaint-filed-by-head-of-management-committee-of-poor-quality-drinking-water-and-food-supply-in-government-school/4403700
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/13/தம்மம்பட்டி-பேருந்து-நிலையத்தில்குடிநீா்-குழாய்-உடைப்பு-சீரமைப்பு
 candidate filter: collected=2
 to write: 2 Salem district candidates (max 2 stories)
 round: top 2 of 2 candidates
 candidates waiting: 2 Salem; time left 79 min
-try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/14/water-inflow-
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-NOT filed (N) மேட்டூர் அணை நீர்வரத்து: டிச. 14 நிலவரம்!: duplicate after write
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 1}, time left 77 min
-filed: 1 Salem district stories (target 2), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
+filed: 2 Salem district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":1} 
-stories: 1
+All News sheet: {"ok":true,"added":2,"updated":0} 
+stories: 2
