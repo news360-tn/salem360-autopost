@@ -1,10 +1,6 @@
-21:18:27 2 held news to fix: ['RN-793', 'RN-792']
+22:10:05 1 held news to fix: ['RN-793']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -15,72 +11,41 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+    "code": 503,
+    "message": "This model is currently experiencing 
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+switching away from gemini/gemini-3-flash-preview for 10 min
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~20956 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~20956 tokens, model takes 4096 - not sent
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'ஓமலூர்' is where the people in the news live / were going ('ஓமலூர் அருகே காமலாபுரத்தை சேர்ந்த'); the article says it happened at ஆம்புலன்ஸ் / ஆம்புலன்ஸில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஓமலூர்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஓமலூர்' is where the people in the news live / were going ('ஓமலூர் அருகே காமலாபுரத்தை சேர்ந்த'); the article says it happened at ஆம்புலன்ஸ் / ஆம்புலன்ஸில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஓமலூர்' only as 'X-ஐச் சேர்ந்த' in the story
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  event place wrong (இடம் தவறு) in slides_spec.loc: 'காமலாபுரம்' is where the people in the news live / were going ('ஓமலூர் அருகே காமலாபுரத்தை சேர்ந்த'); the article says it happened at ஆம்புலன்ஸ் / ஆம்புலன்ஸில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'காமலாபுரம்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in 📍 இடம்: 'காமலாபுரம்' is where the people in the news live / were going ('ஓமலூர் அருகே காமலாபுரத்தை சேர்ந்த'); the article says it happened at ஆம்புலன்ஸ் / ஆம்புலன்ஸில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'காமலாபுரம்' only as 'X-ஐச் சேர்ந்த' in the story
+  hl1 is 57 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
   event place wrong (இடம் தவறு) in slides_spec.loc: 'ஓமலூர்' is where the people in the news live / were going ('ஓமலூர் அருகே காமலாபுரத்தை சேர்ந்த'); the article says it happened at ஆம்புலன்ஸ் / ஆம்புலன்ஸில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஓமலூர்' only as 'X-ஐச் சேர்ந்த' in the story
   event place wrong (இடம் தவறு) in 📍 இடம்: 'ஓமலூர்' is where the people in the news live / were going ('ஓமலூர் அருகே காமலாபுரத்தை சேர்ந்த'); the article says it happened at ஆம்புலன்ஸ் / ஆம்புலன்ஸில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஓமலூர்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in voice sentence 1: 'ஓமலூர்' is where the people in the news live / were going ('ஓமலூர் அருகே காமலாபுரத்தை சேர்ந்த'); the article says it happened at ஆம்புலன்ஸ் / ஆம்புலன்ஸில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஓமலூர்' only as 'X-ஐச் சேர்ந்த' in the story
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
   event place wrong (இடம் தவறு) in slides_spec.loc: 'ஓமலூர்' is where the people in the news live / were going ('ஓமலூர் அருகே காமலாபுரத்தை சேர்ந்த'); the article says it happened at ஆம்புலன்ஸ் / ஆம்புலன்ஸில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஓமலூர்' only as 'X-ஐச் சேர்ந்த' in the story
   event place wrong (இடம் தவறு) in 📍 இடம்: 'ஓமலூர்' is where the people in the news live / were going ('ஓமலூர் அருகே காமலாபுரத்தை சேர்ந்த'); the article says it happened at ஆம்புலன்ஸ் / ஆம்புலன்ஸில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஓமலூர்' only as 'X-ஐச் சேர்ந்த' in the story
   event place wrong (இடம் தவறு) in voice sentence 1: 'ஓமலூர்' is where the people in the news live / were going ('ஓமலூர் அருகே காமலாபுரத்தை சேர்ந்த'); the article says it happened at ஆம்புலன்ஸ் / ஆம்புலன்ஸில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஓமலூர்' only as 'X-ஐச் சேர்ந்த' in the story
-  slides must have 3 or 4 items
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
-viral: voice send line, caption - ஆம்புலன்ஸ் கதவில் மோதி முதியவர் தாக்கப்பட்ட வழக்கில் அண்ணன், தம்பி கைது
-21:20:05 RN-793 NOT fixed (try 2 of 3 ): still held: held: fact-check problems - event place wrong (இடம் தவறு) in slides_spec.loc: 'ஓமலூர்' is where the people in the news live / were going ('ஓமலூர் அருகே காமலாபுரத்தை சேர்ந்த'); event place 
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 63 ('ஓமலுார் அருகே காமலாபுரத்தை சேர்ந்தவர் பெரியண்ணன், 63.')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~20624 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~20624 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  event place wrong (இடம் தவறு) in reel_script: 'நாமக்கல்' opens it but the article never names it - open with the place the event HAPPENED, from the article body
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 11 problems
-  stray Tamil sign 'ா' after 'ு' in «ப.வேலுார் »
-  stray Tamil sign 'ா' after 'ு' in «ப.வேலுார் »
-  stray Tamil sign 'ா' after 'ு' in «ப.வேலுார்,»
-  stray Tamil sign 'ா' after 'ு' in «ப.வேலுார் »
-  stray Tamil sign 'ா' after 'ு' in «ப.வேலுார் »
-  stray Tamil sign 'ா' after 'ு' in «ப.வேலுார் »
-  stray Tamil sign 'ா' after 'ு' in «ப.வேலுார் »
-  stray Tamil sign 'ா' after 'ு' in «ப.வேலுார்,»
-  stray Tamil sign 'ா' after 'ு' in «ப.வேலுார் »
-  stray Tamil sign 'ா' after 'ு' in «ப.வேலுார் »
-  stray Tamil sign 'ா' after 'ு' in «ப.வேலுார்,»
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3095 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3095 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The reel_script says the inspection was on 14 December (டிசம்பர் 14ஆம் தேதி), but the article only says 'நேற்று' (yesterday) with no date given, so this date is invented.
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The reel_script says the inspection was on 14 December (டிசம்பர் 14ஆம் தேதி), but the article only says 'நேற்று' (yesterday) with no date given, so this date is invented.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2986 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2986 tokens, model takes 4096 - not sent
-viral: caption - ப.வேலூர் டி.எஸ்.பி. அலுவலகத்தில் சேலம் டி.ஐ.ஜி. ஆய்வு
-21:20:35 RN-792 NOT fixed (try 2 of 2 ): still held: held: fact-check problems - fact-check: The reel_script says the inspection was on 14 December (டிசம்பர் 14ஆம் தேதி), but the article only says 'நேற்று' (yesterday) with no date given, so 
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2703 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2703 tokens, model takes 4096 - not sent
+viral: caption - ஆம்புலன்ஸ் கதவால் முதியவர் மீது மோதல்: இருவர் கைது
+22:11:01 RN-793 NOT fixed (try 3 of 3 ): still held: held: fact-check problems - event place wrong (இடம் தவறு) in slides_spec.loc: 'ஓமலூர்' is where the people in the news live / were going ('ஓமலூர் அருகே காமலாபுரத்தை சேர்ந்த'); event place 
