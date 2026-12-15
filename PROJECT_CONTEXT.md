@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-15 | `b770049` | tests: power-cut split test no longer depends on today's date; CI installs pyyaml (both tests failed every run since 14 Dec) |
-| 2026-12-15 | `75670e8` | stories shared / Instagram pause |
-| 2026-12-15 | `862f85a` | stories shared / Instagram pause |
-| 2026-12-15 | `458af2d` | stories shared / Instagram pause |
-| 2026-12-15 | `08fac76` | autofix: corrected held news |
-| 2026-12-15 | `2576bb8` | stories shared / Instagram pause |
-| 2026-12-15 | `1b48cdf` | powercut: notices written |
-| 2026-12-15 | `e5616a7` | stories shared / Instagram pause |
-| 2026-12-15 | `88b87cb` | goldrate posted |
-| 2026-12-15 | `ac8bc84` | stories shared / Instagram pause |
-| 2026-12-15 | `b91c769` | stories shared / Instagram pause |
-| 2026-12-15 | `5ef2225` | stories shared / Instagram pause |
-| 2026-12-15 | `9034575` | stories shared / Instagram pause |
-| 2026-12-15 | `d8c0ec6` | stories shared / Instagram pause |
-| 2026-12-15 | `db0d3a8` | powercut: notices written |
-| 2026-12-15 | `5667244` | stories shared / Instagram pause |
-| 2026-12-15 | `6325f7c` | stories shared / Instagram pause |
-| 2026-12-15 | `c3ed462` | autofix: corrected held news |
-| 2026-12-15 | `8ae1dc0` | stories shared / Instagram pause |
-| 2026-12-15 | `a1c6514` | stories shared / Instagram pause |
-| 2026-12-15 | `16b0a85` | stories shared / Instagram pause |
-| 2026-12-15 | `81e9afb` | facebook RN-787 |
-| 2026-12-15 | `132e24d` | posted RN-787 |
-| 2026-12-15 | `2254324` | powercut: notices written |
-| 2026-12-15 | `c6960ec` | stories shared / Instagram pause |
-| 2026-12-15 | `da26a34` | stories shared / Instagram pause |
-| 2026-12-15 | `48f9101` | stories shared / Instagram pause |
-| 2026-12-15 | `488f9ab` | stories shared / Instagram pause |
-| 2026-12-15 | `c114ecc` | autofix: corrected held news |
-| 2026-12-15 | `92b00f3` | powercut: notices written |
+| 2026-12-15 | `12d6e2a` | power-cut: headline names the main area (<district> <area> பகுதியில் <date> மின்தடை); all areas stay in the reel and caption |
+| 2026-12-15 | `1e8cf62` | stories shared / Instagram pause |
+| 2026-12-15 | `f686a29` | stories shared / Instagram pause |
+| 2026-12-15 | `8deeca5` | stories shared / Instagram pause |
+| 2026-12-15 | `fdbfed4` | power-cut: salem district area candidates (data only) |
+| 2026-12-15 | `0d3c984` | powercut: notices written |
+| 2026-12-15 | `64a4790` | autofix: corrected held news |
+| 2026-12-15 | `3495e06` | stories shared / Instagram pause |
+| 2026-12-15 | `f32c57e` | stories shared / Instagram pause |
+| 2026-12-15 | `3d27cec` | stories shared / Instagram pause |
+| 2026-12-15 | `fcf2f95` | stories shared / Instagram pause |
+| 2026-12-15 | `927f11d` | autofix: corrected held news |
+| 2026-12-15 | `8bfff7d` | stories shared / Instagram pause |
+| 2026-12-15 | `b7dac67` | stories shared / Instagram pause |
+| 2026-12-15 | `ab9dd40` | powercut: notices written |
+| 2026-12-15 | `3d15bfd` | stories shared / Instagram pause |
+| 2026-12-15 | `4b21852` | stories shared / Instagram pause |
+| 2026-12-15 | `635239c` | stories shared / Instagram pause |
+| 2026-12-15 | `985fa74` | stories shared / Instagram pause |
+| 2026-12-15 | `56f1196` | powercut: notices written |
+| 2026-12-15 | `e3975bd` | stories shared / Instagram pause |
+| 2026-12-15 | `3b62e69` | autofix: corrected held news |
+| 2026-12-15 | `a419f98` | stories shared / Instagram pause |
+| 2026-12-15 | `cb8b1f2` | stories shared / Instagram pause |
+| 2026-12-15 | `f9791e1` | stories shared / Instagram pause |
+| 2026-12-15 | `1423369` | stories shared / Instagram pause |
+| 2026-12-15 | `19e6822` | powercut: daily report |
+| 2026-12-15 | `4e4b6ea` | powercut: notices written |
+| 2026-12-15 | `a215c4e` | stories shared / Instagram pause |
+| 2026-12-15 | `cb4bf34` | pick: written and posted |
 <!-- recent-changes:end -->
