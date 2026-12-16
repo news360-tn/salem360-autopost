@@ -1,16 +1,22 @@
-writing [N]: “பணம் கேட்ட தாத்தா” குடிநீர் தந்து, பசி போக்கி... மக்களின் ம
-writing [N]: தனியாருக்கு சொந்தமான நிலம் என்று கூறி கொளத்தூர் பாரத் ராஜிவ்
+writing [N]: தேங்காய் பறித்தபோது தவறி விழுந்தவர் பலி
+writing [N]: முன்விரோதத்தில் இருதரப்பினர் மோதல் அ.தி.மு.க., நிர்வாகி உள்ப
+writing [N]: ஆட்டோ மோதி அ.தி.மு.க., நிர்வாகி பலி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-writing [N]: பைக் – ஆட்டோ மோதல் அ.தி.மு.க., நிர்வாகி பலி
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -21,20 +27,16 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -48,171 +50,166 @@ fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('ஓமலூர்: காடையாம்பட்டி, கஞ்சநாயக்கன்பட்டி அருகே சின்னான்டிப்ப')
+ok gemini/gemini-3-flash-preview (14s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  caption needs 5 hashtags (Instagram max), has 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 38 ('தாரமங்கலம்: தாரமங்கலம், சண்முகா நகரை சேர்ந்தவர் சிவக்குமார்,')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~5025 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~5025 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The draft's reel_script and caption say the minister 'inspected in person' (நேரில் ஆய்வு) the taps, which the article supports, so this is fine; however the caption says the minister 'ordered officials' and the reel/caption attribute the crowd-photo event and the drink-testing correctly, but the reel_script omits that the old man was the one who asked for money in the context of the minister being asked for money (article: an elderly man asked the minister for money; minister said 'I won't give money, have you eaten?') - the draft's reel_script says 'பணம் கேட்ட முதியவரிடம் சாப்பிட்டீர்களா என அக்கறையுடன் விசாரித்த' which is consistent, so no clear problem there.
-  The reel_script omits the important fact that the minister personally hugged and consoled the elderly woman who gave a petition (மனு) and the article says the minister instructed officials that petitions must be acted on immediately; the draft says 'உடனடி நடவடிக்கை எடுப்பதாக உறுதியளித்தார்' which is partially covered, but the instruction to officials about acting on petitions is missing.
-  The caption's posting date line 'நாள்: டிசம்பர் 16' is a posting-date footer and is not a claim to check, so it is not a problem.
-  The reel_script states the minister 'உணவகத்தில் வயிறார உணவு வாங்கித் தருமாறு உதவியாளரிடம் கூறினார்' which matches the article, but the caption says the minister 'உதவியாளரை அனுப்பினார்' with no invented details; no invented facts found.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The draft's reel_script and caption say the minister 'inspected in person' (நேரில் ஆய்வு) the taps, which the article supports, so this is fine; however the caption says the minister 'ordered officials' and the reel/caption attribute the crowd-photo event and the drink-testing correctly, but the reel_script omits that the old man was the one who asked for money in the context of the minister being asked for money (article: an elderly man asked the minister for money; minister said 'I won't give money, have you eaten?') - the draft's reel_script says 'பணம் கேட்ட முதியவரிடம் சாப்பிட்டீர்களா என அக்கறையுடன் விசாரித்த' which is consistent, so no clear problem there.
-  fact-check: The reel_script omits the important fact that the minister personally hugged and consoled the elderly woman who gave a petition (மனு) and the article says the minister instructed officials that petitions must be acted on immediately; the draft says 'உடனடி நடவடிக்கை எடுப்பதாக உறுதியளித்தார்' which is partially covered, but the instruction to officials about acting on petitions is missing.
-  fact-check: The caption's posting date line 'நாள்: டிசம்பர் 16' is a posting-date footer and is not a claim to check, so it is not a problem.
-  fact-check: The reel_script states the minister 'உணவகத்தில் வயிறார உணவு வாங்கித் தருமாறு உதவியாளரிடம் கூறினார்' which matches the article, but the caption says the minister 'உதவியாளரை அனுப்பினார்' with no invented details; no invented facts found.
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21652 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21652 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('ஓமலூர்: காடையாம்பட்டி, கஞ்சநாயக்கன்பட்டி அருகே சின்னான்டிப்ப'); காடையாம்பட்டி ('ஓமலூர்: காடையாம்பட்டி, கஞ்சநாயக்கன்பட்டி அருகே சின்னான்டிப்ப')
+ok gemini/gemini-3-flash-preview (20s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption needs 5 hashtags (Instagram max), has 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('இவர்கள் இடையே முன்விரோதம் உள்ளது.நேற்று முன்தினம் மாலை, 5:00')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~5167 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~5167 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21970 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21970 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script says the minister instructed a helper to have the elderly man who asked for money eat at a nearby restaurant, but the article says the minister first asked if he had eaten and then sent a helper to take him to a restaurant to buy a full meal; the draft's phrasing 'பணம் கேட்ட முதியவருக்கு அருகிலுள்ள உணவகத்தில் உணவு வாங்கித் தர உதவியாளருக்கு உத்தரவிட்டார்' is grammatically broken and does not clearly convey the instruction
-  The reel_script states the minister said the elderly man asked for money and was given food, but omits the minister's line 'பணம் தரமாட்டேன்' (I will not give money), a key detail of the event
-  The caption says the minister 'அனைவரிடமும் நலம் விசாரித்துவிட்டுச் சென்றார்' and the slides say 'மனு அளித்த மூதாட்டிக்கு உடனடி நடவடிக்கை உறுதி' - the caption's claim that the minister told the mooda to 'மனு மீது உடனடி நடவடிக்கை எடுக்க அதிகாரிகளுக்கு உத்தரவிட்டார்' is roughly consistent, but the reel_script's 'அமைச்சர் ஆறுதல் கூறினார்' omits that the minister embraced her, which is minor; no hard error here
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script says the minister instructed a helper to have the elderly man who asked for money eat at a nearby restaurant, but the article says the minister first asked if he had eaten and then sent a helper to take him to a restaurant to buy a full meal; the draft's phrasing 'பணம் கேட்ட முதியவருக்கு அருகிலுள்ள உணவகத்தில் உணவு வாங்கித் தர உதவியாளருக்கு உத்தரவிட்டார்' is grammatically broken and does not clearly convey the instruction
-  fact-check: The reel_script states the minister said the elderly man asked for money and was given food, but omits the minister's line 'பணம் தரமாட்டேன்' (I will not give money), a key detail of the event
-  fact-check: The caption says the minister 'அனைவரிடமும் நலம் விசாரித்துவிட்டுச் சென்றார்' and the slides say 'மனு அளித்த மூதாட்டிக்கு உடனடி நடவடிக்கை உறுதி' - the caption's claim that the minister told the mooda to 'மனு மீது உடனடி நடவடிக்கை எடுக்க அதிகாரிகளுக்கு உத்தரவிட்டார்' is roughly consistent, but the reel_script's 'அமைச்சர் ஆறுதல் கூறினார்' omits that the minister embraced her, which is minor; no hard error here
-hl1 shortened at a natural break: 'சேலம் ஆட்சியர் அலுவலகத்தில் குடிநீர் வசதி' -> 'சேலம் ஆட்சியர் குடிநீர் வசதி'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: voice send line, caption - சேலம் ஆட்சியர் அலுவலகத்தில் குடிநீர் குழாய்: போக்குவரத்துத் துறை அமைச்சர் ஆய்வு
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 54 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('ஓமலூர்: காடையாம்பட்டி, கஞ்சநாயக்கன்பட்டி அருகே சின்னான்டிப்ப')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3573 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21538 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21538 tokens, model takes 4096 - not sent
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2860 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2860 tokens, model takes 4096 - not sent
+viral: caption - ஓமலூர் அருகே தேங்காய் பறித்தபோது தவறி விழுந்து இளைஞர் உயிரிழப்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3017 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3017 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The article gives no date for the accident; the draft's 'டிசம்பர் 14ஆம் தேதி' (December 14) and the 'டிசம்பர் 15' death date are not in the article, which only says 'கடந்த, 14' (on the 14th) and 'நேற்று' (yesterday).
-  The caption states the date as 'டிசம்பர் 14, 2026', a year and date not stated in the article.
-  The caption and reel_script say the ஆட்டோ hit the bike while the rider was not wearing a helmet, but the article only says he was riding without a helmet; the reel_script's 'ஹெல்மெட் அணியாமல் சென்ற பைக் மீது மோதியது' is roughly consistent, but the caption's emphasis that he was 'ஹெல்மெட் அணியாமல்' is present in the article, so this is fine; however the draft's claim that he was 'தலை, நெற்றியில் பலத்த காயமடைந்த' adds 'பலத்த' (severe) which the article does not state.
-  The caption's line 'ஹெல்மெட் அணியாமல் 'சைன்' பைக்கில்' is accurate, but the caption's 'மக்கள் கவனத்திற்கு' safety advice is an invented addition not in the article.
-  The reel_script states Sivakumar was sent to a private hospital 'பின்னர் அரசு மருத்துவமனைக்கும்' - consistent with the article, but the reel_script omits the fact that he was taken by local people (மக்கள் மீட்டு), which is minor.
+  The article says the accident happened on the 14th (கடந்த, 14) and he died 'நேற்று' (yesterday), with no month stated; the draft adds the month 'டிசம்பர்' and gives 16 as the death date, which is not in the article.
+  The article does not state that the victim was not wearing a helmet as a fact of the accident itself, but the reel_script presents it as 'செய்தி கூறுகிறது' which is acceptable; however the caption states he was riding 'ஹெல்மெட் அணியாமல்' as fact, which matches the article.
+  The reel_script says he suffered 'பலத்த காயம்' (serious injury); the article only says he had injuries to the head and forehead, so 'பலத்த' (serious) is an added characterization.
+  The caption says 'அதிமுக.வில் 23வது வார்டு செயலராக இருந்தார்' and the caption's 'நடவடிக்கை' line says 'தாரமங்கலம் போலீசார் விசாரணை', which is consistent; no issue there.
+  The caption says he died on 'டிசம்பர் 16 அன்று' - the article does not give this date, making it an invented detail.
 claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The article gives no date for the accident; the draft's 'டிசம்பர் 14ஆம் தேதி' (December 14) and the 'டிசம்பர் 15' death date are not in the article, which only says 'கடந்த, 14' (on the 14th) and 'நேற்று' (yesterday).
-  fact-check: The caption states the date as 'டிசம்பர் 14, 2026', a year and date not stated in the article.
-  fact-check: The caption and reel_script say the ஆட்டோ hit the bike while the rider was not wearing a helmet, but the article only says he was riding without a helmet; the reel_script's 'ஹெல்மெட் அணியாமல் சென்ற பைக் மீது மோதியது' is roughly consistent, but the caption's emphasis that he was 'ஹெல்மெட் அணியாமல்' is present in the article, so this is fine; however the draft's claim that he was 'தலை, நெற்றியில் பலத்த காயமடைந்த' adds 'பலத்த' (severe) which the article does not state.
-  fact-check: The caption's line 'ஹெல்மெட் அணியாமல் 'சைன்' பைக்கில்' is accurate, but the caption's 'மக்கள் கவனத்திற்கு' safety advice is an invented addition not in the article.
-  fact-check: The reel_script states Sivakumar was sent to a private hospital 'பின்னர் அரசு மருத்துவமனைக்கும்' - consistent with the article, but the reel_script omits the fact that he was taken by local people (மக்கள் மீட்டு), which is minor.
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-free models unavailable: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read t
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 38 ('தாரமங்கலம்: சேலம் மாவட்டம் தாரமங்கலம், சண்முகா நகரை சேர்ந்தவ')
+  fact-check: The article says the accident happened on the 14th (கடந்த, 14) and he died 'நேற்று' (yesterday), with no month stated; the draft adds the month 'டிசம்பர்' and gives 16 as the death date, which is not in the article.
+  fact-check: The article does not state that the victim was not wearing a helmet as a fact of the accident itself, but the reel_script presents it as 'செய்தி கூறுகிறது' which is acceptable; however the caption states he was riding 'ஹெல்மெட் அணியாமல்' as fact, which matches the article.
+  fact-check: The reel_script says he suffered 'பலத்த காயம்' (serious injury); the article only says he had injuries to the head and forehead, so 'பலத்த' (serious) is an added characterization.
+  fact-check: The caption says 'அதிமுக.வில் 23வது வார்டு செயலராக இருந்தார்' and the caption's 'நடவடிக்கை' line says 'தாரமங்கலம் போலீசார் விசாரணை', which is consistent; no issue there.
+  fact-check: The caption says he died on 'டிசம்பர் 16 அன்று' - the article does not give this date, making it an invented detail.
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 600 ('அதன் பின்னர் பேச்சுவார்த்தை நடத்தி, ஒரு வார கால அவகாசம் வழங்'); 100 ('இந்நிலையில், இந்த பகுதியில் உள்ள வீடுகள், அடுத்த வாரம் அகற்ற'); 4 ('அப்போது, பாரத் ராஜிவ்காந்தி நகர் 4வது தெருவை சேர்ந்த சந்திரச'); 3 ('நாங்கள் குழந்தைகளோடு எங்கு செல்வது,’ என்றனர்.தற்கொலை முயற்சி')
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 45 ('மேட்டூர்: மேச்சேரி, பள்ளிப்பட்டி, காமநாச்சிக்கன்பட்டியை சேர்')
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3034 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3034 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The article gives the date of the accident as the 14th (night) but says he died 'நேற்று' (yesterday) without a date; the draft states he died on 15 December, which is not stated in the article.
-  The draft says the auto 'hit the bike that was going without a helmet' and the reel lists helmet-less riding as a fact of the crash; the article only says he was riding without a helmet, which is acceptable, but the caption/slide states the victim's helmet lapse as part of the description, which is consistent — however the reel_script says the auto hit the bike 'ஹெல்மெட் அணியாமல் சென்ற பைக்' which is consistent.
-  The reel_script says 'தலை, நெற்றியில் பலத்த காயம்' ('serious injury'); the article only says he had head and forehead injuries, so 'பலத்த' (serious) is an added detail not in the article.
-  The slide 'விசாரணை' says the police are investigating; that is consistent, but the slide also says 'ஹெல்மெட் அணியாமல் பைக்கில் சென்றது குறிப்பிடப்பட்டுள்ளது' which is consistent with the article.
-  The caption and slides say he 'died' on 'டிசம்பர் 15' with the caption omitting the word 'உயிரிழந்தார்' grammatically ('டிசம்பர் 15 உயிரிழந்தார்' lacks a clear date marker in Tamil phrasing), making the date claim ambiguous and unsupported by the article.
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The article gives the date of the accident as the 14th (night) but says he died 'நேற்று' (yesterday) without a date; the draft states he died on 15 December, which is not stated in the article.
-  fact-check: The draft says the auto 'hit the bike that was going without a helmet' and the reel lists helmet-less riding as a fact of the crash; the article only says he was riding without a helmet, which is acceptable, but the caption/slide states the victim's helmet lapse as part of the description, which is consistent — however the reel_script says the auto hit the bike 'ஹெல்மெட் அணியாமல் சென்ற பைக்' which is consistent.
-  fact-check: The reel_script says 'தலை, நெற்றியில் பலத்த காயம்' ('serious injury'); the article only says he had head and forehead injuries, so 'பலத்த' (serious) is an added detail not in the article.
-  fact-check: The slide 'விசாரணை' says the police are investigating; that is consistent, but the slide also says 'ஹெல்மெட் அணியாமல் பைக்கில் சென்றது குறிப்பிடப்பட்டுள்ளது' which is consistent with the article.
-  fact-check: The caption and slides say he 'died' on 'டிசம்பர் 15' with the caption omitting the word 'உயிரிழந்தார்' grammatically ('டிசம்பர் 15 உயிரிழந்தார்' lacks a clear date marker in Tamil phrasing), making the date claim ambiguous and unsupported by the article.
+  reel_script says Sivakumar died on 16 December, but the article only says he died 'yesterday' (நேற்று) with no date given; the date 16 December is invented.
+  reel_script and caption date the accident to the 14th without a month, while the article says 'கடந்த 14' with no month; the caption's 'டிசம்பர் 16' is likewise an unsupported date.
+  The reel_script states Sivakumar was on a bike and the auto hit him, but the caption adds 'ஹெல்மெட் அணியாமல்' (without helmet) and the bike model 'சைன்', which is accurate to the article; however the caption's claim 'டிசம்பர் 16 உயிரிழந்தார்' conflicts with the article's relative date.
+  The reel_script's line 'தலை, நெற்றியில் அடிபட்டதாகச் செய்தி கூறுகிறது' is fine, but the slides_spec 'இப்போது' slide says 'சிவக்குமார் டிசம்பர் 16 உயிரிழந்தார' which is ungrammatical Tamil (missing the case/verb form 'அன்று' or 'இல்') and reflects the invented date.
+  The caption's 'நாள்' line gives 'கடந்த 14ஆம் தேதி (இரவு 9:30 மணி)' but omits the month, which the article does not state either, so the timing claim is incomplete rather than wrong.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says Sivakumar died on 16 December, but the article only says he died 'yesterday' (நேற்று) with no date given; the date 16 December is invented.
+  fact-check: reel_script and caption date the accident to the 14th without a month, while the article says 'கடந்த 14' with no month; the caption's 'டிசம்பர் 16' is likewise an unsupported date.
+  fact-check: The reel_script states Sivakumar was on a bike and the auto hit him, but the caption adds 'ஹெல்மெட் அணியாமல்' (without helmet) and the bike model 'சைன்', which is accurate to the article; however the caption's claim 'டிசம்பர் 16 உயிரிழந்தார்' conflicts with the article's relative date.
+  fact-check: The reel_script's line 'தலை, நெற்றியில் அடிபட்டதாகச் செய்தி கூறுகிறது' is fine, but the slides_spec 'இப்போது' slide says 'சிவக்குமார் டிசம்பர் 16 உயிரிழந்தார' which is ungrammatical Tamil (missing the case/verb form 'அன்று' or 'இல்') and reflects the invented date.
+  fact-check: The caption's 'நாள்' line gives 'கடந்த 14ஆம் தேதி (இரவு 9:30 மணி)' but omits the month, which the article does not state either, so the timing claim is incomplete rather than wrong.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script leaves out the headline's key number(s) 4 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 45 ('மேட்டூர்: மேச்சேரி, பள்ளிப்பட்டி, காமநாச்சிக்கன்பட்டியை சேர்')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 38 ('தாரமங்கலம்: தாரமங்கலம், சண்முகா நகரை சேர்ந்தவர் சிவக்குமார்,')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3197 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3197 tokens, model takes 4096 - not sent
+viral: voice send line, caption - தாரமங்கலம்: ஆட்டோ மோதியதில் அதிமுக நிர்வாகி சிவக்குமார் உயிரிழப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/allam-2-7b (0s)
+image brief failed, using the writer's image prompt: 'list' object has no attribute 'get'
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  slide 3 line 3 longer than 60 characters
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 45 ('மேட்டூர்: மேச்சேரி, பள்ளிப்பட்டி, காமநாச்சிக்கன்பட்டியை சேர்')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: caption - தாரமங்கலத்தில் பைக்–ஆட்டோ மோதல்: அதிமுக நிர்வாகி உயிரிழப்பு
+viral: caption - மேட்டூர் அருகே முன்விரோதத்தில் மோதல்: அதிமுக நிர்வாகி உட்பட 4 பேர் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-carousel news: one wide picture made for 'Salem Collectorate gets drinking water t'
 ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0039","first":"RN-819"}
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-posting job started at once
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' fo
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  Caption says the demolition took place on December 15 (டிசம்பர் 15), but the article only says 'நேற்று' (yesterday) with no date.
-  Caption says 'கற்களால் தாக்கியதாகக் கூறப்படுகிறது' - article says police and corporation officials were attacked with stones; this is consistent, but the reel_script says 'சிலர் கற்களால் போலீசார்' only in slides; acceptable. (Not a problem.)
-  Caption states the land is worth 600 crore rupees and the people demanded patta; the article says 600 crore is the value attributed to the land by residents, which the caption presents without attribution as a fact.
-  Caption says ரமேஷ் is from 'கொளத்தூர் 4ஆவது தெரு' - article says Bharat Rajiv Gandhi Nagar 4th street, so location wording is slightly different but acceptable.
-  Caption says 'சில வீடுகளைமட்டும்' with a missing space - grammatical/typo issue in the Tamil text.
-  Reel_script omits the arrest/outcome-related facts? The article reports no arrests, so no omission there; however the reel_script states 'அவர் உடல்ரீதியான பிரச்னைகளால் பாதிக்கப்பட்டிருந்ததாகவும்' as fact-attributed to police, which is acceptable.
-claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: Caption says the demolition took place on December 15 (டிசம்பர் 15), but the article only says 'நேற்று' (yesterday) with no date.
-  fact-check: Caption says 'கற்களால் தாக்கியதாகக் கூறப்படுகிறது' - article says police and corporation officials were attacked with stones; this is consistent, but the reel_script says 'சிலர் கற்களால் போலீசார்' only in slides; acceptable. (Not a problem.)
-  fact-check: Caption states the land is worth 600 crore rupees and the people demanded patta; the article says 600 crore is the value attributed to the land by residents, which the caption presents without attribution as a fact.
-  fact-check: Caption says ரமேஷ் is from 'கொளத்தூர் 4ஆவது தெரு' - article says Bharat Rajiv Gandhi Nagar 4th street, so location wording is slightly different but acceptable.
-  fact-check: Caption says 'சில வீடுகளைமட்டும்' with a missing space - grammatical/typo issue in the Tamil text.
-  fact-check: Reel_script omits the arrest/outcome-related facts? The article reports no arrests, so no omission there; however the reel_script states 'அவர் உடல்ரீதியான பிரச்னைகளால் பாதிக்கப்பட்டிருந்ததாகவும்' as fact-attributed to police, which is acceptable.
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 1 for 'AIADMK functionary dies after bike-auto '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0039","first":"RN-820"}
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 100 ('இந்நிலையில், இந்த பகுதியில் உள்ள வீடுகள், அடுத்த வாரம் அகற்ற'); 3 ('நாங்கள் குழந்தைகளோடு எங்கு செல்வது,’ என்றனர்.தற்கொலை முயற்சி')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3889 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3889 tokens, model takes 4096 - not sent
-viral: caption - கொளத்தூர் பாரத் ராஜிவ் நகரில் 250 வீடுகள் இடிப்பு: எதிர்ப்பில் ஒருவர் உயிரிழப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~4198 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 49 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 Cloudinary skipped today: 100% of the monthly credits used (the account is disabled at 100%) - the next host is used
+images made: 1 for 'Young man dies after falling from tree w'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0136","first":"RN-822"}
+posting job started at once
+writing [N]: ரூ.42 லட்சம் மோசடி முன்னாள் ஊழியர் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21467 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21467 tokens, model takes 4096 - not sent
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for '250 houses demolished in Bharat Rajiv Na'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0039","first":"RN-821"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('ஆத்தூர்: ஆத்தூரை சேர்ந்தவர் அன்பரசன், 35.')
+images made: 2 for 'Mettur: 4 arrested including an AIADMK f'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0136","first":"RN-823"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('ஆத்தூர்: ஆத்தூரை சேர்ந்தவர் அன்பரசன், 35.')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('ஆத்தூர்: ஆத்தூரை சேர்ந்தவர் அன்பரசன், 35.')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: voice send line, caption - ஆத்தூரில் ரூ.42 லட்சம் மோசடி: முன்னாள் ஊழியர் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Rs 42 lakh fraud in Attur: former employ'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0137","first":"RN-824"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/aiadmk-executive-killed-in-bike-auto-collision/4405579
-manual link added: https://tamil.abplive.com/news/salem/salem-district-collectorate-drinking-water-tap-minister-parthiban-inspection-282023
-manual link added: https://www.dinakaran.com/news/death-young-man-on-privately-owned-land-bharat-rajiv-nagar-kolathur
-candidate filter: collected=3
-to write: 3 Salem district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Salem; time left 79 min
-try (N) manual=True: https://www.dinakaran.com/news/death-young-man-on-privately-
-try (N) manual=True: https://tamil.abplive.com/news/salem/salem-district-collecto
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/rs-42-lakh-fraud-former-employee-arrested/4405794
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/bilateral-clash-in-front-of-4-people-including-aiadmk-executive-arrested/4405780
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/man-dies-after-falling-while-plucking-coconut/4405795
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/aiadmk-executive-killed-in-auto-rickshaw-collision/4405788
+candidate filter: collected=4
+to write: 4 Salem district candidates (max 4 stories)
+round: top 4 of 4 candidates
+candidates waiting: 4 Salem; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-carousel news (low-interest): wide picture for 'Salem Collectorate gets drinking water t'
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
-filed: 3 Salem district stories (target 3), reels only
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+NOT filed (N) ஆட்டோ மோதி அ.தி.மு.க., நிர்வாகி பலி: duplicate after write
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+candidate loop ended: left 0, tried={'N': 4}, done={'N': 3}, time left 77 min
+filed: 3 Salem district stories (target 4), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
+All News sheet: {"ok":true,"added":4,"updated":0} 
 stories: 3
