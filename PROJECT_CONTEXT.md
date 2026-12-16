@@ -87,6 +87,25 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-16 | `6873e99` | Legal rules: no guilt words before a verdict, no private phones in crime news, no suicide method, identity protection for adult sexual-offence victims and children in crime news; caption carries the presumption-of-innocence / appeal / Tele-MANAS 14416 line |
+| 2026-12-16 | `d67433b` | stories shared / Instagram pause |
+| 2026-12-16 | `16f3bc1` | stories shared / Instagram pause |
+| 2026-12-16 | `cc7849d` | powercut: notices written |
+| 2026-12-16 | `8584396` | stories shared / Instagram pause |
+| 2026-12-16 | `098a294` | stories shared / Instagram pause |
+| 2026-12-16 | `d6cf5a0` | autofix: corrected held news |
+| 2026-12-16 | `2afb174` | stories shared / Instagram pause |
+| 2026-12-16 | `27e5e2a` | stories shared / Instagram pause |
+| 2026-12-16 | `8c00108` | stories shared / Instagram pause |
+| 2026-12-16 | `8bcbc7c` | stories shared / Instagram pause |
+| 2026-12-16 | `2f76cd2` | powercut: notices written |
+| 2026-12-16 | `b491c21` | stories shared / Instagram pause |
+| 2026-12-16 | `7985ed5` | stories shared / Instagram pause |
+| 2026-12-16 | `a41f2e7` | autofix: corrected held news |
+| 2026-12-16 | `c689acb` | stories shared / Instagram pause |
+| 2026-12-16 | `7bc62a6` | stories shared / Instagram pause |
+| 2026-12-16 | `71c5ec5` | stories shared / Instagram pause |
+| 2026-12-16 | `6f60589` | stories shared / Instagram pause |
 | 2026-12-16 | `835096c` | tests: follow the 15 Dec power-cut headline form (<district> <area> பகுதியில்), cover limit 64; must-topics test checks the rule, not a fixed topic |
 | 2026-12-16 | `22952ec` | powercut: notices written |
 | 2026-12-16 | `6be6ad2` | stories shared / Instagram pause |
@@ -98,23 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-16 | `6e6038e` | stories shared / Instagram pause |
 | 2026-12-16 | `2a41b27` | stories shared / Instagram pause |
 | 2026-12-16 | `8d80359` | powercut: notices written |
-| 2026-12-16 | `fef89d3` | stories shared / Instagram pause |
-| 2026-12-16 | `3d4a60c` | media fallback: 1 old folder(s) removed |
-| 2026-12-16 | `29dd633` | stories shared / Instagram pause |
-| 2026-12-16 | `1e9bae1` | stories shared / Instagram pause |
-| 2026-12-16 | `4a09832` | stories shared / Instagram pause |
-| 2026-12-16 | `ed0547b` | stories shared / Instagram pause |
-| 2026-12-16 | `be23e4d` | facebook RN-808 |
-| 2026-12-16 | `fa2cd82` | posted RN-808 |
-| 2026-12-16 | `c85bb80` | facebook RN-806 |
-| 2026-12-16 | `a921e9f` | posted RN-806 |
-| 2026-12-16 | `2ed608a` | facebook RN-807 |
-| 2026-12-16 | `1c732dd` | posted RN-807 |
-| 2026-12-16 | `7687314` | powercut: notices written |
-| 2026-12-16 | `a7a2a37` | stories shared / Instagram pause |
-| 2026-12-16 | `131814f` | autofix: corrected held news |
-| 2026-12-16 | `8252a85` | facebook RN-804 |
-| 2026-12-16 | `ab43f48` | posted RN-804 |
-| 2026-12-16 | `64ba753` | facebook RN-805 |
-| 2026-12-16 | `6a3f93e` | posted RN-805 |
 <!-- recent-changes:end -->
