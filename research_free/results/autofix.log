@@ -1,1 +1,64 @@
-19:23:17 0 held news to fix: []
+20:08:22 1 held news to fix: ['RN-838']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (41s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+ok groq/openai/gpt-oss-120b (4s)
+factcheck by groq/openai/gpt-oss-120b: 6 problems
+  Reel script adds specific date "டிசம்பர் 17" which is not mentioned in the article
+  Slide 1 line includes "டிசம்பர் 17" date not in the article
+  Caption states "டிசம்பர் 17" date not supported by the article
+  Caption states "டிசம்பர் 16" for yesterday’s inflow, a date not given in the article
+  Caption claims the dam is in "சேலம் மாவட்டம்", which the article does not specify
+  Slide 3 line about "பாசன விவசாயிகள் தொடர்ந்து கண்காணிப்பு" is an invented detail not present in the article
+attempt 1 gemini/gemini-3.6-flash: 6 problems
+  fact-check: Reel script adds specific date "டிசம்பர் 17" which is not mentioned in the article
+  fact-check: Slide 1 line includes "டிசம்பர் 17" date not in the article
+  fact-check: Caption states "டிசம்பர் 17" date not supported by the article
+  fact-check: Caption states "டிசம்பர் 16" for yesterday’s inflow, a date not given in the article
+  fact-check: Caption claims the dam is in "சேலம் மாவட்டம்", which the article does not specify
+  fact-check: Slide 3 line about "பாசன விவசாயிகள் தொடர்ந்து கண்காணிப்பு" is an invented detail not present in the article
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The draft says the inflow of 401 cusecs was the same on December 16 ("டிசம்பர் 16ஆம் தேதி இருந்த அதே அளவில்" in reel_script and "டிசம்பர் 16" in caption), but the article only says 'yesterday' (நேற்று) and gives no date; the December 16 date is invented.
+  The draft dates the 8 am reading (water level 62.63 ft, storage 26.68 TMC) as December 17, but the article gives no date for this reading; the date is invented.
+  The reel_script and caption say the inflow is 'இன்றும்' the same as yesterday, but the article states the inflow 'இன்று' is still arriving at the same level; this is consistent, but the draft's specific dating of the figures is not supported by the article.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The draft says the inflow of 401 cusecs was the same on December 16 ("டிசம்பர் 16ஆம் தேதி இருந்த அதே அளவில்" in reel_script and "டிசம்பர் 16" in caption), but the article only says 'yesterday' (நேற்று) and gives no date; the December 16 date is invented.
+  fact-check: The draft dates the 8 am reading (water level 62.63 ft, storage 26.68 TMC) as December 17, but the article gives no date for this reading; the date is invented.
+  fact-check: The reel_script and caption say the inflow is 'இன்றும்' the same as yesterday, but the article states the inflow 'இன்று' is still arriving at the same level; this is consistent, but the draft's specific dating of the figures is not supported by the article.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - மேட்டூர் அணைக்கு நீர்வரத்து 401 கன அடியாக நீடிப்பு
+20:11:24 RN-838 FIXED - posts with the corrected text: மேட்டூர் அணைக்கு நீர்வரத்து 401 கன அடியாக நீடிப்பு
