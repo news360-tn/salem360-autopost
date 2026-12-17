@@ -1,110 +1,167 @@
-writing [N]: சேலம் காவலர் லோகநாதன் மரணம்- முதல்வர் விஜய்யை சாடிய கனிமொழி
+writing [N]: உயிரிழந்த தலைமைக் காவலர் குடும்பத்துக்கு ரூ.1 கோடி நிவாரணம் 
+writing [N]: முட்டை கொள்முதல் விலை 7-வது நாளாக உயர்வு..!
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-writing [N]: விருத்தாசலம் - சேலம் சாலையில் காய்ந்த மரங்களால் விபத்து அபாய
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3.5-flash (56s)
-attempt 1 gemini/gemini-3.5-flash: 1 problems
-  hl1 (the first headline on screen) must name the place 'சேனைப்பாளையம்', e.g. 'சேனைப்பாளையம்: ...' or 'சேனைப்பாளையம்-இல் ...' - viewers share news of their own area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21638 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21638 tokens, model takes 4096 - not sent
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
+writing [N]: மங்களூரு – எழும்பூர் சிறப்பு ரயில் அறிவிப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  place order is wrong (வேப்பூர் அருகே விருத்தாசலம்; வேப்பூர் அருகே விருத்தாசலம்; வேப்பூர் அருகே விருத்தாசலம்): in 'X அருகே Y' / 'X அடுத்த Y' X must be the BIGGER, well-known town and Y the smaller village - swap them, e.g. 'பெரிய ஊர் அருகே சிறிய கிராமத்தில்'
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): ஆத்தூர் ('இதன் வழியாக சிதம்பரம், விருத்தாசலம், வேப்பூர், ஆத்தூர், கள்ள')
+  caption talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  known issue meta_article: caption talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3146 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3146 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3928 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3928 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 0 problems
 claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - சேலம் ஆட்டையாம்பட்டியில் உயிரிழந்த தலைமைக் காவலர் குடும்பத்துக்கு ரூ.1 கோடி நிவா
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3080 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3080 tokens, model takes 4096 - not sent
-viral: voice send line, caption - விருத்தாசலம்-சேலம் சாலையில் காய்ந்த மரங்களால் விபத்து அபாயம்
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2726 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says the train reaches Salem at 3:17 AM and describes Salem only in passing, but the reel_script omits the return-train stops (Jolarpettai 6:05 PM, Salem 7:37 PM, Erode 8:35 PM, Tiruppur 9:28 PM, Podanur 10:43 PM); the Salem station timing on the return leg is also incomplete
+  reel_script mentions the return train's 7:37 PM Salem stop but omits Jolarpettai, Erode, Tiruppur and Podanur stops, so the return route is only partly described
+  reel_script says the return train runs 'மாலை 7:37 மணிக்கு சேலம் வழியாக' but does not state the return departure dates (22, 29) and the 'மதியம் 2:15' departure is described without its dates in the same sentence, mixing the two facts
+  slides_spec 'வழித்தடம்' slide says the train goes via Podanur, Tiruppur, Erode and then 'சேலம் வழியாகச் செல்லும்' on the same route, ordering the stops inconsistently with the article (Salem is listed after Erode in the article and the slide omits Erode-to-Salem order)
+  reel_script's first sentence says the train is for Mangaluru Central and Chennai Egmore, but the article says Salem Railway Division announced it; the draft's headline states the train runs via Salem district, which is consistent, but the 'கிறிஸ்துமஸ் பண்டிகைக்கு' headline is truncated and ungrammatical as a complete headline
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says the train reaches Salem at 3:17 AM and describes Salem only in passing, but the reel_script omits the return-train stops (Jolarpettai 6:05 PM, Salem 7:37 PM, Erode 8:35 PM, Tiruppur 9:28 PM, Podanur 10:43 PM); the Salem station timing on the return leg is also incomplete
+  fact-check: reel_script mentions the return train's 7:37 PM Salem stop but omits Jolarpettai, Erode, Tiruppur and Podanur stops, so the return route is only partly described
+  fact-check: reel_script says the return train runs 'மாலை 7:37 மணிக்கு சேலம் வழியாக' but does not state the return departure dates (22, 29) and the 'மதியம் 2:15' departure is described without its dates in the same sentence, mixing the two facts
+  fact-check: slides_spec 'வழித்தடம்' slide says the train goes via Podanur, Tiruppur, Erode and then 'சேலம் வழியாகச் செல்லும்' on the same route, ordering the stops inconsistently with the article (Salem is listed after Erode in the article and the slide omits Erode-to-Salem order)
+  fact-check: reel_script's first sentence says the train is for Mangaluru Central and Chennai Egmore, but the article says Salem Railway Division announced it; the draft's headline states the train runs via Salem district, which is consistent, but the 'கிறிஸ்துமஸ் பண்டிகைக்கு' headline is truncated and ungrammatical as a complete headline
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2780 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('அதன்படி வரும், 21, 28 ஆகிய நாட்களில் மதியம், 3:45 மணிக்கு மங'); 1 ('அதன்படி வரும், 21, 28 ஆகிய நாட்களில் மதியம், 3:45 மணிக்கு மங'); 17 ('அதன்படி வரும், 21, 28 ஆகிய நாட்களில் மதியம், 3:45 மணிக்கு மங'); 5 ('அதன்படி வரும், 21, 28 ஆகிய நாட்களில் மதியம், 3:45 மணிக்கு மங'); 20 ('அதன்படி வரும், 21, 28 ஆகிய நாட்களில் மதியம், 3:45 மணிக்கு மங'); 55 ('அதன்படி வரும், 21, 28 ஆகிய நாட்களில் மதியம், 3:45 மணிக்கு மங')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_genera
-ok anthropic/claude-haiku-5-5
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-switching away from gemini/gemini-3-flash-preview for 10 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~23190 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~23190 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேனைப்பாளையம்' and the news itself, e.g. 'சேனைப்பாளையம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
+proofread skipped: no free model answered: None
+viral: caption - சேலம் வழியாக மங்களூரு – எழும்பூர் சிறப்பு ரயில்: டிசம்பர் 21, 28 பயணம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
-viral: caption - சேலத்தில் காவலர் லோகநாதன் மரணம்: கனிமொழி முதல்வரை விமர்சனம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 32 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_genera
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3656 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Dry tamarind trees along Virudhachalam-S'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-2039","first":"RN-839"}
+images made: 2 for 'TVK... Salem: VELMURUGAN urges Rs 1 cror'
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0038","first":"RN-840"}
 posting job started at once
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21992 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21992 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'நாமக்கல் மண்டலம்', e.g. 'நாமக்கல் மண்டலம்: ...' or 'நாமக்கல் மண்டலம்-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  reel_script states the committee meeting was on December 17 (டிசம்பர் 17ஆம் தேதி), but the article gives no date for the meeting, only 'இன்று' (today); the same date appears in the caption ('டிசம்பர் 17')
+  reel_script omits the committee chairman Singaraj (தலைவர் சிங்கராஜ்) as the person who led the meeting, which is an important fact of the article, though the caption includes it
+  reel_script omits that the price rise is attributed to the Christmas festival and cold weather only 'as said to be' (கூறப்படுகிறது) in a way that is accurate, but also omits that the 60-paisa rise covers the last 7 days of the zone, which is present; minor, but the caption's '8 கோடி முட்டைக் கோழிகள்' fact is not in the reel_script (not a problem by itself)
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: reel_script states the committee meeting was on December 17 (டிசம்பர் 17ஆம் தேதி), but the article gives no date for the meeting, only 'இன்று' (today); the same date appears in the caption ('டிசம்பர் 17')
+  fact-check: reel_script omits the committee chairman Singaraj (தலைவர் சிங்கராஜ்) as the person who led the meeting, which is an important fact of the article, though the caption includes it
+  fact-check: reel_script omits that the price rise is attributed to the Christmas festival and cold weather only 'as said to be' (கூறப்படுகிறது) in a way that is accurate, but also omits that the 60-paisa rise covers the last 7 days of the zone, which is present; minor, but the caption's '8 கோடி முட்டைக் கோழிகள்' fact is not in the reel_script (not a problem by itself)
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+images made: 2 for 'Special train Mangaluru Central to Chenn'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0038","first":"RN-841"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'நாமக்கல் மண்டலம்', e.g. 'நாமக்கல் மண்டலம்: ...' or 'நாமக்கல் மண்டலம்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - நாமக்கல் மண்டலத்தில் முட்டை கொள்முதல் விலை 10 காசுகள் உயர்வு: ரூ.5.95
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+too large for groq/allam-2-7b - skipped for 30 min
+ok anthropic/claude-haiku-5-5
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-cuddalore/dry-trees-pose-accident-risk-on-vriddhachalam-salem-road/4406367
-manual link added: https://tamil.samayam.com/tamil-nadu/news/kanimozhi-slams-cm-vijay-over-salem-head-constable-loganathan-murder/articleshow/136811270.cms
-candidate filter: collected=2
-to write: 2 Salem district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Salem; time left 79 min
-try (N) manual=True: https://tamil.samayam.com/tamil-nadu/news/kanimozhi-slams-cm
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-cudd
+manual link added: https://www.hindutamil.in/news/tamilnadu/police-personnel-themselves-face-a-lack-of-safety-in-their-own-workplace-says-velmurugan
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/mangalore-eghampur-special-train-announced/4406646
+manual link added: https://www.dailythanthi.com/news/tamilnadu/egg-procurement-price-rises-for-the-7th-consecutive-day
+candidate filter: collected=3
+to write: 3 Salem district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Salem; time left 79 min
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/egg-procurement-
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/mangalore-egh
+try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/police-personnel-th
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-NOT filed (N) சேலம் காவலர் லோகநாதன் மரணம்- முதல்வர் விஜய்யை சாடி: duplicate after write
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 1}, time left 76 min
-filed: 1 Salem district stories (target 2), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+NOT filed (N) முட்டை கொள்முதல் விலை 7-வது நாளாக உயர்வு..!: not Salem district news (the story's first lines name another place and no Salem place)
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
+filed: 2 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 1
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 2
