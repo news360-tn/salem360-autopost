@@ -1,1 +1,114 @@
-22:26:43 0 held news to fix: []
+02:40:05 3 held news to fix: ['RN-866', 'RN-868', 'RN-871']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21977 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21977 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3140 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3140 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The caption's English-language line 'Yercaud businessman found dead, police probe | Salem news' is an extra English sentence that is not in the article's Tamil text; it is a claim added beyond the article.
+  The caption says 'தொழிலதிபர் விமலன் (60 வயது)' in the article context is fine, but the reel_script and slides say 'தலையில் ரத்தம் வழிந்த நிலையில்' and the caption also says he was 'இறந்து கிடந்தார்' — consistent; however the slide 'கையில் கைத்துப்பாக்கி இருந்தது' is accurate. No further issue beyond the caption's added English line.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The caption's English-language line 'Yercaud businessman found dead, police probe | Salem news' is an extra English sentence that is not in the article's Tamil text; it is a claim added beyond the article.
+  fact-check: The caption says 'தொழிலதிபர் விமலன் (60 வயது)' in the article context is fine, but the reel_script and slides say 'தலையில் ரத்தம் வழிந்த நிலையில்' and the caption also says he was 'இறந்து கிடந்தார்' — consistent; however the slide 'கையில் கைத்துப்பாக்கி இருந்தது' is accurate. No further issue beyond the caption's added English line.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The article says the businessman died by shooting himself (தற்கொலை, per the headline); the draft's headline and reel_script avoid stating this, and the caption's 'கையில் துப்பாக்கி' framing is vague, but the key cause (suicide by gun) is missing from reel_script.
+  The article states he was found with a head wound; the draft says 'தலையில் ரத்தம் வழிந்த நிலையில்' which is accurate, but the cause of death (self-inflicted gunshot) is omitted from the reel_script, an important fact of the article.
+  The reel_script says the wife called 'பலமுறை' (many times), but the article only says she called and he did not answer for a long time, not multiple calls.
+  The slides_spec title 'எப்படித்' is an ungrammatical/unclear Tamil heading fragment with no clear meaning as a slide title.
+  The caption says the businessman was found dead 'இறந்து கிடந்ததும்' and the reel says 'உயிரிழந்து கிடந்தார' for the businessman's death on 18 December, but the caption also says he 'உயிரிழந்து கிடந்தார்' at the bungalow with the date given as the posting date line '2026' which is not in the article (article gives only 'டிசம்பர் 18' with no year).
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The article says the businessman died by shooting himself (தற்கொலை, per the headline); the draft's headline and reel_script avoid stating this, and the caption's 'கையில் துப்பாக்கி' framing is vague, but the key cause (suicide by gun) is missing from reel_script.
+  fact-check: The article states he was found with a head wound; the draft says 'தலையில் ரத்தம் வழிந்த நிலையில்' which is accurate, but the cause of death (self-inflicted gunshot) is omitted from the reel_script, an important fact of the article.
+  fact-check: The reel_script says the wife called 'பலமுறை' (many times), but the article only says she called and he did not answer for a long time, not multiple calls.
+  fact-check: The slides_spec title 'எப்படித்' is an ungrammatical/unclear Tamil heading fragment with no clear meaning as a slide title.
+  fact-check: The caption says the businessman was found dead 'இறந்து கிடந்ததும்' and the reel says 'உயிரிழந்து கிடந்தார' for the businessman's death on 18 December, but the caption also says he 'உயிரிழந்து கிடந்தார்' at the bungalow with the date given as the posting date line '2026' which is not in the article (article gives only 'டிசம்பர் 18' with no year).
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The reel_script says the victim was 'தொழிலதிபர்' and refers to 'விமலன்' but omits that he runs a stone crusher unit in Panamarathupatti, which is an important fact of the article (what the businessman does) and is missing from the reel_script.
+  The reel_script's description of the deceased does not mention his wife's name, the family's reporting, or the 'மனைவி காயத்ரி' call detail; however the key missing fact is that the wife called him and he did not answer is present, so the main omission is the stone crusher business context, which the caption includes but the reel_script does not.
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The reel_script says the victim was 'தொழிலதிபர்' and refers to 'விமலன்' but omits that he runs a stone crusher unit in Panamarathupatti, which is an important fact of the article (what the businessman does) and is missing from the reel_script.
+  fact-check: The reel_script's description of the deceased does not mention his wife's name, the family's reporting, or the 'மனைவி காயத்ரி' call detail; however the key missing fact is that the wife called him and he did not answer is present, so the main omission is the stone crusher business context, which the caption includes but the reel_script does not.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: caption - ஏற்காட்டில் தொழிலதிபர் துப்பாக்கியால் சுட்டு உயிரிழப்பு: போலீசார் விசாரணை
+02:40:47 RN-866 NOT fixed (try 1 of 3 ): still held: held: fact-check problems - fact-check: The reel_script says the victim was 'தொழிலதிபர்' and refers to 'விமலன்' but omits that he runs a stone crusher unit in Panamarathupatti, which is an
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 61 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 62 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'ஆலக்குடி', e.g. 'ஆலக்குடி: ...' or 'ஆலக்குடி-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 60 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - ஆலக்குடி பகுதியில் காய்ந்து கருகும் சம்பா பயிர்: நீர் பாய்ச்ச விவசாயிகள் போராட்ட
+02:41:14 RN-868 NOT fixed (try 1 of 2 ): still held: held: voice script too short (60 words, needs 66+ for 40-60 s) - rewritten with every key fact
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22102 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22102 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  event place wrong (இடம் தவறு) in slides_spec.loc: 'மாங்குப்பை' is where the people in the news live / were going ('உள்ள மாங்குப்பை கிராமத்தைச் சேர்ந்த'); the article says it happened at ஓமலூர் / காலனி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மாங்குப்பை' only as 'X-ஐச் சேர்ந்த' in the story
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+factcheck unavailable: no free model answered: None
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: could not be run
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - ஓமலூர் அருகே பெண் தூய்மைக் காவலர் மீது தாக்குதல்: போலீசார் விசாரணை
+02:41:39 RN-871 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - fact-check: could not be run
