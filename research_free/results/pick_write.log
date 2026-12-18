@@ -1,14 +1,9 @@
-writing [N]: முட்டை கொள்முதல் விலை 8 நாட்களில் 70 காசுகள் உயர்வு..!
+writing [N]: சேலம்: அரசுப் பள்ளி கட்டடத்திலும் TVK சாயம்? கொந்தளிக்கும் ப
+writing [N]: எருமப் பாளையம் அரசுப் பள்ளியின் நிறம் மாற்றப்பட்டது - அமைச்ச
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: அரசுப் பேருந்துகளைத் தொடர்ந்து சேலம் அரசுப் பள்ளிக்கு சிவப்ப
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -19,122 +14,111 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+    "code": 503,
+    "message": "This model is currently experiencing 
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-skip groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b: prompt ~22955 tokens, model takes 8000 - not sent
+    "code": 503,
+    "message": "This model is currently experiencing 
+switching away from gemini/gemini-3-flash-preview for 10 min
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 112 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'எருமாபாளையம் பள்ளி கட்டடத்தில் அரசியல் வண்ணம்' -> 'எருமாபாளையம் பள்ளி அரசியல் வண்ணம்'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: voice send line, caption - சேலம் எருமாபாளையம் அரசுப் பள்ளி புதிய கட்டடத்துக்கு மஞ்சள், சிவப்பு வண்ணம்: அரசி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21990 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21990 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  reel_script says the NECC meeting was held on December 18 (டிசம்பர் 18ஆம் தேதி), but the article gives no date for the meeting — it only says 'இன்று' (today), so this date is invented
-  caption repeats the invented 'டிசம்பர் 18' meeting date
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: reel_script says the NECC meeting was held on December 18 (டிசம்பர் 18ஆம் தேதி), but the article gives no date for the meeting — it only says 'இன்று' (today), so this date is invented
-  fact-check: caption repeats the invented 'டிசம்பர் 18' meeting date
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The reel_script says the minister stated that the new classroom building was painted with 'red' and 'yellow' — fine — but it omits the key result that the red colour was replaced with white, which is included, so no issue there; however the reel_script says the building was painted with a red colour turned white while the article says the classroom block was painted yellow and red, and the minister's post says the colours are basic CMYK colours (red and yellow are basic colours), which the draft reduces to a general statement without noting the minister's explanation that the paint was basic colour choice, so the reason is partly misstated
+  The reel_script states the minister said 'முதலமைச்சரின் கண்டிப்பான உத்தரவின்படி' as the cause of the decision — the article says the white paint was ordered following the Chief Minister's strict instruction, which matches; no problem there
+  The reel_script claims the minister said 'வண்ணங்களில் கூட வேறுபாடு காட்ட மாட்டோம்' — this is in the article, but the draft's caption omits it, which is not a claim error
+  The slides_spec 'hl2' and slide text say the minister's statement was made about the white colour 'பதில்' — the first slide line 'தவெக கட்சியின் நிறம் என கண்டனங்கள் எழுந்தன' is consistent with the article
+  The caption shows a posting date 'டிசம்பர் 18, 2026', which is an allowed posting-date footer and not a problem
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The reel_script says the minister stated that the new classroom building was painted with 'red' and 'yellow' — fine — but it omits the key result that the red colour was replaced with white, which is included, so no issue there; however the reel_script says the building was painted with a red colour turned white while the article says the classroom block was painted yellow and red, and the minister's post says the colours are basic CMYK colours (red and yellow are basic colours), which the draft reduces to a general statement without noting the minister's explanation that the paint was basic colour choice, so the reason is partly misstated
+  fact-check: The reel_script states the minister said 'முதலமைச்சரின் கண்டிப்பான உத்தரவின்படி' as the cause of the decision — the article says the white paint was ordered following the Chief Minister's strict instruction, which matches; no problem there
+  fact-check: The reel_script claims the minister said 'வண்ணங்களில் கூட வேறுபாடு காட்ட மாட்டோம்' — this is in the article, but the draft's caption omits it, which is not a claim error
+  fact-check: The slides_spec 'hl2' and slide text say the minister's statement was made about the white colour 'பதில்' — the first slide line 'தவெக கட்சியின் நிறம் என கண்டனங்கள் எழுந்தன' is consistent with the article
+  fact-check: The caption shows a posting date 'டிசம்பர் 18, 2026', which is an allowed posting-date footer and not a problem
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  caption talks about the article instead of the news (தகவல் இல்லை) - if the article has no real news, return an empty reel_script
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
   sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  known issue meta_article: script talks about the article instead of the news ('தகவல் கிடைக்கவில்லை') - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  known issue meta_article: cards talks about the article instead of the news ('தகவல் இல்லை') - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3750 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3750 tokens, model takes 4096 - not sent
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  reel_script says the 7 crore eggs per day go to Tamil Nadu and other states, but the article says the state and other states; minor wording but acceptable. (Not a real problem.)
-  reel_script and slides_spec omit that egg chickens count is 8 crore (article mentions it); this is not required, so no problem.
-  Problem: the caption and slides say the region 'Namakkal, Salem, Erode, Coimbatore' is the 'மண்டலம்' area, consistent with article; no issue.
-  Problem: reel_script states 'நாமக்கல், சேலம், ஈரோடு, கோவை உள்ளிட்ட மண்டலத்தில்' where the article has the region list correct; no issue.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: reel_script says the 7 crore eggs per day go to Tamil Nadu and other states, but the article says the state and other states; minor wording but acceptable. (Not a real problem.)
-  fact-check: reel_script and slides_spec omit that egg chickens count is 8 crore (article mentions it); this is not required, so no problem.
-  fact-check: Problem: the caption and slides say the region 'Namakkal, Salem, Erode, Coimbatore' is the 'மண்டலம்' area, consistent with article; no issue.
-  fact-check: Problem: reel_script states 'நாமக்கல், சேலம், ஈரோடு, கோவை உள்ளிட்ட மண்டலத்தில்' where the article has the region list correct; no issue.
-ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script and caption say the school building was painted with 'yellow and red' paint, but the article says yellow and red were used, which matches; however the reel_script states the red color was changed to white, while the article says red was changed to white — consistent. (no issue)
+  The reel_script says the minister explained that red and yellow are basic colors, but it omits that the minister's post explains the colors were chosen for CMYK basic colors (minor), and it omits that the change was made on the directive of the Chief Minister in a stronger sense - not a true problem.
+  The reel_script says the minister gave the explanation via 'தெரிவித்தார்' without the social-media context, which is fine; no clear factual error found in this item.
 claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  reel_script talks about the article instead of the news (தகவல் இல்லை) - if the article has no real news, return an empty reel_script
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  known issue meta_article: script talks about the article instead of the news ('தகவல் இல்லை') - rewrite so it does not happen again
-hl1 shortened at a natural break: 'எருமாபாளையம் அரசுப் பள்ளிக்கு தவெக வர்ணம்' -> 'எருமாபாளையம் அரசுப் தவெக வர்ணம்'
+  fact-check: The reel_script and caption say the school building was painted with 'yellow and red' paint, but the article says yellow and red were used, which matches; however the reel_script states the red color was changed to white, while the article says red was changed to white — consistent. (no issue)
+  fact-check: The reel_script says the minister explained that red and yellow are basic colors, but it omits that the minister's post explains the colors were chosen for CMYK basic colors (minor), and it omits that the change was made on the directive of the Chief Minister in a stronger sense - not a true problem.
+  fact-check: The reel_script says the minister gave the explanation via 'தெரிவித்தார்' without the social-media context, which is fine; no clear factual error found in this item.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3309 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3309 tokens, model takes 4096 - not sent
-viral: voice send line, caption - சேலம் அரசுப் பள்ளிக் கட்டடத்துக்கு தவெக கொடி வர்ணம்: சர்ச்சை
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3277 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3277 tokens, model takes 4096 - not sent
+viral: voice send line, caption - சேலம் எருமப்பாளையம் அரசுப் பள்ளி சுவர் நிறம் மாற்றம்: அமைச்சர் ராஜ்மோகன் விளக்கம
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3455 tokens, model takes 4096 - not sent
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3486 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3486 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The draft says the NECC meeting was held on December 18 (டிசம்பர் 18ஆம் தேதி) and the caption repeats it; the article does not give the meeting date, only that the meeting was held 'today'.
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The draft says the NECC meeting was held on December 18 (டிசம்பர் 18ஆம் தேதி) and the caption repeats it; the article does not give the meeting date, only that the meeting was held 'today'.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3118 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3118 tokens, model takes 4096 - not sent
-viral: caption - நாமக்கல் மண்டலத்தில் முட்டை கொள்முதல் விலை 10 காசுகள் உயர்வு: ஒரு முட்டை ரூ.6.05
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-too large for groq/allam-2-7b - skipped for 30 min
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 34 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match: True The photo shows the Erumapalayam government school building being painted in bright yellow and red colors, which corresp
+images made: 2 for 'Erumapalayam govt school's new building '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-2206","first":"RN-864"}
+posting job started at once
+image match: True The photo shows a worker on a ladder painting a red wall white on a yellow-and-red government school building.
+images made: 1 for 'Erumapalayam government school in Salem:'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-2207","first":"RN-865"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dailythanthi.com/news/tamilnadu/egg-procurement-price-rises-by-70-paise-in-8-days
-manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/18/once-govt-bus-today-govt-school-in-salem-gets-a-red-yellow-paint
+manual link added: https://www.vikatan.com/government-and-politics/governance/salem-erumapalyam-government-school-painting-tvk-colour-controversy
+manual link added: https://www.maalaimalar.com/news/tamilnadu/the-color-of-the-erumapalayam-government-school-has-been-changed-minister-rajmohan
 candidate filter: collected=2
 to write: 2 Salem district candidates (max 2 stories)
 round: top 2 of 2 candidates
 daily maximum 25: 24 written today - this round writes at most 1
 candidates waiting: 2 Salem; time left 79 min
-try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/18/once-govt-bus
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/egg-procurement-
-NOT filed (N) அரசுப் பேருந்துகளைத் தொடர்ந்து சேலம் அரசுப் பள்ளிக: duplicate after write
-NOT filed (N) முட்டை கொள்முதல் விலை 8 நாட்களில் 70 காசுகள் உயர்வ: not Salem district news (the story's first lines name another place and no Salem place)
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 0}, time left 79 min
-filed: 0 Salem district stories (target 2), reels only
+try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/the-color-of-the-
+try (N) manual=True: https://www.vikatan.com/government-and-politics/governance/s
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+posting job started at once
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 76 min
+filed: 2 Salem district stories (target 2), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 0
+stories: 2
