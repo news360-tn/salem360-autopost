@@ -1,9 +1,12 @@
-writing [N]: இட்லி மாவு பிசினஸ்... படிக்கும்போதே லட்சத்தில் வருமானம் பார்
-writing [N]: சேலத்தில் செக்போஸ்ட்டில் தாக்கப்பட்ட தலைமை காவலர் உயிரிழப்பு
+writing [N]: Salem Police Issue| இளைஞர்கள் அடித்து போலீஸ் பரிதாப பலி - அண
+writing [N]: செல்லியம்மன் கோவிலில் தூங்கியவர் மீது ஏறிய 5 அடி நாகப்பாம்பு
+writing [N]: சேலம்: தூங்கிக்கொண்டிருந்தவர் மீது ஏறிச்சென்ற நாகப்பாம்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -14,6 +17,16 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -40,111 +53,136 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message"
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22148 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22148 tokens, model takes 4096 - not sent
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-writing [N]: வறட்சியில் இருந்து பயிர்களை காக்க ஐடியா
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~23151 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~23151 tokens, model takes 4096 - not sent
+ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3-flash-preview: 7 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'தலைவாசல்' is where the people in the news live / were going ('நாகப்பாம்புசேலம் மாவட்டம், தலைவாசலை சேர்ந்த'); the article says it happened at கோவில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'தலைவாசல்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in hl1: 'தலைவாசலில்' is where the people in the news live / were going ('நாகப்பாம்புசேலம் மாவட்டம், தலைவாசலை சேர்ந்த'); the article says it happened at கோவில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'தலைவாசலில்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in slides_spec.loc: 'தலைவாசல்' is where the people in the news live / were going ('நாகப்பாம்புசேலம் மாவட்டம், தலைவாசலை சேர்ந்த'); the article says it happened at கோவில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'தலைவாசல்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in 📍 இடம்: 'தலைவாசல்' is where the people in the news live / were going ('நாகப்பாம்புசேலம் மாவட்டம், தலைவாசலை சேர்ந்த'); the article says it happened at கோவில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'தலைவாசல்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in voice sentence 1: 'தலைவாசல்' is where the people in the news live / were going ('நாகப்பாம்புசேலம் மாவட்டம், தலைவாசலை சேர்ந்த'); the article says it happened at கோவில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'தலைவாசல்' only as 'X-ஐச் சேர்ந்த' in the story
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption needs 5 hashtags (Instagram max), has 6
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  slide 4 title longer than 18 characters
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22553 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22553 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('சேலத்தில் மதுபோதையில் தாக்கிய 2 இளைஞர்கள் - தலைமை காவலர் பலி')
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('ஆரம்பத்தில் ஒரு நாளைக்கு சுமார் 20 பாக்கெட் இட்லி, தோசை மாவு')
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'லோகநாதன்' is where the people in the news live / were going ('தட்டிக்கேட்ட லோகநாதனை இருவரும் சேர்ந்த'); the article says it happened at கல்லால் / வயிற்றுப் / மற்றும் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'லோகநாதன்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in voice sentence 1: 'லோகநாதன்' is where the people in the news live / were going ('தட்டிக்கேட்ட லோகநாதனை இருவரும் சேர்ந்த'); the article says it happened at கல்லால் / வயிற்றுப் / மற்றும் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'லோகநாதன்' only as 'X-ஐச் சேர்ந்த' in the story
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கொண்டலாம்பட்டி' and the news itself, e.g. 'கொண்டலாம்பட்டி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('சேலத்தில் மதுபோதையில் தாக்கிய 2 இளைஞர்கள் - தலைமை காவலர் பலி')
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 (the first headline on screen) must name the place 'சேனைப்பாளையம்', e.g. 'சேனைப்பாளையம்: ...' or 'சேனைப்பாளையம்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('சேலம்: சேலத்தில் மதுபோதையில் இருந்த 2 இளைஞர்கள் தாக்கியதில் '); 2 ('பிறகு அங்கு டியூட்டியிலிருந்த தலைமை காவலர் லோகநாதனிடம் 2 இளை'); 2 ('இதில் அவர் பலத்த காயமடைந்தார்.போலீஸ்காரர் தாக்கப்படுவதை பார்')
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  reel_script says Jayapal came to the temple to inspect renovation work, and the article says he went there to oversee the work; this is roughly consistent, but the caption's English hashtag-like line 'Cobra climbs over sleeping man at Thalaivasal temple, Salem | Salem news' is an English line not present in the article and was invented as a translation/headline, which is not a claim from the article
+  reel_script says 'சில மாதங்களுக்கு முன்பு இதே மாவட்டத்தில் பாம்பு பிடிக்கச் சென்ற இளைஞர் உயிரிழந்தார்' - the article names the youth as Rajamurugan who died after snakebite; the reel omits the arrest-free but important fact of the earlier incident's cause (snakebite while trying to catch a snake), mixing two facts into one sentence without clear cause
+  caption states the youth Rajamurugan 'பாம்பு கடித்து' died at Salem Government Mohan Kumaramangalam hospital; the article says he died after poison spread despite treatment, which is consistent, but the caption's sentence merges the earlier incident with the current one in the same paragraph, making the connection unclear
+  slides_spec 'யார்? எங்கே?' lines state Jayapal 'சோடா தொழிற்சாலை நடத்தி வருகிறார்' and 'செல்லியம்மன் கோவில் திருப்பணிகளை மேற்பார்வையிட்டு வந்தார்' - accurate, but the reel_script's 'அவர் வேலைகளைப் பார்த்துக்கொண்டிருந்தபோது அசந்து தூங்கிவிட்டார்' is consistent; no error here
+  slides_spec hl2 '5 அடி நாகப்பாம்பு உடல் மீது' and title lines are consistent with article
+  reel_script omits that the earlier youth was Rajamurugan (21) from Nilavarapatti and that he was a welder, but the instruction counts only important facts such as who did what, where, result; the earlier incident's result (death) is included, so no major omission
+claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: reel_script says Jayapal came to the temple to inspect renovation work, and the article says he went there to oversee the work; this is roughly consistent, but the caption's English hashtag-like line 'Cobra climbs over sleeping man at Thalaivasal temple, Salem | Salem news' is an English line not present in the article and was invented as a translation/headline, which is not a claim from the article
+  fact-check: reel_script says 'சில மாதங்களுக்கு முன்பு இதே மாவட்டத்தில் பாம்பு பிடிக்கச் சென்ற இளைஞர் உயிரிழந்தார்' - the article names the youth as Rajamurugan who died after snakebite; the reel omits the arrest-free but important fact of the earlier incident's cause (snakebite while trying to catch a snake), mixing two facts into one sentence without clear cause
+  fact-check: caption states the youth Rajamurugan 'பாம்பு கடித்து' died at Salem Government Mohan Kumaramangalam hospital; the article says he died after poison spread despite treatment, which is consistent, but the caption's sentence merges the earlier incident with the current one in the same paragraph, making the connection unclear
+  fact-check: slides_spec 'யார்? எங்கே?' lines state Jayapal 'சோடா தொழிற்சாலை நடத்தி வருகிறார்' and 'செல்லியம்மன் கோவில் திருப்பணிகளை மேற்பார்வையிட்டு வந்தார்' - accurate, but the reel_script's 'அவர் வேலைகளைப் பார்த்துக்கொண்டிருந்தபோது அசந்து தூங்கிவிட்டார்' is consistent; no error here
+  fact-check: slides_spec hl2 '5 அடி நாகப்பாம்பு உடல் மீது' and title lines are consistent with article
+  fact-check: reel_script omits that the earlier youth was Rajamurugan (21) from Nilavarapatti and that he was a welder, but the instruction counts only important facts such as who did what, where, result; the earlier incident's result (death) is included, so no major omission
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 49 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  slide 4 line 1 longer than 60 characters
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  sentence 1 (one-line story) has 21 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-  day word wrong: the draft says நாளை but its day (18 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 60 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 50 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('ஆரம்பத்தில் ஒரு நாளைக்கு சுமார் 20 பாக்கெட் இட்லி, தோசை மாவு')
-  day word wrong: the draft says நாளை but its day (18 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-hl1 shortened at a natural break: 'சேலம்: படிக்கும்போதே மாதம் ₹1.5 லட்சம் வருமானம்' -> 'சேலம்: ₹1.5 லட்சம் வருமானம்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3407 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3407 tokens, model takes 4096 - not sent
-viral: caption - சேலம்: படிக்கும்போதே இட்லி மாவு பிசினஸில் மாதம் ₹1–1.5 லட்சம் லாபம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~4175 tokens, model takes 4096 - not sent
+claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
+  event place wrong (இடம் தவறு) in tamil_headline: 'தலைவாசல்' is where the people in the news live / were going ('நாகப்பாம்புசேலம் மாவட்டம், தலைவாசலை சேர்ந்த'); the article says it happened at கோவில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'தலைவாசல்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in hl1: 'தலைவாசலில்' is where the people in the news live / were going ('நாகப்பாம்புசேலம் மாவட்டம், தலைவாசலை சேர்ந்த'); the article says it happened at கோவில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'தலைவாசலில்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in slides_spec.loc: 'தலைவாசல்' is where the people in the news live / were going ('நாகப்பாம்புசேலம் மாவட்டம், தலைவாசலை சேர்ந்த'); the article says it happened at கோவில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'தலைவாசல்' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in voice sentence 1: 'தலைவாசல்' is where the people in the news live / were going ('நாகப்பாம்புசேலம் மாவட்டம், தலைவாசலை சேர்ந்த'); the article says it happened at கோவில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'தலைவாசல்' only as 'X-ஐச் சேர்ந்த' in the story
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('சேலத்தில் மதுபோதையில் தாக்கிய 2 இளைஞர்கள் - தலைமை காவலர் பலி')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3659 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3659 tokens, model takes 4096 - not sent
+viral: caption - கொண்டலாம்பட்டி சோதனைச் சாவடியில் மதுபோதை இளைஞர்கள் தாக்கியதில் தலைமை காவலர் உயிர
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  slide 3 line 1 longer than 60 characters
-hl1 shortened at a natural break: 'பனமரத்துப்பட்டியில் பயிர்களை வறட்சியில் இருந்து காக்க வழிகள்' -> 'பனமரத்துப்பட்டியில் காக்க வழிகள்'
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - சேலத்தில் தாக்கப்பட்ட தலைமை காவலர் உயிரிழப்பு
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - பனமரத்துப்பட்டியில் வறட்சியில் இருந்து பயிர்களை காக்க வழிகள்
+ok groq/openai/gpt-oss-20b (2s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: caption - சேலம் செல்லியம்மன் கோவிலில் தூங்கியவர் மீது நாகப்பாம்பு ஏறிச்சென்றது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'தலைவாசல் அருகே தூங்கியவர் மீது நாகப்பாம்பு' -> 'தலைவாசல் அருகே மீது நாகப்பாம்பு'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' fo
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: caption - தலைவாசல் அருகே தூங்கியவர் மீது ஏறிய 5 அடி நாகப்பாம்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3631 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Salem student earns Rs 1-1.5 lakh a mont'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0837","first":"RN-852"}
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+images made: 2 for 'Head constable dies after two drunk yout'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-1237","first":"RN-855"}
 posting job started at once
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Head constable attacked at Salem checkpo'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0838","first":"RN-853"}
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Panamarathupatti farmers get tips to pro'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0838","first":"RN-854"}
+images made: 2 for '5-foot cobra climbs over sleeping man at'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-1238","first":"RN-856"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://tamil.oneindia.com/news/salem/is-there-no-safety-even-for-police-salem-head-constable-dies-after-checkpoint-attack-854007.html
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/ideas-to-protect-crops-from-drought/4406718
-manual link added: https://www.vikatan.com/business/namma-ooru-ambani-series-42-salem-student-successful-idly-flour-business
+manual link added: https://www.thanthitv.com/news/tamilnadu/police-officer-dies-a-tragic-death-after-being-beaten-by-youths-life-ebbed-away-bit-by-bit
+manual link added: https://www.dailythanthi.com/news/tamilnadu/salem-cobra-crawls-over-a-person-who-was-asleep
+manual link added: https://tamil.oneindia.com/news/salem/5-foot-cobra-hoods-over-sleeping-man-at-selliyamman-temple-jayapal-stunned-after-seeing-video-854235.html
 candidate filter: collected=3
 to write: 3 Salem district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Salem; time left 79 min
-try (N) manual=True: https://www.vikatan.com/business/namma-ooru-ambani-series-42
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-try (N) manual=True: https://tamil.oneindia.com/news/salem/is-there-no-safety-eve
+try (N) manual=True: https://tamil.oneindia.com/news/salem/5-foot-cobra-hoods-ove
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/salem-cobra-craw
+try (N) manual=True: https://www.thanthitv.com/news/tamilnadu/police-officer-dies
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Salem district stories (target 3), reels only
+NOT filed (N) சேலம்: தூங்கிக்கொண்டிருந்தவர் மீது ஏறிச்சென்ற நாகப: duplicate after write
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
+filed: 2 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+stories: 2
