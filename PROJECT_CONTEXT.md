@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-18 | `0374561` | Gold rate: price down = green, price up = red |
-| 2026-12-18 | `0d1aa2a` | stories shared / Instagram pause |
-| 2026-12-18 | `df559b0` | pick: picked news saved |
-| 2026-12-18 | `bd6cf1d` | pick: list sent |
-| 2026-12-18 | `1c2bc4a` | stories shared / Instagram pause |
-| 2026-12-18 | `b15a382` | powercut: notices written |
-| 2026-12-18 | `add323b` | stories shared / Instagram pause |
-| 2026-12-18 | `96e7925` | stories shared / Instagram pause |
-| 2026-12-18 | `7cbb045` | powercut: notices written |
-| 2026-12-18 | `938277a` | stories shared / Instagram pause |
-| 2026-12-18 | `98ae223` | autofix: corrected held news |
-| 2026-12-18 | `ba98515` | stories shared / Instagram pause |
-| 2026-12-18 | `933d4dc` | stories shared / Instagram pause |
-| 2026-12-18 | `bd7e6c3` | stories shared / Instagram pause |
-| 2026-12-18 | `c8221ff` | stories shared / Instagram pause |
-| 2026-12-18 | `bfe62dc` | stories shared / Instagram pause |
-| 2026-12-18 | `a341156` | stories shared / Instagram pause |
-| 2026-12-18 | `75785f4` | stories shared / Instagram pause |
-| 2026-12-18 | `3198ce5` | stories shared / Instagram pause |
-| 2026-12-18 | `f75b623` | stories shared / Instagram pause |
-| 2026-12-18 | `8f13aa4` | autofix: corrected held news |
-| 2026-12-18 | `93e7e4d` | stories shared / Instagram pause |
-| 2026-12-18 | `0b6b0ff` | stories shared / Instagram pause |
-| 2026-12-18 | `9722b95` | stories shared / Instagram pause |
-| 2026-12-18 | `ef05385` | stories shared / Instagram pause |
-| 2026-12-18 | `26a4841` | stories shared / Instagram pause |
-| 2026-12-18 | `748b698` | stories shared / Instagram pause |
-| 2026-12-18 | `c2d4ca1` | facebook RN-856 |
-| 2026-12-18 | `c52b718` | posted RN-856 |
-| 2026-12-18 | `40c45f2` | stories shared / Instagram pause |
+| 2026-12-18 | `76e0c86` | Power cut headline: notice stories name the most popular area ('<district> <area> பகுதியில் <day> மின்தடை'), not the district-only text |
+| 2026-12-18 | `935cc39` | stories shared / Instagram pause |
+| 2026-12-18 | `f808514` | stories shared / Instagram pause |
+| 2026-12-18 | `61e2ffe` | stories shared / Instagram pause |
+| 2026-12-18 | `8dc6eba` | stories shared / Instagram pause |
+| 2026-12-18 | `ab4a453` | autofix: corrected held news |
+| 2026-12-18 | `14d091c` | stories shared / Instagram pause |
+| 2026-12-18 | `b61cf63` | autofix: corrected held news |
+| 2026-12-18 | `d0636ea` | stories shared / Instagram pause |
+| 2026-12-18 | `1b62154` | stories shared / Instagram pause |
+| 2026-12-18 | `7e6acf9` | facebook RN-861 |
+| 2026-12-18 | `759f6cb` | posted RN-861 |
+| 2026-12-18 | `883de9b` | pick: written and posted |
+| 2026-12-18 | `e0f9d82` | pick: picked news saved |
+| 2026-12-18 | `216c34e` | pick: picked news saved |
+| 2026-12-18 | `3961aa8` | pick: list sent |
+| 2026-12-18 | `89920a0` | stories shared / Instagram pause |
+| 2026-12-18 | `beaf81b` | powercut: notices written |
+| 2026-12-18 | `bcb7a48` | stories shared / Instagram pause |
+| 2026-12-18 | `05880bb` | facebook RN-858 |
+| 2026-12-18 | `7b237ac` | posted RN-858 |
+| 2026-12-18 | `0fd5690` | stories shared / Instagram pause |
+| 2026-12-18 | `bc38f50` | stories shared / Instagram pause |
+| 2026-12-18 | `e1357c6` | autofix: corrected held news |
+| 2026-12-18 | `3752ca7` | facebook RN-857 |
+| 2026-12-18 | `6d2b058` | posted RN-857 |
+| 2026-12-18 | `cf058de` | powercut: notices written |
+| 2026-12-18 | `6848b85` | stories shared / Instagram pause |
+| 2026-12-18 | `0e20468` | stories shared / Instagram pause |
+| 2026-12-18 | `8a335b0` | powercut: notices written |
 <!-- recent-changes:end -->
