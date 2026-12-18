@@ -1,124 +1,194 @@
-writing [N]: சேலம்: அரசுப் பள்ளி கட்டடத்திலும் TVK சாயம்? கொந்தளிக்கும் ப
-writing [N]: எருமப் பாளையம் அரசுப் பள்ளியின் நிறம் மாற்றப்பட்டது - அமைச்ச
+writing [N]: பெண் தூய்மைக் காவலா் மீது தாக்குதல்: போலீஸாா் விசாரணை
+writing [N]: அரசுப் பேருந்து ஓட்டுநரை தாக்கிய இளைஞா்கள் 2 போ் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: சேலம் கல்குவாரி உரிமையாளா் 
+ஏற்காட்டில் துப்பாக்கியால் சுட்ட
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-switching away from gemini/gemini-3-flash-preview for 10 min
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21881 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21881 tokens, model takes 4096 - not sent
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problemsclaude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middlehl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 1 line 1 longer than 60 characters
+  
+  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
+sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  known issue meta_article: cards talks about the article instead of the news ('விவரம் தெரியவரும்') - rewrite so it does not happen again
+ok gemini/gemini-3-flash-preview (13s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  event place wrong (இடம் தவறு) in slides_spec.loc: 'மாங்குப்பை' is where the people in the news live / were going ('உள்ள மாங்குப்பை கிராமத்தைச் சேர்ந்த'); the article says it happened at ஓமலூர் / காலனி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மாங்குப்பை' only as 'X-ஐச் சேர்ந்த' in the story
+  event place wrong (இடம் தவறு) in 📍 இடம்: 'மாங்குப்பை' is where the people in the news live / were going ('உள்ள மாங்குப்பை கிராமத்தைச் சேர்ந்த'); the article says it happened at ஓமலூர் / காலனி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மாங்குப்பை' only as 'X-ஐச் சேர்ந்த' in the story
+  caption needs 5 hashtags (Instagram max), has 6
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22093 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22093 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 112 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'எருமாபாளையம் பள்ளி கட்டடத்தில் அரசியல் வண்ணம்' -> 'எருமாபாளையம் பள்ளி அரசியல் வண்ணம்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: voice send line, caption - சேலம் எருமாபாளையம் அரசுப் பள்ளி புதிய கட்டடத்துக்கு மஞ்சள், சிவப்பு வண்ணம்: அரசி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21990 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21990 tokens, model takes 4096 - not sent
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3342 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3342 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script says the minister stated that the new classroom building was painted with 'red' and 'yellow' — fine — but it omits the key result that the red colour was replaced with white, which is included, so no issue there; however the reel_script says the building was painted with a red colour turned white while the article says the classroom block was painted yellow and red, and the minister's post says the colours are basic CMYK colours (red and yellow are basic colours), which the draft reduces to a general statement without noting the minister's explanation that the paint was basic colour choice, so the reason is partly misstated
-  The reel_script states the minister said 'முதலமைச்சரின் கண்டிப்பான உத்தரவின்படி' as the cause of the decision — the article says the white paint was ordered following the Chief Minister's strict instruction, which matches; no problem there
-  The reel_script claims the minister said 'வண்ணங்களில் கூட வேறுபாடு காட்ட மாட்டோம்' — this is in the article, but the draft's caption omits it, which is not a claim error
-  The slides_spec 'hl2' and slide text say the minister's statement was made about the white colour 'பதில்' — the first slide line 'தவெக கட்சியின் நிறம் என கண்டனங்கள் எழுந்தன' is consistent with the article
-  The caption shows a posting date 'டிசம்பர் 18, 2026', which is an allowed posting-date footer and not a problem
-claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The reel_script says the minister stated that the new classroom building was painted with 'red' and 'yellow' — fine — but it omits the key result that the red colour was replaced with white, which is included, so no issue there; however the reel_script says the building was painted with a red colour turned white while the article says the classroom block was painted yellow and red, and the minister's post says the colours are basic CMYK colours (red and yellow are basic colours), which the draft reduces to a general statement without noting the minister's explanation that the paint was basic colour choice, so the reason is partly misstated
-  fact-check: The reel_script states the minister said 'முதலமைச்சரின் கண்டிப்பான உத்தரவின்படி' as the cause of the decision — the article says the white paint was ordered following the Chief Minister's strict instruction, which matches; no problem there
-  fact-check: The reel_script claims the minister said 'வண்ணங்களில் கூட வேறுபாடு காட்ட மாட்டோம்' — this is in the article, but the draft's caption omits it, which is not a claim error
-  fact-check: The slides_spec 'hl2' and slide text say the minister's statement was made about the white colour 'பதில்' — the first slide line 'தவெக கட்சியின் நிறம் என கண்டனங்கள் எழுந்தன' is consistent with the article
-  fact-check: The caption shows a posting date 'டிசம்பர் 18, 2026', which is an allowed posting-date footer and not a problem
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The caption says the quarry owner 'துப்பாக்கியால் சுட்ட நிலையில் இறந்து கிடந்தார்' and the reel_script says he 'பனமரத்துப்பட்டியில் கல்குவாரி மற்றும் கிரஷர் தொழில் நடத்தி வந்தவர்' — this is fine, but the caption's 'சோபாவில் சாய்ந்த நிலையில் உடல் இருந்தது' is accurate; however the slides_spec states 'வெள்ளிக்கிழமை கண்டெடுக்கப்பட்டார்' (found on Friday), which the article does not explicitly say (the article says he came to Yercaud on Friday, and the wife called, then the driver was sent; the discovery date is not stated).
+  The caption's '🗓️ நாள்: வெள்ளிக்கிழமை' and the slide's 'வெள்ளிக்கிழமை கண்டெடுக்கப்பட்டார்' imply the body was found on Friday, while the article only says he came to Yercaud on Friday; the day of discovery is not specified.
+  The reel_script says the driver 'கணபதியை ஏற்காடு பங்களாவுக்கு அனுப்பியுள்ளார்' and the caption says the driver 'பங்களாவுக்குச் சென்று பார்த்து தகவல் தெரிவித்தார்' — consistent, but the caption's 'Yercaud' English line and the reel's omission of the wife's name 'காயத்ரி' as the one who informed police is not an issue; no further errors.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The caption says the quarry owner 'துப்பாக்கியால் சுட்ட நிலையில் இறந்து கிடந்தார்' and the reel_script says he 'பனமரத்துப்பட்டியில் கல்குவாரி மற்றும் கிரஷர் தொழில் நடத்தி வந்தவர்' — this is fine, but the caption's 'சோபாவில் சாய்ந்த நிலையில் உடல் இருந்தது' is accurate; however the slides_spec states 'வெள்ளிக்கிழமை கண்டெடுக்கப்பட்டார்' (found on Friday), which the article does not explicitly say (the article says he came to Yercaud on Friday, and the wife called, then the driver was sent; the discovery date is not stated).
+  fact-check: The caption's '🗓️ நாள்: வெள்ளிக்கிழமை' and the slide's 'வெள்ளிக்கிழமை கண்டெடுக்கப்பட்டார்' imply the body was found on Friday, while the article only says he came to Yercaud on Friday; the day of discovery is not specified.
+  fact-check: The reel_script says the driver 'கணபதியை ஏற்காடு பங்களாவுக்கு அனுப்பியுள்ளார்' and the caption says the driver 'பங்களாவுக்குச் சென்று பார்த்து தகவல் தெரிவித்தார்' — consistent, but the caption's 'Yercaud' English line and the reel's omission of the wife's name 'காயத்ரி' as the one who informed police is not an issue; no further errors.
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script and caption say the school building was painted with 'yellow and red' paint, but the article says yellow and red were used, which matches; however the reel_script states the red color was changed to white, while the article says red was changed to white — consistent. (no issue)
-  The reel_script says the minister explained that red and yellow are basic colors, but it omits that the minister's post explains the colors were chosen for CMYK basic colors (minor), and it omits that the change was made on the directive of the Chief Minister in a stronger sense - not a true problem.
-  The reel_script says the minister gave the explanation via 'தெரிவித்தார்' without the social-media context, which is fine; no clear factual error found in this item.
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script and caption say the school building was painted with 'yellow and red' paint, but the article says yellow and red were used, which matches; however the reel_script states the red color was changed to white, while the article says red was changed to white — consistent. (no issue)
-  fact-check: The reel_script says the minister explained that red and yellow are basic colors, but it omits that the minister's post explains the colors were chosen for CMYK basic colors (minor), and it omits that the change was made on the directive of the Chief Minister in a stronger sense - not a true problem.
-  fact-check: The reel_script says the minister gave the explanation via 'தெரிவித்தார்' without the social-media context, which is fine; no clear factual error found in this item.
+  The caption says the date is 18 December (டிசம்பர் 18) as the event date, but the article gives no date for the event, only that it happened on Friday (வெள்ளிக்கிழமை); the date is an invented detail.
+  The caption's 'நாள்' line and the reel's implied timing present 18 December as the incident date, which is not stated in the article.
+  The reel_script and caption omit that the attacker is named as Senthilkumar in the article only in the reel; the caption refers to 'பக்கத்து வீட்டைச் சேர்ந்தவர்' without the name, which is acceptable, but the reel_script's claim that the attack was reported as a complaint ('புகார் கூறப்படுகிறது') is fine; however the caption states the attacker pushed her down and attacked with a crowbar as a fact-cum-allegation, consistent with the article.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The caption says the date is 18 December (டிசம்பர் 18) as the event date, but the article gives no date for the event, only that it happened on Friday (வெள்ளிக்கிழமை); the date is an invented detail.
+  fact-check: The caption's 'நாள்' line and the reel's implied timing present 18 December as the incident date, which is not stated in the article.
+  fact-check: The reel_script and caption omit that the attacker is named as Senthilkumar in the article only in the reel; the caption refers to 'பக்கத்து வீட்டைச் சேர்ந்தவர்' without the name, which is acceptable, but the reel_script's claim that the attack was reported as a complaint ('புகார் கூறப்படுகிறது') is fine; however the caption states the attacker pushed her down and attacked with a crowbar as a fact-cum-allegation, consistent with the article.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - சேலத்தில் பேருந்து ஓட்டுநரை தாக்கிய 2 பேர் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3277 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3277 tokens, model takes 4096 - not sent
-viral: voice send line, caption - சேலம் எருமப்பாளையம் அரசுப் பள்ளி சுவர் நிறம் மாற்றம்: அமைச்சர் ராஜ்மோகன் விளக்கம
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'ஏற்காட்டில் கல்குவாரி உரிமையாளர் உயிரிழப்பு' -> 'ஏற்காட்டில் உரிமையாளர் உயிரிழப்பு'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3171 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3171 tokens, model takes 4096 - not sent
+viral: caption - ஏற்காட்டில் கல்குவாரி உரிமையாளர் துப்பாக்கியால் சுட்ட நிலையில் உயிரிழப்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2xrr0edj82
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  event place wrong (இடம் தவறு) in 📍 இடம்: 'மாங்குப்பை' is where the people in the news live / were going ('உள்ள மாங்குப்பை கிராமத்தைச் சேர்ந்த'); the article says it happened at ஓமலூர் / காலனி - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'மாங்குப்பை' only as 'X-ஐச் சேர்ந்த' in the story
+  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for salem360 (299 MB, 34 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match: True The photo shows the Erumapalayam government school building being painted in bright yellow and red colors, which corresp
-images made: 2 for 'Erumapalayam govt school's new building '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-2206","first":"RN-864"}
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 1 problems
+  The caption's 'Omalur woman sanitation worker attacked | Salem news' English line is an extra tagline, not a problem per se, but the caption and reel_script say the attack was 'pre-enmity due to land dispute' — consistent with article. However, the reel_script says Senthilkumar 'தள்ளி கடப்பாரையால் தாக்கியதாக கூறப்படுகிறது' while the article says he pushed her down and attacked with a crowbar — consistent. Checked: the reel_script omits that she was hit while working at Old Colony area? No — it is included. No factual mismatch found in the reel_script; the slide 'வெள்ளிக்கிழமை பழைய காலனி பகுதியில் சம்பவம்' matches the article.
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: The caption's 'Omalur woman sanitation worker attacked | Salem news' English line is an extra tagline, not a problem per se, but the caption and reel_script say the attack was 'pre-enmity due to land dispute' — consistent with article. However, the reel_script says Senthilkumar 'தள்ளி கடப்பாரையால் தாக்கியதாக கூறப்படுகிறது' while the article says he pushed her down and attacked with a crowbar — consistent. Checked: the reel_script omits that she was hit while working at Old Colony area? No — it is included. No factual mismatch found in the reel_script; the slide 'வெள்ளிக்கிழமை பழைய காலனி பகுதியில் சம்பவம்' matches the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - ஓமலூர் அருகே பெண் தூய்மைக் காவலர் மீது தாக்குதல்: போலீசார் விசாரணை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+images made: 2 for 'Salem quarry owner found dead with gunsh'
+fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2xrr0edj82
+switching away from groq/allam-2-7b for 10 min
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0038","first":"RN-870"}
+ok anthropic/claude-haiku-5-5
 posting job started at once
-image match: True The photo shows a worker on a ladder painting a red wall white on a yellow-and-red government school building.
-images made: 1 for 'Erumapalayam government school in Salem:'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-2207","first":"RN-865"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Woman sanitation worker attacked near Om'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0038","first":"RN-871"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Two youths arrested for attacking a gove'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0038","first":"RN-872"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.vikatan.com/government-and-politics/governance/salem-erumapalyam-government-school-painting-tvk-colour-controversy
-manual link added: https://www.maalaimalar.com/news/tamilnadu/the-color-of-the-erumapalayam-government-school-has-been-changed-minister-rajmohan
-candidate filter: collected=2
-to write: 2 Salem district candidates (max 2 stories)
-round: top 2 of 2 candidates
-daily maximum 25: 24 written today - this round writes at most 1
-candidates waiting: 2 Salem; time left 79 min
-try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/the-color-of-the-
-try (N) manual=True: https://www.vikatan.com/government-and-politics/governance/s
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/18/அரசுப்-பேருந்து-ஓட்டுநரை-தாக்கிய-இளைஞா்கள்-2-போ்-கைது
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/18/salem-stone-quarry-owner-found-dead-in-yercaud-with-gunshot-wound
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/18/attack-on-female-sanitation-worker-police-investigation-underway
+candidate filter: collected=3
+to write: 3 Salem district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Salem; time left 79 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 76 min
-filed: 2 Salem district stories (target 2), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 2
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
