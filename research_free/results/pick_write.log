@@ -1,141 +1,190 @@
-writing [N]: டூர் செல்லும் முதலமைச்சர் கையை காட்டினால் மக்கள் வயிறு நிரம்
-writing [N]: அதிமுக: `இறுதித் தீர்ப்பும் சாதகமாகத்தான் வரும்" – உற்சாகத்த
+writing [N]: தமிழ்நாட்டு மக்களை வஞ்சிக்கிறது தவெக அரசு: எடப்பாடி பழனிசாமி
+writing [N]: கையைக் காட்டிக்கொண்டே சென்றால் பிரச்சினை தீர்ந்துவிடுமா? - ம
+writing [N]: நீர்வளத்துறை அமைச்சர் டெல்லி கூட்டத்தில் பங்கேற்காதது ஏன்? -
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-ok gemini/gemini-3.5-flash (20s)
-attempt 1 gemini/gemini-3.5-flash: 2 problems
-  numbers not found in the article: 2027
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 24 ('வேணுகோபால் உள்ளிட்ட 24 நிர்வாகிகள் சார்பில் ஒரு வழக்கும் விழ'); 21 ('வேணுகோபால் உள்ளிட்ட 24 நிர்வாகிகள் சார்பில் ஒரு வழக்கும் விழ'); 4 ('அதுமட்டுமல்ல, 2026 மே 4-ம் தேதிக்குப் பிறகு எடப்பாடி பழனிசாம')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.5-flash for 10 min
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (16s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption needs 5 hashtags (Instagram max), has 6
+ok gemini/gemini-3.6-flash (25s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+ok gemini/gemini-3.6-flash (57s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
   hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (32s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.5-flash (26s)
+attempt 1 gemini/gemini-3.5-flash: 1 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3.5-flash (30s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (10s)
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+attempt 2 gemini/gemini-3.5-flash: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (25s)
+proofread rejected (6 problems)
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 3 title longer than 18 characters
+  sentence 1 (one-line story) has 19 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption needs 5 hashtags (Instagram max), has 8
+  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
+  caption has no "📰 முழு விவரம்:" block - put the whole story (every fact) in the caption
+viral: caption - சென்னையில் எடப்பாடி பழனிசாமி கேள்வி: டெல்லி நதிநீர் கூட்டத்தில் தமிழக அமைச்சர் ப
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (7s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~24101 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~24101 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21609 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21609 tokens, model takes 4096 - not sent
+ok groq/openai/gpt-oss-120b (2s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 114 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  hl1 (the first headline on screen) must name the place 'சென்னை உயர் நீதிமன்றம்', e.g. 'சென்னை உயர் நீதிமன்றம்: ...' or 'சென்னை உயர் நீதிமன்றம்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('``2022-ம் ஆண்டு கொண்டுவரப்பட்ட அதிமுக கட்சி விதி 20A-ஐ ரத்து'); 10 ('அதாவது, அ.தி.மு.க பொதுச் செயலாளர் தேர்தலில் போட்டியிட, 10 ஆண'); 10 ('10 மாவட்டச் செயலாளர்கள் முன்மொழிய வேண்டும், வேறு 10 மாவட்டச்'); 4 ('அதுமட்டுமல்ல, 2026 மே 4-ம் தேதிக்குப் பிறகு எடப்பாடி பழனிசாம')
-ok gemini/gemini-3-flash-preview (25s)
-attempt 2 gemini/gemini-3-flash-preview: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('கோதாவரி, காவிரி இணைப்பு திட்டம் நடைபெற்றால் தண்ணீர் பற்றாக்க')
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 is a teaser ('?'): state the news itself in the first 3 seconds - what happened, where, the number or result - never a question or 'shocking incident'
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3265 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3265 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The tamil_headline and slides_spec 'hl2' imply the Delta farmers' distress is caused by or tied to Chennai's drinking water needs ("சென்னை குடிநீருக்காக டெல்டா விவசாயிகள் பாதிப்பு"), a causal link not stated in the article, which presents them as separate issues.
+  The reel_script says Edappadi Palaniswami 'criticized' CM Vijay and the caption says he 'questioned' him; the article's main point is that Vijay is unconcerned about Tamil Nadu's problems, which the reel_script states only indirectly and the headline omits.
+  The reel_script states the 'Salem 360' page follow line, which is the fixed closing sentence and is acceptable; however the caption's English line 'Edappadi Palaniswami questions CM Vijay on water crisis' describes a water crisis that the article does not explicitly name as a crisis.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The tamil_headline and slides_spec 'hl2' imply the Delta farmers' distress is caused by or tied to Chennai's drinking water needs ("சென்னை குடிநீருக்காக டெல்டா விவசாயிகள் பாதிப்பு"), a causal link not stated in the article, which presents them as separate issues.
+  fact-check: The reel_script says Edappadi Palaniswami 'criticized' CM Vijay and the caption says he 'questioned' him; the article's main point is that Vijay is unconcerned about Tamil Nadu's problems, which the reel_script states only indirectly and the headline omits.
+  fact-check: The reel_script states the 'Salem 360' page follow line, which is the fixed closing sentence and is acceptable; however the caption's English line 'Edappadi Palaniswami questions CM Vijay on water crisis' describes a water crisis that the article does not explicitly name as a crisis.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சென்னை' and the news itself, e.g. 'சென்னை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: caption - கையைக் காட்டிக்கொண்டே சென்றால் பிரச்சினை தீருமா? - முதல்வர் விஜய்க்கு எடப்பாடி ப
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+carousel news: one wide picture made for 'EPS questions absence of TN Water Resour'
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-1640","first":"RN-893"}
+posting job started at once
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3940 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3940 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The draft says the 148 TMC water figure is the amount that would be received under the Godavari-Cauvery project; the article says 148 TMC will come under the project, which is roughly consistent, but the headline frames it as the amount 'to be obtained' and the caption says 'Tamil Nadu government has not taken action to get 148 TMC', which is an added claim not in the article.
+  The caption says the press meet was held at Chennai airport, but the article says the press meet took place at Chennai airport - consistent; however the reel_script and slides say 'சென்னையில்' only, which is fine.
+  The caption states the Karnataka water resources minister 'is asking for extra water' as a reason the state government 'did not take any action' - the article does not say the Tamil Nadu government failed to act because of Karnataka's demand; this link is an invented causal claim.
+  The reel_script says the Tamil Nadu water resources minister did not attend the meeting 'in Delhi chaired by the Union minister' - the article says the meeting was chaired by the Union water resources minister in Delhi, so this matches; no problem here.
+  The caption date line states 19 டிசம்பர் 2026 as the news date; the article gives Dec. 19 (Saturday) but no year, so the year 2026 is an added detail not stated in the article.
+attempt 2 gemini/gemini-3.6-flash: 5 problems
+  fact-check: The draft says the 148 TMC water figure is the amount that would be received under the Godavari-Cauvery project; the article says 148 TMC will come under the project, which is roughly consistent, but the headline frames it as the amount 'to be obtained' and the caption says 'Tamil Nadu government has not taken action to get 148 TMC', which is an added claim not in the article.
+  fact-check: The caption says the press meet was held at Chennai airport, but the article says the press meet took place at Chennai airport - consistent; however the reel_script and slides say 'சென்னையில்' only, which is fine.
+  fact-check: The caption states the Karnataka water resources minister 'is asking for extra water' as a reason the state government 'did not take any action' - the article does not say the Tamil Nadu government failed to act because of Karnataka's demand; this link is an invented causal claim.
+  fact-check: The reel_script says the Tamil Nadu water resources minister did not attend the meeting 'in Delhi chaired by the Union minister' - the article says the meeting was chaired by the Union water resources minister in Delhi, so this matches; no problem here.
+  fact-check: The caption date line states 19 டிசம்பர் 2026 as the news date; the article gives Dec. 19 (Saturday) but no year, so the year 2026 is an added detail not stated in the article.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'EPS criticises Chief Minister Vijay over'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-1640","first":"RN-894"}
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 52 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3559 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3559 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script and caption say the Porur land permission was given to the Chief Minister's land (முதலமைச்சரின் நிலம்), but the article only says 'முதலமைச்சரின் நிலத்திற்கு அனுமதி' in the context of 22 days; the draft's slide claim matches, but the reel_script omits the 22-day detail and the key point that 'Porur commercial complex permission was obtained in 2021' is stated as 'கூறப்பட்டுள்ள' (claimed), which is acceptable; however the caption says the TVK government 'is unjustly treating farmers' (அநீதி இழைக்கிறது), which is in the article, so no issue there.
-  The caption states 'தமிழக வெற்றிக் கழக அரசு' (TVK government) while the article identifies the Chief Minister as Vijay; this is consistent, but the reel_script omits the mention of the Chief Minister Vijay's 'hand-showing' remark, which is an important point of the article's criticism.
-  The reel_script omits the EPS allegation that the Chief Minister allotted permission for his land within 22 days while thousands wait, an important fact of the article.
-  Slide 3 states 'முதலமைச்சரின் நிலத்திற்கு 22 நாட்களில் அனுமதி ஏன் என கேள்வி' which is supported by the article, but the slide's 'போரூர் நிலம்' title conflates the commercial complex permission with the Chief Minister's land, mixing two related facts into one heading.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script and caption say the Porur land permission was given to the Chief Minister's land (முதலமைச்சரின் நிலம்), but the article only says 'முதலமைச்சரின் நிலத்திற்கு அனுமதி' in the context of 22 days; the draft's slide claim matches, but the reel_script omits the 22-day detail and the key point that 'Porur commercial complex permission was obtained in 2021' is stated as 'கூறப்பட்டுள்ள' (claimed), which is acceptable; however the caption says the TVK government 'is unjustly treating farmers' (அநீதி இழைக்கிறது), which is in the article, so no issue there.
-  fact-check: The caption states 'தமிழக வெற்றிக் கழக அரசு' (TVK government) while the article identifies the Chief Minister as Vijay; this is consistent, but the reel_script omits the mention of the Chief Minister Vijay's 'hand-showing' remark, which is an important point of the article's criticism.
-  fact-check: The reel_script omits the EPS allegation that the Chief Minister allotted permission for his land within 22 days while thousands wait, an important fact of the article.
-  fact-check: Slide 3 states 'முதலமைச்சரின் நிலத்திற்கு 22 நாட்களில் அனுமதி ஏன் என கேள்வி' which is supported by the article, but the slide's 'போரூர் நிலம்' title conflates the commercial complex permission with the Chief Minister's land, mixing two related facts into one heading.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('``2022-ம் ஆண்டு கொண்டுவரப்பட்ட அதிமுக கட்சி விதி 20A-ஐ ரத்து'); 10 ('10 மாவட்டச் செயலாளர்கள் முன்மொழிய வேண்டும், வேறு 10 மாவட்டச்'); 4 ('அதுமட்டுமல்ல, 2026 மே 4-ம் தேதிக்குப் பிறகு எடப்பாடி பழனிசாம')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - அதிமுக பொதுக்குழுவுக்கு தடை இல்லை: உயர் நீதிமன்றம் உத்தரவு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~4199 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 50 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  not grounded: place word 'போரூர்' is not in the article
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
   hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3526 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3526 tokens, model takes 4096 - not sent
-viral: caption - முதலமைச்சர் கையை காட்டினால் மக்கள் வயிறு நிரம்பாது: சென்னையில் எடப்பாடி பழனிசாமி
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3772 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3772 tokens, model takes 4096 - not sent
+viral: caption - தவெக அரசு தமிழ்நாட்டு மக்களை வஞ்சிக்கிறது: எடப்பாடி பழனிசாமி குற்றச்சாட்டு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
-image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
-images made: 2 for 'CM waving hands won't fill stomachs: EPS'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-1416","first":"RN-892"}
-posting job started at once
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2868 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.maalaimalar.com/news/tamilnadu/eps-criticizes-tamil-nadu-government
-manual link added: https://www.vikatan.com/government-and-politics/edappadi-palanisamy-in-happy-mood-after-the-case-against-general-body-meeting
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/salem-to-coimbatore-opens-green-corridor-for-baby-s-heartbeat/4407465
+manual link added: https://www.dinakaran.com/news/will-problem-solved-just-pointing-fingers-edappadi-palaniswami-questions-vijay/amp
+manual link added: https://www.dailythanthi.com/news/tamilnadu/why-did-the-minister-for-water-resources-not-participate-in-the-delhi-meeting-edappadi-palaniswami-asks
+manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/19/the-tvk-government-is-betraying-the-entire-population-of-tamil-nadu-edappadi-palaniswami-admk
 candidate filter: collected=3
 to write: 3 Salem district candidates (max 3 stories)
 round: top 3 of 3 candidates
+daily maximum 25: 23 written today - this round writes at most 2
 candidates waiting: 3 Salem; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.vikatan.com/government-and-politics/edappadi-pal
-try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/eps-criticizes-ta
-skip (N) could not open:  [https://www.dinamalar.com/news/tamil-nadu-district-news-coim] 404 Client Error: Not Found for url: https://www.dinamalar.com/news/tamil-nadu-d
-NOT filed (N) அதிமுக: `இறுதித் தீர்ப்பும் சாதகமாகத்தான் வரும்" –: not Salem district news (the story's first lines name another place and no Salem place)
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/19/the-tvk-gover
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/why-did-the-mini
+try (N) manual=True: https://www.dinakaran.com/news/will-problem-solved-just-poin
+carousel news (low-interest): wide picture for 'EPS questions absence of TN Water Resour'
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 74 min
-filed: 1 Salem district stories (target 3), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+NOT filed (N) தமிழ்நாட்டு மக்களை வஞ்சிக்கிறது தவெக அரசு: எடப்பாட: duplicate after write
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 75 min
+filed: 2 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":1} 
-stories: 1
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 2
