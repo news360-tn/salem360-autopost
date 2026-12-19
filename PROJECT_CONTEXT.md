@@ -88,6 +88,21 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `e39b453` | Reels: put the page name back on the top left (owner: only the 360 in the name was the question) |
+| 2026-12-19 | `38ac702` | autofix: corrected held news |
+| 2026-12-19 | `701e66a` | stories shared / Instagram pause |
+| 2026-12-19 | `d37a354` | stories shared / Instagram pause |
+| 2026-12-19 | `1cdeccf` | stories shared / Instagram pause |
+| 2026-12-19 | `470c404` | stories shared / Instagram pause |
+| 2026-12-19 | `2f1b0da` | stories shared / Instagram pause |
+| 2026-12-19 | `eaee1f0` | stories shared / Instagram pause |
+| 2026-12-19 | `4728e0b` | powercut: notices written |
+| 2026-12-19 | `81624f1` | stories shared / Instagram pause |
+| 2026-12-19 | `163d834` | stories shared / Instagram pause |
+| 2026-12-19 | `3d7af02` | autofix: corrected held news |
+| 2026-12-19 | `e0f47bb` | stories shared / Instagram pause |
+| 2026-12-19 | `494d30c` | stories shared / Instagram pause |
+| 2026-12-19 | `524a2b7` | stories shared / Instagram pause |
 | 2026-12-19 | `4aa06eb` | Reels: the place of the news leads the top left; the page name stays in the top-right logo only |
 | 2026-12-19 | `f59e134` | stories shared / Instagram pause |
 | 2026-12-19 | `d42d64e` | powercut: notices written |
@@ -103,19 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `c61b29f` | stories shared / Instagram pause |
 | 2026-12-19 | `41debb1` | autofix: corrected held news |
 | 2026-12-19 | `b60a72d` | facebook RN-891 |
-| 2026-12-19 | `63d1a60` | posted RN-891 |
-| 2026-12-19 | `2c7be67` | Reels: remove the round news reader from every reel (owner 19 Dec: leave reels as before) |
-| 2026-12-19 | `f1daafa` | stories shared / Instagram pause |
-| 2026-12-19 | `17410a4` | stories shared / Instagram pause |
-| 2026-12-19 | `5522232` | facebook RN-890 |
-| 2026-12-19 | `e270924` | posted RN-890 |
-| 2026-12-19 | `2d3eaee` | stories shared / Instagram pause |
-| 2026-12-19 | `46f8df4` | powercut: notices written |
-| 2026-12-19 | `13bb5a4` | stories shared / Instagram pause |
-| 2026-12-19 | `72c5028` | facebook RN-888 |
-| 2026-12-19 | `155c4af` | posted RN-888 |
-| 2026-12-19 | `78f8073` | stories shared / Instagram pause |
-| 2026-12-19 | `b6fd464` | autofix: corrected held news |
-| 2026-12-19 | `4476ead` | stories shared / Instagram pause |
-| 2026-12-19 | `0e5ad9f` | facebook RN-885 |
 <!-- recent-changes:end -->
