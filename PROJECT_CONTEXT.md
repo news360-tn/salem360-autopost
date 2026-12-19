@@ -88,6 +88,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `ff65c3b` | Reels: design rotation finds the power-cut test when the renderer runs alone (every reel had stayed A) |
+| 2026-12-19 | `23557a7` | stories shared / Instagram pause |
+| 2026-12-19 | `821eafb` | stories shared / Instagram pause |
+| 2026-12-19 | `4e9e4e9` | autofix: corrected held news |
+| 2026-12-19 | `12cbb6c` | stories shared / Instagram pause |
+| 2026-12-19 | `9ccba22` | stories shared / Instagram pause |
+| 2026-12-19 | `961d682` | stories shared / Instagram pause |
+| 2026-12-19 | `37ae7ae` | stories shared / Instagram pause |
+| 2026-12-19 | `1db9052` | powercut: notices written |
+| 2026-12-19 | `538b07b` | stories shared / Instagram pause |
+| 2026-12-19 | `4637d32` | stories shared / Instagram pause |
 | 2026-12-19 | `886549a` | Posting: watchdog file fetched with retries (GitHub SSL timeouts made runs red); direct upload waits 6/24/72 h after refusals in a row (Trichy ProcessingFailedError every 6 h); tests follow the banner switch and the new request form |
 | 2026-12-19 | `56eb816` | stories shared / Instagram pause |
 | 2026-12-19 | `74639d0` | stories shared / Instagram pause |
@@ -107,15 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `9245be6` | stories shared / Instagram pause |
 | 2026-12-19 | `6f5e106` | stories shared / Instagram pause |
 | 2026-12-19 | `7b521a6` | stories shared / Instagram pause |
-| 2026-12-19 | `5d21f6d` | facebook RN-884 |
-| 2026-12-19 | `89667d9` | posted RN-884 |
-| 2026-12-19 | `cf5c793` | powercut: notices written |
-| 2026-12-19 | `2322c71` | autofix: corrected held news |
-| 2026-12-19 | `cccec38` | stories shared / Instagram pause |
-| 2026-12-19 | `8a66ad1` | stories shared / Instagram pause |
-| 2026-12-19 | `ee2a3e9` | facebook RN-882 |
-| 2026-12-19 | `eec3b15` | posted RN-882 |
-| 2026-12-19 | `2ca97da` | stories shared / Instagram pause |
-| 2026-12-19 | `0f6820b` | powercut: notices written |
-| 2026-12-19 | `c950773` | autofix: corrected held news |
 <!-- recent-changes:end -->
