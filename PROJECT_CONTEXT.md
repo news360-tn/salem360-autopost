@@ -88,6 +88,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `549437a` | tests check: install playwright so the reel design tests can import the renderer |
+| 2026-12-19 | `141038f` | stories shared / Instagram pause |
 | 2026-12-19 | `01840e1` | Photo Card review: a long headline stays under the card (no !important top), takes 2 lines instead of a tiny zoom |
 | 2026-12-19 | `39cb0ff` | stories shared / Instagram pause |
 | 2026-12-19 | `82efc2e` | powercut: notices written |
@@ -116,6 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `81624f1` | stories shared / Instagram pause |
 | 2026-12-19 | `163d834` | stories shared / Instagram pause |
 | 2026-12-19 | `3d7af02` | autofix: corrected held news |
-| 2026-12-19 | `e0f47bb` | stories shared / Instagram pause |
-| 2026-12-19 | `494d30c` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
