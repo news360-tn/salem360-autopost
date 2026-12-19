@@ -88,6 +88,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `516638b` | Reels: 6th design Photo Card (PC) - picture in a tilted white card on red, no text over the picture, yellow headline, text shadow |
+| 2026-12-19 | `c39c879` | stories shared / Instagram pause |
+| 2026-12-19 | `dcffa34` | stories shared / Instagram pause |
+| 2026-12-19 | `926a7ea` | stories shared / Instagram pause |
+| 2026-12-19 | `2923f45` | stories shared / Instagram pause |
+| 2026-12-19 | `77155e9` | powercut: notices written |
 | 2026-12-19 | `e39b453` | Reels: put the page name back on the top left (owner: only the 360 in the name was the question) |
 | 2026-12-19 | `38ac702` | autofix: corrected held news |
 | 2026-12-19 | `701e66a` | stories shared / Instagram pause |
@@ -112,10 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `a15b0e5` | Reels FULL/FULLG: a long headline stays in its box, captions wait for it, kept in the safe area |
 | 2026-12-19 | `9564446` | news carousel posted |
 | 2026-12-19 | `227c70a` | stories shared / Instagram pause |
-| 2026-12-19 | `2d6a348` | Reels D/E: thick frame flush with the edge, red page name, gap under the band, long hooks fit; designs take turns within a run |
-| 2026-12-19 | `770fb57` | stories shared / Instagram pause |
-| 2026-12-19 | `a75e67f` | powercut: notices written |
-| 2026-12-19 | `c61b29f` | stories shared / Instagram pause |
-| 2026-12-19 | `41debb1` | autofix: corrected held news |
-| 2026-12-19 | `b60a72d` | facebook RN-891 |
 <!-- recent-changes:end -->
