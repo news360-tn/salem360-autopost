@@ -88,6 +88,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `a15b0e5` | Reels FULL/FULLG: a long headline stays in its box, captions wait for it, kept in the safe area |
+| 2026-12-19 | `9564446` | news carousel posted |
+| 2026-12-19 | `227c70a` | stories shared / Instagram pause |
 | 2026-12-19 | `2d6a348` | Reels D/E: thick frame flush with the edge, red page name, gap under the band, long hooks fit; designs take turns within a run |
 | 2026-12-19 | `770fb57` | stories shared / Instagram pause |
 | 2026-12-19 | `a75e67f` | powercut: notices written |
@@ -115,7 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `b6a0cdb` | stories shared / Instagram pause |
 | 2026-12-19 | `df9260b` | powercut: notices written |
 | 2026-12-19 | `67e6a97` | stories shared / Instagram pause |
-| 2026-12-19 | `1ad1a8c` | stories shared / Instagram pause |
-| 2026-12-19 | `c317508` | stories shared / Instagram pause |
-| 2026-12-19 | `2aa7bdf` | pick: written and posted |
 <!-- recent-changes:end -->
