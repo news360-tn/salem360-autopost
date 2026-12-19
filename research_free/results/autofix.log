@@ -1,4 +1,4 @@
-07:48:45 3 held news to fix: ['RN-883', 'RN-885', 'RN-886']
+08:12:21 2 held news to fix: ['RN-883', 'RN-885']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -24,67 +24,34 @@ fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  reel_script leaves out the headline's key number(s) 30, 5 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  numbers not found in the article: 30
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('சேலம்- கோவைக்குச் செல்ல, 3 முதல் 4 மணி நேரத்திற்கும் மேல் ஆக')
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script leaves out the headline's key number(s) 5 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script leaves out the headline's key number(s) 5 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம் அரசு மருத்துவமனை' and the news itself, e.g. 'சேலம் அரசு மருத்துவமனை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 59 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script leaves out the headline's key number(s) 90 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
   numbers not found in the article: 90
-hl1 shortened at a natural break: 'சேலம் அரசு மருத்துவமனையில் இருந்து கோவைக்கு கிரீன் காரிடார்' -> 'சேலம் அரசு கிரீன் காரிடார்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3215 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3215 tokens, model takes 4096 - not sent
-viral: voice send line, caption - சேலம் அரசு மருத்துவமனையில் இருந்து கோவைக்கு 170 கி.மீ. கிரீன் காரிடார்: பச்சிளம்
-07:49:15 RN-883 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - numbers not found in the article: 90
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22286 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22286 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  numbers not found in the article: 90
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The draft states the trees were cut on 17 December (டிசம்பர் 17), but the article only says 'நேற்று முன்தினம்' (the day before yesterday) relative to the publication date and gives no specific date, so the date is not supported by the article.
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The draft states the trees were cut on 17 December (டிசம்பர் 17), but the article only says 'நேற்று முன்தினம்' (the day before yesterday) relative to the publication date and gives no specific date, so the date is not supported by the article.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2988 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2988 tokens, model takes 4096 - not sent
-viral: caption - பனமரத்துப்பட்டியில் வியாபாரிகள் இரு வாகை மரங்களை வெட்டியதாக புகார்
-07:49:44 RN-885 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - fact-check: The draft states the trees were cut on 17 December (டிசம்பர் 17), but the article only says 'நேற்று முன்தினம்' (the day before yesterday) relative t
+proofread skipped: no free model answered: None
+viral: caption - சேலம் டூ கோவை: பச்சிளம் குழந்தைக்காக 170 கி.மீ. கிரீன் காரிடார் அமைப்பு
+08:12:51 RN-883 NOT fixed (try 2 of 2 ): still held: held: fact-check problems - numbers not found in the article: 90
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3487 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3487 tokens, model takes 4096 - not sent
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  slide 1 line 1 longer than 60 characters
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3353 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3353 tokens, model takes 4096 - not sent
-viral: voice send line, caption - இடைப்பாடி: கணித ஆசிரியரை இடமாற்றக் கோரி பள்ளி முற்றுகை
-07:50:06 RN-886 FIXED - posts with the corrected text: இடைப்பாடி: கணித ஆசிரியரை இடமாற்றக் கோரி பள்ளி முற்றுகை
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - பனமரத்துப்பட்டியில் வாகை மரங்கள் வெட்டி சாய்ப்பு: நெடுஞ்சாலைத்துறை நடவடிக்கை எடு
+08:13:20 RN-885 FIXED - posts with the corrected text: பனமரத்துப்பட்டியில் வாகை மரங்கள் வெட்டி சாய்ப்பு: நெடுஞ்சாலைத்துறை நடவடிக்கை எடு
