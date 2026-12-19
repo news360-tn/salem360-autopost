@@ -3,19 +3,261 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
+  "manual link added: https://tamil.oneindia.com/news/chennai/tamil-nadu-cm-joseph-vijay-orders-tnuhdb-housing-allotment-for-residents-of-kolathurs-bharat-rajiv-854725.html",
   "manual link added: https://tamil.oneindia.com/news/chennai/kolathur-encroachments-issue-tn-chief-minister-vijay-holds-an-urgent-meeting-at-the-secretariat-854653.html",
-  "manual link added: https://tamil.oneindia.com/news/chennai/edappadi-palanisamy-criticises-about-cm-vijays-porur-land-854687.html",
-  "candidate filter: collected=2",
-  "to write: 2 Salem district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "daily cap: 25 stories already written today (cap 25) - only main / important news is written now",
-  "archive round: priority scan only (urgent local news, if any)",
-  "candidates waiting: 0 Salem; time left 79 min",
-  "candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min",
-  "filed: 0 Salem district stories (target 2), reels only",
+  "manual link added: https://tamil.oneindia.com/news/chennai/seeman-questions-cm-vijay-over-removal-of-encroachments-in-chennais-kolathur-854705.html",
+  "candidate filter: collected=3",
+  "to write: 3 Salem district candidates (max 3 stories)",
+  "round: top 3 of 3 candidates",
+  "candidates waiting: 3 Salem; time left 79 min",
+  "try (N) manual=True: https://tamil.oneindia.com/news/chennai/seeman-questions-cm-",
+  "try (N) manual=True: https://tamil.oneindia.com/news/chennai/kolathur-encroachmen",
+  "try (N) manual=True: https://tamil.oneindia.com/news/chennai/tamil-nadu-cm-joseph",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
+  "posting job started at once",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "filed: 3 Salem district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":2}"
  ],
- "llm": [],
- "stories": []
+ "llm": [
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "ok gemini/gemini-3-flash-preview (12s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~23234 tokens, model takes 4096 - not sent",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "switching away from gemini/gemini-3.6-flash for 10 min",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~4013 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3561 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3849 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5"
+ ],
+ "stories": [
+  {
+   "tamil_headline": "கொளத்தூரில் ஆக்கிரமிப்பு வீடுகள் அகற்றம்: ஜனவரி 4க்குள் உத்தரவு, முதல்வர் அவசர ஆலோசனை",
+   "english_headline": "Kolathur encroachment houses: HC orders removal by 4 Jan; CM Vijay holds urgent meeting at Secretariat",
+   "category": "Government & Services",
+   "location": "Kolathur, Chennai",
+   "importance": "High",
+   "scope": "local",
+   "post_to": "Salem 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "அரசு நடவடிக்கை",
+    "loc": "கொளத்தூர், சென்னை",
+    "hl1": "கொளத்தூரில் 228 குடும்பங்கள் அச்சம்",
+    "hl2": "ஜனவரி 4க்குள் வீடுகளை அகற்ற",
+    "slides": [
+     {
+      "title": "என்ன உத்தரவு?",
+      "lines": [
+       "ஆக்கிரமிப்பு குடியிருப்புகளை ஜனவரி <b>4</b> தேதிக்குள்",
+       "கொளத்தூர் பாரத் ராஜீவ் காந்தி நகர், <b>6.27 ஏக்கர்</b> இடம்",
+       "<b>228</b>க்கும் மேற்பட்ட குடும்பங்கள் 40 ஆண்டுகளுக்கும்"
+      ]
+     },
+     {
+      "title": "வழக்கு பின்னணி",
+      "lines": [
+       "நில உரிமையாளர் மிர் பெரோஸ் அலி உரிமையியல் நீதிமன்ற வழக்கில்",
+       "2023இல் ஆக்கிரமிப்பு அகற்ற உத்தரவு; உச்ச நீதிமன்றமும் உறுதி",
+       "மக்கள் எதிர்ப்பால் அகற்றும் பணி நிறுத்தம்"
+      ]
+     },
+     {
+      "title": "அரசின் நடவடிக்கை",
+      "lines": [
+       "ஐகோர்ட் தமிழக அரசை கடுமையாக விமர்சித்தது",
+       "முதல்வர் விஜய் தலைமைச் செயலகத்தில் அவசர ஆலோசனை",
+       "அமைச்சர், சிறப்பு அதிகாரி, மாநகராட்சி ஆணையர் பங்கேற்பு"
+      ]
+     },
+     {
+      "title": "மக்களுக்கு மாற்று?",
+      "lines": [
+       "மக்களுக்கான மாற்று ஏற்பாடுகள் ஆலோசனையில்",
+       "அமைச்சர் ஆதவ் அர்ஜுனா, சிறப்பு அதிகாரி சித்திக் ஏற்கெனவே",
+       "இடைத்தேர்தல் தேதி ஜனவரியில் அறிவிக்க வாய்ப்பு"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கொளத்தூரில் 228 குடும்பங்களின் வீடுகளை ஜனவரி 4ஆம் தேதிக்குள் அகற்ற சென்னை ஐகோர்ட் உத்தரவிட்டுள்ளது. சென்னை கொளத்தூர் தொகுதியில் பாரத் ராஜீவ் காந்தி நகரில் 6.27 ஏக்கர் நிலத்தில் 40 ஆண்டுகளுக்கும் மேலாக குடியிருப்புகள் உள்ளன. இந்த நிலத்தின் உரிமையாளர் மிர் பெரோஸ் அலி உரிமையியல் நீதிமன்ற வழக்கில் வெற்றி பெற்றார். 2023ஆம் ஆண்டு ஆக்கிரமிப்புகளை அகற்ற உத்தரவிடப்பட்டது; உச்ச நீதிமன்றமும் அதை உறுதி செய்தது. மக்களின் கடும் எதிர்ப்பால் அகற்றும் பணி நிறுத்தப்பட்டது. பின்னர் காவல்துறை பாதுகாப்புடன் அகற்ற கோரி ஐகோர்ட்டில் வழக்கு தொடரப்பட்டது. இந்த விவகாரத்தில் முதல்வர் விஜய் தலைமைச் செயலகத்தில் அமைச்சர் ஆதவ் அர்ஜுனா, சிறப்பு அதிகாரி சித்திக் ஐஏஎஸ், சென்னை மாநகராட்சி ஆணையர் ஆகியோருடன் அவசர ஆலோசனை நடத்தினார். மக்களுக்கான மாற்று ஏற்பாடுகள் குறித்து ஆலோசனையில் விவாதிக்கப்பட்டதாகத் தெரிகிறது. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏠 கொளத்தூர் ஆக்கிரமிப்பு வீடுகள்: ஜனவரி 4க்குள் அகற்ற உத்தரவு, முதல்வர் அவசர ஆலோசனை\n\n📰 முழு விவரம்:\nசென்னை கொளத்தூர் பாரத் ராஜீவ் காந்தி நகரில் 6.27 ஏக்கர் பரப்பிலான ஆக்கிரமிப்பு குடியிருப்புகளை ஜனவரி 4ஆம் தேதிக்குள் அகற்ற சென்னை ஐகோர்ட் உத்தரவிட்டுள்ளது. இங்கு 228க்கும் மேற்பட்ட குடும்பங்கள் 40 ஆண்டுகளுக்கும் மேலாக வசிக்கின்றனர்.\n🏛️ நில உரிமையாளர் மிர் பெரோஸ் அலி உரிமையியல் நீதிமன்றத்தில் வழக்கில் வெற்றி பெற்றார். 2023ஆம் ஆண்டு ஆக்கிரமிப்புகளை அகற்ற உத்தரவிடப்பட்டது; உச்ச நீதிமன்றமும் உறுதி செய்தது.\n⏸️ மக்களின் கடும் எதிர்ப்பால் அகற்றும் பணி நிறுத்தப்பட்டது. காவல்துறை பாதுகாப்புடன் அகற்ற கோரி மிர் பெரோஸ் அலி ஐகோர்ட்டில் வழக்கு தொடர்ந்தார்.\n⚖️ வழக்கை விசாரித்த ஐகோர்ட், தமிழக அரசை கடுமையாக விமர்சித்தது. சட்டம் ஒழுங்கை காரணம் காட்டி கோர்ட் தீர்ப்புகளை நீர்த்துப் போகச் செய்வதா என்று கேட்டது; ஜனாதிபதி ஆட்சி அமல்படுத்தலாமா என்றும் கேள்வி எழுப்பியது.\n👥 முதல்வர் விஜய் தலைமைச் செயலகத்தில் அமைச்சர் ஆதவ் அர்ஜுனா, சிறப்பு அதிகாரி சித்திக் ஐஏஎஸ், சென்னை மாநகராட்சி ஆணையர் சமீரன் ஆகியோருடன் அவசர ஆலோசனை மேற்கொண்டார். மக்களுக்கான மாற்று ஏற்பாடுகள் குறித்து விவாதிக்கப்பட்டதாகத் தெரிகிறது.\n🗣️ ஏற்கெனவே அமைச்சர் ஆதவ் அர்ஜுனா, சிறப்பு அதிகாரி சித்திக் ஆகியோர் அந்தப் பகுதி மக்களுடன் 45 நிமிடங்களுக்கும் மேலாக ஆலோசனை நடத்தியிருந்தனர்.\n🗳️ கொளத்தூர் – அம்பை உள்பட 3 தொகுதிகளுக்கான இடைத்தேர்தல் தேதி ஜனவரியில் அறிவிக்கப்படலாம் என எதிர்பார்க்கப்படுகிறது.\n\nKolathur encroachment houses ordered removed by 4 Jan | Chennai news\n📍 கொளத்தூர், சென்னை | 19 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Chennai #SalemNews #தமிழ்நாடு #சென்னை",
+   "prompts": "A group of officials in formal clothes sits around a long conference table in a government meeting hall of the Tamil Nadu Secretariat in Chennai, with files, papers and water glasses in front of them as an urgent review of the Kolathur houses is held. The room has high ceilings, tall windows with cream curtains, wooden panelling and framed official portraits on the walls, typical of a state government office. Seven or eight men and women are seated, a few in white shirts and sarees, one in a dark suit, with the central figure at the head of the table seen from behind and slightly to the side. Some sit with notebooks open, others lean in to listen, and a government peon in khaki uniform stands near the door. Bright daylight comes through the windows, giving a clear, calm, serious mood. Shot at eye level with a 35 mm lens, wide enough to show the whole table and the room. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a stack of official case files and a printed court order on a government office table, with a steel water tumbler and a pen resting beside them, showing the High Court directive that sets the 4 January deadline for removing the Kolathur encroachment houses. The paper is slightly curled at the edges, with a blurred row of old folders and a wooden desk surface in the background, and a hand in a white shirt sleeve turning a page at the edge of the frame. No readable text, only the impression of printed legal documents. Soft daylight from a window falls across the papers, creating a focused, serious tone. Shot from slightly above at a close distance with a 35 mm lens to keep the documents sharp and the background soft. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://tamil.oneindia.com/news/chennai/kolathur-encroachments-issue-tn-chief-minister-vijay-holds-an-urgent-meeting-at-the-secretariat-854653.html",
+   "published": "2026-12-19T16:48:51+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script must tell how the story ENDED, as the article's last lines say ('தலைமை செயலகத்தில் முதல்வர் விஜய் அவசர மீட்டிங்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261219/5da9f59129d2aea3.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261219/91d96b3bcf42701e.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "கொளத்தூரில் வீடிழந்தவர்களுக்கு மாற்று வீடுகள் ஒதுக்கீடு",
+   "english_headline": "Kolathur families who lost homes to be allotted TNUHDB flats, says CM Vijay",
+   "category": "Government & Services",
+   "location": "Kolathur, Chennai (Bharath Rajiv Gandhi Nagar); relocation to Manali, Ernavur and Kargil Nagar",
+   "importance": "High",
+   "scope": "district",
+   "post_to": "Salem 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "அரசு அறிவிப்பு",
+    "loc": "கொளத்தூர், சென்னை",
+    "hl1": "கொளத்தூரில் வீடிழந்தவர்களுக்கு வீடுகள்",
+    "hl2": "தற்காலிக வீடுகள் உடனடியாக",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "கொளத்தூரில் ஆக்கிரமிப்புகள் நீதிமன்ற உத்தரவால் அகற்றப்பட்டன",
+       "மாற்று இடம் தராமல் வீடுகள் அகற்றப்பட்டதாக குற்றச்சாட்டு",
+       "பாரத் ராஜீவ் காந்தி நகரில் 200க்கும் மேற்பட்ட குடும்பங்கள்"
+      ]
+     },
+     {
+      "title": "புதிய வீடுகள்",
+      "lines": [
+       "மணலி, எர்ணாவூர், கார்கில் நகரில் தற்காலிக வீடுகள்",
+       "முல்லை நகரில் TNUHDB மூலம் நிரந்தர வீடுகள்",
+       "வீடு இல்லாதவர்களுக்கு முன்னுரிமை"
+      ]
+     },
+     {
+      "title": "மற்ற உதவிகள்",
+      "lines": [
+       "மாணவர்களுக்கு இலவசப் பேருந்துப் பயண அட்டைகள்",
+       "குடும்ப அட்டைகள் புதிய முகவரிக்கு மாற்றம்",
+       "பிற உதவிகள் முன்னுரிமை அடிப்படையில் நிறைவேற்றம்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கொளத்தூரில் வீடு இழந்த குடும்பங்களுக்கு அரசு வீடுகளை ஒதுக்க முதலமைச்சர் விஜய் உத்தரவிட்டுள்ளார். நீதிமன்ற உத்தரவையடுத்து ஆக்கிரமிப்புகள் அகற்றப்பட்டன. மாற்று இடம் தராமல் வீடுகள் அகற்றப்பட்டதாகக் குற்றச்சாட்டுகள் எழுந்தன. பாரத் ராஜீவ் காந்தி நகரில் வசித்த பொதுமக்களின் பிரதிநிதிகள் டிசம்பர் 19ஆம் தேதி தலைமைச் செயலகத்தில் முதலமைச்சரைச் சந்தித்து தங்கள் சிரமங்களைத் தெரிவித்தனர். மக்கள் உடனடியாகத் தங்குவதற்காக மணலி, எர்ணாவூர் மற்றும் கார்கில் நகர் பகுதிகளில் தமிழ்நாடு நகர்ப்புற வாழ்விட மேம்பாட்டு வாரியக் குடியிருப்புகளில் தற்காலிக வீடுகள் ஒதுக்கப்படும். வீடு இல்லாதவர்களுக்கு முல்லை நகரில் புதிய வீடுகள் வழங்கப்படும் என அலுவலர்களுக்கு உத்தரவிடப்பட்டுள்ளது. மாணவர்கள் பள்ளிக்குச் செல்ல இலவசப் பேருந்துப் பயண அட்டைகளும், குடும்ப அட்டைகள் புதிய முகவரிக்கு மாற்றமும் வழங்கப்படும். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏠 கொளத்தூரில் வீடிழந்தவர்களுக்கு மாற்று வீடுகள் ஒதுக்கீடு\n\n📰 முழு விவரம்:\nநீதிமன்ற உத்தரவையடுத்து சென்னை கொளத்தூரில் ஆக்கிரமிப்புகள் அகற்றப்பட்டன. எந்த மாற்று இடமும் தராமல் வீடுகள் அகற்றப்பட்டதாக குற்றச்சாட்டுகள் எழுந்தன. இதையடுத்து வீடுகளை இழந்தவர்களுக்கு நகர்ப்புற வாழ்விட மேம்பாட்டு வாரியக் குடியிருப்புகளில் வீடுகள் ஒதுக்கப்படும் என முதலமைச்சர் விஜய் அறிவித்துள்ளார்.\nடிசம்பர் 19ஆம் தேதி தலைமைச் செயலகத்தில் கொளத்தூர் பாரத் ராஜீவ் காந்தி நகர் பொதுமக்களின் பிரதிநிதிகள் முதலமைச்சரைச் சந்தித்து வாழ்வாதாரப் பிரச்சினைகள், வயதான பெற்றோர் மற்றும் குழந்தைகளின் சிரமங்களைத் தெரிவித்தனர்.\nஉயர்நீதிமன்ற உத்தரவின்படி ஆக்கிரமிப்பு அகற்றப்பட்ட நிலையில், உடனடியாக மணலி, எர்ணாவூர் மற்றும் கார்கில் நகர் பகுதிகளில் உள்ள தமிழ்நாடு நகர்ப்புற வாழ்விட மேம்பாட்டு வாரியக் குடியிருப்புகளில் தற்காலிக வீடுகள் ஒதுக்கப்படும்.\nவீடு இல்லாத மக்களுக்கு பாரத் ராஜீவ் காந்தி நகர் அருகே உள்ள முல்லை நகரில் TNUHDB மூலம் புதிய வீடுகள் வழங்கப்படும்.\nபுதிய குடியிருப்புகள் கட்டி முடிக்கும் வரை பாதிக்கப்பட்ட குடும்ப மாணவர்களுக்கு இலவசப் பேருந்துப் பயண அட்டைகள் வழங்கப்படும்.\nகுடும்ப அட்டைகள் எவ்வித தாமதமும் இன்றி முன்னுரிமை அடிப்படையில் புதிய முகவரிக்கு மாற்றப்படும்.\nஅப்பகுதி மக்களுக்கான பிற உதவிகளும் முன்னுரிமை அடிப்படையில் நிறைவேற்றப்படும்.\nகொளத்தூரில் சுமார் 40 ஆண்டுகளாக 200க்கும் மேற்பட்ட குடும்பங்கள் வசித்து வந்தன. அரசு அவர்களை ஆக்கிரமிப்பாளர்கள் என்று கூறி அப்புறப்படுத்தியது. உரிய கால அவகாசம் இல்லாமல் உத்தரவிடப்பட்டதாக பல தரப்பினரும் அதிருப்தி தெரிவித்தனர்.\n\nKolathur families get temporary TNUHDB housing | Chennai news\n📍 கொளத்தூர், சென்னை | 19 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemNews #சேலம் #Chennai",
+   "prompts": "A group of residents' representatives sit with government officials in a government hall of the Secretariat in Chennai, a meeting with the Chief Minister about housing relocation. Seen from behind and far away, the people are adults in plain cotton saris and shirts, some holding papers and files on a long wooden table with officials in white shirts. The hall has high pillars, tall windows with daylight coming in, and a dais with a chair at the front. A few elderly people sit at the side, a child stands near an adult. The atmosphere is calm and attentive. The scene shows a government meeting about allotting new flats to families who lost homes in Kolathur. Daylight, indoor warm tones. Camera at eye level, 35 mm, wide enough to show the whole hall. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA detail close-up of a row of partly demolished brick and tin-roofed homes in a Kolathur residential lane, the broken walls and scattered bricks showing the clearance. Household items such as a plastic chair, a steel vessel and a bundle of clothes sit on the rubble in the foreground. Low-rise old houses line a narrow street under clear daylight. No people in focus; a distant figure from behind stands at the edge of the lane. Items are shown as the physical loss of homes. Camera slightly high, 35 mm, medium-close framing that keeps the broken walls and belongings clearly visible. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://tamil.oneindia.com/news/chennai/tamil-nadu-cm-joseph-vijay-orders-tnuhdb-housing-allotment-for-residents-of-kolathurs-bharat-rajiv-854725.html",
+   "published": "2026-12-19T23:14:11+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('இதையடுத்து வீடுகளை இழந்தவர்களுக்கு நகர்ப்புற வாழ்விட மேம்பாட')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261219/13e24981d24221f7.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261219/db20d3adab55bc3e.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "கொளத்தூர் வீடுகள் இடிப்பு: சீமான் முதல்வர் விஜய்க்கு கேள்வி",
+   "english_headline": "Seeman questions CM Vijay over Kolathur house demolitions after court order",
+   "category": "Government & Services",
+   "location": "Kolathur, Chennai",
+   "importance": "High",
+   "scope": "local",
+   "post_to": "Salem 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "அரசியல் கருத்து",
+    "loc": "கொளத்தூர், சென்னை",
+    "hl1": "கொளத்தூர் வீடுகள் இடிப்பு: சீமான் கேள்வி",
+    "hl2": "248 குடும்பங்கள் பாதிப்பு",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "கொளத்தூர் பாரத் ராஜீவ் காந்தி நகரில் ஆக்கிரமிப்பு அகற்றம்",
+       "நீதிமன்ற உத்தரவுக்குப் பின் அரசு நடவடிக்கை எடுத்தது",
+       "<b>248 குடும்பங்களின்</b> வீடுகள் பாதிக்கப்பட்டதாக கூறப்படுகிறது"
+      ]
+     },
+     {
+      "title": "சீமானின் கேள்விகள்",
+      "lines": [
+       "உச்ச நீதிமன்றத்தில் மேல்முறையீடு ஏன் செய்யவில்லை?",
+       "இடைக்காலத் தடை பெற முயற்சி ஏன் எடுக்கவில்லை?",
+       "அமைச்சர்கள் பேச்சுவார்த்தை நடத்தக்கூடாதா?"
+      ]
+     },
+     {
+      "title": "பிற கேள்விகள்",
+      "lines": [
+       "ரமேஷ் என்ற இளைஞர் மாரடைப்பால் உயிரிழந்ததாக கூறப்படுகிறது",
+       "வருவாய்த்துறை அமைச்சர் களத்துக்கு செல்லவில்லை என விமர்சனம்",
+       "காவல்துறை தன்னிச்சையாக செயல்படுகிறதா என சீமான் கேள்வி"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "சென்னை கொளத்தூரில் வீடுகள் இடிப்பு தொடர்பாக சீமான் முதல்வர் விஜய்க்கு கேள்வி எழுப்பியுள்ளார். கொளத்தூர் பாரத் ராஜீவ் காந்தி நகரில் 248 குடும்பங்களின் வீடுகள் ஆக்கிரமிப்பு எனக் கூறி அகற்றப்படுகின்றன. ஆக்கிரமிப்பை அகற்ற நீதிமன்றம் உத்தரவிட்டதை அடுத்து தமிழக அரசு நடவடிக்கை எடுத்தது. உச்ச நீதிமன்றத்தில் மேல்முறையீடு செய்யாதது ஏன் என்று சீமான் கேட்டுள்ளார். இடைக்காலத் தடை பெற முயற்சி எடுக்காதது ஜனநாயகத் துரோகம் என அவர் குற்றம் சாட்டியுள்ளார். அமைச்சர்கள் பேச்சுவார்த்தை நடத்தக்கூடாதா என்றும் அவர் கேட்டுள்ளார். இடிப்பின் அதிர்ச்சியில் ரமேஷ் என்ற இளைஞர் மாரடைப்பால் உயிரிழந்ததாகக் கூறப்படுகிறது. வருவாய்த்துறை அமைச்சர் களத்துக்கு செல்லவில்லை என்றும் சீமான் விமர்சித்துள்ளார். இவை சீமானின் கருத்துகள் மட்டுமே. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏠 கொளத்தூர் வீடுகள் இடிப்பு: சீமான் முதல்வர் விஜய்க்கு சரமாரி கேள்வி\n\n📰 முழு விவரம்:\nசென்னை கொளத்தூர் பாரத் ராஜீவ் காந்தி நகரில் ஆக்கிரமிப்பை அகற்ற நீதிமன்றம் உத்தரவிட்டது. அதையடுத்து தமிழக அரசு நடவடிக்கை எடுத்தது. இதற்கு பல்வேறு தரப்பினரும் கண்டனம் தெரிவித்து வருகின்றனர். நாம் தமிழர் கட்சி தலைமை ஒருங்கிணைப்பாளர் சீமான், 248 குடும்பங்களின் வீடுகளை அகற்றுவது குறித்து கேள்விகள் எழுப்பியுள்ளார்.\nஉச்ச நீதிமன்றத்தில் மேல்முறையீடு செய்யாதது ஏன் என்றும், இடைக்காலத் தடை பெற முயற்சி எடுக்காதது ஜனநாயகத் துரோகம் என்றும் சீமான் குற்றம் சாட்டியுள்ளார். நிலம் அரசுப் புறம்போக்கு நிலம் என்று கூறி பட்டா வழங்கக் கோரும் மக்களின் கருத்துகளை அரசு ஏன் கேட்கவில்லை என்றும் அவர் கேட்டுள்ளார். தலைமைச் செயலகம் கட்டுவதற்கு நிதி ஒதுக்கும் அரசு, 248 குடும்பங்களுக்காக சில பத்து கோடி ரூபாய் ஒதுக்கக்கூடாதா என்றும் சீமான் கேட்டுள்ளார். காவிரிச் சிக்கலையே பேச்சுவார்த்தை மூலம் தீர்க்க முடியும் என நம்பும் முதல்வர், இந்த நில விவகாரத்தையும் பேசித் தீர்க்கலாமே என்றும் அவர் கூறியுள்ளார்.\nஅமைச்சர் ஆதவ் அர்ஜுனா, கொளத்தூர் வீடுகளை இடித்தது அரசின் நிலைப்பாடு அல்ல என்று பேசியதாகக் கூறப்படுகிறது. காவல்துறையினரை முதல்வர் கண்டித்ததாகவும் கூறப்படுகிறது. இது குறித்தும் சீமான் கேள்வி எழுப்பியுள்ளார்.\nவீடுகளை இடித்த அதிர்ச்சியில் மாரடைப்பு வந்து ரமேஷ் என்ற இளைஞர் உயிரிழந்ததாகக் கூறப்படுகிறது. வருவாய்த்துறை அமைச்சர் செங்கோட்டையன் களத்துக்கு செல்லவில்லை என்றும், கொளத்தூர் மக்களை முதல்வர் ஏன் சந்திக்கவில்லை என்றும் சீமான் விமர்சித்துள்ளார். இவை சீமானின் கருத்துகள் மட்டுமே.\n\nKolathur house demolition, Seeman questions CM | Salem news\n📍 கொளத்தூர், சென்னை | 19 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #SalemNews #சேலம் #Chennai",
+   "prompts": "Residents of a Kolathur colony in Chennai stand in a lane watching modest houses being demolished, with a bulldozer tearing into a brick-and-concrete house wall in the background. Seen from behind at a distance, a group of families, including women in cotton saris and elderly men in shirts and veshti, stands near their belongings piled at the roadside. Police in khaki stand a little apart near the lane. The houses are small, single-storey and two-storey, with tiled and concrete roofs, dusty bricks and some hanging wires. A few plastic chairs, steel vessels and bundled bedding lie on the road. Daytime, hazy Chennai sunlight, slightly overcast. Camera at eye level, 35 mm, wide enough to show the row of houses, the machine and the crowd of affected families. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a half-demolished house wall in a Kolathur colony, Chennai: cracked red bricks, exposed rebar and broken concrete slab, with a rusty steel almirah and a few household items such as a plastic water pot, a rolled mat and a cloth bundle spilled on the dusty ground in front. A worn sandal and a tattered cotton sari hang from a broken window grille. Dust hangs in the daylight. Behind the wall, the edge of a yellow excavator arm is visible but blurred. No faces shown; figures only as shadows or hands at the frame edge. Daytime, natural light, slightly overcast. Camera slightly high, 35 mm, shallow depth of field on the debris and belongings. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://tamil.oneindia.com/news/chennai/seeman-questions-cm-vijay-over-removal-of-encroachments-in-chennais-kolathur-854705.html",
+   "published": "2026-12-19T19:25:16+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('இப்படி இருக்கையில் சீமானின் கருத்துக்கள் கவனம் பெற்றிருக்கின'); 30 ('கடந்த நவம்பர் 30 அன்று உயர் நீதிமன்றம் வீடுகளை இடிக்க உத்தரவ'); 6 ('காவிரிச்சிக்கலையே பேச்சுவார்த்தையின் மூலம் தீர்த்துவிட முடிய'); 7 ('காவிரிச்சிக்கலையே பேச்சுவார்த்தையின் மூலம் தீர்த்துவிட முடிய'); 1,500 ('தாய்மாமன் தங்க மோதிரம், அண்ணன் சீர் எனும் வெற்றுக் கவர்ச்சிக')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1797707304/salem360/dr8lk9fldu9jiudjbi89.jpg#ai",
+    "https://res.cloudinary.com/jrmwajfz/image/upload/v1797707307/salem360/xnpattv1iamnrvn3fdfj.jpg#ai"
+   ]
+  }
+ ]
 }
