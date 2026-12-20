@@ -15,8 +15,9 @@ class RasipuramOnly20Dec(unittest.TestCase):
                   "சேலம் ஆத்தூர் பகுதியில் நாளை (டிசம்பர் 19) மின்தடை", "வாழப்பாடி மேலூரில் டாஸ்மாக் கடை அமைப்புக்கு மக்கள் எதிர்ப்பு"):
             self.assertEqual("", post.collab_page({"headline_ta": h}, "salem"), h)
 
-    def test_rasipuram_news_still_invites(self):
-        self.assertEqual("rasipuram", post.collab_page({"headline_ta": "ராசிபுரம் அருகே சேலம் பஸ் விபத்து"}, "salem"))
+    def test_no_collaboration_for_news(self):      # owner 20 Dec, later: Rasipuram 360 posts its own news
+        self.assertEqual("", post.CONFIG["collab_username"])
+        self.assertEqual("", post.collab_page({"headline_ta": "ராசிபுரம் அருகே சேலம் பஸ் விபத்து"}, "salem"))
 
     def test_config(self):
         for w in ("ஆத்தூர்", "attur", "வாழப்பாடி", "vazhapadi", "தலைவாசல்", "thalaivasal", "பெத்தநாயக்கன்பாளையம்", "pethanaickenpalayam"):
