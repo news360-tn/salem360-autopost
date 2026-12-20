@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-20 | `a7ec49d` | Rasipuram 360 posts every Rasipuram-area news itself (its own post, at most 20 a day); no collaboration for news; Namakkal 360 posts as before |
+| 2026-12-20 | `2aae0d4` | stories shared / Instagram pause |
+| 2026-12-20 | `68e3cd8` | stories shared / Instagram pause |
+| 2026-12-20 | `5b85dec` | powercut: notices written |
+| 2026-12-20 | `055bb23` | stories shared / Instagram pause |
+| 2026-12-20 | `ba949ac` | stories shared / Instagram pause |
+| 2026-12-20 | `665d9d6` | stories shared / Instagram pause |
+| 2026-12-20 | `96467b4` | stories shared / Instagram pause |
+| 2026-12-20 | `96f21c6` | pick: written and posted |
+| 2026-12-20 | `9eb0a74` | pick: picked news saved |
+| 2026-12-20 | `e1e29b3` | pick: picked news saved |
+| 2026-12-20 | `81030a1` | pick: list sent |
+| 2026-12-20 | `9a14679` | stories shared / Instagram pause |
+| 2026-12-20 | `c9ff44e` | stories shared / Instagram pause |
+| 2026-12-20 | `0469e06` | stories shared / Instagram pause |
+| 2026-12-20 | `8d0fbdc` | powercut: notices written |
+| 2026-12-20 | `f037bf4` | autofix: corrected held news |
+| 2026-12-20 | `a18b0f0` | powercut: notices written |
+| 2026-12-20 | `44dec8a` | stories shared / Instagram pause |
+| 2026-12-20 | `c0c0c5e` | stories shared / Instagram pause |
+| 2026-12-20 | `e27aa5f` | stories shared / Instagram pause |
+| 2026-12-20 | `a0dc009` | stories shared / Instagram pause |
+| 2026-12-20 | `8157bfa` | stories shared / Instagram pause |
+| 2026-12-20 | `c98c1ff` | stories shared / Instagram pause |
+| 2026-12-20 | `e896438` | powercut: notices written |
 | 2026-12-20 | `49832d2` | Rasipuram 360 only on Rasipuram-area news (no Salem towns, no district-wide news), at most 20 a day counted apart from Namakkal 360's 20; Rasipuram municipality searches |
 | 2026-12-20 | `8f9f503` | stories shared / Instagram pause |
 | 2026-12-20 | `7ee2e9a` | autofix: corrected held news |
 | 2026-12-20 | `cd36403` | stories shared / Instagram pause |
 | 2026-12-20 | `9720f18` | Power-cut reel at most 90 s (88 s) with every area name: notices split by substation at 130 words, a long written story read up to 1.45x faster; nothing dropped |
-| 2026-12-20 | `cb68e13` | stories shared / Instagram pause |
-| 2026-12-20 | `399051b` | stories shared / Instagram pause |
-| 2026-12-20 | `28bb161` | stories shared / Instagram pause |
-| 2026-12-20 | `99f00b6` | stories shared / Instagram pause |
-| 2026-12-20 | `8cbbfbe` | powercut: notices written |
-| 2026-12-20 | `b39a1b5` | stories shared / Instagram pause |
-| 2026-12-20 | `8ea261f` | stories shared / Instagram pause |
-| 2026-12-20 | `ada2bc6` | stories shared / Instagram pause |
-| 2026-12-20 | `57e6379` | stories shared / Instagram pause |
-| 2026-12-20 | `951296e` | stories shared / Instagram pause |
-| 2026-12-20 | `97c1abd` | autofix: corrected held news |
-| 2026-12-20 | `4714dbf` | stories shared / Instagram pause |
-| 2026-12-20 | `746155a` | stories shared / Instagram pause |
-| 2026-12-20 | `62e0cc3` | powercut: notices written |
-| 2026-12-20 | `a5f0e94` | stories shared / Instagram pause |
-| 2026-12-20 | `1d2c1dd` | stories shared / Instagram pause |
-| 2026-12-20 | `f4bbbd7` | stories shared / Instagram pause |
-| 2026-12-20 | `9db8cae` | stories shared / Instagram pause |
-| 2026-12-20 | `e999508` | facebook RN-919 |
-| 2026-12-20 | `9c1b9c9` | posted RN-919 |
-| 2026-12-20 | `fae5135` | stories shared / Instagram pause |
-| 2026-12-20 | `1765031` | pick: written and posted |
-| 2026-12-20 | `9ebd46d` | pick: picked news saved |
-| 2026-12-20 | `2d4ac2d` | stories shared / Instagram pause |
-| 2026-12-20 | `032e6f8` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
