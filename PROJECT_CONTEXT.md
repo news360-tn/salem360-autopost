@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-20 | `7fe271a` | News reels 45 s at most; a power cut reads every area name whatever the length (no writer word limit, up to 180 s, never shortened, split by substation at 230 words); more towns on the place-card map |
-| 2026-12-20 | `98c0273` | stories shared / Instagram pause |
-| 2026-12-20 | `4b2390b` | stories shared / Instagram pause |
-| 2026-12-20 | `b44a9b8` | pick: written and posted |
-| 2026-12-20 | `7884b78` | pick: picked news saved |
-| 2026-12-20 | `a64b141` | stories shared / Instagram pause |
-| 2026-12-20 | `c938596` | pick: picked news saved |
-| 2026-12-20 | `8527566` | pick: list sent |
-| 2026-12-20 | `237c0c8` | powercut: notices written |
-| 2026-12-20 | `9fba682` | stories shared / Instagram pause |
-| 2026-12-20 | `19b3b83` | stories shared / Instagram pause |
-| 2026-12-20 | `4802841` | stories shared / Instagram pause |
-| 2026-12-20 | `5e116e8` | facebook RN-913 |
-| 2026-12-20 | `6722141` | posted RN-913 |
-| 2026-12-20 | `f9fe53e` | stories shared / Instagram pause |
-| 2026-12-20 | `9b2096d` | powercut: notices written |
-| 2026-12-20 | `0e5817f` | stories shared / Instagram pause |
-| 2026-12-20 | `9e7cfbc` | stories shared / Instagram pause |
-| 2026-12-20 | `d783cf0` | stories shared / Instagram pause |
-| 2026-12-20 | `3fdd78a` | autofix: corrected held news |
-| 2026-12-20 | `2fefd45` | stories shared / Instagram pause |
-| 2026-12-20 | `6125f7d` | stories shared / Instagram pause |
-| 2026-12-20 | `3293730` | stories shared / Instagram pause |
-| 2026-12-20 | `9ecd012` | stories shared / Instagram pause |
-| 2026-12-20 | `be56a31` | stories shared / Instagram pause |
-| 2026-12-20 | `ae0b771` | stories shared / Instagram pause |
-| 2026-12-20 | `69ff27e` | stories shared / Instagram pause |
-| 2026-12-20 | `55f3817` | stories shared / Instagram pause |
-| 2026-12-20 | `7c5bbbd` | stories shared / Instagram pause |
-| 2026-12-20 | `a868004` | powercut: notices written |
+| 2026-12-20 | `9720f18` | Power-cut reel at most 90 s (88 s) with every area name: notices split by substation at 130 words, a long written story read up to 1.45x faster; nothing dropped |
+| 2026-12-20 | `cb68e13` | stories shared / Instagram pause |
+| 2026-12-20 | `399051b` | stories shared / Instagram pause |
+| 2026-12-20 | `28bb161` | stories shared / Instagram pause |
+| 2026-12-20 | `99f00b6` | stories shared / Instagram pause |
+| 2026-12-20 | `8cbbfbe` | powercut: notices written |
+| 2026-12-20 | `b39a1b5` | stories shared / Instagram pause |
+| 2026-12-20 | `8ea261f` | stories shared / Instagram pause |
+| 2026-12-20 | `ada2bc6` | stories shared / Instagram pause |
+| 2026-12-20 | `57e6379` | stories shared / Instagram pause |
+| 2026-12-20 | `951296e` | stories shared / Instagram pause |
+| 2026-12-20 | `97c1abd` | autofix: corrected held news |
+| 2026-12-20 | `4714dbf` | stories shared / Instagram pause |
+| 2026-12-20 | `746155a` | stories shared / Instagram pause |
+| 2026-12-20 | `62e0cc3` | powercut: notices written |
+| 2026-12-20 | `a5f0e94` | stories shared / Instagram pause |
+| 2026-12-20 | `1d2c1dd` | stories shared / Instagram pause |
+| 2026-12-20 | `f4bbbd7` | stories shared / Instagram pause |
+| 2026-12-20 | `9db8cae` | stories shared / Instagram pause |
+| 2026-12-20 | `e999508` | facebook RN-919 |
+| 2026-12-20 | `9c1b9c9` | posted RN-919 |
+| 2026-12-20 | `fae5135` | stories shared / Instagram pause |
+| 2026-12-20 | `1765031` | pick: written and posted |
+| 2026-12-20 | `9ebd46d` | pick: picked news saved |
+| 2026-12-20 | `2d4ac2d` | stories shared / Instagram pause |
+| 2026-12-20 | `032e6f8` | stories shared / Instagram pause |
+| 2026-12-20 | `1fef84f` | pick: picked news saved |
+| 2026-12-20 | `8546833` | pick: list sent |
+| 2026-12-20 | `e9d203f` | autofix: corrected held news |
+| 2026-12-20 | `c526b5c` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
