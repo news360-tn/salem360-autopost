@@ -88,6 +88,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-20 | `49832d2` | Rasipuram 360 only on Rasipuram-area news (no Salem towns, no district-wide news), at most 20 a day counted apart from Namakkal 360's 20; Rasipuram municipality searches |
+| 2026-12-20 | `8f9f503` | stories shared / Instagram pause |
+| 2026-12-20 | `7ee2e9a` | autofix: corrected held news |
+| 2026-12-20 | `cd36403` | stories shared / Instagram pause |
 | 2026-12-20 | `9720f18` | Power-cut reel at most 90 s (88 s) with every area name: notices split by substation at 130 words, a long written story read up to 1.45x faster; nothing dropped |
 | 2026-12-20 | `cb68e13` | stories shared / Instagram pause |
 | 2026-12-20 | `399051b` | stories shared / Instagram pause |
@@ -114,8 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-20 | `9ebd46d` | pick: picked news saved |
 | 2026-12-20 | `2d4ac2d` | stories shared / Instagram pause |
 | 2026-12-20 | `032e6f8` | stories shared / Instagram pause |
-| 2026-12-20 | `1fef84f` | pick: picked news saved |
-| 2026-12-20 | `8546833` | pick: list sent |
-| 2026-12-20 | `e9d203f` | autofix: corrected held news |
-| 2026-12-20 | `c526b5c` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
