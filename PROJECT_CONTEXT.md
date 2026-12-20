@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-19 | `cd2b811` | Reel music: never the same track for every news; power cut keeps its approved sound |
-| 2026-12-19 | `7de933a` | stories shared / Instagram pause |
-| 2026-12-19 | `c4ed14b` | stories shared / Instagram pause |
-| 2026-12-19 | `cab5b6d` | pick: written and posted |
-| 2026-12-19 | `675d5c0` | pick: picked news saved |
-| 2026-12-19 | `8a758cf` | stories shared / Instagram pause |
-| 2026-12-19 | `2819e19` | pick: picked news saved |
-| 2026-12-19 | `d9855c4` | pick: list sent |
-| 2026-12-19 | `1e15b56` | stories shared / Instagram pause |
-| 2026-12-19 | `e60c61a` | powercut: notices written |
-| 2026-12-19 | `baa5286` | stories shared / Instagram pause |
-| 2026-12-19 | `b94dbe3` | stories shared / Instagram pause |
-| 2026-12-19 | `3181568` | Reels: one thing on screen at a time, design by news type, TV-news sounds and music on every reel |
-| 2026-12-19 | `0414cb2` | stories shared / Instagram pause |
-| 2026-12-19 | `f324091` | stories shared / Instagram pause |
-| 2026-12-19 | `2eca934` | stories shared / Instagram pause |
-| 2026-12-19 | `fce23cd` | stories shared / Instagram pause |
-| 2026-12-19 | `5792636` | Heartbeat |
-| 2026-12-19 | `32c2dbf` | stories shared / Instagram pause |
-| 2026-12-19 | `357a282` | stories shared / Instagram pause |
-| 2026-12-19 | `c2da138` | stories shared / Instagram pause |
-| 2026-12-19 | `6e71c84` | stories shared / Instagram pause |
-| 2026-12-19 | `a7ca9f3` | stories shared / Instagram pause |
-| 2026-12-19 | `ff3e6a2` | Very long text: a long category keeps its first whole words, A's long headline zooms before the captions, a long Photo Card fact gets a smaller font |
-| 2026-12-19 | `0772d76` | stories shared / Instagram pause |
-| 2026-12-19 | `c9d241d` | stories shared / Instagram pause |
-| 2026-12-19 | `b5b6e1d` | stories shared / Instagram pause |
-| 2026-12-19 | `706b147` | stories shared / Instagram pause |
-| 2026-12-19 | `1ef6fef` | Power-cut design H: red edges, clear picture in the middle (owner's choice #6) |
-| 2026-12-19 | `89c2270` | autofix: corrected held news |
+| 2026-12-20 | `0025c2b` | Sound: find ffmpeg on PATH, else imageio-ffmpeg's copy; the GitHub test job installs imageio-ffmpeg |
+| 2026-12-20 | `282c309` | stories shared / Instagram pause |
+| 2026-12-20 | `e661071` | powercut: notices written |
+| 2026-12-20 | `90ad066` | stories shared / Instagram pause |
+| 2026-12-20 | `36f16d5` | facebook RN-907 |
+| 2026-12-20 | `9745169` | posted RN-907 |
+| 2026-12-20 | `6eaa57a` | stories shared / Instagram pause |
+| 2026-12-20 | `b31f04a` | stories shared / Instagram pause |
+| 2026-12-20 | `7c186a8` | facebook RN-908 |
+| 2026-12-20 | `d33efef` | posted RN-908 |
+| 2026-12-20 | `dc6ea27` | stories shared / Instagram pause |
+| 2026-12-20 | `4a7d20f` | stories shared / Instagram pause |
+| 2026-12-20 | `b7b6b70` | powercut: notices written |
+| 2026-12-20 | `8ff32a1` | autofix: corrected held news |
+| 2026-12-20 | `d01a9b2` | autofix: corrected held news |
+| 2026-12-20 | `2a7eca0` | facebook RN-905 |
+| 2026-12-20 | `ed1bc52` | posted RN-905 |
+| 2026-12-20 | `e31d10a` | stories shared / Instagram pause |
+| 2026-12-20 | `809235e` | stories shared / Instagram pause |
+| 2026-12-20 | `b27c3d7` | facebook RN-906 |
+| 2026-12-20 | `b02045a` | posted RN-906 |
+| 2026-12-20 | `f769e22` | stories shared / Instagram pause |
+| 2026-12-20 | `ec95b58` | powercut: notices written |
+| 2026-12-20 | `73ed6d0` | facebook RN-909 |
+| 2026-12-20 | `f0d8105` | posted RN-909 |
+| 2026-12-20 | `43af0aa` | stories shared / Instagram pause |
+| 2026-12-20 | `b1927ee` | autofix: corrected held news |
+| 2026-12-20 | `f204da9` | stories shared / Instagram pause |
+| 2026-12-20 | `d18e894` | stories shared / Instagram pause |
+| 2026-12-20 | `8ef330f` | facebook RN-902 |
 <!-- recent-changes:end -->
