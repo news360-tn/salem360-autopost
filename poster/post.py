@@ -287,7 +287,9 @@ def near_rasipuram(row):
 
 
 def collab_page(row, page):
-    """owner 26 Nov: Salem news ABOUT or NEAR Rasipuram invites Rasipuram 360 as collaborator (the owner accepts it). Everything else: no collaborator."""
+    """owner 26 Nov: Salem news ABOUT or NEAR Rasipuram invites Rasipuram 360 as collaborator (the owner accepts it). Everything else: no collaborator.
+    owner 20 Dec: ONLY Rasipuram-area news - Attur, Vazhapadi, Thalaivasal, P.N.Palayam news are Salem news, never sent to Rasipuram 360
+    (config collab_near_words)"""
     return "rasipuram" if page == "salem" and CONFIG.get("collab_username") and near_rasipuram(row) else ""
 
 
