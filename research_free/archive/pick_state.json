@@ -161,7 +161,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T03:27:00.701302+05:30",
-   "picked_at": "2026-12-21T03:30:38.258397+05:30"
+   "picked_at": "2026-12-21T03:30:38.258397+05:30",
+   "refused": "not filed: all free models failed: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis."
   },
   "C5298715": {
    "id": "C5298715",
@@ -174,7 +175,8 @@
    "score": 10.98,
    "power_cut": false,
    "listed_at": "2026-12-21T03:27:00.701302+05:30",
-   "picked_at": "2026-12-21T03:30:38.258400+05:30"
+   "picked_at": "2026-12-21T03:30:38.258400+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~21446 tokens, model takes 4096 "
   },
   "Cca53747": {
    "id": "Cca53747",
@@ -187,7 +189,8 @@
    "score": 10.98,
    "power_cut": false,
    "listed_at": "2026-12-21T03:27:00.701302+05:30",
-   "picked_at": "2026-12-21T03:30:38.258402+05:30"
+   "picked_at": "2026-12-21T03:30:38.258402+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "C07024c0": {
    "id": "C07024c0",
@@ -1194,7 +1197,12 @@
     "C32b460a",
     "C5298715",
     "Cca53747"
-   ]
+   ],
+   "refused": {
+    "Cca53747": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "C5298715": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~21446 tokens, model takes 4096 ",
+    "C32b460a": "not filed: all free models failed: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis."
+   }
   }
  },
  "retry": {
