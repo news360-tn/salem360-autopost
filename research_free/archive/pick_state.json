@@ -162,7 +162,8 @@
    "power_cut": false,
    "listed_at": "2026-12-21T03:27:00.701302+05:30",
    "writer_retries": 2,
-   "picked_at": "2026-12-21T07:06:03.206636+05:30"
+   "picked_at": "2026-12-21T07:06:03.206636+05:30",
+   "refused": "not filed: all free models failed: no free model answered: None"
   },
   "C5298715": {
    "id": "C5298715",
@@ -176,7 +177,8 @@
    "power_cut": false,
    "listed_at": "2026-12-21T03:27:00.701302+05:30",
    "writer_retries": 2,
-   "picked_at": "2026-12-21T07:06:03.206642+05:30"
+   "picked_at": "2026-12-21T07:06:03.206642+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "Cca53747": {
    "id": "Cca53747",
@@ -190,7 +192,8 @@
    "power_cut": false,
    "listed_at": "2026-12-21T03:27:00.701302+05:30",
    "writer_retries": 2,
-   "picked_at": "2026-12-21T07:06:03.206645+05:30"
+   "picked_at": "2026-12-21T07:06:03.206645+05:30",
+   "refused": "not filed: all free models failed: no free model answered: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": "
   },
   "C07024c0": {
    "id": "C07024c0",
@@ -340,7 +343,8 @@
    ],
    "listed_at": "2026-12-21T04:33:52.932912+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-21T07:06:03.206639+05:30"
+   "picked_at": "2026-12-21T07:06:03.206639+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
   },
   "C3d1ea5e": {
    "id": "C3d1ea5e",
@@ -367,7 +371,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-21T07:04:44.230341+05:30",
-   "picked_at": "2026-12-21T07:06:03.206647+05:30"
+   "picked_at": "2026-12-21T07:06:03.206647+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~21974 tokens, model takes 4096 "
   }
  },
  "rounds": {
@@ -1279,7 +1284,14 @@
     "C5298715",
     "Cca53747",
     "Cf538603"
-   ]
+   ],
+   "refused": {
+    "C054d798": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~21974 tokens, model takes 4096 ",
+    "Cca53747": "not filed: all free models failed: no free model answered: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": ",
+    "C5298715": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "Cf538603": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques",
+    "C32b460a": "not filed: all free models failed: no free model answered: None"
+   }
   }
  },
  "retry": {
