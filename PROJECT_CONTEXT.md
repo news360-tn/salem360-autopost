@@ -88,6 +88,25 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `f951ba7` | Power cut voice (owner 21 Dec 09:00): '<district> <main area> பகுதியில் <day> மின்தடை.', then the time, reason, substations and areas; '🕘 <time>: a, b' lists are read (RN-1374 kept the writer's voice); a main area is always picked |
+| 2026-12-21 | `b0f4ec7` | stories shared / Instagram pause |
+| 2026-12-21 | `065b46f` | facebook RN-922 |
+| 2026-12-21 | `c495fe9` | posted RN-922 |
+| 2026-12-21 | `ed89bee` | stories shared / Instagram pause |
+| 2026-12-21 | `58976fd` | stories shared / Instagram pause |
+| 2026-12-21 | `e303c48` | powercut: notices written |
+| 2026-12-21 | `daa9d3a` | autofix: corrected held news |
+| 2026-12-21 | `78d329e` | facebook RN-920 |
+| 2026-12-21 | `8680db1` | posted RN-920 |
+| 2026-12-21 | `92a2d38` | stories shared / Instagram pause |
+| 2026-12-21 | `8d278ba` | stories shared / Instagram pause |
+| 2026-12-21 | `3bbc5a8` | facebook RN-921 |
+| 2026-12-21 | `aef0174` | posted RN-921 |
+| 2026-12-21 | `8c632c6` | stories shared / Instagram pause |
+| 2026-12-21 | `672be16` | pick: written and posted |
+| 2026-12-21 | `e3718c0` | pick: picked news saved |
+| 2026-12-21 | `f089ad3` | pick: picked news saved |
+| 2026-12-21 | `fd68dcb` | pick: list sent |
 | 2026-12-21 | `12ad471` | Power cut voice (owner 21 Dec): '<main area> பகுதியில் நாளை, டிசம்பர் N அன்று, <time> மின்தடை.', reason, then substation by substation every area; no bracket part spoken; '🔋 <substation>:' lines read; a notice with several times shows none in the headline |
 | 2026-12-21 | `466b08f` | stories shared / Instagram pause |
 | 2026-12-21 | `de665d3` | stories shared / Instagram pause |
@@ -99,23 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `0106f8c` | powercut: notices written |
 | 2026-12-21 | `7b46bd5` | autofix: corrected held news |
 | 2026-12-21 | `559bc72` | stories shared / Instagram pause |
-| 2026-12-21 | `bb7dec4` | stories shared / Instagram pause |
-| 2026-12-21 | `f5c4570` | stories shared / Instagram pause |
-| 2026-12-21 | `f4240ee` | stories shared / Instagram pause |
-| 2026-12-21 | `bc72a8a` | stories shared / Instagram pause |
-| 2026-12-21 | `ee1b0fa` | powercut: notices written |
-| 2026-12-21 | `2918d84` | stories shared / Instagram pause |
-| 2026-12-21 | `09b9123` | stories shared / Instagram pause |
-| 2026-12-21 | `6d7c357` | stories shared / Instagram pause |
-| 2026-12-21 | `c501ffb` | stories shared / Instagram pause |
-| 2026-12-21 | `f6ac030` | stories shared / Instagram pause |
-| 2026-12-21 | `0f89452` | autofix: corrected held news |
-| 2026-12-21 | `23e8cac` | stories shared / Instagram pause |
-| 2026-12-21 | `1300886` | powercut: notices written |
-| 2026-12-21 | `908053c` | stories shared / Instagram pause |
-| 2026-12-21 | `240dff8` | stories shared / Instagram pause |
-| 2026-12-21 | `1b5256b` | stories shared / Instagram pause |
-| 2026-12-21 | `512e33d` | pick: written and posted |
-| 2026-12-21 | `833d15a` | pick: picked news saved |
-| 2026-12-21 | `ffbdd47` | pick: picked news saved |
 <!-- recent-changes:end -->
