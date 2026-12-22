@@ -88,6 +88,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-23 | `2aae21e` | Keep the picture turns and the place card on news reels that carry the news chip |
+| 2026-12-23 | `d47db50` | Remove the old design-rotation records |
+| 2026-12-23 | `4ed578b` | Remove the old design-rotation records |
+| 2026-12-22 | `fe334f7` | stories shared / Instagram pause |
+| 2026-12-22 | `65f43bd` | stories shared / Instagram pause |
+| 2026-12-22 | `62e10cc` | facebook RN-960 |
+| 2026-12-22 | `82b15be` | posted RN-960 |
 | 2026-12-23 | `197aadc` | One news design for every reel; power-cut notice without the photo tint; remove old designs |
 | 2026-12-22 | `9a9c084` | pick: written and posted |
 | 2026-12-22 | `0378989` | pick: picked news saved |
@@ -111,11 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-22 | `c162e21` | stories shared / Instagram pause |
 | 2026-12-22 | `9018f7f` | Power-cut hook never swaps a named town for a smaller place (tiers, headline town first) |
 | 2026-12-22 | `716d62d` | stories shared / Instagram pause |
-| 2026-12-22 | `4be6ae6` | stories shared / Instagram pause |
-| 2026-12-22 | `0183bc6` | stories shared / Instagram pause |
-| 2026-12-22 | `6dbd2d9` | stories shared / Instagram pause |
-| 2026-12-22 | `c138da5` | stories shared / Instagram pause |
-| 2026-12-22 | `770b5bb` | stories shared / Instagram pause |
-| 2026-12-22 | `6f41a96` | stories shared / Instagram pause |
-| 2026-12-22 | `cc3623f` | autofix: corrected held news |
 <!-- recent-changes:end -->
