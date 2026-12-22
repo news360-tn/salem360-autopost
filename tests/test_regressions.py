@@ -114,7 +114,7 @@ class SalemPriority(unittest.TestCase):
         self.assertNotIn('age("collect") > 160 else', (wf / "post.yml").read_text())      # the watchdog never starts a round
         for f in ("research_free.yml", "write_stories.yml"):
             self.assertIn('DAILY_CAP: "1000"', (wf / f).read_text(), f)      # owner 31 Oct 4:48 PM: no daily limit of our own
-        self.assertIn('DAILY_CAP: "21"', (wf / "post.yml").read_text())      # owner 12 Dec      # owner 27 Nov: at most 30 news a day (urgent news after that)
+        self.assertIn('DAILY_CAP: "19"', (wf / "post.yml").read_text())      # owner 12 Dec      # owner 27 Nov: at most 30 news a day (urgent news after that)
         for wf in ("research_free.yml", "write_stories.yml"):
             self.assertIn('FRESH_DAYS: "1"', (ROOT / ".github" / "workflows" / wf).read_text())
 
