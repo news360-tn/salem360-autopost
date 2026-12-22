@@ -88,6 +88,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-23 | `f227ef6` | Give the condolence chip to an illness story only when it reports a death |
+| 2026-12-22 | `19bef05` | stories shared / Instagram pause |
 | 2026-12-23 | `2aae21e` | Keep the picture turns and the place card on news reels that carry the news chip |
 | 2026-12-23 | `d47db50` | Remove the old design-rotation records |
 | 2026-12-23 | `4ed578b` | Remove the old design-rotation records |
@@ -116,6 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-22 | `7191bbf` | stories shared / Instagram pause |
 | 2026-12-22 | `8e3a676` | Power-cut hook: another district's town is never matched by its short alias |
 | 2026-12-22 | `c162e21` | stories shared / Instagram pause |
-| 2026-12-22 | `9018f7f` | Power-cut hook never swaps a named town for a smaller place (tiers, headline town first) |
-| 2026-12-22 | `716d62d` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
