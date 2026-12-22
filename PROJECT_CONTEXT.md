@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-22 | `e189918` | stories shared / Instagram pause |
-| 2026-12-22 | `b8d30a8` | Power-cut hook names the known town |
-| 2026-12-22 | `c02fbfb` | autofix: corrected held news |
-| 2026-12-22 | `45f5929` | stories shared / Instagram pause |
-| 2026-12-22 | `711deec` | stories shared / Instagram pause |
-| 2026-12-22 | `51fb8df` | facebook RN-956 |
-| 2026-12-22 | `3dff987` | posted RN-956 |
-| 2026-12-22 | `2eadbf5` | stories shared / Instagram pause |
-| 2026-12-22 | `f1e7f28` | Restore daily news volume per page; cap Facebook and YouTube at 10 a day |
-| 2026-12-22 | `b3838f0` | stories shared / Instagram pause |
-| 2026-12-22 | `a761a49` | stories shared / Instagram pause |
-| 2026-12-22 | `fc618f7` | powercut: notices written |
-| 2026-12-22 | `bf0d205` | stories shared / Instagram pause |
-| 2026-12-22 | `920d42e` | stories shared / Instagram pause |
-| 2026-12-22 | `660b176` | stories shared / Instagram pause |
-| 2026-12-22 | `99728ec` | autofix: corrected held news |
-| 2026-12-22 | `d8ea453` | stories shared / Instagram pause |
-| 2026-12-22 | `357669f` | powercut: notices written |
-| 2026-12-22 | `4449fb6` | stories shared / Instagram pause |
-| 2026-12-22 | `9ab6c98` | stories shared / Instagram pause |
-| 2026-12-22 | `7fb0a29` | stories shared / Instagram pause |
-| 2026-12-22 | `f0c7f1e` | stories shared / Instagram pause |
-| 2026-12-22 | `99450a1` | stories shared / Instagram pause |
-| 2026-12-22 | `8756ae9` | stories shared / Instagram pause |
-| 2026-12-22 | `2f0119c` | stories shared / Instagram pause |
-| 2026-12-22 | `e24b505` | powercut: notices written |
-| 2026-12-22 | `795430b` | stories shared / Instagram pause |
-| 2026-12-22 | `44475df` | facebook RN-954 |
-| 2026-12-22 | `b56a57f` | posted RN-954 |
-| 2026-12-22 | `5f82b6b` | pick: written and posted |
+| 2026-12-22 | `9018f7f` | Power-cut hook never swaps a named town for a smaller place (tiers, headline town first) |
+| 2026-12-22 | `716d62d` | stories shared / Instagram pause |
+| 2026-12-22 | `4be6ae6` | stories shared / Instagram pause |
+| 2026-12-22 | `0183bc6` | stories shared / Instagram pause |
+| 2026-12-22 | `6dbd2d9` | stories shared / Instagram pause |
+| 2026-12-22 | `c138da5` | stories shared / Instagram pause |
+| 2026-12-22 | `770b5bb` | stories shared / Instagram pause |
+| 2026-12-22 | `6f41a96` | stories shared / Instagram pause |
+| 2026-12-22 | `cc3623f` | autofix: corrected held news |
+| 2026-12-22 | `45ca105` | stories shared / Instagram pause |
+| 2026-12-22 | `e225ca3` | stories shared / Instagram pause |
+| 2026-12-22 | `ef6403c` | stories shared / Instagram pause |
+| 2026-12-22 | `e64d3b1` | stories shared / Instagram pause |
+| 2026-12-22 | `9fbd733` | stories shared / Instagram pause |
+| 2026-12-22 | `0264839` | stories shared / Instagram pause |
+| 2026-12-22 | `85151ea` | stories shared / Instagram pause |
+| 2026-12-22 | `32806fc` | stories shared / Instagram pause |
+| 2026-12-22 | `8a1b8e9` | stories shared / Instagram pause |
+| 2026-12-22 | `f84c691` | autofix: corrected held news |
+| 2026-12-22 | `a2581d1` | stories shared / Instagram pause |
+| 2026-12-22 | `01353fd` | stories shared / Instagram pause |
+| 2026-12-22 | `e19641c` | powercut: notices written |
+| 2026-12-22 | `4786826` | stories shared / Instagram pause |
+| 2026-12-22 | `71b4552` | stories shared / Instagram pause |
+| 2026-12-22 | `94de304` | facebook RN-936 |
+| 2026-12-22 | `e1188f8` | posted RN-936 |
+| 2026-12-22 | `32aca15` | stories shared / Instagram pause |
+| 2026-12-22 | `ea1c371` | stories shared / Instagram pause |
+| 2026-12-22 | `7513418` | stories shared / Instagram pause |
+| 2026-12-22 | `be83456` | powercut: notices written |
 <!-- recent-changes:end -->
