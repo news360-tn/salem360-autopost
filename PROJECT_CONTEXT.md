@@ -88,6 +88,18 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-23 | `7a72163` | First comment only on sensitive news, every line with its mark, DM line for update or removal requests; Tamil links shown as words |
+| 2026-12-23 | `a6fba07` | stories shared / Instagram pause |
+| 2026-12-23 | `1f6f7d3` | stories shared / Instagram pause |
+| 2026-12-23 | `e9754a7` | autofix: corrected held news |
+| 2026-12-23 | `ecadf26` | stories shared / Instagram pause |
+| 2026-12-23 | `a4dbd3b` | powercut: notices written |
+| 2026-12-23 | `6d591a8` | stories shared / Instagram pause |
+| 2026-12-23 | `78fd274` | stories shared / Instagram pause |
+| 2026-12-23 | `8db8814` | powercut: notices written |
+| 2026-12-23 | `63a9b5b` | autofix: corrected held news |
+| 2026-12-23 | `514152e` | stories shared / Instagram pause |
+| 2026-12-23 | `a75e194` | stories shared / Instagram pause |
 | 2026-12-23 | `536fbee` | Fix doubled words, old-print letters and two spelling slips on screen and voice; keep SI in Tamil on screen; fix the kilogram reading; keep caption length and hashtag count in insights |
 | 2026-12-23 | `13fdaaa` | stories shared / Instagram pause |
 | 2026-12-23 | `0b07aeb` | powercut: notices written |
@@ -106,16 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-23 | `6bb5b17` | stories shared / Instagram pause |
 | 2026-12-23 | `a3508e7` | stories shared / Instagram pause |
 | 2026-12-23 | `46387cf` | autofix: corrected held news |
-| 2026-12-23 | `f90de28` | stories shared / Instagram pause |
-| 2026-12-23 | `61beff9` | powercut: notices written |
-| 2026-12-23 | `3373552` | stories shared / Instagram pause |
-| 2026-12-23 | `9b68221` | goldrate posted |
-| 2026-12-23 | `9415172` | stories shared / Instagram pause |
-| 2026-12-23 | `c9e1656` | stories shared / Instagram pause |
-| 2026-12-23 | `25d56ae` | facebook RN-972 |
-| 2026-12-23 | `4bf4409` | posted RN-972 |
-| 2026-12-23 | `a3d6426` | stories shared / Instagram pause |
-| 2026-12-23 | `f1b0986` | stories shared / Instagram pause |
-| 2026-12-23 | `2304228` | facebook RN-977 |
-| 2026-12-23 | `27cf643` | posted RN-977 |
 <!-- recent-changes:end -->
