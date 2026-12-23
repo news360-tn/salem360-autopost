@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-23 | `f227ef6` | Give the condolence chip to an illness story only when it reports a death |
-| 2026-12-22 | `19bef05` | stories shared / Instagram pause |
-| 2026-12-23 | `2aae21e` | Keep the picture turns and the place card on news reels that carry the news chip |
-| 2026-12-23 | `d47db50` | Remove the old design-rotation records |
-| 2026-12-23 | `4ed578b` | Remove the old design-rotation records |
-| 2026-12-22 | `fe334f7` | stories shared / Instagram pause |
-| 2026-12-22 | `65f43bd` | stories shared / Instagram pause |
-| 2026-12-22 | `62e10cc` | facebook RN-960 |
-| 2026-12-22 | `82b15be` | posted RN-960 |
-| 2026-12-23 | `197aadc` | One news design for every reel; power-cut notice without the photo tint; remove old designs |
-| 2026-12-22 | `9a9c084` | pick: written and posted |
-| 2026-12-22 | `0378989` | pick: picked news saved |
-| 2026-12-22 | `ae2dfb6` | stories shared / Instagram pause |
-| 2026-12-22 | `d7af010` | pick: picked news saved |
-| 2026-12-22 | `9ddf366` | pick: list sent |
-| 2026-12-22 | `e0ad592` | stories shared / Instagram pause |
-| 2026-12-22 | `48e6d3d` | stories shared / Instagram pause |
-| 2026-12-22 | `7c0c2fc` | stories shared / Instagram pause |
-| 2026-12-22 | `dbf87cd` | stories shared / Instagram pause |
-| 2026-12-22 | `b12dc42` | stories shared / Instagram pause |
-| 2026-12-22 | `37be086` | stories shared / Instagram pause |
-| 2026-12-22 | `567e0ef` | Heartbeat |
-| 2026-12-22 | `6d8d9e6` | stories shared / Instagram pause |
-| 2026-12-22 | `0302041` | stories shared / Instagram pause |
-| 2026-12-22 | `141681c` | stories shared / Instagram pause |
-| 2026-12-22 | `1b17847` | Power-cut hook: keep the district HQ city when its areas belong to the cut (two towns at most) |
-| 2026-12-22 | `2a21ba1` | stories shared / Instagram pause |
-| 2026-12-22 | `7191bbf` | stories shared / Instagram pause |
-| 2026-12-22 | `8e3a676` | Power-cut hook: another district's town is never matched by its short alias |
-| 2026-12-22 | `c162e21` | stories shared / Instagram pause |
+| 2026-12-23 | `5b11ec0` | Reels: keep words clear of Instagram's buttons, less empty space, complete headlines, numbers stay with their words in subtitles |
+| 2026-12-23 | `6e85d66` | stories shared / Instagram pause |
+| 2026-12-23 | `bf5e709` | stories shared / Instagram pause |
+| 2026-12-23 | `4b3b2b2` | stories shared / Instagram pause |
+| 2026-12-23 | `6bb5b17` | stories shared / Instagram pause |
+| 2026-12-23 | `a3508e7` | stories shared / Instagram pause |
+| 2026-12-23 | `46387cf` | autofix: corrected held news |
+| 2026-12-23 | `f90de28` | stories shared / Instagram pause |
+| 2026-12-23 | `61beff9` | powercut: notices written |
+| 2026-12-23 | `3373552` | stories shared / Instagram pause |
+| 2026-12-23 | `9b68221` | goldrate posted |
+| 2026-12-23 | `9415172` | stories shared / Instagram pause |
+| 2026-12-23 | `c9e1656` | stories shared / Instagram pause |
+| 2026-12-23 | `25d56ae` | facebook RN-972 |
+| 2026-12-23 | `4bf4409` | posted RN-972 |
+| 2026-12-23 | `a3d6426` | stories shared / Instagram pause |
+| 2026-12-23 | `f1b0986` | stories shared / Instagram pause |
+| 2026-12-23 | `2304228` | facebook RN-977 |
+| 2026-12-23 | `27cf643` | posted RN-977 |
+| 2026-12-23 | `e1ce337` | stories shared / Instagram pause |
+| 2026-12-23 | `fadc215` | autofix: corrected held news |
+| 2026-12-23 | `bc86023` | powercut: notices written |
+| 2026-12-23 | `f9efc58` | facebook RN-980 |
+| 2026-12-23 | `5e5fd4c` | posted RN-980 |
+| 2026-12-23 | `a9ec946` | stories shared / Instagram pause |
+| 2026-12-23 | `2dcc8bb` | stories shared / Instagram pause |
+| 2026-12-23 | `bf3c207` | powercut: notices written |
+| 2026-12-23 | `89633fd` | autofix: corrected held news |
+| 2026-12-23 | `9be51d9` | stories shared / Instagram pause |
+| 2026-12-23 | `fef4f12` | facebook RN-975 |
 <!-- recent-changes:end -->
