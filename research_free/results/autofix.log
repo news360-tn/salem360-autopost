@@ -1,4 +1,4 @@
-09:10:32 4 held news to fix: ['RN-973', 'RN-974', 'RN-977', 'RN-979']
+09:53:04 2 held news to fix: ['RN-973', 'RN-974']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -24,82 +24,72 @@ fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 75 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21591s, gemini/gemini-3.5-fla
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3184 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3184 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The draft's village name is 'கீரைக்காரனூர்' (with an extra 'க') while the article says 'கீரைகாரனூர்'
-  The reel_script and slides say the couple was found dead inside a 'குடிசை' (hut), which is consistent, but the caption/reel say 'மூன்று மாதங்களுக்கு முன்பு'—this matches, so no issue there; however the reel_script and slides omit that the body-recovery was done under the Mecheri police inspector Angappan, which is a minor omission and not required
-  The caption includes an English line ('Elderly couple found dead mysteriously near Mecheri, Salem | Salem news') that is not part of the Tamil text, and the caption's 'மேச்சேரி அருகே' headline reads 'மேச்சேரி அருகே' while the tamil_headline says 'மேச்சேரியில்' — headline wording differs but is not a factual conflict
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The draft's village name is 'கீரைக்காரனூர்' (with an extra 'க') while the article says 'கீரைகாரனூர்'
-  fact-check: The reel_script and slides say the couple was found dead inside a 'குடிசை' (hut), which is consistent, but the caption/reel say 'மூன்று மாதங்களுக்கு முன்பு'—this matches, so no issue there; however the reel_script and slides omit that the body-recovery was done under the Mecheri police inspector Angappan, which is a minor omission and not required
-  fact-check: The caption includes an English line ('Elderly couple found dead mysteriously near Mecheri, Salem | Salem news') that is not part of the Tamil text, and the caption's 'மேச்சேரி அருகே' headline reads 'மேச்சேரி அருகே' while the tamil_headline says 'மேச்சேரியில்' — headline wording differs but is not a factual conflict
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 72 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 52 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2782 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2782 tokens, model takes 4096 - not sent
-viral: caption - மேச்சேரியில் வயதான தம்பதி மர்மமான முறையில் உயிரிழப்பு
-09:10:59 RN-973 NOT fixed (try 2 of 3 ): still held: held: voice script too short (52 words, needs 60+ for 40-45 s) - rewritten with every key fact
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21573s, gemini/gemini-3.5-flash 21573s, gemini/ge
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 78 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளுக்குக்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
+  The article says the land was 'கிரையம் செய்து கொண்டதாக' (sold/transferred) by a relative who deceived them; the reel_script says 'ஏமாற்றிப் பெற்றதாகக்' which is roughly consistent, but the slides_spec line 'நிலத்தின் ஒரு பகுதியை ஏமாற்றி வாங்கியதாக' is fine; however the reel_script omits that the police are also questioning the person who obtained the land, an important investigative fact
+  The reel_script states the couple died in a 'குடிசை' but the article says they lived in a hut on the remaining land; the draft says the couple were found dead 'குடிசையில்' which matches, though the slides_spec 'என்ன நடந்தது' line says 'இருவரும் இறந்து கிடந்தனர்' without the hut location, which is acceptable
+  The caption's bullet on the police probe says 'நிலத்தை ஏமாற்றி பெற்றவரிடமும் விசாரணை' which is consistent, but the caption also says the relative 'அவர்களது உறவினர்' while the article says 'இவரது உறவினர்' (a relative of one of them) - minor, and the caption's English line 'Elderly couple found dead mysteriously at Mecheri, police probe | Salem news' is an extra English sentence not supported by any article claim beyond the headline
 claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  known issue guilt_word_before_verdict: cards calls a person guilty before any court verdict ('குற்றவாளிகள்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
+  fact-check: The article says the land was 'கிரையம் செய்து கொண்டதாக' (sold/transferred) by a relative who deceived them; the reel_script says 'ஏமாற்றிப் பெற்றதாகக்' which is roughly consistent, but the slides_spec line 'நிலத்தின் ஒரு பகுதியை ஏமாற்றி வாங்கியதாக' is fine; however the reel_script omits that the police are also questioning the person who obtained the land, an important investigative fact
+  fact-check: The reel_script states the couple died in a 'குடிசை' but the article says they lived in a hut on the remaining land; the draft says the couple were found dead 'குடிசையில்' which matches, though the slides_spec 'என்ன நடந்தது' line says 'இருவரும் இறந்து கிடந்தனர்' without the hut location, which is acceptable
+  fact-check: The caption's bullet on the police probe says 'நிலத்தை ஏமாற்றி பெற்றவரிடமும் விசாரணை' which is consistent, but the caption also says the relative 'அவர்களது உறவினர்' while the article says 'இவரது உறவினர்' (a relative of one of them) - minor, and the caption's English line 'Elderly couple found dead mysteriously at Mecheri, police probe | Salem news' is an extra English sentence not supported by any article claim beyond the headline
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளுக்குக்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21572s, gemini/gemini-3.5-fla
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 8 problems
+  reel_script says 'கீரைக்காரனூர்' but the article spells the village name 'கீரைகாரனூர்' (inconsistent place name)
+  reel_script and slides_spec say the couple were found dead inside a 'குடிசை' (hut) - article says they lived in a hut on the remaining land, which is consistent, but the slide line 'குடிசையில் இருவரும் இறந்து கிடந்தனர்' drops the location context; minor, not a factual error
+  reel_script says the bodies were sent to Salem government hospital and the caption/slides say 'Cause: murder or other reason' - article says 'கொலை செய்யப்பட்டனரா அல்லது வேறு ஏதேனும் காரணமா' which is consistent
+  reel_script states the relative obtained the land by deception 'ஏமாற்றிப் பெற்றதாக' - article says 'ஏமாற்றி கிரையம் செய்து கொண்டதாக கூறப்படுகிறது' (alleged); draft presents it as fact without 'கூறப்படுகிறது' hedge in slides ('3 மாதங்களுக்கு முன் நிலத்தின் ஒரு பகுதியை உறவினர்' is cut off and unclear in meaning)
+  slides_spec line 'மூன்று மாதங்களுக்கு முன் நிலத்தின் ஒரு பகுதியை உறவினர்' is an incomplete sentence with no clear meaning in Tamil
+  slides_spec line 'போலீசார் உடல்களைக் கைப்பற்றி சேலம் அரசு மருத்துவமனைக்கு' is an incomplete sentence (missing the verb 'அனுப்பினர்')
+  reel_script omits the name of the police inspector (காவல் ஆய்வாளர் அங்கப்பன்) and the sentence about the couple being found dead on Tuesday is included but the caption's police-inspector detail is only in caption, not a missing key fact
+  slides_spec 'hl1' says 'மேச்சேரியில் வயதான தம்பதி மர்ம மரணம்' while the article says 'மேட்டூர் அருகே' in its headline and 'மேச்சேரி அருகே' in body - location mismatch between headline (மேட்டூர்) and body (மேச்சேரி), draft uses மேச்சேரி which matches body but the article headline says மேட்டூர்
+claude rewrite 3 anthropic/claude-haiku-5-5: 8 problems
+  fact-check: reel_script says 'கீரைக்காரனூர்' but the article spells the village name 'கீரைகாரனூர்' (inconsistent place name)
+  fact-check: reel_script and slides_spec say the couple were found dead inside a 'குடிசை' (hut) - article says they lived in a hut on the remaining land, which is consistent, but the slide line 'குடிசையில் இருவரும் இறந்து கிடந்தனர்' drops the location context; minor, not a factual error
+  fact-check: reel_script says the bodies were sent to Salem government hospital and the caption/slides say 'Cause: murder or other reason' - article says 'கொலை செய்யப்பட்டனரா அல்லது வேறு ஏதேனும் காரணமா' which is consistent
+  fact-check: reel_script states the relative obtained the land by deception 'ஏமாற்றிப் பெற்றதாக' - article says 'ஏமாற்றி கிரையம் செய்து கொண்டதாக கூறப்படுகிறது' (alleged); draft presents it as fact without 'கூறப்படுகிறது' hedge in slides ('3 மாதங்களுக்கு முன் நிலத்தின் ஒரு பகுதியை உறவினர்' is cut off and unclear in meaning)
+  fact-check: slides_spec line 'மூன்று மாதங்களுக்கு முன் நிலத்தின் ஒரு பகுதியை உறவினர்' is an incomplete sentence with no clear meaning in Tamil
+  fact-check: slides_spec line 'போலீசார் உடல்களைக் கைப்பற்றி சேலம் அரசு மருத்துவமனைக்கு' is an incomplete sentence (missing the verb 'அனுப்பினர்')
+  fact-check: reel_script omits the name of the police inspector (காவல் ஆய்வாளர் அங்கப்பன்) and the sentence about the couple being found dead on Tuesday is included but the caption's police-inspector detail is only in caption, not a missing key fact
+  fact-check: slides_spec 'hl1' says 'மேச்சேரியில் வயதான தம்பதி மர்ம மரணம்' while the article says 'மேட்டூர் அருகே' in its headline and 'மேச்சேரி அருகே' in body - location mismatch between headline (மேட்டூர்) and body (மேச்சேரி), draft uses மேச்சேரி which matches body but the article headline says மேட்டூர்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2984 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2984 tokens, model takes 4096 - not sent
-viral: caption - விழுப்புரத்தில் கஞ்சா தகவல் கொடுத்த இளைஞர் கொலை: எடப்பாடி பழனிசாமி கண்டனம்
-09:11:24 RN-974 NOT fixed (try 2 of 3 ): still held: known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளுக்குக்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3076 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3076 tokens, model takes 4096 - not sent
+viral: caption - மேச்சேரியில் வயதான தம்பதி மர்மமான முறையில் உயிரிழப்பு: போலீசார் விசாரணை
+09:53:37 RN-973 FIXED - posts with the corrected text: மேச்சேரியில் வயதான தம்பதி மர்மமான முறையில் உயிரிழப்பு: போலீசார் விசாரணை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21548s, gemini/gemini-3.5-flash 21548s, gemini/ge
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21566s, gemini/gemini-3.5-flash 21566s, gemini/ge
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 84 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 73 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  known issue meta_article: cards talks about the article instead of the news ('விவரங்கள் இன்னும் வெளியாகவில்லை') - rewrite so it does not happen again
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21524s, gemini/gemini-3.5-flash 21524s, gemini/gemini-3-flash-preview 21524s, groq/openai/gpt-oss-120b 1724s, groq/qwen/qwen3.8-27b 1724s, groq/openai/gpt-oss-20b 1724s) - tried again in the next round
-viral: caption - மேச்சேரி அருகே வயதான தம்பதி மின்சாரம் பாய்ச்சி கொலை: போலீசார் விசாரணை
-09:11:49 RN-977 FIXED - posts with the corrected text: மேச்சேரி அருகே வயதான தம்பதி மின்சாரம் பாய்ச்சி கொலை: போலீசார் விசாரணை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21520s, gemini/gemini-3.5-flash 21520s, gemini/ge
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'சேலம் மேட்டு அக்ரஹாரம்', e.g. 'சேலம் மேட்டு அக்ரஹாரம்: ...' or 'சேலம் மேட்டு அக்ரஹாரம்-இல் ...' - viewers share news of their own area
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 79 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகள்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 75 words; need 49-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-claude rewrite failed: claude not available
+  reel_script has 49 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  known issue guilt_word_before_verdict: cards calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  slide 1 line 3 longer than 60 characters
+  reel_script has 83 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளுக்கு') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2825 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2825 tokens, model takes 4096 - not sent
-viral: caption - சேலம் மேட்டு அக்ரஹாரத்தில் சாக்கடையில் ஆண் சடலம்: போலீசார் விசாரணை
-09:12:08 RN-979 FIXED - posts with the corrected text: சேலம் மேட்டு அக்ரஹாரத்தில் சாக்கடையில் ஆண் சடலம்: போலீசார் விசாரணை
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21540s, gemini/gemini-3.5-flash 21540s, gemini/gemini-3-flash-preview 21540s, groq/openai/gpt-oss-120b 1741s, groq/qwen/qwen3.8-27b 1741s, groq/openai/gpt-oss-20b 1741s) - tried again in the next round
+viral: caption - விழுப்புரத்தில் கஞ்சா தகவல் கொடுத்த இளைஞர் கொலை
+09:54:05 RN-974 NOT fixed (try 3 of 3 ): not Salem district news (the story's first lines name another place and no Salem place)
