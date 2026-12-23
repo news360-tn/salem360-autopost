@@ -1,1 +1,45 @@
-12:18:08 0 held news to fix: []
+13:03:25 1 held news to fix: ['RN-984']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  slide 3 must have 2-3 lines
+  numbers not found in the article: 100, 1098
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 43 ('தாரமங்கலம் அருகே துட்டம்பட்டி, பூக்காரவட்டத்தை சேர்ந்தவர் சண'); 20 ('இந்நிலையில் சண்முகம் கடந்த, 20ல் வீட்டில் இருந்து பணிக்கு தி')
+  known issue suicide_method: suicide news tells the method ('கயிற்றால்') - say only that the person died (உயிரிழந்தார்), never how, with no details of the place or a note - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 52 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  slides must have 3 or 4 items
+  reel_script has 55 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 43 ('தாரமங்கலம் அருகே துட்டம்பட்டி, பூக்காரவட்டத்தை சேர்ந்தவர் சண')
+  known issue suicide_method: suicide news tells the method ('தூக்கிட்டு') - say only that the person died (உயிரிழந்தார்), never how, with no details of the place or a note - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21578s, gemini/gemini-3.5-flash 21578s, gemini/gemini-3-flash-preview 21578s, groq/openai/gpt-oss-120b 1778s, groq/qwen/qwen3.8-27b 1778s, groq/openai/gpt-oss-20b 1778s) - tried again in the next round
+viral: caption - தாரமங்கலம் அருகே தாய் திட்டியதால் மாணவி உயிரிழந்தார்
+13:03:49 RN-984 NOT fixed (try 1 of 3 ): still held: held: voice script too short (52 words, needs 58+ for 40-45 s) - rewritten with every key fact
