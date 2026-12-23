@@ -1,1 +1,119 @@
-08:03:14 0 held news to fix: []
+08:55:30 5 held news to fix: ['RN-972', 'RN-973', 'RN-974', 'RN-977', 'RN-979']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+too large for groq/allam-2-7b - skipped for 30 min
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 1 problems
+  Death date stated as 22 December in reel_script and caption, but the article only says he died 'நேற்று' (yesterday) with no date given; the accident date is 20 but the death date is not in the article
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: Death date stated as 22 December in reel_script and caption, but the article only says he died 'நேற்று' (yesterday) with no date given; the accident date is 20 but the death date is not in the article
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21577s, gemini/gemini-3.5-fla
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  Draft states the death date as 22 December (டிசம்பர் 22ஆம் தேதி), but the article only says he died 'yesterday' (நேற்று) with no date given; the accident date is the 20th, and the death date is not in the article.
+  Draft says the youth 'was injured in this accident' and then 'died without treatment' with a specific date, adding a date not present in the source article.
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: Draft states the death date as 22 December (டிசம்பர் 22ஆம் தேதி), but the article only says he died 'yesterday' (நேற்று) with no date given; the accident date is the 20th, and the death date is not in the article.
+  fact-check: Draft says the youth 'was injured in this accident' and then 'died without treatment' with a specific date, adding a date not present in the source article.
+hl1 shortened at a natural break: 'மின்னாம்பள்ளியில் பைக் விபத்து: வாலிபர் பலி' -> 'மின்னாம்பள்ளியில் பைக் வாலிபர் பலி'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21576s, gemini/gemini-3.5-flash 21576s, gemini/gemini-3-flash-preview 21576s, groq/openai/gpt-oss-120b 1776s, groq/qwen/qwen3.8-27b 1776s, groq/allam-2-7b 1784s) - tried again in the next round
+viral: voice send line, caption - மின்னாம்பள்ளி அருகே சென்டர் மீடியனில் பைக் மோதி வாலிபர் உயிரிழப்பு
+08:55:57 RN-972 FIXED - posts with the corrected text: மின்னாம்பள்ளி அருகே சென்டர் மீடியனில் பைக் மோதி வாலிபர் உயிரிழப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21575s, gemini/gemini-3.5-flash 21575s, gemini/ge
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21567s, gemini/gemini-3.5-fla
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  Article says the husband is Manikkam (75) and wife Pangi (65), but draft spells the village 'கீரைக்காரனூர்' in reel_script/caption while article says 'கீரைகாரனூர்' (minor spelling variance, not a factual change; not counted)
+  Caption says the bodies were found in a hut 'on their land' on Tuesday, and the reel says 'இருவரும் குடிசையில் இறந்து கிடந்தனர்' - consistent; however the caption adds 'நிலத்தின் ஒரு பகுதியில் உள்ள குடிசையில்' which is accurate to article
+  Reel_script states the relative 'ஏமாற்றி கிரையம் செய்ததாக' - article says a relative deceived them into selling part of the land, matching; no error
+  Caption and reel describe the land transfer as 'அவர்களின் நிலத்தின்' while article says 'இவா்களுக்கு சொந்தமான நிலத்தின்' - consistent
+  Caption dateline 'நாள்: டிசம்பர் 23, 2026 (செவ்வாய்க்கிழமை நடந்ததாக செய்தி)' attributes Tuesday to the event but the article gives no calendar date; the posting-date footer is excluded, but this explicit date claim is not in the article
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: Article says the husband is Manikkam (75) and wife Pangi (65), but draft spells the village 'கீரைக்காரனூர்' in reel_script/caption while article says 'கீரைகாரனூர்' (minor spelling variance, not a factual change; not counted)
+  fact-check: Caption says the bodies were found in a hut 'on their land' on Tuesday, and the reel says 'இருவரும் குடிசையில் இறந்து கிடந்தனர்' - consistent; however the caption adds 'நிலத்தின் ஒரு பகுதியில் உள்ள குடிசையில்' which is accurate to article
+  fact-check: Reel_script states the relative 'ஏமாற்றி கிரையம் செய்ததாக' - article says a relative deceived them into selling part of the land, matching; no error
+  fact-check: Caption and reel describe the land transfer as 'அவர்களின் நிலத்தின்' while article says 'இவா்களுக்கு சொந்தமான நிலத்தின்' - consistent
+  fact-check: Caption dateline 'நாள்: டிசம்பர் 23, 2026 (செவ்வாய்க்கிழமை நடந்ததாக செய்தி)' attributes Tuesday to the event but the article gives no calendar date; the posting-date footer is excluded, but this explicit date claim is not in the article
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 75 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script has numbers without their meaning (65); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21548s, gemini/gemini-3.5-flash 21548s, gemini/gemini-3-flash-preview 21549s, groq/openai/gpt-oss-120b 1749s, groq/qwen/qwen3.8-27b 1749s, groq/openai/gpt-oss-20b 1749s) - tried again in the next round
+viral: caption - மேச்சேரியில் வயதான தம்பதி மர்மமான முறையில் உயிரிழப்பு
+08:56:24 RN-973 NOT fixed (try 1 of 3 ): still held: held: voice script too short (58 words, needs 60+ for 40-45 s) - rewritten with every key fact
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21547s, gemini/gemini-3.5-flash 21547s, gemini/ge
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகள்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  slide 3 line 3 longer than 60 characters
+  reel_script has 76 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகள்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
+hl1 shortened at a natural break: 'விழுப்புரத்தில் கஞ்சா தகவல் கொடுத்த இளைஞர் கொலை' -> 'விழுப்புரத்தில் கஞ்சா தகவல் இளைஞர் கொலை'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21523s, gemini/gemini-3.5-flash 21523s, gemini/gemini-3-flash-preview 21523s, groq/openai/gpt-oss-120b 1723s, groq/qwen/qwen3.8-27b 1723s, groq/openai/gpt-oss-20b 1724s) - tried again in the next round
+viral: caption - விழுப்புரத்தில் கஞ்சா தகவல் கொடுத்த இளைஞர் கொலை: எடப்பாடி பழனிசாமி கண்டனம்
+08:56:50 RN-974 NOT fixed (try 1 of 3 ): still held: known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகள்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say w
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21522s, gemini/gemini-3.5-flash 21522s, gemini/ge
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+08:56:50 RN-977 NOT fixed (try 1 of 3 ): all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21522s, g
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21519s, gemini/gemini-3.5-flash 21519s, gemini/ge
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+08:56:54 RN-979 NOT fixed (try 1 of 2 ): all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21519s, g
