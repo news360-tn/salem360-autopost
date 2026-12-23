@@ -88,6 +88,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-23 | `536fbee` | Fix doubled words, old-print letters and two spelling slips on screen and voice; keep SI in Tamil on screen; fix the kilogram reading; keep caption length and hashtag count in insights |
+| 2026-12-23 | `13fdaaa` | stories shared / Instagram pause |
+| 2026-12-23 | `0b07aeb` | powercut: notices written |
+| 2026-12-23 | `b3bf41d` | stories shared / Instagram pause |
+| 2026-12-23 | `30d561e` | stories shared / Instagram pause |
+| 2026-12-23 | `7289ccf` | stories shared / Instagram pause |
+| 2026-12-23 | `e0cf1eb` | autofix: corrected held news |
+| 2026-12-23 | `f49e33f` | stories shared / Instagram pause |
+| 2026-12-23 | `7cbd713` | stories shared / Instagram pause |
+| 2026-12-23 | `f9b4b8f` | stories shared / Instagram pause |
+| 2026-12-23 | `e7be156` | powercut: notices written |
 | 2026-12-23 | `5b11ec0` | Reels: keep words clear of Instagram's buttons, less empty space, complete headlines, numbers stay with their words in subtitles |
 | 2026-12-23 | `6e85d66` | stories shared / Instagram pause |
 | 2026-12-23 | `bf5e709` | stories shared / Instagram pause |
@@ -107,15 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-23 | `f1b0986` | stories shared / Instagram pause |
 | 2026-12-23 | `2304228` | facebook RN-977 |
 | 2026-12-23 | `27cf643` | posted RN-977 |
-| 2026-12-23 | `e1ce337` | stories shared / Instagram pause |
-| 2026-12-23 | `fadc215` | autofix: corrected held news |
-| 2026-12-23 | `bc86023` | powercut: notices written |
-| 2026-12-23 | `f9efc58` | facebook RN-980 |
-| 2026-12-23 | `5e5fd4c` | posted RN-980 |
-| 2026-12-23 | `a9ec946` | stories shared / Instagram pause |
-| 2026-12-23 | `2dcc8bb` | stories shared / Instagram pause |
-| 2026-12-23 | `bf3c207` | powercut: notices written |
-| 2026-12-23 | `89633fd` | autofix: corrected held news |
-| 2026-12-23 | `9be51d9` | stories shared / Instagram pause |
-| 2026-12-23 | `fef4f12` | facebook RN-975 |
 <!-- recent-changes:end -->
