@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-23 | `b20a1d3` | Power cut: the posting-time fact check keeps the town headline and today's day word |
-| 2026-12-23 | `b52623e` | stories shared / Instagram pause |
-| 2026-12-23 | `76d2353` | stories shared / Instagram pause |
-| 2026-12-23 | `882d336` | stories shared / Instagram pause |
-| 2026-12-23 | `4af1a9f` | stories shared / Instagram pause |
-| 2026-12-23 | `bbe93f5` | stories shared / Instagram pause |
-| 2026-12-23 | `0752ff4` | powercut: notices written |
-| 2026-12-23 | `a6fb9cc` | autofix: corrected held news |
-| 2026-12-23 | `0ba55a0` | stories shared / Instagram pause |
-| 2026-12-23 | `a0cd579` | stories shared / Instagram pause |
-| 2026-12-23 | `085f563` | stories shared / Instagram pause |
-| 2026-12-23 | `a8a184c` | stories shared / Instagram pause |
-| 2026-12-23 | `be847ab` | stories shared / Instagram pause |
-| 2026-12-23 | `cc022bb` | stories shared / Instagram pause |
-| 2026-12-23 | `b4d6647` | powercut: notices written |
-| 2026-12-23 | `0619756` | stories shared / Instagram pause |
-| 2026-12-23 | `45eb88f` | stories shared / Instagram pause |
-| 2026-12-23 | `8b96045` | autofix: corrected held news |
-| 2026-12-23 | `436ab35` | stories shared / Instagram pause |
-| 2026-12-23 | `275c69f` | stories shared / Instagram pause |
-| 2026-12-23 | `ed32cd4` | stories shared / Instagram pause |
-| 2026-12-23 | `80348a9` | stories shared / Instagram pause |
-| 2026-12-23 | `aa9eca7` | powercut: notices written |
-| 2026-12-23 | `36fc3a1` | stories shared / Instagram pause |
-| 2026-12-23 | `557630e` | stories shared / Instagram pause |
-| 2026-12-23 | `9cc5e63` | stories shared / Instagram pause |
-| 2026-12-23 | `a43fc00` | stories shared / Instagram pause |
-| 2026-12-23 | `680021e` | stories shared / Instagram pause |
-| 2026-12-23 | `8c817b1` | autofix: corrected held news |
-| 2026-12-23 | `94cac34` | stories shared / Instagram pause |
+| 2026-12-23 | `44931cc` | Reels: header in separate boxes instead of the red band, ticker just above the profile name (power cuts get it too), cards and headline start on the header line, cleaner power-cut notice, long page names fit before the logo |
+| 2026-12-23 | `f2291af` | stories shared / Instagram pause |
+| 2026-12-23 | `cd22c87` | stories shared / Instagram pause |
+| 2026-12-23 | `3d7cdc7` | stories shared / Instagram pause |
+| 2026-12-23 | `331f0c6` | stories shared / Instagram pause |
+| 2026-12-23 | `4f1b878` | autofix: corrected held news |
+| 2026-12-23 | `d66918c` | stories shared / Instagram pause |
+| 2026-12-23 | `92cc069` | stories shared / Instagram pause |
+| 2026-12-23 | `7f22486` | stories shared / Instagram pause |
+| 2026-12-23 | `c076cd9` | stories shared / Instagram pause |
+| 2026-12-23 | `510c59e` | stories shared / Instagram pause |
+| 2026-12-23 | `e8a1b02` | stories shared / Instagram pause |
+| 2026-12-23 | `940876d` | powercut: notices written |
+| 2026-12-23 | `7ca3483` | stories shared / Instagram pause |
+| 2026-12-23 | `b33d75f` | stories shared / Instagram pause |
+| 2026-12-23 | `2e1c683` | stories shared / Instagram pause |
+| 2026-12-23 | `72197af` | autofix: corrected held news |
+| 2026-12-23 | `6f83be9` | stories shared / Instagram pause |
+| 2026-12-23 | `96355a0` | stories shared / Instagram pause |
+| 2026-12-23 | `13d984f` | stories shared / Instagram pause |
+| 2026-12-23 | `51cf5e3` | powercut: notices written |
+| 2026-12-23 | `ac04095` | stories shared / Instagram pause |
+| 2026-12-23 | `5653f59` | stories shared / Instagram pause |
+| 2026-12-23 | `7d3e2ab` | stories shared / Instagram pause |
+| 2026-12-23 | `9f7f777` | stories shared / Instagram pause |
+| 2026-12-23 | `29bc3c1` | stories shared / Instagram pause |
+| 2026-12-23 | `2997bf8` | autofix: corrected held news |
+| 2026-12-23 | `63e05b4` | stories shared / Instagram pause |
+| 2026-12-23 | `ce9c419` | powercut: daily report |
+| 2026-12-23 | `f5ec258` | powercut: notices written |
 <!-- recent-changes:end -->
