@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-24 | `5e85a14` | Texts: the same verb in two tenses side by side is said once; no gap in the caption where the paper's name was |
-| 2026-12-24 | `89b0db5` | powercut: notices written |
-| 2026-12-24 | `50f1358` | autofix: corrected held news |
-| 2026-12-24 | `e72e61b` | stories shared / Instagram pause |
-| 2026-12-24 | `ea00979` | stories shared / Instagram pause |
-| 2026-12-24 | `4e13277` | stories shared / Instagram pause |
-| 2026-12-24 | `d8d0f37` | stories shared / Instagram pause |
-| 2026-12-24 | `9aa2ec3` | autofix: corrected held news |
-| 2026-12-24 | `2f45382` | stories shared / Instagram pause |
-| 2026-12-24 | `6958da3` | powercut: notices written |
-| 2026-12-24 | `cf92198` | facebook RN-998 |
-| 2026-12-24 | `1c149b6` | posted RN-998 |
-| 2026-12-24 | `d2e789d` | stories shared / Instagram pause |
-| 2026-12-24 | `ba79fa8` | stories shared / Instagram pause |
-| 2026-12-24 | `36fe4dc` | facebook RN-997 |
-| 2026-12-24 | `45b34ec` | posted RN-997 |
-| 2026-12-24 | `0941d2a` | Tests follow the 22 Dec rules (45 s power cuts, own AI pictures, one notice one reel) and no longer depend on the date |
-| 2026-12-24 | `222d9b4` | stories shared / Instagram pause |
-| 2026-12-24 | `426889f` | pick: written and posted |
-| 2026-12-24 | `4926cb2` | pick: picked news saved |
-| 2026-12-24 | `ed804f0` | pick: picked news saved |
-| 2026-12-24 | `6709554` | pick: list sent |
-| 2026-12-24 | `af22dcd` | stories shared / Instagram pause |
-| 2026-12-24 | `422321b` | stories shared / Instagram pause |
-| 2026-12-24 | `edab614` | powercut: notices written |
-| 2026-12-24 | `faf7504` | stories shared / Instagram pause |
-| 2026-12-24 | `c3eb8df` | autofix: corrected held news |
-| 2026-12-24 | `c8e8c22` | stories shared / Instagram pause |
-| 2026-12-24 | `2cdf4a0` | stories shared / Instagram pause |
-| 2026-12-24 | `cd680d2` | stories shared / Instagram pause |
+| 2026-12-24 | `24a69ae` | facebook RN-1001 |
+| 2026-12-24 | `bc1f272` | posted RN-1001 |
+| 2026-12-24 | `688f2d4` | News reels: two header looks take turns, the boxes and the improved red band (poster/config.json reel_looks); power cuts unchanged |
+| 2026-12-24 | `d32b302` | pick: written and posted |
+| 2026-12-24 | `7eceb5f` | pick: picked news saved |
+| 2026-12-24 | `f618e53` | stories shared / Instagram pause |
+| 2026-12-24 | `5ba7a3e` | stories shared / Instagram pause |
+| 2026-12-24 | `40558b7` | pick: picked news saved |
+| 2026-12-24 | `b83da37` | pick: list sent |
+| 2026-12-24 | `6aa6172` | stories shared / Instagram pause |
+| 2026-12-24 | `169cc62` | stories shared / Instagram pause |
+| 2026-12-24 | `2c46f88` | autofix: corrected held news |
+| 2026-12-24 | `1e535c6` | stories shared / Instagram pause |
+| 2026-12-24 | `9928ac5` | powercut: notices written |
+| 2026-12-24 | `f813478` | stories shared / Instagram pause |
+| 2026-12-24 | `4769cbd` | stories shared / Instagram pause |
+| 2026-12-24 | `9686343` | stories shared / Instagram pause |
+| 2026-12-24 | `97ee9d8` | stories shared / Instagram pause |
+| 2026-12-24 | `abd3592` | stories shared / Instagram pause |
+| 2026-12-24 | `af7ddb6` | stories shared / Instagram pause |
+| 2026-12-24 | `c112640` | powercut: notices written |
+| 2026-12-24 | `38a326f` | stories shared / Instagram pause |
+| 2026-12-24 | `76d6eee` | stories shared / Instagram pause |
+| 2026-12-24 | `b726ed1` | autofix: corrected held news |
+| 2026-12-24 | `9db26a5` | stories shared / Instagram pause |
+| 2026-12-24 | `eff1aae` | powercut: notices written |
+| 2026-12-24 | `7e4f5b7` | stories shared / Instagram pause |
+| 2026-12-24 | `1494eba` | autofix: corrected held news |
+| 2026-12-24 | `d08c2b5` | stories shared / Instagram pause |
+| 2026-12-24 | `fa4bbba` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
