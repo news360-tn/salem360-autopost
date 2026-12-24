@@ -50,6 +50,8 @@ def env(monkeypatch, tmp_path):
     monkeypatch.setattr(post, "owner_ticked", lambda r: False)
     monkeypatch.setattr(post, "pages_of", lambda r: [post.PAGE])
     monkeypatch.setattr(post, "ig_recent", lambda p: [])
+    # owner 23 Dec: the news ages are measured on the simulated day, not on the real clock (these tests failed from 23 Dec on)
+    monkeypatch.setattr(post, "age_hours", lambda r: (at(10) - post.filed_at(r)).total_seconds() / 3600)
     return monkeypatch
 
 
@@ -283,7 +285,9 @@ def baseline_config():
 
 def test_simulated_day_follows_the_owners_plan(env, tmp_path):
     pb, cb, qb = simulate(env, tmp_path, baseline_config(), 20)
-    pa, ca, qa = simulate(env, tmp_path, copy.deepcopy(CFG), sum(SHAPE))
+    plan = copy.deepcopy(CFG)
+    plan["time_shape"]["release_hours"] = 24      # owner 23 Dec: the block quotas alone - in this supply one news has waited 16 h at 20:45 and is released early by rule
+    pa, ca, qa = simulate(env, tmp_path, plan, sum(SHAPE))
     db, da = distribution(pb), distribution(pa)
     print(f"\n[{post.PAGE}] IST blocks 0-6 | 6-9 | 9-12 | 12-15 | 15-18 | 18-21 | 21-24\n  before {db} total {sum(db)}\n  after  {da} total {sum(da)}"
           f"   power cuts {[t.strftime('%H:%M') for t in ca]}")
