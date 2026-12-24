@@ -88,6 +88,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `887cf80` | Every reel ends with the same spoken line: Follow <page> Three Sixty for more local news; no spoken share request |
+| 2026-12-24 | `2bc36a3` | stories shared / Instagram pause |
+| 2026-12-24 | `aab6e39` | stories shared / Instagram pause |
+| 2026-12-24 | `2e4da78` | stories shared / Instagram pause |
+| 2026-12-24 | `f3b9aef` | stories shared / Instagram pause |
+| 2026-12-24 | `1e53b9f` | powercut: notices written |
+| 2026-12-24 | `94e48a3` | autofix: corrected held news |
+| 2026-12-24 | `9eea5f5` | stories shared / Instagram pause |
+| 2026-12-24 | `e7b2379` | facebook RN-1006 |
+| 2026-12-24 | `0d9199c` | posted RN-1006 |
 | 2026-12-24 | `754edf6` | Reel header: the page name at its medium size again; a taller red band with the place half on its yellow edge; the boxes back to their 23 Dec size |
 | 2026-12-24 | `f1bbbcc` | stories shared / Instagram pause |
 | 2026-12-24 | `7b8ddcf` | pick: written and posted |
@@ -108,14 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `c46d741` | stories shared / Instagram pause |
 | 2026-12-24 | `48f4a1e` | stories shared / Instagram pause |
 | 2026-12-24 | `46fcf11` | stories shared / Instagram pause |
-| 2026-12-24 | `4f8f67a` | stories shared / Instagram pause |
-| 2026-12-24 | `7f20609` | powercut: notices written |
-| 2026-12-24 | `e6b13d3` | stories shared / Instagram pause |
-| 2026-12-24 | `934311d` | stories shared / Instagram pause |
-| 2026-12-24 | `d1524f7` | stories shared / Instagram pause |
-| 2026-12-24 | `c6ee6a8` | stories shared / Instagram pause |
-| 2026-12-24 | `0713582` | stories shared / Instagram pause |
-| 2026-12-24 | `234a78a` | autofix: corrected held news |
-| 2026-12-24 | `4625129` | stories shared / Instagram pause |
-| 2026-12-24 | `d343e0e` | powercut: notices written |
 <!-- recent-changes:end -->
