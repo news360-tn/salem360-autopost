@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-24 | `4d0f581` | News writing: 32 written a day (was 25), so refused drafts no longer empty the evening; posts stay at 24-25 |
-| 2026-12-24 | `1adac22` | stories shared / Instagram pause |
-| 2026-12-24 | `cadf50f` | powercut: notices written |
-| 2026-12-24 | `c9f7624` | stories shared / Instagram pause |
-| 2026-12-24 | `a3a81cb` | stories shared / Instagram pause |
-| 2026-12-24 | `0e35d05` | stories shared / Instagram pause |
-| 2026-12-24 | `02d4e05` | stories shared / Instagram pause |
-| 2026-12-24 | `b077bd6` | stories shared / Instagram pause |
-| 2026-12-24 | `d91e843` | autofix: corrected held news |
-| 2026-12-24 | `5d909a3` | stories shared / Instagram pause |
-| 2026-12-24 | `4cce91a` | powercut: notices written |
-| 2026-12-24 | `cdd7d4d` | stories shared / Instagram pause |
-| 2026-12-24 | `67efe16` | stories shared / Instagram pause |
-| 2026-12-24 | `70bf862` | stories shared / Instagram pause |
-| 2026-12-24 | `5a87ecb` | facebook RN-1005 |
-| 2026-12-24 | `20580d6` | posted RN-1005 |
-| 2026-12-24 | `703cf4f` | stories shared / Instagram pause |
-| 2026-12-24 | `ecc6359` | stories shared / Instagram pause |
-| 2026-12-24 | `bb1c4f4` | powercut: notices written |
-| 2026-12-24 | `f7b749e` | facebook RN-1004 |
-| 2026-12-24 | `e121100` | posted RN-1004 |
-| 2026-12-24 | `9384263` | YouTube: a power cut also uploads at night (after 22:00 and just after midnight) |
-| 2026-12-24 | `984b1e3` | stories shared / Instagram pause |
-| 2026-12-24 | `f46beab` | Posting limits: Instagram 24 a day, Facebook and YouTube 10 a day |
-| 2026-12-24 | `472eeb4` | autofix: corrected held news |
-| 2026-12-24 | `d5e1ef7` | stories shared / Instagram pause |
-| 2026-12-24 | `5339835` | stories shared / Instagram pause |
-| 2026-12-24 | `25b2f86` | stories shared / Instagram pause |
-| 2026-12-24 | `86e32db` | stories shared / Instagram pause |
-| 2026-12-24 | `30155cd` | powercut: notices written |
+| 2026-12-24 | `1b672c2` | Reel header: the place and the AI label back inside the red band |
+| 2026-12-24 | `966d4fe` | stories shared / Instagram pause |
+| 2026-12-24 | `f45e5be` | stories shared / Instagram pause |
+| 2026-12-24 | `acb3860` | powercut: notices written |
+| 2026-12-24 | `f8a6cf7` | stories shared / Instagram pause |
+| 2026-12-24 | `3ac4917` | stories shared / Instagram pause |
+| 2026-12-24 | `a8faee4` | stories shared / Instagram pause |
+| 2026-12-24 | `7ef3e76` | stories shared / Instagram pause |
+| 2026-12-24 | `3246040` | stories shared / Instagram pause |
+| 2026-12-24 | `0284aeb` | autofix: corrected held news |
+| 2026-12-24 | `501dc82` | stories shared / Instagram pause |
+| 2026-12-24 | `ce16345` | powercut: daily report |
+| 2026-12-24 | `17c3f4f` | powercut: notices written |
+| 2026-12-24 | `c2f28ba` | stories shared / Instagram pause |
+| 2026-12-24 | `1bae89a` | stories shared / Instagram pause |
+| 2026-12-24 | `be373c4` | stories shared / Instagram pause |
+| 2026-12-24 | `38382d7` | stories shared / Instagram pause |
+| 2026-12-24 | `83253ac` | pick: written and posted |
+| 2026-12-24 | `d48cf43` | pick: picked news saved |
+| 2026-12-24 | `ec17a13` | stories shared / Instagram pause |
+| 2026-12-24 | `f64aa89` | pick: picked news saved |
+| 2026-12-24 | `45059fe` | pick: list sent |
+| 2026-12-24 | `46cbb1b` | stories shared / Instagram pause |
+| 2026-12-24 | `36f944c` | stories shared / Instagram pause |
+| 2026-12-24 | `7e53cdc` | powercut: notices written |
+| 2026-12-24 | `e93e4f7` | facebook RN-1009 |
+| 2026-12-24 | `bd1d2ab` | posted RN-1009 |
+| 2026-12-24 | `a3edd73` | stories shared / Instagram pause |
+| 2026-12-24 | `7c854fc` | stories shared / Instagram pause |
+| 2026-12-24 | `a5a8404` | autofix: corrected held news |
 <!-- recent-changes:end -->
