@@ -88,6 +88,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `290062c` | Reels: header with fewer, bigger boxes; power-cut notice as one card, with the day, date and time on every area page |
+| 2026-12-24 | `4bee358` | autofix: corrected held news |
+| 2026-12-24 | `6ae41ab` | facebook RN-1003 |
+| 2026-12-24 | `a40c90b` | posted RN-1003 |
+| 2026-12-24 | `18f4e04` | stories shared / Instagram pause |
+| 2026-12-24 | `ea8c48c` | stories shared / Instagram pause |
+| 2026-12-24 | `61a2a0d` | facebook RN-1002 |
+| 2026-12-24 | `d0a1656` | posted RN-1002 |
+| 2026-12-24 | `d102d81` | stories shared / Instagram pause |
+| 2026-12-24 | `2d2d314` | powercut: notices written |
+| 2026-12-24 | `c462e3f` | stories shared / Instagram pause |
 | 2026-12-24 | `24a69ae` | facebook RN-1001 |
 | 2026-12-24 | `bc1f272` | posted RN-1001 |
 | 2026-12-24 | `688f2d4` | News reels: two header looks take turns, the boxes and the improved red band (poster/config.json reel_looks); power cuts unchanged |
@@ -107,15 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `9686343` | stories shared / Instagram pause |
 | 2026-12-24 | `97ee9d8` | stories shared / Instagram pause |
 | 2026-12-24 | `abd3592` | stories shared / Instagram pause |
-| 2026-12-24 | `af7ddb6` | stories shared / Instagram pause |
-| 2026-12-24 | `c112640` | powercut: notices written |
-| 2026-12-24 | `38a326f` | stories shared / Instagram pause |
-| 2026-12-24 | `76d6eee` | stories shared / Instagram pause |
-| 2026-12-24 | `b726ed1` | autofix: corrected held news |
-| 2026-12-24 | `9db26a5` | stories shared / Instagram pause |
-| 2026-12-24 | `eff1aae` | powercut: notices written |
-| 2026-12-24 | `7e4f5b7` | stories shared / Instagram pause |
-| 2026-12-24 | `1494eba` | autofix: corrected held news |
-| 2026-12-24 | `d08c2b5` | stories shared / Instagram pause |
-| 2026-12-24 | `fa4bbba` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
