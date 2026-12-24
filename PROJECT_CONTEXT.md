@@ -88,6 +88,25 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `42934e8` | Voice: amounts of 1,000 crore and more no longer stop the reel; the backup voice gets its missing package |
+| 2026-12-24 | `867ea03` | stories shared / Instagram pause |
+| 2026-12-24 | `5b0f2ff` | stories shared / Instagram pause |
+| 2026-12-24 | `eaed2e8` | stories shared / Instagram pause |
+| 2026-12-24 | `0271994` | autofix: corrected held news |
+| 2026-12-24 | `419837e` | stories shared / Instagram pause |
+| 2026-12-24 | `783713f` | stories shared / Instagram pause |
+| 2026-12-24 | `e7f57ec` | stories shared / Instagram pause |
+| 2026-12-24 | `332eed1` | stories shared / Instagram pause |
+| 2026-12-24 | `2650a4c` | stories shared / Instagram pause |
+| 2026-12-24 | `48cd997` | stories shared / Instagram pause |
+| 2026-12-24 | `2f9d4c2` | stories shared / Instagram pause |
+| 2026-12-24 | `a8b3068` | powercut: notices written |
+| 2026-12-24 | `ead2899` | stories shared / Instagram pause |
+| 2026-12-24 | `0c48927` | stories shared / Instagram pause |
+| 2026-12-24 | `c549bec` | stories shared / Instagram pause |
+| 2026-12-24 | `094fe64` | autofix: corrected held news |
+| 2026-12-24 | `ac00b4e` | facebook RN-1010 |
+| 2026-12-24 | `c15db43` | posted RN-1010 |
 | 2026-12-24 | `1b672c2` | Reel header: the place and the AI label back inside the red band |
 | 2026-12-24 | `966d4fe` | stories shared / Instagram pause |
 | 2026-12-24 | `f45e5be` | stories shared / Instagram pause |
@@ -99,23 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `3246040` | stories shared / Instagram pause |
 | 2026-12-24 | `0284aeb` | autofix: corrected held news |
 | 2026-12-24 | `501dc82` | stories shared / Instagram pause |
-| 2026-12-24 | `ce16345` | powercut: daily report |
-| 2026-12-24 | `17c3f4f` | powercut: notices written |
-| 2026-12-24 | `c2f28ba` | stories shared / Instagram pause |
-| 2026-12-24 | `1bae89a` | stories shared / Instagram pause |
-| 2026-12-24 | `be373c4` | stories shared / Instagram pause |
-| 2026-12-24 | `38382d7` | stories shared / Instagram pause |
-| 2026-12-24 | `83253ac` | pick: written and posted |
-| 2026-12-24 | `d48cf43` | pick: picked news saved |
-| 2026-12-24 | `ec17a13` | stories shared / Instagram pause |
-| 2026-12-24 | `f64aa89` | pick: picked news saved |
-| 2026-12-24 | `45059fe` | pick: list sent |
-| 2026-12-24 | `46cbb1b` | stories shared / Instagram pause |
-| 2026-12-24 | `36f944c` | stories shared / Instagram pause |
-| 2026-12-24 | `7e53cdc` | powercut: notices written |
-| 2026-12-24 | `e93e4f7` | facebook RN-1009 |
-| 2026-12-24 | `bd1d2ab` | posted RN-1009 |
-| 2026-12-24 | `a3edd73` | stories shared / Instagram pause |
-| 2026-12-24 | `7c854fc` | stories shared / Instagram pause |
-| 2026-12-24 | `a5a8404` | autofix: corrected held news |
 <!-- recent-changes:end -->
