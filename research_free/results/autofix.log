@@ -1,4 +1,4 @@
-14:23:04 2 held news to fix: ['RN-1060', 'RN-1062']
+15:06:04 2 held news to fix: ['RN-1063', 'RN-1065']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
@@ -10,42 +10,36 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
     "code": 503,
     "message": "This model is currently experiencing high d
 switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (28s)
-attempt 1 gemini/gemini-3-flash-preview: 4 problems
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு புத்தூரை சேர்ந்த'); the article says it happened at காட்டெருமை / காட்டெருமையால் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு புத்தூரை சேர்ந்த'); the article says it happened at காட்டெருமை / காட்டெருமையால் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('ஏற்காடு: ஏற்காடு புத்துாரை சேர்ந்தவர் சுரேஷ், 35.')
+ok gemini/gemini-3-flash-preview (18s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 74 ('முதல் தகவல் அறிக்கை என்பது 1872-ஆம் ஆண்டு இந்திய சாட்சியச் ச'); 7 ('முதல் தகவல் அறிக்கை என்பது 1872-ஆம் ஆண்டு இந்திய சாட்சியச் ச')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (39s)
-attempt 2 gemini/gemini-3-flash-preview: 4 problems
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு புத்தூரை சேர்ந்த'); the article says it happened at காட்டெருமை / காட்டெருமையால் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (21s)
+attempt 2 gemini/gemini-3-flash-preview: 3 problems
+  reel_script has 72 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
   caption needs 5 hashtags (Instagram max), has 6
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('ஏற்காடு: ஏற்காடு புத்துாரை சேர்ந்தவர் சுரேஷ், 35.')
+  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (43s)
-attempt 3 gemini/gemini-3-flash-preview: 3 problems
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு புத்தூரை சேர்ந்த'); the article says it happened at காட்டெருமை / காட்டெருமையால் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு புத்தூரை சேர்ந்த'); the article says it happened at காட்டெருமை / காட்டெருமையால் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('ஏற்காடு: ஏற்காடு புத்துாரை சேர்ந்தவர் சுரேஷ், 35.')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-no connection to gemini/gemini-3-flash-preview after 3 tries - skipped for 3 min
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -55,64 +49,46 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message"
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~23692 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~23692 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22966 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22966 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு புத்தூரை சேர்ந்த'); the article says it happened at காட்டெருமை / காட்டெருமையால் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு புத்தூரை சேர்ந்த'); the article says it happened at காட்டெருமை / காட்டெருமையால் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு புத்தூரை சேர்ந்த'); the article says it happened at காட்டெருமை / காட்டெருமையால் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script leaves out the headline's key number(s) 35 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  hl1 (the first headline on screen) must name the place 'செங்காடு சாலை', e.g. 'செங்காடு சாலை: ...' or 'செங்காடு சாலை-இல் ...' - viewers share news of their own area
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு புத்தூரை சேர்ந்த'); the article says it happened at காட்டெருமை / காட்டெருமையால் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு புத்தூரை சேர்ந்த'); the article says it happened at காட்டெருமை / காட்டெருமையால் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  hl2 is 33 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('ஏற்காடு: ஏற்காடு புத்துாரை சேர்ந்தவர் சுரேஷ், 35.')
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 77 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
-  event place wrong (இடம் தவறு) in hl1: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு புத்தூரை சேர்ந்த'); the article says it happened at காட்டெருமை / காட்டெருமையால் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு புத்தூரை சேர்ந்த'); the article says it happened at காட்டெருமை / காட்டெருமையால் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு புத்தூரை சேர்ந்த'); the article says it happened at காட்டெருமை / காட்டெருமையால் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு புத்தூரை சேர்ந்த'); the article says it happened at காட்டெருமை / காட்டெருமையால் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script has 72 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('ஏற்காடு: ஏற்காடு புத்துாரை சேர்ந்தவர் சுரேஷ், 35.')
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has 83 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3046 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3046 tokens, model takes 4096 - not sent
-viral: caption - செங்காடு சாலையில் காட்டெருமை மோதி விபத்து: வாலிபர் படுகாயம்
-14:29:09 RN-1060 NOT fixed (try 3 of 3 ): still held: held: fact-check problems - event place wrong (இடம் தவறு) in slides_spec.loc: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு புத்தூரை சேர்ந்த'); event place wrong (இ
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3158 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3158 tokens, model takes 4096 - not sent
+viral: caption - சேலம் மாவட்டம்: FIR நகல்கள் பொது ஆவணங்கள் - தகவல் ஆணையம் உத்தரவு
+15:09:59 RN-1063 NOT fixed (try 1 of 2 ): still held: held: location is only the district - the town from the article is missing
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~24961 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~24961 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22877 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22877 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  Child-in-crime news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
-  event place wrong (இடம் தவறு) in tamil_headline: 'தாயும்' is where the people in the news live / were going ('அவரது தாயும், கள்ளக்காதலனும் சேர்ந்த'); the article says it happened at கள்ளக்காதலனும் / விழுப்புரம் / விழுப்புரத்தில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'தாயும்' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script has 74 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('அப்போது விழுப்புரம் வட்டாரப் போக்குவரத்து அலுவலகத்தில் பதிவா'); 2 ('இதில் அங்கு வேலை செய்து வந்த ஆசிப்கானுடன், மேகலாவுக்கு கள்ளக')
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  hl2 is 37 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 73 words; need 51-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 38 ('ஓமலுார்; ஓமலுார், பெரியேரிப்பட்டி துண்டுமானியம் பகுதியை சேர்')
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
-  Child-in-crime news: a person is named or given with an age in brackets - name NOBODY; say only the role (சிறுமி, மாணவி, உறவினர், இளைஞர்)
-  event place wrong (இடம் தவறு) in tamil_headline: 'தாயும்' is where the people in the news live / were going ('அவரது தாயும், கள்ளக்காதலனும் சேர்ந்த'); the article says it happened at கள்ளக்காதலனும் / விழுப்புரம் / விழுப்புரத்தில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'தாயும்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'தாயும்' is where the people in the news live / were going ('அவரது தாயும், கள்ளக்காதலனும் சேர்ந்த'); the article says it happened at கள்ளக்காதலனும் / விழுப்புரம் / விழுப்புரத்தில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'தாயும்' only as 'X-ஐச் சேர்ந்த' in the story
-  hl2 is 33 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script leaves out the headline's key number(s) 2 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('அப்போது விழுப்புரம் வட்டாரப் போக்குவரத்து அலுவலகத்தில் பதிவா'); 2 ('இதில் அங்கு வேலை செய்து வந்த ஆசிப்கானுடன், மேகலாவுக்கு கள்ளக')
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 38 ('ஓமலுார்; ஓமலுார், பெரியேரிப்பட்டி துண்டுமானியம் பகுதியை சேர்')
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  Child-in-crime news: the place is told in detail (village / street / colony / school / hostel) - tell ONLY the town or city (or the police station's town), also in "location"
-  event place wrong (இடம் தவறு) in tamil_headline: 'தாயும்' is where the people in the news live / were going ('அவரது தாயும், கள்ளக்காதலனும் சேர்ந்த'); the article says it happened at கள்ளக்காதலனும் / விழுப்புரம் / விழுப்புரத்தில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'தாயும்' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'தாயும்' is where the people in the news live / were going ('அவரது தாயும், கள்ளக்காதலனும் சேர்ந்த'); the article says it happened at கள்ளக்காதலனும் / விழுப்புரம் / விழுப்புரத்தில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'தாயும்' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script leaves out the headline's key number(s) 2 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('அப்போது விழுப்புரம் வட்டாரப் போக்குவரத்து அலுவலகத்தில் பதிவா'); 2 ('இதில் அங்கு வேலை செய்து வந்த ஆசிப்கானுடன், மேகலாவுக்கு கள்ளக')
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 38 ('ஓமலுார்; ஓமலுார், பெரியேரிப்பட்டி துண்டுமானியம் பகுதியை சேர்')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
 proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
 
-viral: caption - ஏற்காடு குப்பனூர் மலைப்பாதையில் சிறுமி கொலை: தாயும் கள்ளக்காதலனும் கைது
-14:29:43 RN-1062 NOT fixed (try 3 of 3 ): still held: held: fact-check problems - event place wrong (இடம் தவறு) in tamil_headline: 'தாயும்' is where the people in the news live / were going ('அவரது தாயும், கள்ளக்காதலனும் சேர்ந்த')
+viral: caption - ஓமலூர் அருகே மனைவியின் கால் விரலை வெட்டிய கணவருக்கு வலை
+15:10:26 RN-1065 FIXED - posts with the corrected text: ஓமலூர் அருகே மனைவியின் கால் விரலை வெட்டிய கணவருக்கு வலை
