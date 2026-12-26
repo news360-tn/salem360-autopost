@@ -133,7 +133,8 @@
    "late_listed": true,
    "listed_at": "2026-12-26T22:11:10.192572+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-27T00:36:13.968878+05:30"
+   "picked_at": "2026-12-27T00:36:13.968878+05:30",
+   "refused": "not filed: all free models failed: no free model answered: every model is paused (gemini/gemini-3-flash-preview 215"
   },
   "C3012ce7": {
    "id": "C3012ce7",
@@ -146,7 +147,8 @@
    "score": 9.7,
    "power_cut": false,
    "listed_at": "2026-12-26T22:11:10.192572+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~23299 tokens, model takes 4096 "
   },
   "C1447ce5": {
    "id": "C1447ce5",
@@ -171,7 +173,8 @@
    "score": 2.7,
    "power_cut": false,
    "listed_at": "2026-12-26T22:11:10.192572+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22864 tokens, model takes 4096 "
   },
   "C28f6402": {
    "id": "C28f6402",
@@ -184,7 +187,8 @@
    "score": 12.8,
    "power_cut": false,
    "listed_at": "2026-12-27T00:33:54.036461+05:30",
-   "picked_at": "2026-12-27T00:36:13.968883+05:30"
+   "picked_at": "2026-12-27T00:36:13.968883+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "Cdc80a86": {
    "id": "Cdc80a86",
@@ -198,7 +202,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-27T00:33:54.036461+05:30",
-   "picked_at": "2026-12-27T00:36:13.968881+05:30"
+   "picked_at": "2026-12-27T00:36:13.968881+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   }
  },
  "rounds": {
@@ -1053,7 +1058,12 @@
     "C28f6402",
     "Cc1645da",
     "Cdc80a86"
-   ]
+   ],
+   "refused": {
+    "C28f6402": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "Cdc80a86": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "Cc1645da": "not filed: all free models failed: no free model answered: every model is paused (gemini/gemini-3-flash-preview 215"
+   }
   }
  },
  "retry": {
