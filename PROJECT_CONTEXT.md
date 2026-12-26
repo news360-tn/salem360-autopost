@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-26 | `eddbd25` | Picture library: ready pictures used in reels where one shows the news very closely (off until checked) |
-| 2026-12-26 | `2f8c1ed` | stories shared / Instagram pause |
-| 2026-12-26 | `3a8f2d3` | stories shared / Instagram pause |
-| 2026-12-26 | `2232746` | stories shared / Instagram pause |
-| 2026-12-26 | `dddd946` | stories shared / Instagram pause |
-| 2026-12-26 | `4b7aae3` | stories shared / Instagram pause |
-| 2026-12-26 | `468085f` | powercut: notices written |
-| 2026-12-26 | `d57a413` | stories shared / Instagram pause |
-| 2026-12-26 | `676c561` | goldrate posted |
-| 2026-12-26 | `65c82bd` | stories shared / Instagram pause |
-| 2026-12-26 | `462a6b4` | autofix: corrected held news |
-| 2026-12-26 | `1e10b87` | facebook RN-1052 |
-| 2026-12-26 | `1788c56` | posted RN-1052 |
-| 2026-12-26 | `fc41a17` | stories shared / Instagram pause |
-| 2026-12-26 | `806a915` | stories shared / Instagram pause |
-| 2026-12-26 | `c6aa0e9` | stories shared / Instagram pause |
-| 2026-12-26 | `9964c08` | powercut: notices written |
-| 2026-12-26 | `b2bee78` | stories shared / Instagram pause |
-| 2026-12-26 | `0190d68` | stories shared / Instagram pause |
-| 2026-12-26 | `a4c9125` | facebook RN-1053 |
-| 2026-12-26 | `d670426` | posted RN-1053 |
-| 2026-12-26 | `974987f` | stories shared / Instagram pause |
-| 2026-12-26 | `fddf0f5` | Docs: schedule, limits, pictures and status as the code runs now |
-| 2026-12-26 | `3aab460` | Tests: a check of the names on new commits |
-| 2026-12-26 | `0cc7a9a` | Pictures: the scene prompt asks for 3 pictures; a missing one no longer holds the news |
-| 2026-12-26 | `68b56b0` | YouTube titles: cut at a word end, search word from the headline |
-| 2026-12-26 | `b4d139a` | Gold rate: a 22K move over 3.5% waits for a second read, as on Coimbatore |
-| 2026-12-26 | `8a89e52` | stories shared / Instagram pause |
-| 2026-12-26 | `1f5a510` | autofix: corrected held news |
-| 2026-12-26 | `461222b` | powercut: notices written |
+| 2026-12-26 | `9a73b51` | Picture library: two vision models must agree; switched on. New pictures: the check has free models left |
+| 2026-12-26 | `762e35d` | stories shared / Instagram pause |
+| 2026-12-26 | `e68bf37` | stories shared / Instagram pause |
+| 2026-12-26 | `8d51f9c` | powercut: notices written |
+| 2026-12-26 | `e860948` | stories shared / Instagram pause |
+| 2026-12-26 | `baabaf8` | stories shared / Instagram pause |
+| 2026-12-26 | `baa4fc4` | stories shared / Instagram pause |
+| 2026-12-26 | `33e323d` | stories shared / Instagram pause |
+| 2026-12-26 | `06fb09f` | autofix: corrected held news |
+| 2026-12-26 | `6a48c61` | stories shared / Instagram pause |
+| 2026-12-26 | `37dcf6e` | powercut: notices written |
+| 2026-12-26 | `4d206ce` | stories shared / Instagram pause |
+| 2026-12-26 | `c69d9b2` | powercut: notices written |
+| 2026-12-26 | `8df8a84` | stories shared / Instagram pause |
+| 2026-12-26 | `506247a` | stories shared / Instagram pause |
+| 2026-12-26 | `27d1aea` | stories shared / Instagram pause |
+| 2026-12-26 | `3222c18` | autofix: corrected held news |
+| 2026-12-26 | `87be396` | stories shared / Instagram pause |
+| 2026-12-26 | `45efa56` | stories shared / Instagram pause |
+| 2026-12-26 | `aada992` | stories shared / Instagram pause |
+| 2026-12-26 | `74458bd` | powercut: notices written |
+| 2026-12-26 | `a3bb3d6` | stories shared / Instagram pause |
+| 2026-12-26 | `c8810ab` | stories shared / Instagram pause |
+| 2026-12-26 | `2de45ad` | stories shared / Instagram pause |
+| 2026-12-26 | `1b17324` | stories shared / Instagram pause |
+| 2026-12-26 | `408835c` | stories shared / Instagram pause |
+| 2026-12-26 | `821c3eb` | stories shared / Instagram pause |
+| 2026-12-26 | `a611893` | powercut: notices written |
+| 2026-12-26 | `4f2b7f9` | autofix: corrected held news |
+| 2026-12-26 | `766f240` | facebook RN-1058 |
 <!-- recent-changes:end -->
