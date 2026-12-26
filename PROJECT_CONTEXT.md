@@ -88,6 +88,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-26 | `1c22c4a` | Rasipalan and gold reels: bigger words, the panchangam times side by side, the gold rates on screen from the first frame |
+| 2026-12-26 | `d8e90c2` | stories shared / Instagram pause |
+| 2026-12-26 | `1d4edff` | stories shared / Instagram pause |
+| 2026-12-26 | `d4c4ebd` | powercut: notices written |
+| 2026-12-26 | `eb28a1c` | facebook RN-1065 |
+| 2026-12-26 | `8155646` | posted RN-1065 |
+| 2026-12-26 | `5604264` | stories shared / Instagram pause |
+| 2026-12-26 | `24bc0bd` | autofix: corrected held news |
 | 2026-12-26 | `61e7e9b` | First comment and end card: 'news video link' instead of 'Reel link' |
 | 2026-12-26 | `3dc66bf` | stories shared / Instagram pause |
 | 2026-12-26 | `78238ff` | stories shared / Instagram pause |
@@ -110,12 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-26 | `9292869` | pick: picked news saved |
 | 2026-12-26 | `be9b3cd` | pick: list sent |
 | 2026-12-26 | `4d9dc95` | stories shared / Instagram pause |
-| 2026-12-26 | `a02bfa3` | stories shared / Instagram pause |
-| 2026-12-26 | `57e5393` | autofix: corrected held news |
-| 2026-12-26 | `2e3dcd9` | stories shared / Instagram pause |
-| 2026-12-26 | `17b6ed2` | stories shared / Instagram pause |
-| 2026-12-26 | `e3187f5` | powercut: notices written |
-| 2026-12-26 | `b37ed8f` | stories shared / Instagram pause |
-| 2026-12-26 | `cb25122` | stories shared / Instagram pause |
-| 2026-12-26 | `950ffe5` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
