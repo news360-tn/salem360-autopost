@@ -88,6 +88,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-26 | `507d075` | First comment on every news, source and link above the hashtags, correction box on the end card, copy and child-name checks |
+| 2026-12-26 | `2652f66` | stories shared / Instagram pause |
+| 2026-12-26 | `d856bc1` | stories shared / Instagram pause |
 | 2026-12-26 | `c38a54a` | Picture library: opening picture per kind of news, one-day rest, private copy with a read-only key |
 | 2026-12-26 | `d408cee` | powercut: notices written |
 | 2026-12-26 | `9aaf266` | stories shared / Instagram pause |
@@ -115,7 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-26 | `3dd871e` | stories shared / Instagram pause |
 | 2026-12-26 | `ae19a05` | autofix: corrected held news |
 | 2026-12-26 | `d8e550a` | stories shared / Instagram pause |
-| 2026-12-26 | `efab6b2` | stories shared / Instagram pause |
-| 2026-12-26 | `8f68fd1` | stories shared / Instagram pause |
-| 2026-12-26 | `3c3031e` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
