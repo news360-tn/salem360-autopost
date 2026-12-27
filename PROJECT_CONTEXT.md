@@ -90,6 +90,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-27 | `4d81499` | Fact-check: the article's day words, home towns and day numbers no longer hold right news |
+| 2026-12-27 | `c1af338` | autofix: corrected held news |
+| 2026-12-27 | `2b2f0c1` | stories shared / Instagram pause |
+| 2026-12-27 | `29f6a1c` | stories shared / Instagram pause |
+| 2026-12-27 | `e3e0d5f` | stories shared / Instagram pause |
+| 2026-12-27 | `2d4b919` | stories shared / Instagram pause |
+| 2026-12-27 | `67b4c64` | powercut: notices written |
+| 2026-12-27 | `1faa3ca` | stories shared / Instagram pause |
+| 2026-12-27 | `6374406` | stories shared / Instagram pause |
+| 2026-12-27 | `8b69d05` | stories shared / Instagram pause |
 | 2026-12-27 | `a891638` | Rasipalan and gold rate: not on Madurai, Ranipet, Kallakurichi yet |
 | 2026-12-27 | `25d0886` | stories shared / Instagram pause |
 | 2026-12-27 | `738ac5f` | stories shared / Instagram pause |
@@ -110,14 +120,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-27 | `00d7dfb` | stories shared / Instagram pause |
 | 2026-12-27 | `416b6f6` | autofix: corrected held news |
 | 2026-12-27 | `a1a1566` | stories shared / Instagram pause |
-| 2026-12-27 | `06380fb` | stories shared / Instagram pause |
-| 2026-12-27 | `47235f9` | stories shared / Instagram pause |
-| 2026-12-27 | `205ac7d` | stories shared / Instagram pause |
-| 2026-12-27 | `57cdbc3` | stories shared / Instagram pause |
-| 2026-12-27 | `51c2a52` | powercut: notices written |
-| 2026-12-27 | `ab3a848` | stories shared / Instagram pause |
-| 2026-12-27 | `93d97c0` | stories shared / Instagram pause |
-| 2026-12-27 | `137dda3` | stories shared / Instagram pause |
-| 2026-12-27 | `fff4837` | stories shared / Instagram pause |
-| 2026-12-27 | `1d73748` | autofix: corrected held news |
 <!-- recent-changes:end -->
