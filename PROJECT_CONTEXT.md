@@ -89,6 +89,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-27 | `a891638` | Rasipalan and gold rate: not on Madurai, Ranipet, Kallakurichi yet |
+| 2026-12-27 | `25d0886` | stories shared / Instagram pause |
+| 2026-12-27 | `738ac5f` | stories shared / Instagram pause |
+| 2026-12-27 | `acf5021` | facebook RN-1082 |
+| 2026-12-27 | `b0f5686` | posted RN-1082 |
+| 2026-12-27 | `7dd45e3` | autofix: corrected held news |
+| 2026-12-27 | `d1d87d4` | stories shared / Instagram pause |
+| 2026-12-27 | `a9772fa` | powercut: notices written |
+| 2026-12-27 | `54fd350` | stories shared / Instagram pause |
+| 2026-12-27 | `bd2c4ee` | facebook RN-1079 |
+| 2026-12-27 | `3a38215` | posted RN-1079 |
 | 2026-12-27 | `64023ac` | Free models write and repair the news, the paid one is only the backup |
 | 2026-12-27 | `33720b8` | Rasipalan and gold rate: two collaborations of 5 pages, none on Rasipuram 360 |
 | 2026-12-27 | `01b35b6` | stories shared / Instagram pause |
@@ -108,15 +119,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-27 | `137dda3` | stories shared / Instagram pause |
 | 2026-12-27 | `fff4837` | stories shared / Instagram pause |
 | 2026-12-27 | `1d73748` | autofix: corrected held news |
-| 2026-12-27 | `98add4c` | facebook RN-1072 |
-| 2026-12-27 | `346d6ac` | posted RN-1072 |
-| 2026-12-27 | `8a736f3` | stories shared / Instagram pause |
-| 2026-12-27 | `ee352e9` | powercut: notices written |
-| 2026-12-27 | `032db76` | stories shared / Instagram pause |
-| 2026-12-27 | `e31f072` | stories shared / Instagram pause |
-| 2026-12-27 | `f5537e1` | facebook RN-1073 |
-| 2026-12-27 | `436bf65` | posted RN-1073 |
-| 2026-12-27 | `cd9ec71` | stories shared / Instagram pause |
-| 2026-12-27 | `559f91f` | pick: written and posted |
-| 2026-12-27 | `94e46c7` | pick: picked news saved |
 <!-- recent-changes:end -->
