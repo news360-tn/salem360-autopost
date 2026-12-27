@@ -1,6 +1,6 @@
-writing [N]: மண்டல அளவில் ஓவியப்போட்டி மாணவர்கள் 250 பேர் பங்கேற்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+writing [N]: Yercaud | Crowd | மலைப்பாதையில் அணிவகுத்து நின்ற வாகனங்கள் |
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,71 +11,229 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22779 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22779 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-hl2 shortened at a natural break: '<b>250</b> மாணவர்கள் பங்கேற்பு' -> '<b>250</b> மாணவர்கள்'
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  numbers not found in the article: 8
-ok anthropic/claude-haiku-5-5
-hl2 shortened at a natural break: '<b>250</b> மாணவர்கள் பங்கேற்பு' -> '<b>250</b> மாணவர்கள்'
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  numbers not found in the article: 8
-ok anthropic/claude-haiku-5-5
-hl2 shortened at a natural break: '<b>250</b> மாணவர்கள் பங்கேற்பு' -> '<b>250</b> மாணவர்கள்'
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 72 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+writing [N]: சாலையை ஆக்கிரமித்த கடைகள்
+writing [N]: ரூ.1 கோடி மோசடி செய்த வெங்காய வியாபாரி கைது
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  not grounded: only 40% of the words come from the article (e.g. சுற்றுலாப், பயணிகளின், வருகையால், கடும், ஏற்பட்டுள்ளது); use the article's own words and facts
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the endattempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  reel_script has 75 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 
-viral: caption - நாமக்கல்லில் மண்டல அளவில் ஓவியப்போட்டி: 250 மாணவர்கள் பங்கேற்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
-ok anthropic/claude-haiku-5-5
-imagegen (wide): cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-imagegen (wide): pollinations 402
-imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 shortened at a natural break: 'ஏற்காடு மலைப்பாதையில் போக்குவரத்து நெரிசல்' -> 'ஏற்காடு போக்குவரத்து நெரிசல்'
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script has 34 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 shortened at a natural break: 'ஆக்கிரமிப்பால் கடும் பாதிப்பு' -> 'ஆக்கிரமிப்பால் பாதிப்பு'
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The article does not mention that passengers and vehicle drivers are suffering (avathi), nor does it mention that vehicles are moving slowly (oornthu selgirargal).
+  The article does not mention that the public has demanded action; it only states that the authorities should take action.
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 2 problems
+  fact-check: The article does not mention that passengers and vehicle drivers are suffering (avathi), nor does it mention that vehicles are moving slowly (oornthu selgirargal).
+  fact-check: The article does not mention that the public has demanded action; it only states that the authorities should take action.
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  not grounded: only 46% of the words come from the article (e.g. கடும், சுற்றுலாப், பயணிகளின், வருகை, அதிகரித்ததால்); use the article's own words and facts
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The reel_script fails to mention that the accused was arrested by the police, which is a crucial fact of the article.
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  fact-check: The reel_script fails to mention that the accused was arrested by the police, which is a crucial fact of the article.
+ok gemini/gemini-3.1-flash-lite (0s)
+hl2 shortened at a natural break: 'ஆக்கிரமிப்பால் கடும் பாதிப்பு' -> 'ஆக்கிரமிப்பால் பாதிப்பு'
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 2 gemini/gemini-3.1-flash-lite: 2 problems
+  reel_script has 43 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  known issue repeated_words: the same sentence is read twice - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The reel_script fails to mention that the accused was arrested on December 26, which is a crucial fact of the article.
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  fact-check: The reel_script fails to mention that the accused was arrested on December 26, which is a crucial fact of the article.
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script has 44 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  not grounded: only 47% of the words come from the article (e.g. கடும், ஏற்பட்டது, சுற்றுலாப், பயணிகளின், வருகை); use the article's own words and facts
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 3793, cached 0, cache write 0, out 437)
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (1 problems)
+  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+viral: voice send line, caption - ஆத்தூர் பஸ் நிலையம்: சாலையை ஆக்கிரமித்த கடைகளால் கடும் போக்குவரத்து நெரிசல்
+ok gemini/gemini-3.1-flash-lite (1s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The article does not mention that the traffic congestion was caused by an increase in tourist arrivals.
+  The article does not mention that vehicles were moving slowly or that drivers and tourists were suffering/in difficulty.
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  fact-check: The article does not mention that the traffic congestion was caused by an increase in tourist arrivals.
+  fact-check: The article does not mention that vehicles were moving slowly or that drivers and tourists were suffering/in difficulty.
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - சேலம் இரும்பாலை அருகே ரூ.1 கோடி மோசடி: வெங்காய வியாபாரி ராமச்சந்திரன் கைது
+ok gemini/gemini-3.1-flash-lite (1s)
+picture library: the private copy is used
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 3 gemini/gemini-3.1-flash-lite: 3 problems
+  slides must have 3 or 4 items
+  reel_script has 44 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  known issue repeated_words: the same sentence is read twice - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  reel_script has 35 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (4s)
+ok gemini/gemini-3.1-flash-lite (6s)
+library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
+library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
+library check, gemini-3.6-flash: RuntimeError 429
+library check, gemini-3.5-flash: RuntimeError 429
+library check: nothing fits
+opening check: th_road_1.jpg 35, th_road_2.jpg 78, th_road_3.jpg 65, th_road_4.jpg 65
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 3 problems
+  The article does not mention that traffic was 'stalled' (ஸ்தம்பித்தன), only that there was congestion.
+  The article does not mention that 'measures were taken to regulate traffic' (போக்குவரத்து சீரமைக்க நடவடிக்கை எடுக்கப்பட்டது).
+  The article does not mention that 'tourists and drivers were severely inconvenienced' (சுற்றுலாப் பயணிகள் மற்றும் வாகன ஓட்டிகள் கடும் அவதிக்குள்ளாகினர்).
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 3 problems
+  fact-check: The article does not mention that traffic was 'stalled' (ஸ்தம்பித்தன), only that there was congestion.
+  fact-check: The article does not mention that 'measures were taken to regulate traffic' (போக்குவரத்து சீரமைக்க நடவடிக்கை எடுக்கப்பட்டது).
+  fact-check: The article does not mention that 'tourists and drivers were severely inconvenienced' (சுற்றுலாப் பயணிகள் மற்றும் வாகன ஓட்டிகள் கடும் அவதிக்குள்ளாகினர்).
+ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 2476, cached 0, cache write 0, out 354)
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
+  reel_script has 41 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match: False The image shows a large group of adults and youths participating in a painting workshop or competition indoors, but ther
-imagegen (wide): pollinations 402
-imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+ok anthropic/claude-haiku-5-5 (paid call 3 of this run: in 764, cached 0, cache write 22494, out 1418)
+claude rewrite anthropic/claude-haiku-5-5: 2 problems
+  slides must have 3 or 4 items
+  reel_script has 35 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5 (paid call 4 of this run: in 2524, cached 0, cache write 0, out 412)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The article does not mention that the traffic was 'stalled' (ஸ்தம்பித்தன), only that vehicles lined up and there was congestion.
+  The article does not explicitly state that the cause of the congestion was an 'increase in tourist arrivals' (சுற்றுலாப் பயணிகளின் வருகை அதிகரித்ததால்), though it is implied, it is not an explicit fact in the provided text.
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 2 problems
+  fact-check: The article does not mention that the traffic was 'stalled' (ஸ்தம்பித்தன), only that vehicles lined up and there was congestion.
+  fact-check: The article does not explicitly state that the cause of the congestion was an 'increase in tourist arrivals' (சுற்றுலாப் பயணிகளின் வருகை அதிகரித்ததால்), though it is implied, it is not an explicit fact in the provided text.
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-second wide try not made for '250 students take part in zonal painting' (the first one is used): no wide picture made: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This
-carousel news: one wide picture made for '250 students take part in zonal painting'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1706","first":"RN-1085"}
+ok gemini/gemini-3.1-flash-lite (1s)
+proofread rejected (2 problems)
+  reel_script has 40 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - ஏற்காடு மலைப்பாதையில் வாகனங்கள் அணிவகுப்பு: போக்குவரத்து நெரிசலால் வாகனங்கள் ஸ்த
+ok gemini/gemini-3.1-flash-lite (1s)
+image match: True The image shows a shop encroaching onto the sidewalk near a bus stand, which aligns with the news story about encroachme
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows a bus station or terminal in an Asian city, but there is no specific visual evidence of shops encroachin
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Encroachment by shops at Attur bus stand' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Encroachment by shops at Attur bus stand'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2040","first":"RN-1086"}
 posting job started at once
+library check: lib_hill_road_1.jpg 95, tn_procession_march_01.jpg 40, tn_traffic_01.jpg 40
+opening check: th_road_1.jpg 20, th_road_3.jpg 78, th_road_4.jpg 65
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: True The photo clearly shows a long line of vehicles causing traffic congestion on a winding hill road surrounded by forests,
+images made: 3 for 'Traffic congestion on Yercaud hill road '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2040","first":"RN-1087"}
+library check: lib_arrest_escort_2.jpg 85, lib_handcuffs_table_2.jpg 75, tn_money_fraud_01.jpg 68
+opening check: th_fraud_arrest_1.jpg 85, th_fraud_arrest_2.jpg 45, th_fraud_arrest_3.jpg 90, th_fraud_arrest_4.jpg 30
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows a person in a uniform and a smartphone on a wooden table, which does not depict the news story about the
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Onion trader Ramachandran arrested for R' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: True The image shows the Salem Iron and Steel Plant in the background, matching the location mentioned in the news story.
+images made: 3 for 'Onion trader Ramachandran arrested for R'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2042","first":"RN-1088"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/kalvimalar-news/250-students-participate-in-zonal-level-drawing-competition/84795
-candidate filter: collected=1
-to write: 1 Salem district candidates (max 1 stories)
-round: top 1 of 1 candidates
-candidates waiting: 1 Salem; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/kalvimalar-news/250-students-
-carousel news (low-interest): wide picture for '250 students take part in zonal painting'
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 1})
+manual link added (reserve): https://pukaarpetti.dailythanthi.com/garbage/news-69674
+manual link added (reserve): https://pukaarpetti.dailythanthi.com/water/news-69672
+manual link added (reserve): https://pukaarpetti.dailythanthi.com/electricity/news-69669
+manual link added: https://pukaarpetti.dailythanthi.com/road/news-69667
+manual link added: https://www.thanthitv.com/news/tamilnadu/yercaud-crowd-vehicles-lined-up-along-the-mountain-road-yercaud-overflowing-with-visitors
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/rs-onion-dealer-duped-of-1-crore-arrested/4414977
+candidate filter: collected=6
+to write: 6 Salem district candidates (max 3 stories)
+round: top 3 of 6 candidates
+candidates waiting: 6 Salem; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/rs-onion-deal
+try (N) manual=True: https://www.thanthitv.com/news/tamilnadu/yercaud-crowd-vehic
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/road/news-69667
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min
-filed: 1 Salem district stories (target 1), reels only
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 5})
+candidate loop ended: left 3, tried={'N': 3}, done={'N': 3}, time left 75 min
+filed: 3 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":1} 
-stories: 1
+All News sheet: {"ok":true,"added":6,"updated":0} 
+stories: 3
