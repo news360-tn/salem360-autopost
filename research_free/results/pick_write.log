@@ -1,8 +1,38 @@
-writing [N]: திருவள்ளூர் அடுத்த நரசிங்கபுரத்தில் மருந்து கடைக்காரரிடம் கத
+writing [N]: ஜல்லிக்கட்டு காளைகளுக்கு ஆத்தூரில் பயிற்சி
+writing [N]: சேலம் கலெக்டர் அலுவலகம் முன் ஸ்டாலின் வீடியோ ஒளிபரப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-writing [N]: எஸ்.இ.டி.சி., பஸ்களில் கள்ளக்குறிச்சி ‘ஸ்டேஜ்’ இல்லையாம் ஆத்
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+writing [N]: கல் குவாரிக்கு செல்ல தரிசு நிலத்தில் தடம் அமைக்கும் பணி தொடக
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
@@ -11,108 +41,169 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
     "code": 503,
     "message": "This model is currently experiencing high d
 switching away from gemini/gemini-3.6-flash for 3 min
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 4 problems
+  reel_script has 89 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption needs 5 hashtags (Instagram max), has 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): ஓமலூர் ('ஓமலூர்: கல் குவாரிகளுக்கு செல்ல, தரிசு நிலத்தில் புதிய தடம் ')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
+  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
+  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 6 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 75 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
+  numbers not found in the article: 2027, 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): நரசிங்கபுரம் ('சேலம் மாவட்டம், ஆத்தூர், கெங்கவல்லி, கடம்பூர், தம்மம்பட்டி, '); பெத்தநாயக்கன்பாளையம் ('சேலம் மாவட்டம், ஆத்தூர், கெங்கவல்லி, கடம்பூர், தம்மம்பட்டி, ')
+ok gemini/gemini-3.1-flash-lite (2s)
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
+    "code": 429,
+    "message": "You exceeded your current quota, please che
 switching away from gemini/gemini-3.5-flash for 3 min
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3-flash-preview (21s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  hl1 (the first headline on screen) must name the place 'நரசிங்கபுரம்', e.g. 'நரசிங்கபுரம்: ...' or 'நரசிங்கபுரம்-இல் ...' - viewers share news of their own area
-ok gemini/gemini-3.1-flash-lite (8s)
-ok gemini/gemini-3.1-flash-lite (4s)
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 6 -> 0 problems
 fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing h
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 4378, cached 0, cache write 0, out 1410)
+claude repair 1 anthropic/claude-haiku-5-5: 4 -> 1 problems
+  reel_script has 49 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+ok gemini/gemini-3.5-flash-lite (4s)
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+ok gemini/gemini-3.5-flash-lite (5s)
+factcheck by gemini/gemini-3.5-flash-lite: 0 problems
+proofread by gemini/gemini-3.5-flash-lite: 0 problems
+viral: caption - ஆத்தூர் அருகே ஜல்லிக்கட்டு காளைகளுக்கு தீவிர பயிற்சி: ஜனவரி 18-ல் கூலமேட்டில் போ
+ok gemini/gemini-3.5-flash-lite (6s)
+proofread by gemini/gemini-3.5-flash-lite: 4 problems
+viral: caption - காடையாம்பட்டி அருகே கல் குவாரிக்கு புதிய பாதை: 160 மீட்டர் தரிசு நிலத்தில் தடம் 
+ok gemini/gemini-3.5-flash-lite (2s)
+picture library: the private copy is used
+ok gemini/gemini-3.5-flash-lite (2s)
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+switching away from gemini/gemini-3.1-flash-lite for 1 min
+ok gemini/gemini-3.5-flash-lite (2s)
+attempt 1 gemini/gemini-3.5-flash-lite: 3 problems
+  reel_script has 89 words; need 52-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  numbers not found in the article: 6
+  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+library check: tn_council_tax_01.jpg 20, tn_sports_01.jpg 15, tn_training_01.jpg 10
+ok gemini/gemini-3.5-flash-lite (4s)
+ok gemini/gemini-3.5-flash-lite (2s)
+factcheck by gemini/gemini-3.5-flash-lite: 0 problems
+repair 1 gemini/gemini-3.5-flash-lite: 3 -> 0 problems
+image match: False The image shows a person running from a bull in a dusty area, but there is no contextual confirmation of a specific trai
+ok gemini/gemini-3.5-flash-lite (2s)
+proofread rejected (1 problems)
+  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
+viral: caption - சேலம் கலெக்டர் அலுவலகம் முன் ஸ்டாலின் வீடியோ ஒளிபரப்பு: திடீர் சர்ச்சையால் பரபரப
 fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing h
-ok groq/openai/gpt-oss-120b (4s)
-proofread rejected (3 problems)
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-viral: caption - நரசிங்கபுரத்தில் மருந்துக் கடையில் கத்திமுனையில் மாமூல் கேட்டு ரகளை: போதை வாலிபர
-ok gemini/gemini-3.6-flash (24s)
-attempt 1 gemini/gemini-3.6-flash: 1 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok gemini/gemini-3-flash-preview (7s)
-picture library: the private copy is used
-ok groq/openai/gpt-oss-120b (4s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: lib_arrest_escort_2.jpg 75, lib_handcuffs_table_2.jpg 85
-library check, gemini-3.5-flash-lite: RuntimeError 503
-ok gemini/gemini-3-flash-preview (14s)
-factcheck by gemini/gemini-3-flash-preview: 3 problems
-  The first sentence of the reel_script is ungrammatical and incomplete
-  The reel_script incorrectly states that buses get down (இறங்கி) on the bypass road instead of passengers
-  The reel_script claims buses provide tickets at the suburban station, but the article says they avoid entering it
-repair 1 groq/openai/gpt-oss-120b: 1 -> 3 problems
-  fact-check: The first sentence of the reel_script is ungrammatical and incomplete
-  fact-check: The reel_script incorrectly states that buses get down (இறங்கி) on the bypass road instead of passengers
-  fact-check: The reel_script claims buses provide tickets at the suburban station, but the article says they avoid entering it
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok groq/openai/gpt-oss-120b (2s)
-repair 2 groq/openai/gpt-oss-120b: 1 -> 2 problems
-  reel_script leaves out the headline's key number(s) 50 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 5248, cached 0, cache write 0, out 480)
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 2 problems
-  reel_script leaves out the headline's key number(s) 50 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
-library check, gemini-3.1-flash-lite: RuntimeError 503
-library check, gemini-3.6-flash: RuntimeError 503
-library check, gemini-3.5-flash: RuntimeError 503
-opening check: nothing fits
-image match: True The image shows police officers standing in front of a damaged pharmacy named 'Polli Pharmacy' with 'Narasingapuram' vis
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 3 min
-image match: True The image clearly shows the interior of a pharmacy with severe damage, including broken glass and ransacked inventory, m
-ok groq/qwen/qwen3.8-27b (3s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
-viral: caption - கள்ளக்குறிச்சிக்கு 50 கி.மீ தொலைவில் உள்ள ஆத்தூர் வரை டிக்கெட்: எஸ்டிசி பஸ்களில்
-image match: False The image shows a pharmacy exterior with people standing outside and a car on the road, but there is no visual depiction
-ok gemini/gemini-3-flash-preview (10s)
-image match: True The photo shows a pharmacy with a police vehicle parked outside, yellow crime scene tape visible nearby, and people gath
-images made: 3 for 'Man arrested for demanding extortion mon'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-2041","first":"RN-1112"}
+image match: False The image shows a man running from a single bull on a road, which does not depict the specified news story about Jallika
+image match: False The image shows a pile of grain and grass on the ground with a cow in the background, but it does not depict Jallikattu 
+image match: False The image shows a pile of animal feed on the ground with an animal's legs in the background, not Jallikattu bulls and pl
+fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+switching away from gemini/gemini-3.5-flash-lite for 1 min
+image match: True The image shows Jallikattu bulls and participants engaged in training or preparation on a dirt track, aligning with the 
+images made: 3 for 'Jallikattu bulls and players undergo int'
+ok groq/openai/gpt-oss-120b (3s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0048","first":"RN-1114"}
 posting job started at once
-library check: nothing fits
-image match: False The image shows a bus and a passenger interacting with a uniformed official, but there is no visual evidence of a disput
-image match: False The image shows a police officer and a woman with luggage near an SETC bus, but there is no visual evidence or context r
-image match: False The image shows a hand holding a bus ticket inside a bus, but it does not depict any specific news event about extra far
-image match: False The image shows a person holding a ticket inside a bus, but it does not depict any specific news event, passenger protes
-image match: False The image shows a standard auto-rickshaw with 'SETC' markings on it, not buses as described in the news story. Additiona
-image match: False The image shows a bus and an auto-rickshaw near a building, but it does not depict any events related to passengers alle
-images made: 3 for 'SETC buses bound for Kallakurichi charge'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-2042","first":"RN-1113"}
+writing [N]: தாயை திட்டியவரை கொன்ற மகன் கைது
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+no other free model took it - waiting 27 s for Flash-Lite
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0048","first":"RN-1115"}
+library check: lib_stone_quarry_1.jpg 85, tn_sand_soil_01.jpg 55
+image match: False The image shows a dump truck in a desert-like mining or construction area, but there is no visual context confirming Kad
+image match: False the image shows a yellow construction vehicle and people standing in a rural, hilly area, but does not specifically depi
+image match: False The image shows construction surveying equipment on a dirt road with construction machinery in the background, not speci
+image match: False The image shows surveying stakes and a construction vehicle on a dirt lot, which does not depict a news story about clea
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+image match: False The image shows a large group of security personnel and a desert/arid landscape, which does not match a local protest or
+image match: True The image depicts a newly cleared road in a dry, rocky landscape consistent with a quarry area, with officials and local
+images made: 3 for 'New path for stone quarries in Kadayampa'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0049","first":"RN-1116"}
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (5s)
+attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
+  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 23 ('தலைவாசல் போலீசார், மகேந்திரன் மீது, கொலை முயற்சி உட்பட, மூன்')
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - தலைவாசல் அருகே தாயை திட்டியவரை கொன்ற மகன் கைது: சிகிச்சை பலனின்றி ரவி உயிரிழப்பு
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (3s)
+library check, gemini-3.1-flash-lite: RuntimeError 503
+library check: lib_arrest_escort_2.jpg 95, lib_handcuffs_table_2.jpg 90, tn_death_condolence_01.jpg 60
+opening check: th_arrest_4.jpg 85, th_arrest_5.jpg 92, th_arrest_6.jpg 70, th_crime_1.jpg 85, th_crime_2.jpg 88, th_crime_3.jpg 75, th_crime_4.jpg 95, th_crime_5.jpg 85
+images made: 3 for 'Son arrested for murdering man who haras'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0051","first":"RN-1117"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinakaran.com/news/thiruvallur-pharmacy-knife-extortion-commotion
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-kallakurichi/setc-buses-kallakurichi-do-not-have-a-stage-and-charge-extra-as-a-late-stop/4415543
-candidate filter: collected=2
-to write: 2 Salem district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Salem; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-kall
-try (N) manual=True: https://www.dinakaran.com/news/thiruvallur-pharmacy-knife-ex
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/son-kills-man-who-scolded-his-mother-arrested/4415909
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/jallikattu-bulls-trained-in-athur/4415980
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/construction-of-track-on-barren-land-for-stone-quarrying-begins/4415977
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/stalin-s-video-broadcast-in-front-of-salem-collector-s-office/4416080
+candidate filter: collected=4
+to write: 4 Salem district candidates (max 4 stories)
+round: top 4 of 4 candidates
+candidates waiting: 4 Salem; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/stalin-s-vide
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/construction-
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/jallikattu-bu
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 74 min
-filed: 2 Salem district stories (target 2), reels only
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/son-kills-man
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 11})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 11})
+candidate loop ended: left 0, tried={'N': 4}, done={'N': 4}, time left 75 min
+filed: 4 Salem district stories (target 4), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 2
+All News sheet: {"ok":true,"added":4,"updated":0} 
+stories: 4
