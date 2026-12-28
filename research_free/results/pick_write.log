@@ -1,0 +1,298 @@
+writing [N]: Salem Junction: வேற மாதிரி மாறப்போகும் சேலம் ஜங்சன்: புதிய வ
+writing [N]: Cv shanmugam: சி.வி.சண்முகம் ஆவேசம்: 'எடப்பாடி போல் காலில் வ
+writing [N]: விவசாயிகளுக்கு அடுத்தடுத்து நேரும் சோகம்! முதல்வரே இழப்பீடு 
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+ok gemini/gemini-3.6-flash (32s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  not grounded: location 'ஜங்ஷன்' is not in the article
+ok gemini/gemini-3.1-flash-lite (5s)
+hl1 shortened at a natural break: 'சேலம் சந்திப்பு பணிகள் பிப்ரவரியில் நிறைவு' -> 'சேலம் சந்திப்பு பிப்ரவரியில் நிறைவு'
+ok gemini/gemini-3.1-flash-lite (2s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (4s)
+proofread rejected (1 problems)
+  hl2 is 34 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+viral: caption - சேலம் சந்திப்பு ரயில் நிலைய பணிகள் பிப்ரவரிக்குள் நிறைவடையும்: தெற்கு ரயில்வே பொ
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 3 min
+ok gemini/gemini-3-flash-preview (6s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261228-1601","first":"RN-1107"}
+ok gemini/gemini-3-flash-preview (12s)
+attempt 1 gemini/gemini-3-flash-preview: 5 problems
+  hl2 is 32 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
+  hl1 (the first headline on screen) must name the place 'திண்டிவனம்', e.g. 'திண்டிவனம்: ...' or 'திண்டிவனம்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('தொடர் தோல்வி மட்டுமல்ல, அதிமுகவிற்கு வாக்கு சதவிகிதம் குறைந்'); 1971 ('யாரை எடப்பாடி பழனிசாமி குறை சொல்கிறார், 1971ல் அதிமுகவிற்கு '); 1980 ('யாரை எடப்பாடி பழனிசாமி குறை சொல்கிறார், 1971ல் அதிமுகவிற்கு '); 38 ('யாரை எடப்பாடி பழனிசாமி குறை சொல்கிறார், 1971ல் அதிமுகவிற்கு '); 12 ('யாரை எடப்பாடி பழனிசாமி குறை சொல்கிறார், 1971ல் அதிமுகவிற்கு ')
+posting job started at once
+writing [N]: குட்கா விற்பனை குறித்து தகவல் தெரிவித்ததால் தேநீர்கடை சூறை..
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 3 min
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 1 gemini/gemini-3.1-flash-lite: 5 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 16 ('திமுக அன்றைய தினம் அதிமுக தலைமை அலுவலகத்தை பூட்டினார்கள், அத'); 81 ('திமுக அன்றைய தினம் அதிமுக தலைமை அலுவலகத்தை பூட்டினார்கள், அத')
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 8085, cached 0, cache write 0, out 1117)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 0 problems
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (1 problems)
+  hl2 is 32 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+viral: caption - எடப்பாடி போல் காலில் விழுந்து பதவி வாங்கவில்லை: சி.வி.சண்முகம் ஆவேசம்
+ok gemini/gemini-3-flash-preview (14s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  caption needs 5 hashtags (Instagram max), has 6
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The article does not mention the date of the incident (December 28), so including it in the reel_script and slides_spec is an invented detail.
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  fact-check: The article does not mention the date of the incident (December 28), so including it in the reel_script and slides_spec is an invented detail.
+ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3.1-flash-lite (1s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The article does not mention the date of the incident (December 28th); the draft incorrectly attributes this date to the attack.
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  fact-check: The article does not mention the date of the incident (December 28th); the draft incorrectly attributes this date to the attack.
+ok gemini/gemini-3-flash-preview (7s)
+ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 2905, cached 0, cache write 0, out 705)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The article does not mention the date of the incident (December 28th) as the day the shop was attacked; it only states the article was published on December 28th, making the claim in the reel_script, slides_spec, and caption an invented detail.
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
+  fact-check: The article does not mention the date of the incident (December 28th) as the day the shop was attacked; it only states the article was published on December 28th, making the claim in the reel_script, slides_spec, and caption an invented detail.
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (3 problems)
+  reel_script has 73 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption needs 5 hashtags (Instagram max), has 6
+viral: caption - மேச்சேரியில் குட்கா விற்பனை குறித்து தகவல் கொடுத்தவர் தேநீர் கடை சூறை: 2 பேர் கை
+ok gemini/gemini-3-flash-preview (12s)
+attempt 1 gemini/gemini-3-flash-preview: 5 problems
+  hl1 is 49 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  slide 2 line 1 longer than 60 characters
+  caption needs 5 hashtags (Instagram max), has 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('பாதிக்கப்பட்ட அனைத்து மாவட்டங்களிலும் அதிகாரிகள் நேரடியாக வய'); 3 ('வறட்சியால் பாதிக்கப்பட்ட விவசாயிகளின் கூட்டுறவு மற்றும் வங்க')
+ok gemini/gemini-3-flash-preview (9s)
+ok gemini/gemini-3-flash-preview (6s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261228-1602","first":"RN-1108"}
+writing [N]: மேட்டூர் அணை நீர்மட்டம்
+picture library: the private copy is used
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+library check: lib_gutka_seized_1.jpg 85, lib_handcuffs_table_2.jpg 72, tn_gutka_01.jpg 85
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  caption needs 5 hashtags (Instagram max), has 6
+ok gemini/gemini-3.1-flash-lite (1s)
+opening check: th_drugs_2.jpg 85, th_drugs_3.jpg 45, th_drugs_4.jpg 80, th_drugs_1.jpg 80
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+imagegen: black-forest-labs/flux.2-klein-4b 422: {"detail":[{"type":"string_too_long","loc":["body","prompt"],"msg":"String should have at most 800 characters","input":"A close-up shot of shattered glass jars and spilled tea powde
+image match: False The image shows broken glass and spilled powder on the floor, which could be related to vandalism, but it does not depic
+second try not made for 'Tea shop vandalized in Mecheri for infor' (the first one is used): all image models failed: all image models failed: None
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - மேட்டூர் அணை நீர்மட்டம் 61.64 அடி: வினாடிக்கு 320 கன அடி நீர்வரத்து
+image match: False The image shows police officers standing outside a tea shop, but there is no visual evidence of vandalism or an arrest d
+second try not made for 'Tea shop vandalized in Mecheri for infor' (the first one is used): all image models failed: all image models failed: None
+images made: 3 for 'Tea shop vandalized in Mecheri for infor'
+ok gemini/gemini-3-flash-preview (10s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1603","first":"RN-1109"}
+writing [N]: உயிரிழந்த விவசாயிகளின் குடும்பங்களுக்கு தலா ரூ.20 லட்சம் இழப
+library check: tn_dam_level_01.jpg 40
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+opening check: th_water_3.jpg 35, th_water_4.jpg 30, th_water_1.jpg 85, th_water_2.jpg 30
+image match: False The photo shows industrial machinery and a waterfall or foam chute, not the Mettur Dam reservoir or its outflow structur
+second try not made for 'Mettur Dam water level at 61.64 feet; in' (the first one is used): all image models failed: all image models failed: None
+ok gemini/gemini-3-flash-preview (17s)
+attempt 1 gemini/gemini-3-flash-preview: 4 problems
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption needs 5 hashtags (Instagram max), has 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('பாதிக்கப்பட்ட அனைத்து மாவட்டங்களிலும் அதிகாரிகள் நேரடியாக வய'); 3 ('வறட்சியால் பாதிக்கப்பட்ட விவசாயிகளின் கூட்டுறவு மற்றும் வங்க'); 4 ('அதற்கான ஆய்வு செய்து, பாதிப்புக்கேற்ப நிவாரணம் அறிவித்துவிட்'); 80 ('கடன் சுமையாலும் பயிர் இழப்பாலும் மன உளைச்சலுக்கு ஆளாகும் விவ')
+ok gemini/gemini-3.1-flash-lite (7s)
+hl1 shortened at a natural break: 'விவசாயிகளுக்கு <b>ரூ.20 லட்சம்</b> கோரிக்கை' -> 'விவசாயிகளுக்கு <b>ரூ.20 லட்சம்</b>'
+hl2 shortened at a natural break: 'எடப்பாடி பழனிசாமி வலியுறுத்தல்' -> 'எடப்பாடி வலியுறுத்தல்'
+repair 1 gemini/gemini-3.1-flash-lite: 5 -> 3 problems
+  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('பாதிக்கப்பட்ட அனைத்து மாவட்டங்களிலும் அதிகாரிகள் நேரடியாக வய'); 3 ('வறட்சியால் பாதிக்கப்பட்ட விவசாயிகளின் கூட்டுறவு மற்றும் வங்க')
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
+  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('பாதிக்கப்பட்ட அனைத்து மாவட்டங்களிலும் அதிகாரிகள் நேரடியாக வய'); 3 ('வறட்சியால் பாதிக்கப்பட்ட விவசாயிகளின் கூட்டுறவு மற்றும் வங்க'); 4 ('அதற்கான ஆய்வு செய்து, பாதிப்புக்கேற்ப நிவாரணம் அறிவித்துவிட்')
+ok gemini/gemini-3.1-flash-lite (2s)
+hl1 shortened at a natural break: 'விவசாயிகளுக்கு <b>ரூ.20 லட்சம்</b> இழப்பீடு' -> 'விவசாயிகளுக்கு <b>ரூ.20 லட்சம்</b>'
+repair 2 gemini/gemini-3.1-flash-lite: 5 -> 3 problems
+  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('பாதிக்கப்பட்ட அனைத்து மாவட்டங்களிலும் அதிகாரிகள் நேரடியாக வய'); 3 ('வறட்சியால் பாதிக்கப்பட்ட விவசாயிகளின் கூட்டுறவு மற்றும் வங்க')
+hl1 shortened at a natural break: 'விவசாயிகளுக்கு <b>ரூ.20 லட்சம்</b> வழங்க கோரிக்கை' -> 'விவசாயிகளுக்கு <b>ரூ.20 லட்சம்</b>'
+hl2 shortened at a natural break: 'எடப்பாடி பழனிசாமி வலியுறுத்தல்' -> 'எடப்பாடி வலியுறுத்தல்'
+image match: False The photo shows the Idukki Dam in Kerala, not the Mettur Dam in Tamil Nadu.
+second try not made for 'Mettur Dam water level at 61.64 feet; in' (the first one is used): all image models failed: all image models failed: None
+ok gemini/gemini-3.1-flash-lite (3s)
+hl1 shortened at a natural break: 'சென்னை: விவசாயிகள் குடும்பங்களுக்கு ரூ.20 லட்சம்' -> 'சென்னை: விவசாயிகள் ரூ.20 லட்சம்'
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('பாதிக்கப்பட்ட அனைத்து மாவட்டங்களிலும் அதிகாரிகள் நேரடியாக வய'); 3 ('வறட்சியால் பாதிக்கப்பட்ட விவசாயிகளின் கூட்டுறவு மற்றும் வங்க'); 4 ('அதற்கான ஆய்வு செய்து, பாதிப்புக்கேற்ப நிவாரணம் அறிவித்துவிட்')
+images made: 3 for 'Mettur Dam water level at 61.64 feet; in'
+ok anthropic/claude-haiku-5-5 (paid call 4 of this run: in 6276, cached 0, cache write 0, out 1707)
+claude repair 1 anthropic/claude-haiku-5-5: 3 -> 2 problems
+  slide 2 line 1 longer than 60 characters
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('பாதிக்கப்பட்ட அனைத்து மாவட்டங்களிலும் அதிகாரிகள் நேரடியாக வய'); 3 ('வறட்சியால் பாதிக்கப்பட்ட விவசாயிகளின் கூட்டுறவு மற்றும் வங்க')
+ok anthropic/claude-haiku-5-5 (paid call 4 of this run: in 6238, cached 0, cache write 0, out 1072)
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('பாதிக்கப்பட்ட அனைத்து மாவட்டங்களிலும் அதிகாரிகள் நேரடியாக வய'); 3 ('வறட்சியால் பாதிக்கப்பட்ட விவசாயிகளின் கூட்டுறவு மற்றும் வங்க'); 4 ('அதற்கான ஆய்வு செய்து, பாதிப்புக்கேற்ப நிவாரணம் அறிவித்துவிட்')
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (7 problems)
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  slide 2 line 1 longer than 60 characters
+  slide 2 line 2 longer than 60 characters
+  slide 3 line 1 longer than 60 characters
+  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('வறட்சியால் பாதிக்கப்பட்ட விவசாயிகளின் கூட்டுறவு மற்றும் வங்க')
+viral: caption - வறட்சியால் விவசாயிகள் உயிரிழப்பு: தலா ரூ.20 லட்சம் இழப்பீடு வழங்க எடப்பாடி பழனிச
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1604","first":"RN-1110"}
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (5 problems)
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script never says the place 'சென்னை' - say WHERE it happened (shorter must not mean incomplete)
+  reel_script has 78 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('பாதிக்கப்பட்ட அனைத்து மாவட்டங்களிலும் அதிகாரிகள் நேரடியாக வய'); 3 ('வறட்சியால் பாதிக்கப்பட்ட விவசாயிகளின் கூட்டுறவு மற்றும் வங்க'); 4 ('அதற்கான ஆய்வு செய்து, பாதிப்புக்கேற்ப நிவாரணம் அறிவித்துவிட்'); 80 ('கடன் சுமையாலும் பயிர் இழப்பாலும் மன உளைச்சலுக்கு ஆளாகும் விவ')
+viral: caption - உயிரிழந்த விவசாயிகள் குடும்பங்களுக்கு ரூ.20 லட்சம் இழப்பீடு: எடப்பாடி பழனிசாமி வ
+ok gemini/gemini-3-flash-preview (7s)
+library check, gemini-3.5-flash-lite: RuntimeError 503
+ok gemini/gemini-3-flash-preview (8s)
+library check: tn_death_condolence_01.jpg 85
+image match: False The image depicts a solitary person standing in a dry field, but it lacks specific contextual markers linking it to the 
+second try not made for 'EPS demands ₹20 lakh compensation for fa' (the first one is used): all image models failed: all image models failed: None
+image match: True The image shows severe drought conditions with cracked, dry soil, which aligns with the topic of the news story regardin
+image match: False The image shows a government office building in Kerala ('Edappal Taluk Office') and local men standing outside, which ha
+second try not made for 'EPS demands ₹20 lakh compensation for fa' (the first one is used): all image models failed: all image models failed: None
+images made: 3 for 'EPS demands ₹20 lakh compensation for fa'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1604","first":"RN-1111"}
+writing [N]: விவசாயிகளை வாழ்வாதாரத்தை பறித்துவிட்டு வெற்றி திருவிழா கொண்ட
+ok gemini/gemini-3-flash-preview (12s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok gemini/gemini-3.1-flash-lite (5s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.1-flash-lite (3s)
+hl1 shortened at a natural break: 'சென்னை: அரசுக்கு எடப்பாடி பழனிசாமி கண்டனம்' -> 'சென்னை: அரசுக்கு பழனிசாமி கண்டனம்'
+ok gemini/gemini-3.1-flash-lite (2s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The draft incorrectly identifies the government as 'தவெக அரசு' (TVK government), whereas the article refers to the current government without naming it as such.
+  The reel_script mentions 'தவெக அரசு' which is not in the article.
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 2 problems
+  fact-check: The draft incorrectly identifies the government as 'தவெக அரசு' (TVK government), whereas the article refers to the current government without naming it as such.
+  fact-check: The reel_script mentions 'தவெக அரசு' which is not in the article.
+ok anthropic/claude-haiku-5-5 (paid call 5 of this run: in 3152, cached 0, cache write 0, out 593)
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The article does not mention the date 'December 28' as the date the report was issued; it only mentions the article was published on Dec 28, 2026.
+  The reel_script incorrectly refers to the current government as 'தவெக அரசு' (TVK government), whereas the article refers to the government generally, and TVK is a political party, not the ruling government.
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 2 problems
+  fact-check: The article does not mention the date 'December 28' as the date the report was issued; it only mentions the article was published on Dec 28, 2026.
+  fact-check: The reel_script incorrectly refers to the current government as 'தவெக அரசு' (TVK government), whereas the article refers to the government generally, and TVK is a political party, not the ruling government.
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (2 problems)
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
+viral: caption - விவசாயிகள் பாதிப்பு: அரசுக்கு எடப்பாடி பழனிசாமி கண்டனம் - இழப்பீடு வழங்க கோரிக்க
+ok gemini/gemini-3-flash-preview (8s)
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added (reserve): https://www.dinakaran.com/news/farmers-victory-festival-edappadi-palaniswami-question
+manual link added: https://www.dailythanthi.com/news/tamilnadu/provide-a-compensation-of-rs-20-lakh-each-to-the-families-of-the-deceased-farmers-edappadi-palaniswami-urges
+manual link added: https://www.maalaimalar.com/news/tamilnadu/mettur-dam-water-level-3
+manual link added: https://www.polimernews.com/districtnews/tea-shop-vandalised-for-reporting-gutkha-sales-12956590
+manual link added: https://tamil.abplive.com/news/salem/salem-junction-railway-station-redevelopment-under-amrit-bharat-station-scheme-know-key-upgrades-282887
+manual link added: https://tamil.oneindia.com/news/chennai/vijay-successive-tragedies-befall-farmers-have-you-provided-compensation-yet-asks-edappadi-palani-856933.html
+manual link added: https://tamil.abplive.com/news/tamil-nadu/c-v-shanmugam-edappadi-palaniswami-general-secretary-aiadmk-leadership-jayalalithaa-282876
+candidate filter: collected=7
+to write: 7 Salem district candidates (max 6 stories)
+round: top 6 of 7 candidates
+candidates waiting: 7 Salem; time left 79 min
+try (N) manual=True: https://tamil.abplive.com/news/tamil-nadu/c-v-shanmugam-edap
+try (N) manual=True: https://tamil.oneindia.com/news/chennai/vijay-successive-tra
+try (N) manual=True: https://tamil.abplive.com/news/salem/salem-junction-railway-
+auto images: 0 of 1 stories ({})
+posting job started at once
+try (N) manual=True: https://www.polimernews.com/districtnews/tea-shop-vandalised
+auto images: 0 of 1 stories ({})
+try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/mettur-dam-water-
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/provide-a-compen
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 7})
+NOT filed (N) உயிரிழந்த விவசாயிகளின் குடும்பங்களுக்கு தலா ரூ.20 : duplicate after write
+try (N) manual=True: https://www.dinakaran.com/news/farmers-victory-festival-edap
+NOT filed (N) விவசாயிகளை வாழ்வாதாரத்தை பறித்துவிட்டு வெற்றி திரு: duplicate after write
+candidate loop ended: left 0, tried={'N': 7}, done={'N': 5}, time left 72 min
+filed: 5 Salem district stories (target 6), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":7,"updated":0} 
+stories: 5
