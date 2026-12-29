@@ -105,6 +105,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `21fbad9` | Every post is compared with its source article: right dates for evening uploads, no claim, office, case or other district the article does not give, day words and doubled dates put right, send lines that fit the news |
+| 2026-12-29 | `a99e402` | stories shared / Instagram pause |
+| 2026-12-29 | `6f41cc7` | stories shared / Instagram pause |
+| 2026-12-29 | `8c41b39` | stories shared / Instagram pause |
 | 2026-12-29 | `b57429e` | An event in another district is not ours because somebody's home is here; star lists and photo stories are not written, a person's name is not a town |
 | 2026-12-29 | `ffa2bd4` | stories shared / Instagram pause |
 | 2026-12-29 | `d2d47e1` | stories shared / Instagram pause |
@@ -131,8 +135,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `0e5eac5` | Posters without a news picture get a suiting topic picture instead of the drawn scene (60 pictures, posters only) |
 | 2026-12-29 | `3ba308c` | Political news is posted again like any other district news (neutral words, gossip columns stay out); poster look for news360.tn |
 | 2026-12-29 | `1be4e0a` | stories shared / Instagram pause |
-| 2026-12-29 | `fc49920` | autofix: corrected held news |
-| 2026-12-29 | `8f8e410` | pick: written and posted |
-| 2026-12-29 | `058b7be` | pick: picked news saved |
-| 2026-12-29 | `1fa78f5` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
