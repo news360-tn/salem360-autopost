@@ -3,7 +3,7 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/revenue-department-workers-go-on-2-day-strike-office-paralysed-with-no-movement-of-people/4416794",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/revenue-department-employees-to-go-on-2-day-strike/4416688",
   "candidate filter: collected=1",
   "to write: 1 Salem district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
@@ -11,7 +11,7 @@
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/revenue-depar",
   "auto images: 0 of 1 stories ({})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 73 min",
   "filed: 1 Salem district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
@@ -19,77 +19,72 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3.6-flash (39s)",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "no connection to gemini/gemini-3.6-flash after 3 tries - skipped for 3 min",
+  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "switching away from gemini/gemini-3.5-flash for 3 min",
+  "ok gemini/gemini-3-flash-preview (10s)",
   "fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing h",
-  "ok gemini/gemini-3.5-flash-lite (6s)",
-  "ok gemini/gemini-3.5-flash-lite (13s)",
-  "ok gemini/gemini-3.5-flash-lite (0s)",
-  "fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing h",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
-  "ok gemini/gemini-3.6-flash (40s)",
-  "ok gemini/gemini-3.6-flash (48s)"
+  "ok gemini/gemini-3.5-flash-lite (2s)",
+  "ok gemini/gemini-3.5-flash-lite (5s)",
+  "ok gemini/gemini-3.5-flash-lite (12s)",
+  "ok gemini/gemini-3.5-flash-lite (4s)",
+  "ok gemini/gemini-3-flash-preview (7s)"
  ],
  "stories": [
   {
-   "tamil_headline": "சேலத்தில் 603 வருவாய்த்துறை ஊழியர்கள் 2 நாள் போராட்டம்: 34 வகை சான்றிதழ் பணிகள் ஸ்தம்பிப்பு",
-   "english_headline": "603 revenue department employees go on 2-day strike in Salem; government services halted",
+   "tamil_headline": "ஓமலூர், காடையாம்பட்டி தாலுகா அலுவலகங்கள் மூடல்: வருவாய்த்துறை ஊழியர்கள் 2 நாள் வேலை நிறுத்தம்",
+   "english_headline": "Omalur and Kadayampatti taluk offices closed as revenue department staff begin 2-day strike for 10-point demands",
    "category": "Government & Services",
-   "location": "Asthampatti, Salem district",
+   "location": "Omalur and Kadayampatti, Salem district",
    "importance": "High",
    "scope": "district",
    "post_to": "Salem 360",
    "slides_spec": {
     "v": 3,
-    "cat": "வருவாய்த்துறை போராட்டம்",
-    "loc": "அஸ்தம்பட்டி, சேலம்",
-    "hl1": "அஸ்தம்பட்டி தாலுகாவில் போராட்டம்",
-    "hl2": "சான்றிதழ் பணிகள் முடக்கம்",
+    "cat": "வேலை நிறுத்தம்",
+    "loc": "ஓமலூர், காடையாம்பட்டி",
+    "hl1": "ஓமலூர் தாலுகா அலுவலகம் மூடல்",
+    "hl2": "2 நாள் வேலை நிறுத்தம்",
     "slides": [
      {
-      "title": "என்ன போராட்டம்?",
+      "title": "எப்போது?",
       "lines": [
-       "<b>10 அம்ச கோரிக்கைகளை</b> வலியுறுத்தி 2 நாள் போராட்டம்",
-       "<b>டிசம்பர் 29</b> முதல் தமிழகம் முழுவதும் தொடக்கம்",
-       "சேலத்தில் <b>603 ஊழியர்கள்</b> தற்செயல் விடுப்பு"
+       "இன்று டிசம்பர் 29 முதல் 2 நாட்கள் போராட்டம்",
+       "வருவாய் அலுவலர் சங்கம் தற்செயல் விடுப்பு",
+       "10 அம்ச கோரிக்கைகளை வலியுறுத்தி வேலை நிறுத்தம்"
       ]
      },
      {
-      "title": "எங்கு நடந்தது?",
+      "title": "பாதிப்பு",
       "lines": [
-       "அஸ்தம்பட்டி தாலுகா அலுவலகத்தில் ஆர்ப்பாட்டம்",
-       "மாவட்ட தலைவர் <b>அருள்பிரகாஷ்</b> தலைமை தாங்கினார்",
-       "14 தாலுகா அலுவலகங்கள் வெறிச்சோடின"
+       "ஓமலூர் தாலுகா அலுவலகம் வெறிச்சோடியது",
+       "பிரதான நுழைவாயில் கதவு மூடப்பட்டது",
+       "பணிகள் இன்றி பொதுமக்கள் ஏமாற்றம்"
       ]
      },
      {
-      "title": "பாதிக்கப்பட்டவை",
+      "title": "கோரிக்கைகள்",
       "lines": [
-       "<b>34 வகையான</b> இணையவழி சான்றிதழ் பணிகள் முடக்கம்",
-       "பட்டா மாறுதல், வாக்காளர் பட்டியல் பணிகள் நிறுத்தம்",
-       "அரசு சேவை கேட்டு வந்த பொதுமக்கள் ஏமாற்றம்"
-      ]
-     },
-     {
-      "title": "தொடரும் போராட்டம்",
-      "lines": [
-       "632 ஊழியர்களில் <b>603 பேர்</b> பங்கேற்பு",
-       "இன்றும் போராட்டம் தொடரும் என அறிவிப்பு",
-       "மாநில துணைத்தலைவர் <b>அர்த்தனாரி</b> தகவல்"
+       "காலி பணியிடங்களை உடனடியாக நிரப்ப வேண்டும்",
+       "பதவி உயர்வு பட்டியலை வெளியிட வலியுறுத்தல்",
+       "போராட்டம் நாளையும் டிசம்பர் 30 தொடர்கிறது"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "சேலம் அஸ்தம்பட்டி தாலுகா அலுவலகத்தில் 603 வருவாய்த்துறை ஊழியர்கள் 2 நாள் போராட்டத்தில் ஈடுபட்டுள்ளனர். 10 அம்ச கோரிக்கைகளை வலியுறுத்தி தமிழ்நாடு வருவாய்த்துறை அலுவலர் சங்கம் சார்பில் மாவட்ட தலைவர் அருள்பிரகாஷ் தலைமையில் ஆர்ப்பாட்டம் நடைபெற்றது. இதனால் 14 தாலுகா அலுவலகங்கள் மற்றும் மாவட்ட அலுவலகங்களில் அரசுப் பணிகள் கடுமையாக பாதிக்கப்பட்டுள்ளன. பட்டா மாறுதல் மற்றும் 34 வகை சான்றிதழ் பணிகள் ஒட்டுமொத்தமாக ஸ்தம்பித்தன. போராட்டம் இன்றும் தொடரும் என மாநில துணைத்தலைவர் அர்த்தனாரி தெரிவித்துள்ளார். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 சேலத்தில் 603 வருவாய்த்துறை ஊழியர்கள் 2 நாள் போராட்டம்: சான்றிதழ் பணிகள் முடக்கம்\n📌 சேலம் மாவட்டத்தில் 14 தாலுகா அலுவலகங்களின் பணிகள் முடங்கின\n📍 இடம்: அஸ்தம்பட்டி, சேலம் மாவட்டம்\n🗓️ நாள்: 29 டிசம்பர் 2026\nℹ️ மக்கள் கவனத்திற்கு: தாலுகா மற்றும் ஆட்சியர் அலுவலகச் சேவைகள் தற்காலிகமாக பாதிக்கப்பட்டுள்ளன.\n🔖 இந்த விவரங்களை Save செய்து வைத்துக்கொள்ளுங்கள்.\n\n📰 முழு விவரம்:\nதமிழ்நாடு வருவாய்த்துறை அலுவலர் சங்கம் சார்பில், 10 அம்ச கோரிக்கைகளை வலியுறுத்தி, 2 நாள் காத்திருப்பு போராட்டம் தமிழகம் முழுதும் டிசம்பர் 29 (டிச.,29) தொடங்கியது. சேலம் மாவட்ட தலைவர் அருள்பிரகாஷ் தலைமையில், அஸ்தம்பட்டி தாலுகா அலுவலகத்தில், காலை, 11:00 மணிக்கு போராட்டம் நடந்தது. அதில், 2026 – 27க்கான மாவட்ட வருவாய் அலுவலர் பதவி உயர்வு பட்டியலை வெளியிடுதல், 43 மாவட்ட வருவாய் அலுவலர் காலி பணியிடத்தை குறைப்பது உள்ளிட்ட கோரிக்கைகளை வலியுறுத்தினர்.\n\nமாவட்டத்திலுள்ள 632 ஊழியர்களில் 603 பேர் தற்செயல் விடுப்பெடுத்து போராட்டத்தில் பங்கேற்றனர். இதனால் 14 தாலுகா அலுவலகங்கள், 4 ஆர்.டி.ஓ., மற்றும் டி.ஆர்.ஓ., – கலெக்டர் அலுவலகங்கள் வெறிச்சோடின. 34 வகையான இணையவழி சான்றுகள், பட்டா மாறுதல், வாக்காளர் பட்டியல் திருத்தம் மற்றும் மக்கள் தொகை கணக்கெடுப்பு பணிகள் முற்றிலும் பாதிக்கப்பட்டதால் பொதுமக்கள் ஏமாற்றத்துடன் திரும்பினர். போராட்டம் இன்றும் தொடரும் என மாநில துணைத்தலைவர் அர்த்தனாரி தெரிவித்துள்ளார்.\nRevenue department staff strike in Salem | Salem news\n📍 Asthampatti, Salem | 29 December 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Asthampatti #SalemNews #சேலம்",
-   "prompts": "Revenue department employees sit in a peaceful strike outside the Asthampatti Taluk office building in Salem. The scene takes place in the open courtyard directly in front of the two-storey Asthampatti Taluk office with concrete verandahs. A group of around twenty male and female revenue staff, wearing formal cotton shirts, trousers, and sarees, sit in rows on the ground facing the entrance, seen strictly from behind. In the far background, a few local citizens stand near the corridor, looking toward the quiet office. Parked two-wheelers stand lined up along the compound wall next to wooden benches. Bright morning daylight illuminates the venue under a clear sky at 11:00 AM. The camera is placed at eye level using a 35mm lens, providing a broad frame that captures both the seated striking staff and the government building facade. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nAn empty wooden workstation sits deserted inside a service room at the Asthampatti Taluk office during the revenue staff strike. The place is an indoor administrative office room in Asthampatti featuring plain painted walls and window grills. No office staff are present; an empty blue plastic swivel chair is pushed back from the desk, while blurred outlines of citizens are visible far in the background near the doorway. On the wooden desk lie stacked green paper files, official registers, a black computer monitor turned off, and loose stationery. Bright sunlight streams through side windows, lighting the silent desk in mid-morning daylight. The camera takes a detail close-up shot at eye level with a 35mm lens, emphasizing the vacant chair and motionless paper files. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nDisappointed citizens walk away from the quiet entrance gate of the Asthampatti Taluk office compound as revenue services remain halted. The venue is the spacious outer compound and front gate area of the Asthampatti Taluk office building in Salem district. Four local residents dressed in casual shirts and traditional sarees walk slowly toward the open iron exit gate, seen from behind as they leave the empty premises. A long row of parked two-wheelers sits motionless along the concrete compound wall, beside empty wooden chairs on the verandah. Daylight casts clear shadows across the open concrete yard under sunny weather conditions. The photograph is taken from a wide angle, slightly high perspective using a 35mm lens to show the full quiet yard and government office entrance. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-news/revenue-department-workers-go-on-2-day-strike-office-paralysed-with-no-movement-of-people/4416794",
-   "published": "2026-12-29T20:23:05+05:30",
-   "verification": "DRAFT (gemini/gemini-3.5-flash-lite) - fact-check: no problems found",
-   "note": "free-model draft gemini/gemini-3.5-flash-lite, 1 attempt(s), 0 validator problem(s)",
+   "reel_script": "ஓமலூர் மற்றும் காடையாம்பட்டி தாலுகா அலுவலகங்கள் டிசம்பர் 29ஆம் தேதி மூடப்பட்டன. தமிழ்நாடு வருவாய் அலுவலர் சங்கம் சார்பில் 2 நாள் வேலை நிறுத்தப் போராட்டம் இன்று டிசம்பர் 29ஆம் தேதி தொடங்கியது. 10 அம்ச கோரிக்கைகளை வலியுறுத்தி ஊழியர்கள் தற்செயல் விடுப்பு எடுத்துள்ளனர். இதனால் ஓமலூர் தாலுகா அலுவலகத்தின் பிரதான கதவுகள் மூடப்பட்டு வெறிச்சோடி காணப்பட்டது. காடையாம்பட்டி தாலுகா அலுவலகத்திலும் பணிகள் பாதிக்கப்பட்டு பொதுமக்கள் ஏமாற்றத்துடன் திரும்பிச் சென்றனர். காலி பணியிடங்களை நிரப்புதல் மற்றும் பதவி உயர்வு பட்டியலை வெளியிடுதல் உள்ளிட்ட கோரிக்கைகள் முன்வைக்கப்பட்டுள்ளன. இந்தப் போராட்டம் நாளையும் தொடர்கிறது. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 ஓமலூர், காடையாம்பட்டி தாலுகா அலுவலகங்கள் மூடல் - வருவாய்த்துறை ஊழியர்கள் 2 நாள் வேலை நிறுத்தம்\n📌 வருவாய்த்துறை பணிகள் பாதிப்பு\n📍 இடம்: ஓமலூர், காடையாம்பட்டி தாலுகா அலுவலகங்கள்\n🗓️ நாள்: டிசம்பர் 29, 30\nℹ️ மக்கள் கவனத்திற்கு: தாலுகா அலுவலகங்களில் பணிகள் பாதிக்கப்பட வாய்ப்புள்ளது.\n🔖 இந்த விவரங்களை Save செய்து வைத்துக்கொள்ளுங்கள்.\n\n📰 முழு விவரம்:\n10 அம்ச கோரிக்கைகளை வலியுறுத்தி தமிழ்நாடு வருவாய் அலுவலர் சங்கம் சார்பில் இன்று (டிசம்பர் 29) தற்செயல் விடுப்பு எடுத்து வேலை நிறுத்தப் போராட்டம் தொடங்கியது. இதனால் சேலம் மாவட்டம் ஓமலூர் மற்றும் காடையாம்பட்டி தாலுகா அலுவலகங்கள் ஊழியர்கள் இன்றி வெறிச்சோடின. பிரதான நுழைவாயில் கதவுகள் மூடப்பட்டதால், பல்வேறு சான்றிதழ் மற்றும் பணிகளுக்காக வந்த பொதுமக்கள் ஏமாற்றத்துடன் திரும்பிச் சென்றனர்.\n\nமாவட்ட வருவாய் அலுவலர் பதவி உயர்வு பட்டியலை வெளியிடுதல், காலி பணியிடங்களை நிரப்புதல், எஸ்.ஐ.ஆர். பணியில் ஈடுபட்ட அனைத்து நிலை அலுவலர்களுக்கும் ஒரு மாத சம்பளம் வழங்குதல் உள்ளிட்ட 10 கோரிக்கைகளை வலியுறுத்தி இந்தப் போராட்டம் நடக்கிறது. டிசம்பர் 29 தொடங்கிய இந்தப் போராட்டம் நாளையும் (டிசம்பர் 30) தொடர்கிறது.\nOmalur Kadayampatti taluk office strike | Salem news\n📍 Omalur, Salem | 29 December 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Omalur #Kadayampatti #வேலைநிறுத்தம் #SalemNews #சேலம்",
+   "prompts": "The main iron gate of the Omalur Taluk office is firmly closed and locked with a heavy padlock, indicating the ongoing strike. The two-storey government building in the background appears completely deserted with no lights on inside and no staff visible. In the foreground, two or three members of the public, including a man in a formal shirt and a woman in a saree, are seen from behind as they stand near the gate, looking at the empty premises before turning to leave. The architecture is a typical Tamil Nadu government office style with a concrete facade and a large courtyard. The scene is set during bright daylight under a clear sky. The camera is at eye level, using a 35mm lens to capture both the locked gate and the empty office block behind it. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up shot focuses on a heavy iron chain and a large brass padlock securing the blue-painted grill gates of the Kadayampatti Taluk office. Through the gaps in the gate, the long, empty veranda of the government building is visible, showing rows of vacant wooden benches and closed office doors. There are no people or officials in sight, emphasizing the total shutdown of services. The sunlight casts sharp shadows of the gate's bars onto the dusty floor of the porch. The camera is positioned at a low angle, focusing sharply on the lock while the empty corridor in the background is slightly blurred. No text or signboards are visible on the gate or the walls. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide-angle shot from across the road shows the entire front facade of the Omalur Taluk office building and its compound. The usually busy parking area, which normally holds dozens of two-wheelers and government jeeps, is almost entirely empty, save for one or two stray bicycles. A few local residents are seen from a distance, walking away from the main entrance towards the street. The surrounding area in Omalur is quiet, with the large government structure standing silent behind its perimeter wall. The lighting is that of a hot afternoon with high-contrast shadows. The camera is placed at a slightly high angle from the opposite side of the road, providing a comprehensive view of the deserted government campus during the revenue department strike. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-news/revenue-department-employees-to-go-on-2-day-strike/4416688",
+   "published": "2026-12-29T19:23:02+05:30",
+   "verification": "DRAFT (gemini/gemini-3-flash-preview + proofread gemini/gemini-3.5-flash-lite) - NOT CLEAN, held from posting - problems: reel_script has 72 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block); caption needs 5 hashtags (Instagram max), has 7",
+   "note": "free-model draft gemini/gemini-3-flash-preview + proofread gemini/gemini-3.5-flash-lite, 1 attempt(s), 2 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,

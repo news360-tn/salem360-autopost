@@ -1,41 +1,45 @@
-writing [N]: வருவாய்த்துறையினர் 2 நாள் வேலைநிறுத்தம் மக்கள் நடமாட்டமின்றி
+writing [N]: வருவாய்த்துறையினர் 2 நாள் வேலை நிறுத்தம் தொடக்கம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok gemini/gemini-3.6-flash (39s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
-  hl1 (the first headline on screen) must name the place 'அஸ்தம்பட்டி', e.g. 'அஸ்தம்பட்டி: ...' or 'அஸ்தம்பட்டி-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 11 ('சேலம் மாவட்ட தலைவர் அருள்பிரகாஷ் தலைமையில், அஸ்தம்பட்டி தாலு'); 27 ('அதில், 2026 – 27க்கான மாவட்ட வருவாய் அலுவலர் பதவி உயர்வு பட்'); 43 ('அதில், 2026 – 27க்கான மாவட்ட வருவாய் அலுவலர் பதவி உயர்வு பட்')
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+no connection to gemini/gemini-3.6-flash after 3 tries - skipped for 3 min
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 3 min
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  reel_script has 72 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 7
 fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing h
-ok gemini/gemini-3.5-flash-lite (6s)
+ok gemini/gemini-3.5-flash-lite (2s)
+ok gemini/gemini-3.5-flash-lite (5s)
+factcheck by gemini/gemini-3.5-flash-lite: 1 problems
+  The draft states that the protest continues on tomorrow (December 30), which is not mentioned in the article.
 repair 1 gemini/gemini-3.5-flash-lite: 2 -> 1 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.5-flash-lite (13s)
-ok gemini/gemini-3.5-flash-lite (0s)
-factcheck by gemini/gemini-3.5-flash-lite: 0 problems
-repair 2 gemini/gemini-3.5-flash-lite: 1 -> 0 problems
-fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing h
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-ok gemini/gemini-3.6-flash (40s)
-proofread rejected (2 problems)
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'அஸ்தம்பட்டி', e.g. 'அஸ்தம்பட்டி: ...' or 'அஸ்தம்பட்டி-இல் ...' - viewers share news of their own area
-viral: caption - சேலத்தில் 603 வருவாய்த்துறை ஊழியர்கள் 2 நாள் போராட்டம்: 34 வகை சான்றிதழ் பணிகள் 
-ok gemini/gemini-3.6-flash (48s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-2041","first":"RN-1144"}
+  fact-check: The draft states that the protest continues on tomorrow (December 30), which is not mentioned in the article.
+ok gemini/gemini-3.5-flash-lite (12s)
+repair 2 gemini/gemini-3.5-flash-lite: 2 -> 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  day word wrong: the draft says நாளை but its day (29 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+ok gemini/gemini-3.5-flash-lite (4s)
+proofread by gemini/gemini-3.5-flash-lite: 2 problems
+viral: caption - ஓமலூர், காடையாம்பட்டி தாலுகா அலுவலகங்கள் மூடல்: வருவாய்த்துறை ஊழியர்கள் 2 நாள் வ
+ok gemini/gemini-3-flash-preview (7s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-2107","first":"RN-1145"}
 posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/revenue-department-workers-go-on-2-day-strike-office-paralysed-with-no-movement-of-people/4416794
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/revenue-department-employees-to-go-on-2-day-strike/4416688
 candidate filter: collected=1
 to write: 1 Salem district candidates (max 1 stories)
 round: top 1 of 1 candidates
@@ -43,7 +47,7 @@ candidates waiting: 1 Salem; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/revenue-depar
 auto images: 0 of 1 stories ({})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 73 min
 filed: 1 Salem district stories (target 1), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":1,"updated":0} 
