@@ -101,6 +101,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `29d59d6` | Posters: one page for a simple news, 2 or 3 airy pages for the rest, big letters, no detail left out or cut; list numbers stay with their line; heads in the photo are never cut; drawing 5 times faster |
+| 2026-12-29 | `6075cf9` | pick: picked news saved |
+| 2026-12-29 | `96ad7a9` | pick: list sent |
+| 2026-12-29 | `9c2dfad` | stories shared / Instagram pause |
 | 2026-12-29 | `f7e1b00` | An adult listed before a boy of 17 is not taken for the child; a book review already in the Sheet is held |
 | 2026-12-29 | `1ef79d6` | stories shared / Instagram pause |
 | 2026-12-29 | `f568eac` | powercut: daily report |
@@ -127,8 +131,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `d11bfde` | stories shared / Instagram pause |
 | 2026-12-29 | `edc741d` | powercut: notices written |
 | 2026-12-29 | `93ee097` | stories shared / Instagram pause |
-| 2026-12-29 | `5d4cf44` | autofix: corrected held news |
-| 2026-12-29 | `c27c9a3` | stories shared / Instagram pause |
-| 2026-12-29 | `5b97e5e` | stories shared / Instagram pause |
-| 2026-12-29 | `4eb7058` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
