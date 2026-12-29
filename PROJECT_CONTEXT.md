@@ -101,6 +101,28 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `f7e1b00` | An adult listed before a boy of 17 is not taken for the child; a book review already in the Sheet is held |
+| 2026-12-29 | `1ef79d6` | stories shared / Instagram pause |
+| 2026-12-29 | `f568eac` | powercut: daily report |
+| 2026-12-29 | `2acdade` | powercut: notices written |
+| 2026-12-29 | `c0a6778` | stories shared / Instagram pause |
+| 2026-12-29 | `961b795` | stories shared / Instagram pause |
+| 2026-12-29 | `8831f6a` | stories shared / Instagram pause |
+| 2026-12-29 | `3e283fa` | pick: written and posted |
+| 2026-12-29 | `7d916f5` | pick: picked news saved |
+| 2026-12-29 | `4d8845e` | pick: picked news saved |
+| 2026-12-29 | `caf5acf` | pick: list sent |
+| 2026-12-29 | `c05b07c` | stories shared / Instagram pause |
+| 2026-12-29 | `25b7c44` | stories shared / Instagram pause |
+| 2026-12-29 | `8f64298` | stories shared / Instagram pause |
+| 2026-12-29 | `40b3eaf` | autofix: corrected held news |
+| 2026-12-29 | `2f440a5` | stories shared / Instagram pause |
+| 2026-12-29 | `b35c7f0` | powercut: notices written |
+| 2026-12-29 | `fb97fa8` | stories shared / Instagram pause |
+| 2026-12-29 | `ea7b92b` | stories shared / Instagram pause |
+| 2026-12-29 | `5113927` | stories shared / Instagram pause |
+| 2026-12-29 | `8e1334c` | stories shared / Instagram pause |
+| 2026-12-29 | `bf5bad7` | stories shared / Instagram pause |
 | 2026-12-29 | `2ce0609` | Suicide news recognised without the word (method held, helpline added, article text checked before the pick); reviews of books, films and stories are never written |
 | 2026-12-29 | `d11bfde` | stories shared / Instagram pause |
 | 2026-12-29 | `edc741d` | powercut: notices written |
@@ -109,26 +131,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `c27c9a3` | stories shared / Instagram pause |
 | 2026-12-29 | `5b97e5e` | stories shared / Instagram pause |
 | 2026-12-29 | `4eb7058` | stories shared / Instagram pause |
-| 2026-12-29 | `775cd2f` | powercut: notices written |
-| 2026-12-29 | `7d972b9` | Website: news posted as a poster is sent to the website too (only reels were sent since the posters began on 28 Dec) |
-| 2026-12-29 | `3a4b9b1` | Names, streets and how to apply: an accused person's home street is left out, nobody under 18 is named in sad news, an adult accused may be named, official portal / phone / e-mail of job and scheme news reach the caption |
-| 2026-12-29 | `00da3af` | Pictures: NVIDIA prompt cut to 800 characters, one timeout or a too-long prompt no longer switches the model off, plainer second try after its content filter |
-| 2026-12-29 | `34e4693` | stories shared / Instagram pause |
-| 2026-12-29 | `967096a` | stories shared / Instagram pause |
-| 2026-12-29 | `5f8ef7a` | powercut: notices written |
-| 2026-12-29 | `404686a` | stories shared / Instagram pause |
-| 2026-12-29 | `395d891` | stories shared / Instagram pause |
-| 2026-12-29 | `55dab0a` | stories shared / Instagram pause |
-| 2026-12-29 | `94a39c0` | stories shared / Instagram pause |
-| 2026-12-29 | `bb3d666` | autofix: corrected held news |
-| 2026-12-29 | `11a80b1` | stories shared / Instagram pause |
-| 2026-12-29 | `e212acf` | stories shared / Instagram pause |
-| 2026-12-29 | `b614f85` | powercut: notices written |
-| 2026-12-29 | `5fc629b` | stories shared / Instagram pause |
-| 2026-12-29 | `5773946` | stories shared / Instagram pause |
-| 2026-12-29 | `877932e` | stories shared / Instagram pause |
-| 2026-12-29 | `e6f127d` | stories shared / Instagram pause |
-| 2026-12-29 | `1791397` | stories shared / Instagram pause |
-| 2026-12-29 | `9dc1e27` | stories shared / Instagram pause |
-| 2026-12-29 | `d710d0f` | powercut: notices written |
 <!-- recent-changes:end -->
