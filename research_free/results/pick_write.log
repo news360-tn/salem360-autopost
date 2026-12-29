@@ -1,9 +1,22 @@
-writing [N]: ஏற்காடு மலைப் பாதையில் அடுத்தடுத்து 4 வாகனங்கள் மோதி விபத்து
-writing [N]: இளம்பிள்ளையில் பழைய பொருள்கள் கிடங்கில் தீ விபத்து
+writing [N]: ஆற்றில் தவறி விழுந்து தொழிலாளி பலி
+writing [N]: தேர்வீதி ஆக்கிரமிப்புகளை அகற்ற சப்-கலெக்டர் தலைமையில் ஆலோசனை
+writing [N]: பேளூர் வாரச் சந்தையில் ஆடு விற்பனை அதிகரிப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -14,149 +27,252 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
 ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 6 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in hl1: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script must tell how the story ENDED, as the article's last lines say ('ஏற்காடு மலைப் பாதையில் அடுத்தடுத்து 4 வாகனங்கள் மோதி விபத்து') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 6 -> 2 problems
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script has 53 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 6 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in hl1: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script has 52 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
+  hl2 is 32 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script must tell how the story ENDED, as the article's last lines say ('ஆற்றில் தவறி விழுந்து தொழிலாளி பலி') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 45 ('தாரமங்கலம்; தாரமங்கலம் அருகே, பாப்பம்பாடி அண்ணா நகரை சேர்ந்த')
+ok gemini/gemini-3-flash-preview (10s)
 attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  slide 1 line 1 longer than 60 characters
-  reel_script has 77 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script has 77 words; need 46-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  copied sentences: the caption repeats 14 words in a row of the article - tell the same facts in your own short sentences
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 4 problems
+  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 74 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
   caption needs 5 hashtags (Instagram max), has 6
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 2 gemini/gemini-3.1-flash-lite: 7 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in hl1: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 11 ('தேரோட்டத்தை முன்னிட்டு தேர்வீதிகளில் ஆக்கிரமிப்புகளை அகற்றுவ')
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 7 -> 3 problems
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('ஏற்காடு மலைப் பாதையில் அடுத்தடுத்து 4 வாகனங்கள் மோதி விபத்து') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-ok gemini/gemini-3.1-flash-lite (0s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (2 problems)
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - மேச்சேரி பத்ரகாளியம்மன் கோவில் தேரோட்டம்: ஆக்கிரமிப்புகளை அகற்ற சப்-கலெக்டர் ஆலோ
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0837","first":"RN-1121"}
+posting job started at once
+writing [N]: காங்., தலைவருக்கு போலீஸ் பாதுகாப்பு
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 4 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  slide 2 line 1 is cut off mid-phrase (' உள்ள பெட்ரோல் பங்க்') - write a complete short phrase
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('யில் உள்ள பெட்ரோல் பங்க்') - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 shortened at a natural break: 'ஆத்தூரில் காங்கிரஸ் தலைவருக்கு பாதுகாப்பு' -> 'ஆத்தூரில் தலைவருக்கு பாதுகாப்பு'
+hl2 shortened at a natural break: 'திமுக-காங். மோதலால் பாதுகாப்பு' -> 'திமுக-காங். பாதுகாப்பு'
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
+  slide 2 line 1 is cut off mid-phrase (' சாலை பெட்ரோல் பங்க்') - write a complete short phrase
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('தூர் சாலை பெட்ரோல் பங்க்') - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+repair not done: the repair changed nothing
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 3540, cached 0, cache write 0, out 535)
+claude repair 1 anthropic/claude-haiku-5-5: 2 -> 2 problems
+  slide 2 line 1 is cut off mid-phrase ('ையில் பெட்ரோல் பங்க்') - write a complete short phrase
+  known issue card_cut_mid_phrase: card cut off mid-phrase (' சாலையில் பெட்ரோல் பங்க்') - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 2 problems
+viral: caption - ஆத்தூரில் காங்கிரஸ் மாவட்ட தலைவருக்கு போலீஸ் பாதுகாப்பு: திமுக-காங். மோதலால் பரப
+ok gemini/gemini-3.1-flash-lite (2s)
+picture library: the private copy is used
+library check: nothing fits
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+image match: False The image shows a group of police officers standing together outdoors, but there is no visual context or specific event 
+image match: False The image shows a group of police officers standing on a street, but there is no context linking them to the specific ne
+image match: True The image shows a police officer providing security at an office in Attur, which aligns with the news story about police
+image match: True The image shows a large group of police officers gathered outside a building marked as 'CONGRESS OFFICE', indicating pol
+images made: 3 for 'Police protection provided to Salem East'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0838","first":"RN-1122"}
+writing [N]: பைக் திருடிய வாலிபர் கைது
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (3s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  slides must have 3 or 4 items
+ok gemini/gemini-3.1-flash-lite (1s)
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (2s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('ஆற்றில் தவறி விழுந்து தொழிலாளி பலி') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 45 ('தாரமங்கலம்; தாரமங்கலம் அருகே, பாப்பம்பாடி அண்ணா நகரை சேர்ந்த')
 ok gemini/gemini-3.1-flash-lite (2s)
 proofread rejected (1 problems)
-  hl2 is 33 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-viral: voice send line, caption - இளம்பிள்ளையில் பழைய பொருள்கள் கிடங்கில் தீ விபத்து: தீயணைப்பு வீரர்கள் விரைந்து 
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('கடந்த, 25ல் இரவு 10:00 மணிக்கு வேலை செய்யும் இடத்தில் உள்ள ச')
+viral: voice send line, caption - கொண்டலாம்பட்டியில் பைக் திருடிய வாலிபர் கைது: ஆர்.15 பைக் மீட்பு
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (4s)
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('ஆற்றில் தவறி விழுந்து தொழிலாளி பலி') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 45 ('தாரமங்கலம்; தாரமங்கலம் அருகே, பாப்பம்பாடி அண்ணா நகரை சேர்ந்த')
+ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 3151, cached 0, cache write 0, out 1173)
+claude repair 1 anthropic/claude-haiku-5-5: 2 -> 1 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('ஆற்றில் தவறி விழுந்து தொழிலாளி பலி') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
 ok gemini/gemini-3.1-flash-lite (2s)
-attempt 3 gemini/gemini-3.1-flash-lite: 9 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in hl1: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
+library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
+library check: lib_two_wheeler_theft_1.jpg 92, tn_bike_accident_01.jpg 30, lib_arrest_escort_1.jpg 90, lib_handcuffs_table_1.jpg 85
+opening check: th_theft_1.jpg 35, th_theft_2.jpg 30, th_theft_3.jpg 30, th_theft_4.jpg 20
+image match: True The image features two police officers and a Yamaha R15 bike, fitting the theme of a police case related to an R15 bike,
+images made: 3 for 'Youth arrested for stealing R15 bike in '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0839","first":"RN-1123"}
+writing [N]: பொது வழித்தடம் ஆக்கிரமிப்பு: 60 குடும்பத்தினர் பரிதவிப்பு
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (6s)
+attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
   reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('ஏற்காடு மலைப் பாதையில் அடுத்தடுத்து 4 வாகனங்கள் மோதி விபத்து') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): சேலம் ('சேலம் மாவட்டம், ஏற்காடு மலைப் பாதையில் அடுத்தடுத்து 4 வாகனங்'); சேலம் ('அதே சமயம், சேலம் காந்தி சாலை பகுதியைச் சோ்ந்த மணிகண்டன் குட')
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (0s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script has 51 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok gemini/gemini-3.1-flash-lite (1s)
-picture library: the private copy is used
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: lib_fire_engine_1.jpg 95
-library check, gemini-3.5-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
-opening check: th_fire_1.jpg 88, th_fire_2.jpg 72, th_fire_3.jpg 85, th_fire_4.jpg 88
-image match: True The image shows firefighters in uniform standing in front of an old warehouse filled with scrap, with a fire engine pres
-images made: 3 for 'Fire breaks out at old scrap warehouse i'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0440","first":"RN-1119"}
-posting job started at once
-ok gemini/gemini-3.1-flash-lite (7s)
-repair 1 gemini/gemini-3.1-flash-lite: 9 -> 1 problems
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-ok gemini/gemini-3.1-flash-lite (30s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 3 problems
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 3895, cached 0, cache write 0, out 2180)
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 2 problems
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 1811, cached 0, cache write 22494, out 2382)
-hl2 shortened at a natural break: 'ஒரு மணி நேரம் போக்குவரத்து பாதிப்பு' -> 'ஒரு போக்குவரத்து பாதிப்பு'
-claude rewrite anthropic/claude-haiku-5-5: 7 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in hl1: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in slides_spec.loc: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  reel_script has 74 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5 (paid call 3 of this run: in 3895, cached 0, cache write 0, out 1770)
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 2 problems
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-ok gemini/gemini-3.1-flash-lite (1s)
-proofread rejected (3 problems)
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'ஏற்காடு' is where the people in the news live / were going ('ஏற்காடு பிலியூர் கிராமத்தைச் சேர்ந்த'); the article says it happened at கட்டுப்பாட்டை / இழந்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'ஏற்காடு' only as 'X-ஐச் சேர்ந்த' in the story
-  hl2 is 38 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 72 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-viral: voice send line, caption - 60 அடி பாலம் அருகே 4 வாகனங்கள் மோதி விபத்து: போக்குவரத்து பாதிப்பு
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (5s)
 ok gemini/gemini-3.1-flash-lite (2s)
-library check: nothing fits
-opening check: th_accident_3.jpg 82, th_accident_4.jpg 70, th_accident_5.jpg 75, th_accident_6.jpg 45, th_accident_7.jpg 60, th_accident_8.jpg 60, th_accident_1.jpg 50, th_accident_2.jpg 80
-image match: False The image shows a single heavily damaged car wreck, not a multi-vehicle collision involving four vehicles, and no people
-image match: False The image shows a single damaged car, not a collision involving four vehicles.
-image match: False The image shows heavy traffic congestion on a winding hill road with many cars and a bus, but does not depict a specific
-image match: False The image shows a traffic jam with police officers on a winding mountain road, but there is no visual evidence of a coll
-images made: 3 for '4 vehicles collide on Yercaud hill road '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0442","first":"RN-1120"}
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - தாரமங்கலம் அருகே சரபங்கா ஆற்றில் தவறி விழுந்து தொழிலாளி உயிரிழப்பு
+ok gemini/gemini-3.1-flash-lite (1s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+attempt 2 gemini/gemini-3.1-flash-lite: 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - மேச்சேரி பள்ளிப்பட்டியில் பொது வழித்தடம் ஆக்கிரமிப்பு: 60 குடும்பத்தினர் கலெக்டர
+library check: tn_death_condolence_01.jpg 65
+ok gemini/gemini-3.1-flash-lite (6s)
+image match: False The image shows police officers standing by a river, not a laborer falling in or dying.
+image match: False The image shows two police officers standing by a river bank, not a laborer falling into a river or the immediate afterm
+image match: False The image shows a close-up of a rocky shore near water, but there is no laborer or indication of a drowning incident.
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match: False The image shows a police vehicle and officers on duty near a body of water, but there is no depiction of a drowning labo
+image match: False The photo shows a jeep parked on a dirt road next to a large canal, not a news event about a laborer falling into a rive
+images made: 3 for 'Laborer falls into Sarabanga river and d'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0840","first":"RN-1124"}
+writing [N]: போலீஸ் உடற்தகுதி தேர்வு பயிற்சி வகுப்பு துவக்கம்
+ok gemini/gemini-3.1-flash-lite (2s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0841","first":"RN-1125"}
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - பேளூர் வாரச் சந்தையில் ரூ.40 லட்சத்திற்கு ஆடு விற்பனை: பொங்கலை முன்னிட்டு விலை அ
+writing [N]: புத்தாண்டு விடுமுறை நெரிசல் சேலம் வழியே சிறப்பு ரயில்கள்
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 5 problems
+  hl2 is 36 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 18 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'கோரிமேடு', e.g. 'கோரிமேடு: ...' or 'கோரிமேடு-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1,299 ('சேலம்; தமிழ்நாடு சீருடை பணியாளர் தேர்வு வாரியம் சார்பில், 1,'); 16 ('சேலம்; தமிழ்நாடு சீருடை பணியாளர் தேர்வு வாரியம் சார்பில், 1,'); 11 ('அதில், சேலம் மாவட்ட வேலைவாய்ப்பு மற்றும் தொழில்நெறி வழிகாட்ட')
+ok gemini/gemini-3.1-flash-lite (2s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0841","first":"RN-1126"}
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 shortened at a natural break: 'டிசம்பர் 30 காலை 10 மணிக்கு துவக்கம்' -> 'டிசம்பர் 30 காலை 10 மணிக்கு'
+ok gemini/gemini-3.1-flash-lite (4s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('லோக்மான்ய திலக் - கன்னியாகுமரி சிறப்பு ரயில், வரும், 30 அதிக'); 55 ('லோக்மான்ய திலக் - கன்னியாகுமரி சிறப்பு ரயில், வரும், 30 அதிக'); 45 ('லோக்மான்ய திலக் - கன்னியாகுமரி சிறப்பு ரயில், வரும், 30 அதிக'); 45 ('மறுமார்க்க ரயிலான கன்னியாகுமரி - லோகக் மான்ய திலக் சிறப்பு ர'); 55 ('மறுமார்க்க ரயிலான கன்னியாகுமரி - லோகக் மான்ய திலக் சிறப்பு ர'); 7 ('போத்தனூர் - சென்னை சென்ட்ரல் சிறப்பு ரயில், வரும், 31, ஜன., ')
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 5 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (1 problems)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - சேலம்: போலீஸ் சார்பு ஆய்வாளர் உடற்தகுதி தேர்வுக்கான இலவச பயிற்சி வகுப்பு நாளை (ட
+ok gemini/gemini-3.1-flash-lite (3s)
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  reel_script has 50 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 2 problems
+  reel_script has 48 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('லோக்மான்ய திலக் - கன்னியாகுமரி சிறப்பு ரயில், வரும், 30 அதிக'); 55 ('லோக்மான்ய திலக் - கன்னியாகுமரி சிறப்பு ரயில், வரும், 30 அதிக'); 45 ('லோக்மான்ய திலக் - கன்னியாகுமரி சிறப்பு ரயில், வரும், 30 அதிக'); 45 ('மறுமார்க்க ரயிலான கன்னியாகுமரி - லோகக் மான்ய திலக் சிறப்பு ர'); 55 ('மறுமார்க்க ரயிலான கன்னியாகுமரி - லோகக் மான்ய திலக் சிறப்பு ர'); 7 ('போத்தனூர் - சென்னை சென்ட்ரல் சிறப்பு ரயில், வரும், 31, ஜன., ')
+library check: lib_home_guard_selection_1.jpg 98, tn_exam_01.jpg 40, tn_training_01.jpg 30
+ok anthropic/claude-haiku-5-5 (paid call 3 of this run: in 4280, cached 0, cache write 0, out 1432)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 4 problems
+  The reel_script incorrectly states that the Lokmanya Tilak - Kanyakumari train runs on December 31st; the article only mentions it running on December 30th.
+  The slides_spec claims the trains run from December 30 to January 5, which is not supported by the article.
+  The slides_spec includes an instruction to 'book in advance' (முன்பதிவு செய்து பயணிக்கவும்), which is not mentioned in the article.
+  The reel_script claims the Lokmanya Tilak - Kanyakumari train runs on December 31st, which is incorrect based on the article.
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 4 problems
+  fact-check: The reel_script incorrectly states that the Lokmanya Tilak - Kanyakumari train runs on December 31st; the article only mentions it running on December 30th.
+  fact-check: The slides_spec claims the trains run from December 30 to January 5, which is not supported by the article.
+  fact-check: The slides_spec includes an instruction to 'book in advance' (முன்பதிவு செய்து பயணிக்கவும்), which is not mentioned in the article.
+  fact-check: The reel_script claims the Lokmanya Tilak - Kanyakumari train runs on December 31st, which is incorrect based on the article.
+opening check: th_education_1.jpg 35, th_education_2.jpg 30, th_education_3.jpg 30, th_education_4.jpg 45
+image match: True The image shows a group of young men participating in physical fitness training outside a building, which aligns with tr
+image match: True The image shows a large group of people in uniform-like athletic wear gathered in front of a government or institutional
+images made: 3 for 'Salem: Free physical fitness training fo'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-0841","first":"RN-1127"}
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - புத்தாண்டு கூட்ட நெரிசலைத் தவிர்க்க சேலம் வழியே சிறப்பு ரயில்கள்: ரயில்வே கோட்டம
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (2s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0842","first":"RN-1128"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/28/ஏற்காடு-மலைப்-பாதையில்-அடுத்தடுத்து-4-வாகனங்கள்-மோதி-விபத்து
-manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/dharmapuri/2026/Dec/28/இளம்பிள்ளையில்-பழைய-பொருள்கள்-கிடங்கில்-தீ-விபத்து
-candidate filter: collected=2
-to write: 2 Salem district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Salem; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/dha
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-salem/will-the-hereditary-temple-priests-get-their-land-rights-back/4416248
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-salem/memu-train-gets-rousing-welcome-at-danishpet/4416250
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-salem/coconut-fibre-catches-fire-goods-worth-rs-10-lakh-destroyed/4416245
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/new-year-holiday-rush-special-trains-via-salem/4416236
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/police-fitness-test-training-course-begins/4416243
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/public-route-encroachment-60-families-grieve/4416244
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/youth-arrested-for-stealing-bike/4416256
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/congress-leader-gets-police-protection/4416242
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/sub-collector-chairs-meeting-to-remove-encroachments/4416234
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/labourer-falls-into-river-dies/4416247
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/goat-sales-up-in-belur-weekly-market/4416241
+candidate filter: collected=11
+to write: 11 Salem district candidates (max 8 stories)
+round: top 8 of 11 candidates
+candidates waiting: 11 Salem; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+auto images: 0 of 1 stories ({})
 posting job started at once
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 76 min
-filed: 2 Salem district stories (target 2), reels only
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 11})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 11})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 11})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 13})
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 13})
+candidate loop ended: left 3, tried={'N': 8}, done={'N': 8}, time left 75 min
+filed: 8 Salem district stories (target 8), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 2
+All News sheet: {"ok":true,"added":11,"updated":0} 
+stories: 8
