@@ -102,6 +102,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `3ba308c` | Political news is posted again like any other district news (neutral words, gossip columns stay out); poster look for news360.tn |
+| 2026-12-29 | `1be4e0a` | stories shared / Instagram pause |
+| 2026-12-29 | `fc49920` | autofix: corrected held news |
+| 2026-12-29 | `8f8e410` | pick: written and posted |
+| 2026-12-29 | `058b7be` | pick: picked news saved |
+| 2026-12-29 | `1fa78f5` | stories shared / Instagram pause |
+| 2026-12-29 | `14a429c` | stories shared / Instagram pause |
 | 2026-12-29 | `29d59d6` | Posters: one page for a simple news, 2 or 3 airy pages for the rest, big letters, no detail left out or cut; list numbers stay with their line; heads in the photo are never cut; drawing 5 times faster |
 | 2026-12-29 | `6075cf9` | pick: picked news saved |
 | 2026-12-29 | `96ad7a9` | pick: list sent |
@@ -125,11 +132,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `b35c7f0` | powercut: notices written |
 | 2026-12-29 | `fb97fa8` | stories shared / Instagram pause |
 | 2026-12-29 | `ea7b92b` | stories shared / Instagram pause |
-| 2026-12-29 | `5113927` | stories shared / Instagram pause |
-| 2026-12-29 | `8e1334c` | stories shared / Instagram pause |
-| 2026-12-29 | `bf5bad7` | stories shared / Instagram pause |
-| 2026-12-29 | `2ce0609` | Suicide news recognised without the word (method held, helpline added, article text checked before the pick); reviews of books, films and stories are never written |
-| 2026-12-29 | `d11bfde` | stories shared / Instagram pause |
-| 2026-12-29 | `edc741d` | powercut: notices written |
-| 2026-12-29 | `93ee097` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
