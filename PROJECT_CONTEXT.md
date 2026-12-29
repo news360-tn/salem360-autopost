@@ -101,6 +101,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `2ce0609` | Suicide news recognised without the word (method held, helpline added, article text checked before the pick); reviews of books, films and stories are never written |
+| 2026-12-29 | `d11bfde` | stories shared / Instagram pause |
+| 2026-12-29 | `edc741d` | powercut: notices written |
+| 2026-12-29 | `93ee097` | stories shared / Instagram pause |
+| 2026-12-29 | `5d4cf44` | autofix: corrected held news |
+| 2026-12-29 | `c27c9a3` | stories shared / Instagram pause |
+| 2026-12-29 | `5b97e5e` | stories shared / Instagram pause |
+| 2026-12-29 | `4eb7058` | stories shared / Instagram pause |
+| 2026-12-29 | `775cd2f` | powercut: notices written |
 | 2026-12-29 | `7d972b9` | Website: news posted as a poster is sent to the website too (only reels were sent since the posters began on 28 Dec) |
 | 2026-12-29 | `3a4b9b1` | Names, streets and how to apply: an accused person's home street is left out, nobody under 18 is named in sad news, an adult accused may be named, official portal / phone / e-mail of job and scheme news reach the caption |
 | 2026-12-29 | `00da3af` | Pictures: NVIDIA prompt cut to 800 characters, one timeout or a too-long prompt no longer switches the model off, plainer second try after its content filter |
@@ -122,13 +131,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `1791397` | stories shared / Instagram pause |
 | 2026-12-29 | `9dc1e27` | stories shared / Instagram pause |
 | 2026-12-29 | `d710d0f` | powercut: notices written |
-| 2026-12-29 | `56199fa` | stories shared / Instagram pause |
-| 2026-12-29 | `5fcdfa3` | autofix: corrected held news |
-| 2026-12-29 | `c67d8f2` | stories shared / Instagram pause |
-| 2026-12-29 | `aadacc6` | stories shared / Instagram pause |
-| 2026-12-29 | `9229561` | posted RN-1141 |
-| 2026-12-29 | `a77cb5d` | stories shared / Instagram pause |
-| 2026-12-29 | `272a1f7` | stories shared / Instagram pause |
-| 2026-12-29 | `6ff255e` | stories shared / Instagram pause |
-| 2026-12-29 | `953e3f3` | powercut: notices written |
 <!-- recent-changes:end -->
