@@ -3,15 +3,15 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/police-commissioners-appointed-for-coimbatore-salem/4417808",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/deputy-mayor-suspended-notice-to-salem-mayor/4417643",
   "candidate filter: collected=1",
   "to write: 1 Salem district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Salem; time left 79 min",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/police-commis",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale",
+  "auto images: 0 of 1 stories ({})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 74 min",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
   "filed: 1 Salem district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
@@ -19,76 +19,72 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "no connection to gemini/gemini-3.6-flash after 3 tries - skipped for 3 min",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3-flash-preview (10s)",
-  "ok gemini/gemini-3.1-flash-lite (27s)",
+  "ok gemini/gemini-3-flash-preview (9s)",
   "ok gemini/gemini-3.1-flash-lite (1s)",
   "ok gemini/gemini-3.1-flash-lite (2s)",
-  "ok gemini/gemini-3.1-flash-lite (8s)",
-  "ok gemini/gemini-3-flash-preview (7s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite"
+  "ok gemini/gemini-3.1-flash-lite (3s)",
+  "ok gemini/gemini-3-flash-preview (6s)",
+  "ok gemini/gemini-3-flash-preview (7s)"
  ],
  "stories": [
   {
-   "tamil_headline": "சேலம் மாநகர புதிய போலீஸ் கமிஷனராக அபினவ் குமார் நியமனம்: ஐபிஎஸ் அதிகாரிகள் அதிரடி மாற்றம்",
-   "english_headline": "Abhinav Kumar appointed as new Salem Police Commissioner; major reshuffle of IPS officers in Tamil Nadu",
+   "tamil_headline": "சேலம் மேயர் ராமச்சந்திரனுக்கு அரசு நோட்டீஸ்: துணை மேயர் சஸ்பெண்ட் விவகாரத்தில் விளக்கம் கேட்கப்பட்டது",
+   "english_headline": "Salem Mayor Ramachandran issued notice by TN Govt over suspension of Deputy Mayor Saradadevi",
    "category": "Government & Services",
-   "location": "சேலம்",
-   "importance": "High",
+   "location": "Salem Corporation, Salem district",
+   "importance": "Medium",
    "scope": "district",
    "post_to": "Salem 360",
    "slides_spec": {
     "v": 3,
-    "cat": "அதிகாரிகள் மாற்றம்",
-    "loc": "சேலம்",
-    "hl1": "சேலம் மாநகரம்: புதிய கமிஷனர்",
-    "hl2": "அபினவ் குமார் நியமனம்",
+    "cat": "அரசு நோட்டீஸ்",
+    "loc": "சேலம் மாநகராட்சி",
+    "hl1": "சேலம் மேயருக்கு அரசு நோட்டீஸ்",
+    "hl2": "15 நாட்களில் விளக்கம் கோரல்",
     "slides": [
      {
-      "title": "புதிய கமிஷனர்",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "சேலம் மாநகர புதிய போலீஸ் கமிஷனராக அபினவ் குமார் நியமனம்",
-       "மதுரை சரக டிஐஜியாக இருந்த இவருக்கு ஐஜியாக பதவி உயர்வு"
+       "சேலம் மேயர் <b>ராமச்சந்திரனுக்கு</b> தமிழக அரசு நோட்டீஸ்",
+       "துணை மேயர் <b>சாரதாதேவி</b> சஸ்பெண்ட் குறித்து விளக்கம்",
+       "கூடுதல் தலைமைச் செயலர் ககன்தீப் சிங் பேடி உத்தரவு"
       ]
      },
      {
-      "title": "முக்கிய மாற்றங்கள்",
+      "title": "சஸ்பெண்ட் பின்னணி",
       "lines": [
-       "சேலம் கமிஷனராக இருந்த பாபு சென்னை ஆயுதப்படை ஐஜியாக மாற்றம்",
-       "கோவை போலீஸ் கமிஷனராக பிரவீன் குமார் அபினபு நியமனம்"
+       "அக்டோபர் 23ஆம் தேதி நடந்த மாநகராட்சி கூட்டம்",
+       "துணை மேயர் 2 கூட்டங்களுக்கு <b>சஸ்பெண்ட்</b> செய்யப்பட்டார்",
+       "விசாரணை நடத்த 3 கவுன்சிலர்கள் குழு அமைக்கப்பட்டது"
       ]
      },
      {
-      "title": "பதவி உயர்வுகள்",
+      "title": "அரசு கேள்வி",
       "lines": [
-       "பல டிஐஜிக்களுக்கு ஐஜியாக பதவி உயர்வு",
-       "பல்வேறு மாவட்ட எஸ்பிக்களும் பணியிட மாற்றம்"
+       "சஸ்பெண்ட் தீர்மானங்களை ஏன் ரத்து செய்யக்கூடாது?",
+       "<b>15 நாட்களில்</b> விளக்கம் அளிக்க மேயருக்கு உத்தரவு",
+       "டிசம்பர் 29ஆம் தேதி இந்த நோட்டீஸ் அனுப்பப்பட்டது"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "தமிழகத்தில் ஐபிஎஸ் அதிகாரிகள் அதிரடியாக பணியிட மாற்றம் செய்யப்பட்டுள்ளனர். இந்நிலையில், மதுரை சரக டிஐஜியாக இருந்த அபினவ் குமார், ஐஜியாக பதவி உயர்வு பெற்று சேலம் மாநகர புதிய போலீஸ் கமிஷனராக நியமிக்கப்பட்டுள்ளார். மேலும், சேலம் கமிஷனராக இருந்த பாபு சென்னை ஆயுதப்படை ஐஜியாக மாற்றப்பட்டுள்ளார். இதையடுத்து, வடக்கு மண்டல ஐஜி பிரவீன் குமார் அபினபு கோவை கமிஷனராக நியமிக்கப்பட்டுள்ளார். இதுதவிர பல ஐபிஎஸ் அதிகாரிகளுக்கு பதவி உயர்வு மற்றும் பணியிட மாற்றங்கள் வழங்கப்பட்டுள்ளன. மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 சேலம் மற்றும் கோவைக்கு புதிய போலீஸ் கமிஷனர்கள் நியமனம்!\n📌 தமிழகத்தில் ஐபிஎஸ் அதிகாரிகள் அதிரடியாக பணியிட மாற்றம் செய்யப்பட்டுள்ளனர். சேலம் மற்றும் கோவை மாநகரங்களுக்கு புதிய கமிஷனர்கள் நியமிக்கப்பட்டுள்ளனர்.\n📍 இடம்: சேலம்\n👮 புதிய கமிஷனர்: அபினவ் குமார் ஐபிஎஸ்\n\n📰 முழு விவரம்:\nதமிழக அரசு ஐபிஎஸ் அதிகாரிகளை பணியிட மாற்றம் செய்து உத்தரவிட்டுள்ளது. மதுரை சரக டிஐஜி அபினவ் குமார் ஐஜியாக பதவி உயர்வு பெற்று சேலம் போலீஸ் கமிஷனராக நியமிக்கப்பட்டுள்ளார். சேலம் கமிஷனர் பாபு சென்னை ஆயுதப்படை ஐஜியாகவும், வடக்கு மண்டல ஐஜி பிரவீன் குமார் அபினபு கோவை போலீஸ் கமிஷனராகவும் நியமிக்கப்பட்டுள்ளனர். சென்னை மேற்கு இணை கமிஷனர் திஷா மிட்டல் வட சென்னை கூடுதல் கமிஷனராகவும், சென்னை தலைமையிடத்து துணை கமிஷனர் துரை நவீனமயமாக்கல் துறை ஐஜியாகவும், வேலூர் சரக டிஐஜி மகேஷ் தென் மண்டல ஐஜியாகவும், உள்நாட்டு பாதுகாப்பு டிஐஜி தர்மராஜன் தென் சென்னை கூடுதல் கமிஷனராகவும், திருச்சி சரக டிஐஜி சிபி சக்கரவர்த்தி தொழில்நுட்ப சேவைப்பிரிவு ஐஜியாகவும், தஞ்சாவூர் சரக டிஐஜி ஜியா உல் ஹக் வட சென்னை போக்குவரத்து கூடுதல் கமிஷனராகவும், தென் சென்னை சட்டம் ஒழுங்கு இணை கமிஷனர் விஜயகுமார் தாம்பரம் போக்குவரத்து கூடுதல் கமிஷனராகவும், தென் சென்னை போக்குவரத்து இணை கமிஷனர் பகல்வன் பொருளாதார குற்றப்பிரிவு ஐஜியாகவும், நிர்வாகப்பிரிவு டிஐஜி சாந்தி ஆவடி போலீஸ் தலைமையிடம் மற்றும் போக்குவரத்து கூடுதல் கமிஷனராகவும், ஊர்காவல்படை டிஐஜி விஜயலட்சுமி செயலாக்கப்பிரிவு ஐஜியாகவும், அமலாக்கப்பிரிவு டிஐஜி மூர்த்தி ஊர்காவல்படை பிரிவு ஐஜியாகவும் நியமிக்கப்பட்டுள்ளனர். மேலும், தென் சென்னை சட்டம் ஒழுங்கு கூடுதல் கமிஷனர் நரேந்திரன் நாயர் மத்திய மண்டல ஐஜி(திருச்சி), மத்திய மண்டல ஐஜி பாலகிருஷ்ணன் டிஜிபி அலுவலக ஐஜி, டிஜிபி அலுவலக ஐஜி அவினாஷ்குமார் சென்னை தலைமையிடத்து ஐஜி, தென் மண்டல ஐஜி விஜயேந்திர பிதரி வடக்கு மண்டல ஐஜி ஆகவும் நியமிக்கப்பட்டுள்ளனர். சமந்த் ரோகன் ராஜேந்திரா ஐஜி ஆக பதவி உயர்வு பெற்றுள்ளார். எஸ்பிக்களாக பதவி உயர்வு பெற்றவர்கள்: நெல்லை சிறப்பு உளவுப்பிரிவு ஏஎஸ்பி ரேகா ஆர் நாங்கோல்ட் (நெல்லை மேற்கு துணை போலீஸ் கமிஷனர்), சென்னை டிஜிபி அலுவலக கணினிமயமாக்கல் பிரிவு ஏஎஸ்பி மீரா (பயங்கரவாதத் தடுப்புப் படை எஸ்பி), மதுரை பேரையூர் சப் டிவிசன் ஏஎஸ்பி அஸ்வினி (வேலூர் தமிழக சிறப்புக் காவல்படை 15வது பட்டாலியன் கமாண்டர்), வேலூர் சப் டிவிசன் ஏஎஸ்பி தனுஷ் குமார் (மதுரை தெற்கு துணை கமிஷனர்), மதுரை அண்ணா நகர் சரக ஏஎஸ்பி ஆஷிஷ் புனியா (மதுரை வடக்கு துணை கமிஷனர்), மதுரை தெற்கு துணை கமிஷனர் இனிகோ திவ்யன் (சென்னை துணை கமிஷனர்), மதுரை வடக்கு துணை கமிஷனர் கார்த்திக் (சென்னை தலைமை செயலக துணை கமிஷனர்), விருதுநகர் எஸ்பி கவுதம் கோயல் (திருவாரூர் எஸ்பி), திருவாரூர் எஸ்பி சதீஷ் குமார் (விருதுநகர் எஸ்பி), ராணிப்பேட்டை எஸ்பி சிபின் (சென்னை சைபர் கிரைம் பிரிவு எஸ்பி), மதுரை தமிழக சிறப்புக் காவல் படை 6ம் பட்டாலியன் கமாண்டர் மது குமாரி (ராணிப்பேட்டை எஸ்பி), சேலம் துணை கமிஷனர் பாஸ்கரன் (சென்னை காவல் பயிற்சி கல்லூரி தலைவர்).\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #Police #TamilNadu #News",
-   "prompts": "An IPS officer in a crisp khaki uniform walks towards the main entrance of the Salem Police Commissioner's office building. The building is a prominent multi-storey government structure with a large porch and wide steps. Two Tamil Nadu police constables in khaki uniforms stand at the entrance, seen from behind as they prepare to salute. A white police jeep with a red beacon light on top is parked neatly under the porch. The scene is captured in bright daylight under a clear sky. The camera is at eye level, using a 35mm lens to capture the formal atmosphere of the government campus. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up shot of a peaked police cap with a silver emblem and a pair of IPS shoulder pips resting on a polished wooden conference table. Next to the cap lies a thick brown official file folder. The background shows the interior of a formal government meeting hall in Salem with wooden wall panels and empty chairs. No people are visible in this shot, focusing entirely on the symbols of the new appointment. The lighting is soft indoor office light, creating a professional and serious tone. The camera is positioned at a low angle, close to the table surface. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of the Salem Police Commissioner's office complex from across the main gate. The architecture of the government building is clearly visible, featuring multiple floors and a large courtyard. Several white police jeeps and a few two-wheelers are parked in designated rows within the compound. A few police personnel in khaki uniforms are seen walking across the courtyard from a distance, their faces not visible. The scene represents the busy nature of the administrative hub during the reshuffle. The camera is at a slightly high angle, providing a broad view of the entire police headquarters during the day. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-news/police-commissioners-appointed-for-coimbatore-salem/4417808",
-   "published": "2026-12-30T20:57:00+05:30",
-   "verification": "DRAFT (gemini/gemini-3.1-flash-lite + proofread gemini/gemini-3.1-flash-lite) - NOT CLEAN, held from posting - problems: reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area",
-   "note": "free-model draft gemini/gemini-3.1-flash-lite + proofread gemini/gemini-3.1-flash-lite, 1 attempt(s), 1 validator problem(s)",
+   "reel_script": "சேலம் மாநகராட்சியில் துணை மேயர் சாரதாதேவி சஸ்பெண்ட் செய்யப்பட்டது குறித்து, மேயர் ராமச்சந்திரனுக்கு தமிழக அரசு நோட்டீஸ் அனுப்பியுள்ளது. கடந்த அக்டோபர் 23ஆம் தேதி நடந்த கூட்டத்தில் சாரதாதேவி சஸ்பெண்ட் செய்யப்பட்டார். மேலும், விசாரணைக்கு மூன்று கவுன்சிலர்கள் குழு அமைக்கப்பட்டது. இந்தத் தீர்மானங்களை ஏன் ரத்து செய்யக்கூடாது என கூடுதல் தலைமைச் செயலாளர் ககன்தீப் சிங் பேடி விளக்கம் கேட்டுள்ளார். 15 நாட்களில் பதிலளிக்க உத்தரவிடப்பட்டுள்ளது. உரிய ஆவணங்களுடன் விளக்கம் அளித்துள்ளதாக மேயர் ராமச்சந்திரன் தெரிவித்துள்ளார். மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 சேலம் மேயர் ராமச்சந்திரனுக்கு தமிழக அரசு நோட்டீஸ் - 15 நாட்களில் விளக்கம் அளிக்க உத்தரவு\n🗓️ நாள்: டிசம்பர் 29 (நோட்டீஸ் அனுப்பப்பட்ட தேதி)\n📍 இடம்: சேலம் மாநகராட்சி\n\n📰 முழு விவரம்:\nசேலம் மாநகராட்சி மேயர் ராமச்சந்திரனுக்கு நகராட்சி நிர்வாகத் துறை கூடுதல் தலைமைச் செயலாளர் ககன்தீப் சிங் பேடி நோட்டீஸ் அனுப்பியுள்ளார். காங்கிரஸ் கட்சியைச் சேர்ந்த துணை மேயர் சாரதாதேவி சஸ்பெண்ட் செய்யப்பட்டது குறித்து இதில் விளக்கம் கேட்கப்பட்டுள்ளது.\n\nகடந்த அக்டோபர் 23ஆம் தேதி நடந்த மாநகராட்சி கூட்டத்தில், துணை மேயர் சாரதாதேவி இரண்டு கூட்டங்களுக்கு சஸ்பெண்ட் செய்யப்பட்டார். மேலும் அவர் மீது விசாரணை நடத்த 3 கவுன்சிலர்கள் கொண்ட குழுவை அமைத்து தீர்மானம் நிறைவேற்றப்பட்டது. இந்தத் தீர்மானங்களை ஏன் ரத்து செய்யக்கூடாது என்பது குறித்து 15 நாட்களில் விளக்கம் அளிக்க டிசம்பர் 29ஆம் தேதி நோட்டீஸ் அனுப்பப்பட்டது. இதற்கு உரிய ஆவணங்களுடன் விளக்கம் அளித்துள்ளதாக மேயர் ராமச்சந்திரன் தெரிவித்துள்ளார்.\n👤 சம்பந்தப்பட்டவர்கள்: மேயர் ராமச்சந்திரன், துணை மேயர் சாரதாதேவி\nSalem Mayor Ramachandran notice | Deputy Mayor Saradadevi suspension | Salem news\n📍 Salem Corporation, Salem | 31 December 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Salem360 #Salem #SalemCorporation #SalemNews #சேலம்",
+   "prompts": "A senior official representing the Salem Mayor sits at a large wooden desk inside a formal office within the Salem Corporation building. He is seen from behind, dressed in a white shirt, reviewing a set of official government documents and a formal notice spread out on the desk. The office features the classic look of a Tamil Nadu government department with high ceilings, heavy wooden cabinets filled with bundles of files tied in red tape, and a large window letting in bright daylight. In the background, two corporation staff members in formal attire are standing near a bookshelf, their faces blurred. The scene captures the administrative gravity of the explanation requested by the state government regarding the Deputy Mayor's suspension. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA detailed close-up shot focuses on a stack of official white documents and a thick paper notice resting on a polished dark wood table inside a government hall. A pair of spectacles and a black fountain pen lie next to the papers, symbolizing the Mayor's preparation of the legal explanation. The background is a soft-focus view of the Salem Corporation's interior corridor with its stone flooring and white-washed walls. The lighting is sharp and clear from an overhead source, highlighting the texture of the paper and the formal setting. No text or specific names are visible on the documents, emphasizing the 'notice' as the central object of the news story regarding the municipal administration's inquiry. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide-angle shot of the Salem Corporation main administrative building exterior under a clear, bright sky. The multi-storey white building with its modern government architecture stands prominently, featuring a large portico at the entrance. Two white government SUVs are parked in the designated VIP parking area near the front steps. A few people, including a security guard in a khaki uniform and visitors in civilian clothes, are seen walking across the paved courtyard from a distance, their backs to the camera. The camera is positioned at a slightly high angle from across the road, capturing the entire facade of the building where the council meetings and the suspension of the Deputy Mayor took place, providing the full context of the local government seat. Photorealistic on-the-spot press photograph from Salem city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/deputy-mayor-suspended-notice-to-salem-mayor/4417643",
+   "published": "2026-12-30T19:38:02+05:30",
+   "verification": "DRAFT (gemini/gemini-3-flash-preview + repair gemini/gemini-3.1-flash-lite) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
+   "note": "free-model draft gemini/gemini-3-flash-preview + repair gemini/gemini-3.1-flash-lite, 1 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261230/53b7d7a6babd818a.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261230/3c6a95dc8a7c4709.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/salem360/20261230/34f4b6f4ff4c52da.jpg#ai"
-   ]
+   "auto_images": true
   }
  ]
 }
