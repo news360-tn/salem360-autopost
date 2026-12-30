@@ -109,6 +109,23 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `984fb72` | One news of two papers goes out once: an automatically picked news is compared with the news already on the page; a misprinted total is refused |
+| 2026-12-30 | `746a8e5` | stories shared / Instagram pause |
+| 2026-12-30 | `e98067a` | powercut: notices written |
+| 2026-12-30 | `b88a594` | stories shared / Instagram pause |
+| 2026-12-30 | `9ecf545` | stories shared / Instagram pause |
+| 2026-12-30 | `e40a6c6` | stories shared / Instagram pause |
+| 2026-12-30 | `a655d59` | stories shared / Instagram pause |
+| 2026-12-30 | `5d6325c` | stories shared / Instagram pause |
+| 2026-12-30 | `4bd7482` | stories shared / Instagram pause |
+| 2026-12-30 | `91b7838` | powercut: notices written |
+| 2026-12-30 | `58764a4` | autofix: corrected held news |
+| 2026-12-30 | `f39c688` | stories shared / Instagram pause |
+| 2026-12-30 | `0f9ca3b` | stories shared / Instagram pause |
+| 2026-12-30 | `5751185` | stories shared / Instagram pause |
+| 2026-12-30 | `6fd5e7a` | facebook RN-1172 |
+| 2026-12-30 | `3969b40` | posted RN-1172 |
+| 2026-12-30 | `ad05e25` | stories shared / Instagram pause |
 | 2026-12-30 | `c907730` | Poster section, colours and topic picture also from words with a case ending (கோவிலில், ரயிலுக்கு); a poster picture of another faith or a wrong mood is refused |
 | 2026-12-30 | `2cf18f2` | powercut: notices written |
 | 2026-12-30 | `e3286ad` | stories shared / Instagram pause |
@@ -122,21 +139,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `6dde27f` | Posters look like news posters: brush-stroke headlines, colours and layout from the news; reel or poster decided by the kind of news and its score; the under-18 guard reads a bare age; the writer reads the newest queue |
 | 2026-12-30 | `bfa0a3a` | powercut: notices written |
 | 2026-12-30 | `7cba407` | stories shared / Instagram pause |
-| 2026-12-30 | `dc0b8c0` | posted RN-1167 |
-| 2026-12-30 | `fb08786` | stories shared / Instagram pause |
-| 2026-12-30 | `7f08816` | stories shared / Instagram pause |
-| 2026-12-30 | `3cc6dbf` | stories shared / Instagram pause |
-| 2026-12-30 | `73953c0` | stories shared / Instagram pause |
-| 2026-12-30 | `762eeab` | autofix: corrected held news |
-| 2026-12-30 | `d88054f` | posted RN-1169 |
-| 2026-12-30 | `440f3c7` | stories shared / Instagram pause |
-| 2026-12-30 | `dd7351f` | powercut: notices written |
-| 2026-12-30 | `1200b03` | stories shared / Instagram pause |
-| 2026-12-30 | `28f78ee` | goldrate posted |
-| 2026-12-30 | `1f8f298` | stories shared / Instagram pause |
-| 2026-12-30 | `f2e40d4` | stories shared / Instagram pause |
-| 2026-12-30 | `9cdd59d` | facebook RN-1171 |
-| 2026-12-30 | `d882002` | posted RN-1171 |
-| 2026-12-30 | `3f8a881` | stories shared / Instagram pause |
-| 2026-12-30 | `762898e` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
