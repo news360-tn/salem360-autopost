@@ -113,6 +113,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `e08f751` | stories shared / Instagram pause |
+| 2026-12-30 | `448d861` | Website: the backfill sends only posted news the site does not have, without news of another district |
+| 2026-12-30 | `b5d3d81` | stories shared / Instagram pause |
+| 2026-12-30 | `293c37f` | stories shared / Instagram pause |
+| 2026-12-30 | `e513888` | autofix: corrected held news |
+| 2026-12-30 | `524c509` | stories shared / Instagram pause |
+| 2026-12-30 | `0ea7b97` | powercut: notices written |
+| 2026-12-30 | `f2f12f1` | stories shared / Instagram pause |
+| 2026-12-30 | `0fb60b7` | stories shared / Instagram pause |
 | 2026-12-30 | `e884373` | A town name that exists twice is read by its article; a news our own check refuses never stops the page; the fact check uses only the article |
 | 2026-12-30 | `684aed6` | stories shared / Instagram pause |
 | 2026-12-30 | `94fd7c1` | stories shared / Instagram pause |
@@ -134,13 +143,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `1991b31` | stories shared / Instagram pause |
 | 2026-12-30 | `4201fdf` | stories shared / Instagram pause |
 | 2026-12-30 | `a9f570c` | stories shared / Instagram pause |
-| 2026-12-30 | `9365f60` | A page tells only its own district's news: no story without a place of ours, towns of the sister districts are known, a leader's name is no town, the article is read once more before posting; an MP's seat the article does not give is left out |
-| 2026-12-30 | `056b8e3` | stories shared / Instagram pause |
-| 2026-12-30 | `4005a7e` | stories shared / Instagram pause |
-| 2026-12-30 | `bbe6ae6` | autofix: corrected held news |
-| 2026-12-30 | `1f16e02` | stories shared / Instagram pause |
-| 2026-12-30 | `3567da8` | powercut: notices written |
-| 2026-12-30 | `326e2f2` | stories shared / Instagram pause |
-| 2026-12-30 | `629b539` | stories shared / Instagram pause |
-| 2026-12-30 | `46e0e84` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
