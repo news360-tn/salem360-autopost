@@ -1,0 +1,104 @@
+writing [N]: துணை மேயர் ‘சஸ்பெண்ட்’ சேலம் மேயருக்கு ‘நோட்டீஸ்’
+writing [N]: ஆகம விதிமீறி கோவிலை திறந்து வழிபட தடை விதிக்க வலியுறுத்தல்
+writing [N]: ‘முதல்முறை பணியில் சேர்ந்தவர்களுக்கு ரூ.7 கோடி ஊக்கத்தொகை வழ
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+ok gemini/gemini-3.6-flash (52s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (1s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.6-flash (44s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok gemini/gemini-3.1-flash-lite (0s)
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 2 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok gemini/gemini-3.1-flash-lite (0s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 2 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok gemini/gemini-3.1-flash-lite (4s)
+hl2 stays whole (29 letters): 'துணை மேயர் சஸ்பெண்ட் விவகாரம்'
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - சேலத்தில் துணை மேயர் சஸ்பெண்ட் விவகாரம்: மேயர் ராமச்சந்திரனுக்கு 15 நாளில் விளக்
+ok gemini/gemini-3.1-flash-lite (11s)
+proofread rejected (1 problems)
+  reel_script has 72 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+viral: caption - சேலம்: ஆங்கில புத்தாண்டு நள்ளிரவில் கோவில் நடை திறக்க தடை கோரி கலெக்டரிடம் மனு
+ok gemini/gemini-3.6-flash (47s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம் மண்டலம்' and the news itself, e.g. 'சேலம் மண்டலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 25 ('சேலம்: ‘‘முதல்முறை பணியில் சேர்ந்த, சேலம் மண்டலத்தை சேர்ந்த,')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 25 ('சேலம்: ‘‘முதல்முறை பணியில் சேர்ந்த, சேலம் மண்டலத்தை சேர்ந்த,')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 25 ('சேலம்: ‘‘முதல்முறை பணியில் சேர்ந்த, சேலம் மண்டலத்தை சேர்ந்த,')
+ok gemini/gemini-3.6-flash (13s)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+ok gemini/gemini-3.6-flash (25s)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+ok gemini/gemini-3.5-flash (30s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-2039","first":"RN-1185"}
+posting job started at once
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.6-flash (36s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-2039","first":"RN-1186"}
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - சேலம் மண்டலத்தில் முதல்முறை பணியில் சேர்ந்த 14,230 பேருக்கு ரூ.7.26 கோடி ஊக்கத்த
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (7s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-2041","first":"RN-1187"}
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/deputy-mayor-suspended-notice-to-salem-mayor/4417643
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/agama-calls-for-ban-on-temple-opening-and-worship/4417454
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/for-the-first-time-rs-7-crore-incentive-will-be-given-to-those-who-join-the-service/4417453
+candidate filter: collected=3
+to write: 3 Salem district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Salem; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/deputy-mayor-
+auto images: 0 of 1 stories ({})
+posting job started at once
+auto images: 0 of 1 stories ({})
+auto images: 0 of 1 stories ({})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 76 min
+filed: 3 Salem district stories (target 3), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
