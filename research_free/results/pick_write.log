@@ -1,17 +1,12 @@
-writing [N]: கட்சி உங்கள் சொத்தா? முதலமைச்சர் ஆக்கினோம் இன்று துரோகியா? எ
-writing [N]: ‘கூவத்தூரில் கேட் வாட்ச்மேனாக நின்றோம்’ - எடப்பாடி பழனிசாமிக
-writing [N]: பொதுக்குழுவில் வெயிட் காட்டிய எடப்பாடி..அடுத்து என்ன?
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+writing [N]: சேலத்தில் 25 பள்ளிகளில் விடுமுறை நாளில் சிறப்பு வகுப்புகள்: 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+writing [N]: ரூ.5 லட்சம் தொழில் முதலீடு மகளிர் குழுவுக்கு அழைப்புwriting [N]: கிராம வங்கியின் பங்குகளை ஐ.பி.ஓ., மூலம் விற்க எதிர்ப்பு
+
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+    "code": 503,
+    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -22,372 +17,308 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (9s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  not as in the article: tamil_headline tells a proof (உறுதி), the article does not - tell only what the article says
-  caption needs 5 hashtags (Instagram max), has 6
-  not grounded: only 11% of the words come from the article (e.g. பழனிசாமி, அதிமுக, கூட்டத்தில், தனது, அரசியல்); use the article's own words and facts
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
-  reel_script has 43 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 16% of the words come from the article (e.g. பழனிசாமி, தனது, பலத்தை, அதிமுக, கூட்டத்தில்); use the article's own words and facts
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  not grounded: only 18% of the words come from the article (e.g. பழனிசாமி, தனது, அரசியல், பலத்தை, அதிமுக); use the article's own words and facts
-ok gemini/gemini-3-flash-preview (14s)
-attempt 1 gemini/gemini-3-flash-preview: 9 problems
-  not as in the article: reel_script names 'முதலமைச்சர் ஆனதாக', the article does not give this name - leave the name out, never add an office holder from your own knowledge
-  not as in the article: caption names 'முதலமைச்சர் ஆனார்', the article does not give this name - leave the name out, never add an office holder from your own knowledge
-  not as in the article: slide 2 line 3 calls 'ஆனீர்கள்' முதலமைச்சர், the article gives this person another office - write it exactly as the article does
-  hl2 is 32 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 80 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption needs 5 hashtags (Instagram max), has 6
-  source/outlet name or link appears: தினகரன்
-  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 19 ('தினகரனுடன் 19 எம்எல்ஏ-க்கள் சென்ற பிறகு நடந்த இடைத்தேர்தலில்')
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 1 gemini/gemini-3.1-flash-lite: 9 -> 4 problems
-  slide 2 line 2 is cut off mid-phrase ('பாதுகாத்து ஆட்சியைக்') - write a complete short phrase
-  reel_script never says the place 'சென்னை' - say WHERE it happened (shorter must not mean incomplete)
-  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('ைப் பாதுகாத்து ஆட்சியைக்') - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 2 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
-  reel_script has 53 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (37 letters): 'கூவத்தூர் சம்பவத்தை நினைவுபடுத்தினார்'
-attempt 2 gemini/gemini-3.1-flash-lite: 2 problems
-  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 19 ('தினகரனுடன் 19 எம்எல்ஏ-க்கள் சென்ற பிறகு நடந்த இடைத்தேர்தலில்')
-ok gemini/gemini-3.1-flash-lite (2s)
-hl1 stays whole (44 letters): 'சென்னை: எடப்பாடி பழனிசாமிக்கு எதிராக வேலுமணி'
-hl2 stays whole (37 letters): 'கூவத்தூர் சம்பவத்தை நினைவுபடுத்தினார்'
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 2 problems
-  The slide mentions '6 அமைச்சர்கள்' (6 ministers) but the article specifies '6 முன்னாள் அமைச்சர்கள்' (6 former ministers).
-  The slide mentions 'சென்னை திருவான்மியூர் கூட்டத்தில் 6 அமைச்சர்கள்' which implies they were present, whereas the article states they did not participate in the meeting.
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  fact-check: The slide mentions '6 அமைச்சர்கள்' (6 ministers) but the article specifies '6 முன்னாள் அமைச்சர்கள்' (6 former ministers).
-  fact-check: The slide mentions 'சென்னை திருவான்மியூர் கூட்டத்தில் 6 அமைச்சர்கள்' which implies they were present, whereas the article states they did not participate in the meeting.
-ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (37 letters): 'கூவத்தூர் சம்பவத்தை நினைவுபடுத்தினார்'
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 48 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-hl2 stays whole (37 letters): 'கூவத்தூர் சம்பவத்தை நினைவுபடுத்தினார்'
-hl2 stays whole (37 letters): 'கூவத்தூர் சம்பவத்தை நினைவுபடுத்தினார்'
-ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (37 letters): 'கூவத்தூர் சம்பவத்தை நினைவுபடுத்தினார்'
-proofread rejected (9 problems)
-  slide 1 line 1 longer than 60 characters
-  slide 1 line 2 longer than 60 characters
-  slide 2 line 1 longer than 60 characters
-  slide 2 line 2 longer than 60 characters
-  slide 3 line 1 longer than 60 characters
-  slide 3 line 2 longer than 60 characters
-  post_to must be 'Salem 360'
-  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 19 ('தினகரனுடன் 19 எம்எல்ஏ-க்கள் சென்ற பிறகு நடந்த இடைத்தேர்தலில்')
-viral: caption - எடப்பாடி பழனிசாமிக்கு எதிராக எஸ்.பி. வேலுமணி அறிக்கை: கூவத்தூரில் வாட்ச்மேனாக நி
-ok gemini/gemini-3.1-flash-lite (1s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-0530","first":"RN-1158"}
-ok gemini/gemini-3.6-flash (39s)
-attempt 1 gemini/gemini-3.6-flash: 3 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  source/outlet name or link appears: தினகரன்
-  hl1 (the first headline on screen) must name the place 'எடப்பாடி', e.g. 'எடப்பாடி: ...' or 'எடப்பாடி-இல் ...' - viewers share news of their own area
-posting job started at once
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
-  reel_script has 46 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  source/outlet name or link appears: தினகரன்
-writing [N]: கட்சியை மூன்றாம், நான்காம் இடத்திற்கு கொண்டு சென்றதற்கு பொறு
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 2 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  reel_script has 43 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சென்னை' and the news itself, e.g. 'சென்னை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('கட்சி யாருடைய தனி சொத்தும் அல்ல; அது தொண்டர்களின் சொத்து.202')
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-ok gemini/gemini-3.1-flash-lite (8s)
-hl2 stays whole (30 letters): 'வேலுமணி - எடப்பாடி கடும் மோதல்'
-attempt 2 gemini/gemini-3.1-flash-lite: 2 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (32 letters): 'அரசியல் பலத்தை வெளிப்படுத்தினார்'
-attempt 2 gemini/gemini-3.1-flash-lite: 2 problems
-  not grounded: only 15% of the words come from the article (e.g. அதிமுக, கூட்டத்தில், பழனிசாமி, தனது, அரசியல்); use the article's own words and facts
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (30 letters): 'வேலுமணி - எடப்பாடி கடும் மோதல்'
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (32 letters): 'அரசியல் பலத்தை வெளிப்படுத்தினார்'
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 40 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 23% of the words come from the article (e.g. சேலம், அதிமுக, பழனிசாமி, அரசியல், பலத்தை); use the article's own words and facts
-ok gemini/gemini-3.1-flash-lite (0s)
-hl2 stays whole (30 letters): 'வேலுமணி - எடப்பாடி கடும் மோதல்'
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-hl2 stays whole (30 letters): 'வேலுமணி - எடப்பாடி கடும் மோதல்'
-hl2 stays whole (30 letters): 'வேலுமணி - எடப்பாடி கடும் மோதல்'
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (32 letters): 'அரசியல் பலத்தை வெளிப்படுத்தினார்'
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 38 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 19% of the words come from the article (e.g. சேலம், அதிமுக, பழனிசாமி, பலத்தை, கூட்டத்தில்); use the article's own words and facts
-ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (30 letters): 'வேலுமணி - எடப்பாடி கடும் மோதல்'
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - அதிமுக உட்கட்சி மோதல்: எடப்பாடி பழனிசாமி மீது எஸ்.பி. வேலுமணி அடுக்கடுக்கான குற்
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (32 letters): 'அரசியல் பலத்தை வெளிப்படுத்தினார்'
-attempt 3 gemini/gemini-3.1-flash-lite: 4 problems
-  slides must have 3 or 4 items
-  reel_script has 41 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 19% of the words come from the article (e.g. அதிமுக, கூட்டத்தில், பழனிசாமி, தனது, அரசியல்); use the article's own words and facts
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok gemini/gemini-3.1-flash-lite (22s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('கட்சி யாருடைய தனி சொத்தும் அல்ல; அது தொண்டர்களின் சொத்து.202')
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (32 letters): 'அரசியல் பலத்தை வெளிப்படுத்தினார்'
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
-  not grounded: only 15% of the words come from the article (e.g. சேலம், பழனிசாமி, தனது, அரசியல், பலத்தை); use the article's own words and facts
-  caption full details are too short - at least 3-4 sentences with every fact of the article
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-0531","first":"RN-1159"}
-writing [N]: ‘எடப்பாடி பழனிசாமி, பொதுச் செயலர் பதவியை ராஜிநாமா செய்ய வேண்
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (32 letters): 'அரசியல் பலத்தை வெளிப்படுத்தினார்'
-repair 2 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
-  not grounded: only 14% of the words come from the article (e.g. சேலம், பழனிசாமி, தனது, அரசியல், பலத்தை); use the article's own words and facts
-  caption full details are too short - at least 3-4 sentences with every fact of the article
-ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 2332, cached 0, cache write 0, out 273)
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 2 problems
-  reel_script has 34 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 22% of the words come from the article (e.g. பழனிசாமி, அதிமுக, தனது, பலத்தை, கூட்டத்தில்); use the article's own words and facts
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 5 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
   sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('2021- ஆட்சியை இழந்தபோதும், உங்களையும் ஓ.பி.எஸ் அவர்களையும் ம'); 21 ('2021- ஆட்சியை இழந்தபோதும், உங்களையும் ஓ.பி.எஸ் அவர்களையும் ம'); 17 ('2021- ஆட்சியை இழந்தபோதும், உங்களையும் ஓ.பி.எஸ் அவர்களையும் ம')
-  copied sentences: the caption repeats 12 words in a row of the article - tell the same facts in your own short sentences
+  hl1 (the first headline on screen) must name the place 'அஸ்தம்பட்டி', e.g. 'அஸ்தம்பட்டி: ...' or 'அஸ்தம்பட்டி-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 675, cached 0, cache write 23880, out 1329)
-hl1 stays whole (41 letters): 'பொதுக்குழுவில் எடப்பாடி வெயிட் காட்டினார்'
-claude rewrite anthropic/claude-haiku-5-5: 3 problems
-  slides must have 3 or 4 items
-  reel_script has 38 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 20% of the words come from the article (e.g. பழனிசாமி, தனது, அரசியல், பலத்தைக், அதிமுக); use the article's own words and facts
-ok anthropic/claude-haiku-5-5 (paid call 3 of this run: in 2332, cached 0, cache write 0, out 310)
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 2 problems
-  reel_script has 40 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 19% of the words come from the article (e.g. பழனிசாமி, அதிமுக, தனது, பலத்தை, கூட்டத்தில்); use the article's own words and facts
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
 ok gemini/gemini-3.1-flash-lite (2s)
-hl1 stays whole (41 letters): 'சென்னை: ஈபிஎஸ் பதவி விலக வேலுமணி கோரிக்கை'
-repair 1 gemini/gemini-3.1-flash-lite: 5 -> 1 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+hl2 stays whole (30 letters): 'பங்குகளை விற்க கடும் எதிர்ப்பு'
+proofread rejected (1 problems)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - சேலம்: தமிழ்நாடு கிராம வங்கி பங்குகளை விற்க எதிர்ப்பு - ஊழியர்கள் தர்ணா போராட்டம
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3.1-flash-lite (1s)
+picture library: the private copy is used
+ok gemini/gemini-3.6-flash (38s)
+attempt 1 gemini/gemini-3.6-flash: 4 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('சேலத்தில் 25 பள்ளிகளில் விடுமுறை நாளில் சிறப்பு வகுப்புகள்: கல்வித்துறை அதிரடி நடவடிக்கை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 14 ('சேலம், தேர்வு விடுமுறையில் சிறப்பு வகுப்புகள் நடத்திய 25 பள்'); 23 ('சேலம், தேர்வு விடுமுறையில் சிறப்பு வகுப்புகள் நடத்திய 25 பள்')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('சேலத்தில் 25 பள்ளிகளில் விடுமுறை நாளில் சிறப்பு வகுப்புகள்: கல்வித்துறை அதிரடி நடவடிக்கை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('சேலத்தில் 25 பள்ளிகளில் விடுமுறை நாளில் சிறப்பு வகுப்புகள்: கல்வித்துறை அதிரடி நடவடிக்கை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+library check: lib_protest_crowd_1.jpg 75, tn_bank_queue_01.jpg 65, tn_hunger_strike_01.jpg 70, tn_protest_01.jpg 70
 ok gemini/gemini-3.1-flash-lite (2s)
 proofread rejected (3 problems)
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('கட்சி யாருடைய தனி சொத்தும் அல்ல; அது தொண்டர்களின் சொத்து.202')
-viral: caption - அதிமுக பொதுச்செயலாளர் பதவியை எடப்பாடி ராஜினாமா செய்ய வேண்டும்: எஸ்.பி.வேலுமணி வல
+  reel_script must tell how the story ENDED, as the article's last lines say ('சேலத்தில் 25 பள்ளிகளில் விடுமுறை நாளில் சிறப்பு வகுப்புகள்: கல்வித்துறை அதிரடி நடவடிக்கை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+viral: voice send line, caption - சேலத்தில் 25 பள்ளிகளுக்கு நோட்டீஸ்: விடுமுறையில் சிறப்பு வகுப்புகள் நடத்தியதால் 
+opening check: th_protest_1.jpg 85, th_protest_2.jpg 30
 ok gemini/gemini-3.1-flash-lite (1s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - அதிமுக பொதுக்குழுவில் எடப்பாடி பழனிசாமி: அடுத்து என்ன?
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ..., 'finishReason': 'CONTENT_FILTERED'}]}
+image match: True The scene shows a stack of protest flyers with a 'no entry/ban' icon, which is contextually relevant to a bank employee 
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
+  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  copied sentences: the caption repeats 16 words in a row of the article - tell the same facts in your own short sentences
 ok gemini/gemini-3.1-flash-lite (1s)
-hl1 stays whole (41 letters): 'சென்னை: ஈபிஎஸ் பதவி விலக வேலுமணி கோரிக்கை'
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (2s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-0532","first":"RN-1160"}
-writing [N]: பயிற்சி முகாமை தள்ளிவைக்க வனத்துறையினர் கோரிக்கை
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.1-flash-lite (0s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-hl1 stays whole (41 letters): 'சென்னை: ஈபிஎஸ் பதவி விலக வேலுமணி கோரிக்கை'
+image match: True The illustration depicts a crowd of bank employees protesting outside the Tamil Nadu Grama Bank head office, which accur
+images made: 3 for 'Salem: Tamil Nadu Grama Bank employees p'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261230-0838","first":"RN-1165"}
+posting job started at once
+writing [N]: வறட்சி பாதிப்பு புகார்களுக்கு 24 மணி நேர கட்டுப்பாடு அறை
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-0838","first":"RN-1166"}
+writing [N]: பைக் பறிமுதல் வழக்குப்பதியாத எஸ்.ஐ., - ஏட்டு இடமாற்றம்
 ok gemini/gemini-3.1-flash-lite (2s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-0532","first":"RN-1161"}
-writing [N]: மேட்டூர் அணைக்கு நீர்வரத்து அதிகரிப்பு
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 5 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl2 is 34 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script must tell how the story ENDED, as the article's last lines say ('இவ்வாறு அவர்கள் கூறினர்..மேற்கு தொடர்ச்சி மலை காணி குடியிருப்பு மக்களை சந்தித்த முதல்வர் விஜய் வெளியிட்ட அறிவிப்புகள் பயிற்சி முகாமை தள்ளிவைக்க வனத்துறையினர் கோ') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+attempt 1 gemini/gemini-3.1-flash-lite: 4 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl2 is 32 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  numbers not found in the article: 7
   hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
 ok gemini/gemini-3.1-flash-lite (2s)
-hl1 stays whole (41 letters): 'சென்னை: ஈபிஎஸ் பதவி விலக வேலுமணி கோரிக்கை'
-hl2 shortened at a natural break: 'எஸ்.பி. வேலுமணி அதிரடி அறிக்கை' -> 'எஸ்.பி. வேலுமணி அறிக்கை'
-proofread rejected (2 problems)
-  slide 2 title longer than 18 characters
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-viral: caption - அதிமுக பொதுச் செயலர் பதவியை எடப்பாடி பழனிசாமி ராஜிநாமா செய்ய வேண்டும்: எஸ்.பி. வ
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (43 letters): 'சேலம்: வறட்சி புகார்களுக்கு கட்டுப்பாடு அறை'
+hl2 stays whole (32 letters): '24 மணி நேரமும் தொடர்பு கொள்ளலாம்'
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
+  reel_script reads out phone / contact numbers (0427-2452202) - keep every contact number in the caption only; in the voice say: 'தொடர்பு எண்கள், முழு விவரம் விவரப்பகுதியில் உள்ளன'
+  numbers not found in the article: 7
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+attempt 1 gemini/gemini-3.1-flash-lite: 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (43 letters): 'சேலம்: வறட்சி புகார்களுக்கு கட்டுப்பாடு அறை'
+hl2 stays whole (32 letters): '24 மணி நேரமும் தொடர்பு கொள்ளலாம்'
+repair 2 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
+  numbers not found in the article: 7
+ok gemini/gemini-3.1-flash-lite (11s)
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (2s)
+hl1 stays whole (41 letters): 'சேலத்தில் வறட்சி உதவிக்கு கட்டுப்பாடு அறை'
+hl2 stays whole (32 letters): '24 மணி நேரமும் தொடர்பு கொள்ளலாம்'
+attempt 2 gemini/gemini-3.1-flash-lite: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: voice send line, caption - சேலம்: மகளிர் சுய உதவி குழுக்களுக்கு ரூ.5 லட்சம் தொழில் முதலீடு நிதி - ஜனவரி 31க
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - தாரமங்கலத்தில் பைக்குகள் பறிமுதல் செய்த வழக்கில் எஸ்.ஐ., ஏட்டு இடமாற்றம்
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (41 letters): 'சேலத்தில் வறட்சி உதவிக்கு கட்டுப்பாடு அறை'
+hl2 stays whole (32 letters): '24 மணி நேரமும் தொடர்பு கொள்ளலாம்'
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 3 problems
+  reel_script leaves out the headline's key number(s) 24 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  reel_script has 38 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.1-flash-lite (1s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-0839","first":"RN-1167"}
+writing [N]: சாலையோரம் பஸ்கள் நின்று செல்ல ஏற்பாடு
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (41 letters): 'சேலத்தில் வறட்சி உதவிக்கு கட்டுப்பாடு அறை'
+hl2 stays whole (32 letters): '24 மணி நேரமும் தொடர்பு கொள்ளலாம்'
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 3 problems
+  reel_script leaves out the headline's key number(s) 24 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  reel_script has 39 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): ஆத்தூர் ('அயோத்தியாப்பட்டணம்: அயோத்தியாப்பட்டணம் பஸ் ஸ்டாப்பில், உளுந்'); ஆத்தூர் ('இதனால் சேலம் மாநகர போக்குவரத்து போலீசார் சார்பில், அங்கு ஆத்')
+library check: tn_bike_accident_01.jpg 25
+ok gemini/gemini-3.1-flash-lite (2s)
+hl1 stays whole (41 letters): 'சேலத்தில் வறட்சி உதவிக்கு கட்டுப்பாடு அறை'
+hl2 stays whole (32 letters): '24 மணி நேரமும் தொடர்பு கொள்ளலாம்'
+attempt 3 gemini/gemini-3.1-flash-lite: 2 problems
+  numbers not found in the article: 7
+  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (32 letters): '24 மணி நேரமும் தொடர்பு கொள்ளலாம்'
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  numbers not found in the article: 7
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The reel_script and caption state that the bus drivers are 'instructed' (அறிவுறுத்தப்பட்டுள்ளது) to stop at the roadside, whereas the article says the work was done to enable them to do so, but does not mention an official instruction or order being issued to the drivers.
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  fact-check: The reel_script and caption state that the bus drivers are 'instructed' (அறிவுறுத்தப்பட்டுள்ளது) to stop at the roadside, whereas the article says the work was done to enable them to do so, but does not mention an official instruction or order being issued to the drivers.
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (32 letters): '24 மணி நேரமும் தொடர்பு கொள்ளலாம்'
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 2 problems
+  reel_script must end with exactly: மேலும் செய்திகளுக்கு சேலம் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
+  numbers not found in the article: 7
+hl2 stays whole (32 letters): '24 மணி நேரமும் தொடர்பு கொள்ளலாம்'
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 3069, cached 0, cache write 0, out 753)
+hl2 stays whole (32 letters): '24 மணி நேரமும் தொடர்பு கொள்ளலாம்'
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene depicts Indian police officers and seized motorcycles outside a station, fitting the news story, but the large
+image match: refused - garbled letters on a board
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+second try not made for 'Sub-inspector and head constable transfe' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 0 problems
+hl2 stays whole (32 letters): '24 மணி நேரமும் தொடர்பு கொள்ளலாம்'
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+hl1 stays whole (42 letters): 'சேலம்: வறட்சி உதவிக்குக் கட்டுப்பாட்டு அறை'
+hl2 stays whole (32 letters): '24 மணி நேரமும் தொடர்பு கொள்ளலாம்'
+proofread rejected (1 problems)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - சேலம் மாவட்டத்தில் வறட்சி பாதிப்பு புகார்களுக்கு 24 மணி நேர கட்டுப்பாடு அறை: கலெ
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The image shows a collection of seized motorcycles, fitting the news story about seized bikes. The text on the backgroun
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+ok gemini/gemini-3.1-flash-lite (2s)
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene shows a police station with seized bikes, matching the news story. However, the sign on the building says 'TAA
+image match: refused - garbled letters on a board
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+second try not made for 'Sub-inspector and head constable transfe' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
+images made: 3 for 'Sub-inspector and head constable transfe'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261230-0841","first":"RN-1168"}
+writing [N]: 15 நாளுக்கு ஒருமுறை குடிநீர் பி.டி.ஓ.,விடம் மக்கள் புகார்
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-0841","first":"RN-1169"}
+writing [N]: ஏற்காட்டில் கடும் பனிப்பொழிவால் அவதி - Dinakaran
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
+  hl2 is 32 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script must tell how the story ENDED, as the article's last lines say ('15 நாளுக்கு ஒருமுறை குடிநீர் பி.டி.ஓ.,விடம் மக்கள் புகார்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): ஓமலூர் ('ஓமலூர்; நங்கவள்ளி, பெரிய சோரகை, தாசக்காப்பட்டியில், 100க்கும')
 ok gemini/gemini-3.1-flash-lite (2s)
 attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
   slides must have 3 or 4 items
-ok gemini/gemini-3.1-flash-lite (2s)
-hl1 stays whole (41 letters): 'சேலம்: பயிற்சி முகாமை தள்ளிவைக்க கோரிக்கை'
-hl2 stays whole (30 letters): 'காட்டுத்தீ அச்சத்தால் கோரிக்கை'
-repair 1 gemini/gemini-3.1-flash-lite: 5 -> 2 problems
-  reel_script has 44 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('இவ்வாறு அவர்கள் கூறினர்..மேற்கு தொடர்ச்சி மலை காணி குடியிருப்பு மக்களை சந்தித்த முதல்வர் விஜய் வெளியிட்ட அறிவிப்புகள் பயிற்சி முகாமை தள்ளிவைக்க வனத்துறையினர் கோ') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-ok gemini/gemini-3.1-flash-lite (2s)
 ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (2s)
-hl1 stays whole (41 letters): 'சேலம்: பயிற்சி முகாமை தள்ளிவைக்க கோரிக்கை'
-hl2 stays whole (30 letters): 'காட்டுத்தீ அச்சத்தால் கோரிக்கை'
-repair 2 gemini/gemini-3.1-flash-lite: 5 -> 2 problems
-  reel_script has 45 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('இவ்வாறு அவர்கள் கூறினர்..மேற்கு தொடர்ச்சி மலை காணி குடியிருப்பு மக்களை சந்தித்த முதல்வர் விஜய் வெளியிட்ட அறிவிப்புகள் பயிற்சி முகாமை தள்ளிவைக்க வனத்துறையினர் கோ') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-hl1 stays whole (43 letters): 'வனத்துறை பயிற்சி முகாமை தள்ளிவைக்க கோரிக்கை'
-hl2 stays whole (34 letters): 'காட்டுத்தீ அச்சத்தால் வலியுறுத்தல்'
-hl1 stays whole (43 letters): 'வனத்துறை பயிற்சி முகாமை தள்ளிவைக்க கோரிக்கை'
-hl2 stays whole (34 letters): 'காட்டுத்தீ அச்சத்தால் வலியுறுத்தல்'
-ok gemini/gemini-3.1-flash-lite (2s)
+hl2 stays whole (32 letters): '15 நாட்களுக்கு ஒருமுறை வினியோகம்'
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('15 நாளுக்கு ஒருமுறை குடிநீர் பி.டி.ஓ.,விடம் மக்கள் புகார்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  hl1 (the first headline on screen) must name the place 'ஓமலூர்', e.g. 'ஓமலூர்: ...' or 'ஓமலூர்-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (2s)
-hl1 stays whole (43 letters): 'வனத்துறை பயிற்சி முகாமை தள்ளிவைக்க கோரிக்கை'
-hl2 stays whole (34 letters): 'காட்டுத்தீ அச்சத்தால் வலியுறுத்தல்'
-proofread by gemini/gemini-3.1-flash-lite: 3 problems
-viral: caption - சேலம்: 1,100 வனத்துறை ஊழியர்களுக்கான பயிற்சி முகாமை தள்ளிவைக்க கோரிக்கை
-writing [N]: டோல்கேட்டில் கட்டண சலுகை கோரி மா.கம்யூ., கட்சியினர் ஆர்ப்பாட
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread rejected (1 problems)
-  slide 1 line 3 has the day word 'நேற்று' with no date - write the day as an explicit date (e.g. 'டிசம்பர் 15'), counted from the article's PUBLISHED day
-viral: caption - மேட்டூர் அணைக்கு நீர்வரத்து அதிகரிப்பு: டிசம்பர் 29 வினாடிக்கு 332 கனஅடியாக உயர்
-ok gemini/gemini-3.1-flash-lite (2s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-0533","first":"RN-1162"}
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): சேலம் ('சேலம் மாவட்ட செயலர் ராமமூர்த்தி தலைமையில் நடந்த ஆர்ப்பாட்டத்')
 ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The slide spec claims the 'cancellation' of the new toll gate work, whereas the article states they are demanding the work be stopped (a demand is not a decision).
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  fact-check: The slide spec claims the 'cancellation' of the new toll gate work, whereas the article states they are demanding the work be stopped (a demand is not a decision).
-writing [N]: தனியார் கோவில் தணிக்கை கட்டணம் வசூலிக்க தடை
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
-  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  copied sentences: the caption repeats 21 words in a row of the article - tell the same facts in your own short sentences
-ok gemini/gemini-3.1-flash-lite (2s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The slide claims the 'cancellation' of the Mecheri Vellar toll gate project, whereas the article states it is a demand to 'drop/abandon' the project, which is a demand, not a proven fact or decision.
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  fact-check: The slide claims the 'cancellation' of the Mecheri Vellar toll gate project, whereas the article states it is a demand to 'drop/abandon' the project, which is a demand, not a proven fact or decision.
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
-  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): சேலம் ('சேலம் பிரம்மாண்டேஸ்வரர் மற்றும் திருக்கோவிலூர் கன்னிகா பரமேஸ')
-ok gemini/gemini-3.1-flash-lite (1s)
-proofread rejected (4 problems)
-  slide 2 title longer than 18 characters
-  slide 3 line 2 longer than 60 characters
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): சேலம் ('சேலம் மாவட்ட செயலர் ராமமூர்த்தி தலைமையில் நடந்த ஆர்ப்பாட்டத்')
-viral: caption - ஓமலூர் கருப்பூர் டோல்கேட்டில் கட்டண சலுகை கோரி மார்க்சிஸ்ட் கம்யூனிஸ்ட் கட்சியின
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (2s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-0534","first":"RN-1163"}
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - தனியார் கோவில்களில் தணிக்கை கட்டணம் வசூலிக்க அறநிலையத்துறை தடை
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (2s)
-writing [N]: அதிமுக யாருடைய தனிச்சொத்தும் அல்ல; தொண்டர்களின் சொத்து: எடப்
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 5 problems
-  reel_script never says the place 'சென்னை' - say WHERE it happened (shorter must not mean incomplete)
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  source/outlet name or link appears: தினகரன்
-  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 19 ('தினகரனுடன் 19 எம்எல்ஏ-க்கள் சென்ற பிறகு நடந்த இடைத்தேர்தலில்')
-ok gemini/gemini-3.1-flash-lite (6s)
+hl2 stays whole (32 letters): '15 நாட்களுக்கு ஒருமுறை வினியோகம்'
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 5 -> 0 problems
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+hl2 stays whole (32 letters): '15 நாட்களுக்கு ஒருமுறை வினியோகம்'
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - ஏற்காட்டில் கடும் பனிப்பொழிவு: வாகன ஓட்டிகள் அவதி
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 stays whole (32 letters): '15 நாட்களுக்கு ஒருமுறை வினியோகம்'
+proofread rejected (1 problems)
+  reel_script must tell how the story ENDED, as the article's last lines say ('15 நாளுக்கு ஒருமுறை குடிநீர் பி.டி.ஓ.,விடம் மக்கள் புகார்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+viral: caption - நங்கவள்ளி அருகே 15 நாட்களுக்கு ஒருமுறை குடிநீர் வினியோகம்: பி.டி.ஓ. அலுவலகத்தில்
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (2s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-0841","first":"RN-1170"}
+library check: tn_drinking_water_01.jpg 75
+opening check: th_water_3.jpg 35, th_water_4.jpg 85, th_water_2.jpg 92, th_water_1.jpg 45
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The illustration depicts a rusty water tap, which directly fits a news story about erratic local water supply issues, an
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
 ok gemini/gemini-3.1-flash-lite (2s)
 proofread rejected (1 problems)
-  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
-viral: caption - அதிமுக தொண்டர்களின் சொத்து; எடப்பாடி பழனிசாமிக்கு எஸ்.பி.வேலுமணி பதிலடி
-ok gemini/gemini-3.1-flash-lite (1s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-0535","first":"RN-1164"}
+  slide 3 title longer than 18 characters
+viral: caption - அயோத்தியாப்பட்டணம் பஸ் ஸ்டாப்: சாலையோரம் பஸ்கள் நின்று செல்ல வசதி
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene depicts people gathered in front of a government office (BDO office), fitting the story of residents complaini
+image match: refused - garbled letters on a board
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+second try not made for 'Residents of Nangavalli, Periya Soragai,' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
+images made: 3 for 'Residents of Nangavalli, Periya Soragai,'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261230-0842","first":"RN-1171"}
+ok gemini/gemini-3.1-flash-lite (24s)
+library check: nothing fits
+opening check: th_road_4.jpg 70, th_road_2.jpg 30, th_road_3.jpg 65, th_road_1.jpg 45
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene depicts road work at a bus stop in India, which matches the news story context, and there are no large garbled
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene shows a bus near a curb, which matches the news story about preparing roadside space for buses. The text '2750
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene shows a well-paved highway with buses and roadside space, which suits the story about preparing roadside space
+images made: 3 for 'Ayothiyapattinam bus stop: Roadside spac'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261230-0843","first":"RN-1172"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dailythanthi.com/news/tamilnadu/the-aiadmk-is-not-anyones-private-property-it-belongs-to-the-party-workers-sp-velumanis-retort-to-edappadi-palaniswami
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-news/private-temples-banned-from-collecting-audit-fee/4416905
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-salem/cpi-m-members-protest-at-toll-gate-demanding-fee-concession/4416235
-manual link added: https://www.maalaimalar.com/news/tamilnadu/increase-in-water-inflow-to-mettur-dam-10
-manual link added: https://www.hindutamil.in/news/tamilnadu/forest-dept-staff-urge-postponement-of-training-camp
-manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/29/edappadi-palaniswami-should-take-responsibility-for-the-defeats-and-resign-sp-velumani
-manual link added: https://www.dinakaran.com/news/aiadmk_edappadi_spvelumani
-manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/29/we-stood-guard-at-the-gate-in-koovathur-sp-velumani-lashes-out-at-edappadi-palaniswami
-manual link added: https://tamil.samayam.com/news-video/news/edappadi-flexed-his-political-muscle-at-the-general-council-meeting-what-next/videoshow/137136311.cms
-manual link added: https://www.puthiyathalaimurai.com/tamilnadu/is-the-party-your-property-we-made-you-cm-sp-velumani
-candidate filter: collected=10
-to write: 10 Salem district candidates (max 7 stories)
-round: top 7 of 10 candidates
-candidates waiting: 10 Salem; time left 79 min
-try (N) manual=True: https://www.puthiyathalaimurai.com/tamilnadu/is-the-party-yo
-try (N) manual=True: https://tamil.samayam.com/news-video/news/edappadi-flexed-hi
-try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/29/we-stood-guar
-auto images: 0 of 1 stories ({})
-posting job started at once
-try (N) manual=True: https://www.dinakaran.com/news/aiadmk_edappadi_spvelumani
-auto images: 0 of 1 stories ({})
-try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/29/edappadi-pala
-auto images: 0 of 1 stories ({})
-try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/forest-dept-staff-u
-auto images: 0 of 1 stories ({})
-try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/increase-in-water
-NOT filed (N) ‘எடப்பாடி பழனிசாமி, பொதுச் செயலர் பதவியை ராஜிநாமா : duplicate after write
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-salem/a-case-has-been-registered-against-13-people/4417145
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-salem/9-injured-in-road-mishap/4417144
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-chengalpattu/paddy-bags-stuck-in-athur-godown-for-6-months-hurt-farmers/4416530
+manual link added: https://www.dinakaran.com/district/salem_301226_1
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/complaint-of-drinking-water--once-in-15-days/4417149
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/parking-of-buses-along-the-road/4417150
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/bike-seized-unclaimed----book-transfer/4417142
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/24-hour-control-room-for-drought-complaints/4417143
+manual link added: https://www.dailythanthi.com/news/tamilnadu/special-classes-held-on-a-holiday-in-25-schools-in-salem-education-department-takes-swift-action
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/rs-5-lakh-invitation-to-business-investment-womens-group/4417139
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/protest-against-sale-of-shares-of-grama-bank-through-/4417137
+candidate filter: collected=11
+to write: 11 Salem district candidates (max 8 stories)
+round: top 8 of 11 candidates
+candidates waiting: 11 Salem; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-auto images: 0 of 1 stories ({})
-NOT filed (N) மேட்டூர் அணைக்கு நீர்வரத்து அதிகரிப்பு: stale: announced date 29 Dec has passed
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/private-templ
-auto images: 0 of 1 stories ({})
-NOT filed (N) தனியார் கோவில் தணிக்கை கட்டணம் வசூலிக்க தடை: not Salem district news (the story's first lines name another place and no Salem place)
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/the-aiadmk-is-no
-auto images: 0 of 1 stories ({})
-candidate loop ended: left 0, tried={'N': 10}, done={'N': 7}, time left 74 min
-filed: 7 Salem district stories (target 7), reels only
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/special-classes-
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
+posting job started at once
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+auto images: 0 of 1 stories ({'fal-ai/flux/schnell': 2})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+auto images: 0 of 1 stories ({'fal-ai/flux/schnell': 2})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 5})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+auto images: 0 of 1 stories ({'fal-ai/flux/schnell': 5})
+try (N) manual=True: https://www.dinakaran.com/district/salem_301226_1
+auto images: 0 of 1 stories ({'fal-ai/flux/schnell': 5})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 7})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 10})
+candidate loop ended: left 3, tried={'N': 8}, done={'N': 8}, time left 73 min
+filed: 8 Salem district stories (target 8), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":6,"updated":4} 
-stories: 7
+All News sheet: {"ok":true,"added":11,"updated":0} 
+stories: 8
