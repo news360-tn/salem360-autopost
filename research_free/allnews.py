@@ -208,6 +208,8 @@ PLACE_STEMS = list(dict.fromkeys(f for w in SALEM_WORDS if not w.isascii() for f
 # words that contain a place stem but are not the place: பேரூராட்சி = town panchayat (every district), கோவைக்காய் = a vegetable,
 # கோபிசெட்டிபாளையம் = Gobi in Erode district (contains செட்டிபாளையம்)
 NOT_PLACE = ["பேரூராட்சி", "சின்னசேலம்", "சின்ன சேலம்", "சேலை",
+             # owner 30 Dec: the party leader's name is no place - what he says in Chennai is not Salem news (RN-1111, RN-1142)
+             "எடப்பாடி பழனிசாமி", "எடப்பாடி பழனிச்சாமி", "எடப்பாடி பழனி சாமி", "எடப்பாடி கே.பழனிசாமி", "எடப்பாடி கே. பழனிசாமி", "எடப்பாடி கே பழனிசாமி", "எடப்பாடியார்",
              "கொளத்தூர் இடைத்தேர்தல்", "கொளத்தூர் தொகுதி", "கொளத்தூர் சட்டசபை", "கொளத்தூர் சட்டமன்ற"]      # the Chennai constituency, not Kolathur near Mettur
 
 
