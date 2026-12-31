@@ -128,6 +128,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-31 | `3f1a90a` | Power cuts: a stopped page gives an empty list, not a failed run |
+| 2026-12-31 | `72420e0` | autofix: corrected held news |
+| 2026-12-31 | `f092c3f` | powercut: notices written |
+| 2026-12-31 | `1e96d88` | stories shared / Instagram pause |
+| 2026-12-31 | `9c2905f` | posting stopped: Instagram account error |
+| 2026-12-31 | `ea25a3a` | Posting starts again: 15 news a day, the power cuts on top |
+| 2026-12-31 | `df9a20c` | 15 news a day with the power cuts on top, 45 minutes between posts (20 for urgent news); who comments LINK gets paper, date, link and our video by message; new end card; 4 PM mail with the news that was not posted and finished videos to download; the News360 Backend is removed |
+| 2026-12-31 | `92697bd` | Safe posting: at most 15 a day one hour apart, spread over the day; best news first, 3 crime news at most; sensitive news on Instagram only; suspended pages off; nothing goes out until the owner starts |
+| 2026-12-31 | `3efcdf1` | stories shared / Instagram pause |
+| 2026-12-31 | `4c4aade` | autofix: corrected held news |
+| 2026-12-31 | `6b47d0f` | posted RN-1218 |
 | 2026-12-31 | `769dcaf` | Crime news is told in general: no private person's name, only role and town; tests follow the new rule |
 | 2026-12-31 | `e485831` | stories shared / Instagram pause |
 | 2026-12-31 | `b62774c` | pick: written and posted |
@@ -147,15 +158,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-31 | `2e9bbd9` | stories shared / Instagram pause |
 | 2026-12-31 | `5604d72` | stories shared / Instagram pause |
 | 2026-12-31 | `b10a9bc` | Check whether a page may answer a LINK comment with a message (nothing is sent) |
-| 2026-12-31 | `79c7c17` | A second paper's report is stopped, a day word keeps its own date, a scheme's age stays, a leader is no town |
-| 2026-12-31 | `5b7ee31` | posted RN-1206 |
-| 2026-12-31 | `351bc75` | stories shared / Instagram pause |
-| 2026-12-31 | `689ad50` | autofix: corrected held news |
-| 2026-12-31 | `664218a` | stories shared / Instagram pause |
-| 2026-12-31 | `8402e7a` | stories shared / Instagram pause |
-| 2026-12-31 | `c524905` | powercut: notices written |
-| 2026-12-31 | `d864209` | powercut: notices written |
-| 2026-12-31 | `de64ee7` | stories shared / Instagram pause |
-| 2026-12-31 | `0705169` | autofix: corrected held news |
-| 2026-12-31 | `53b6c2b` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
