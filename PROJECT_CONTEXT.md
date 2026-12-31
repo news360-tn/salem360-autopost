@@ -118,6 +118,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-31 | `769dcaf` | Crime news is told in general: no private person's name, only role and town; tests follow the new rule |
+| 2026-12-31 | `e485831` | stories shared / Instagram pause |
+| 2026-12-31 | `b62774c` | pick: written and posted |
+| 2026-12-31 | `7dd6203` | pick: picked news saved |
+| 2026-12-31 | `29c6743` | stories shared / Instagram pause |
+| 2026-12-31 | `43102bb` | stories shared / Instagram pause |
+| 2026-12-31 | `cf40367` | pick: picked news saved |
+| 2026-12-31 | `94133ba` | pick: list sent |
+| 2026-12-31 | `747147f` | link messages |
+| 2026-12-31 | `7a1906d` | stories shared / Instagram pause |
 | 2026-12-31 | `3dd5ccf` | A LINK comment gets the full news link as a private message; the reel's voice, end card, caption and first comment say so |
 | 2026-12-31 | `fd37e69` | stories shared / Instagram pause |
 | 2026-12-31 | `9884a6c` | posted RN-1209 |
@@ -138,14 +148,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-31 | `de64ee7` | stories shared / Instagram pause |
 | 2026-12-31 | `0705169` | autofix: corrected held news |
 | 2026-12-31 | `53b6c2b` | stories shared / Instagram pause |
-| 2026-12-31 | `481c72c` | stories shared / Instagram pause |
-| 2026-12-31 | `666b057` | stories shared / Instagram pause |
-| 2026-12-31 | `36ebba9` | stories shared / Instagram pause |
-| 2026-12-31 | `3d8503e` | stories shared / Instagram pause |
-| 2026-12-31 | `14912e9` | powercut: notices written |
-| 2026-12-31 | `5dd0c30` | stories shared / Instagram pause |
-| 2026-12-31 | `69fbfdd` | stories shared / Instagram pause |
-| 2026-12-31 | `c6ec09c` | stories shared / Instagram pause |
-| 2026-12-31 | `6695bd0` | A thief's home town does not make a theft our news; the day in a dateline is read |
-| 2026-12-31 | `a7e8f56` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
