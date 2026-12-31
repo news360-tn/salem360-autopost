@@ -116,6 +116,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-31 | `3dd5ccf` | A LINK comment gets the full news link as a private message; the reel's voice, end card, caption and first comment say so |
+| 2026-12-31 | `fd37e69` | stories shared / Instagram pause |
+| 2026-12-31 | `9884a6c` | posted RN-1209 |
+| 2026-12-31 | `040541f` | stories shared / Instagram pause |
+| 2026-12-31 | `7c2aac5` | powercut: notices written |
+| 2026-12-31 | `37b1288` | stories shared / Instagram pause |
+| 2026-12-31 | `2e9bbd9` | stories shared / Instagram pause |
+| 2026-12-31 | `5604d72` | stories shared / Instagram pause |
 | 2026-12-31 | `b10a9bc` | Check whether a page may answer a LINK comment with a message (nothing is sent) |
 | 2026-12-31 | `79c7c17` | A second paper's report is stopped, a day word keeps its own date, a scheme's age stays, a leader is no town |
 | 2026-12-31 | `5b7ee31` | posted RN-1206 |
@@ -138,12 +146,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-31 | `c6ec09c` | stories shared / Instagram pause |
 | 2026-12-31 | `6695bd0` | A thief's home town does not make a theft our news; the day in a dateline is read |
 | 2026-12-31 | `a7e8f56` | stories shared / Instagram pause |
-| 2026-12-31 | `74c3842` | autofix: corrected held news |
-| 2026-12-31 | `695c5c8` | facebook RN-1211 |
-| 2026-12-31 | `1fe26f8` | posted RN-1211 |
-| 2026-12-31 | `708cdf5` | stories shared / Instagram pause |
-| 2026-12-31 | `955e15e` | powercut: notices written |
-| 2026-12-31 | `9e41535` | stories shared / Instagram pause |
-| 2026-12-31 | `3c5504f` | stories shared / Instagram pause |
-| 2026-12-31 | `29bb575` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
