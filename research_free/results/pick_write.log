@@ -1,12 +1,14 @@
-writing [N]: வி.என்.பாளையம் வஸந்த வல்லபராஜப் பெருமாள் கோயிலை புனரமைத்து க
+writing [N]: சேலம் ரயில்வே கோட்டத்தை மேம்படுத்தி, கூடுதல் ரயில்களை இயக்க 
+writing [N]: முதலமைச்சர், அமைச்சர்கள் குறித்து அவதூறு பேச்சு- திமுக நிர்வ
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-writing [N]: இன்றுடன் நிறைவு பெறும் வைகுண்ட ஏகாதசி திருவிழா
-writing [N]: மானியத்துடன் தட்கல் மின் இணைப்பு ஆதிதிராவிட விவசாயிகளுக்கு அ
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -17,238 +19,211 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3.6-flash (26s)
-attempt 1 gemini/gemini-3.6-flash: 6 problems
-  hl2 is 33 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script leaves out the headline's key number(s) 90 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  reel_script has numbers without their meaning (10); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  numbers not found in the article: 90
-  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 75 ('அதேபோல், 7.5 ஹெச்.பி.,க்கு, 2.75 லட்சம் ரூபாய் கட்டணம் என்றா'); 4 ('அதேபோல், 7.5 ஹெச்.பி.,க்கு, 2.75 லட்சம் ரூபாய் கட்டணம் என்றா')
-ok gemini/gemini-3.6-flash (28s)
-ok gemini/gemini-3-flash-preview (10s)
-attempt 1 gemini/gemini-3-flash-preview: 4 problems
-  hl2 is 32 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 72 words; need 52-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption needs 5 hashtags (Instagram max), has 6
-  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-attempt 1 gemini/gemini-3.6-flash: 0 problems
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 6 -> 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 0 problems
-fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing h
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.5-flash-lite (1s)
-repair not done: the repair changed nothing
-ok gemini/gemini-3.5-flash-lite (0s)
-factcheck by gemini/gemini-3.5-flash-lite: 1 problems
-  slides_spec mentions 'ஆஞ்சநேயர் கோயில் தேரையும் சீரமைக்க வலியுறுத்தல்' but the article states 'ஆஞ்சனேயா் சுவாமி எழுந்தருளும் தோ்களை செப்பனிட வேண்டும்' (referring to the chariot where Anjaneya swamy is placed, not an 'Anjaneyar temple chariot').
-proofread rejected (1 problems)
-  fact-check: slides_spec mentions 'ஆஞ்சநேயர் கோயில் தேரையும் சீரமைக்க வலியுறுத்தல்' but the article states 'ஆஞ்சனேயா் சுவாமி எழுந்தருளும் தோ்களை செப்பனிட வேண்டும்' (referring to the chariot where Anjaneya swamy is placed, not an 'Anjaneyar temple chariot').
-viral: caption - சங்ககிரி கோயில்களை சீரமைக்க கோரிக்கை: நெத்திமேடு கூட்டத்தில் நுகர்வோர் அமைப்பினர
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+writing [N]: சந்தையில் மேற்கூரை ஒப்புதல் கேட்டு கடிதம்
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok gemini/gemini-3.5-flash-lite (1s)
-factcheck by gemini/gemini-3.5-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - சேலம் பெருமாள் கோவில்களில் இன்றுடன் வைகுண்ட ஏகாதசி விழா நிறைவு
-ok gemini/gemini-3.5-flash-lite (1s)
-ok gemini/gemini-3.5-flash-lite (2s)
-proofread rejected (6 problems)
-  reel_script has English words (HP) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  reel_script has 51 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script has numbers without their meaning (,500, ,000); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-  known issue english_in_voice: voice script has English words the voice skips (HP) - rewrite so it does not happen again
-viral: voice send line, caption - சேலத்தில் ஆதிதிராவிட விவசாயிகளுக்கு மானியத்துடன் தட்கல் மின் இணைப்பு: ஜனவரி 31 க
-ok gemini/gemini-3.5-flash-lite (2s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0837","first":"RN-1206"}
-posting job started at once
-viral: caption - சேலத்தில் ஆதிதிராவிட விவசாயிகளுக்கு மானியத்துடன் தட்கல் மின் இணைப்பு: ஜனவரி 31 க
-writing [N]: புத்தாண்டு கொண்டாட்டத்துக்கு நள்ளிரவு 1 மணி வரை அனுமதி: மாவட
-ok gemini/gemini-3.5-flash-lite (5s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0837","first":"RN-1207"}
-ok gemini/gemini-3.5-flash-lite (6s)
-attempt 1 gemini/gemini-3.5-flash-lite: 5 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  slide 3 line 2 longer than 60 characters
-  reel_script must tell how the story ENDED, as the article's last lines say ('புத்தாண்டு கொண்டாட்டத்துக்கு நள்ளிரவு 1 மணி வரை அனுமதி: மாவட்ட காவல் கண்காணிப்பாளா்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('ஒவ்வொரு திட்டிலும், 10 காய்கறி கடைகள் அமைக்கும்படி வசதி உள்ள')
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl2 is 35 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  caption needs 5 hashtags (Instagram max), has 6
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (45 letters): 'சேலம் ரயில்வே கோட்டத்தை மேம்படுத்தக் கோரிக்கை'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
+hl1 stays whole (45 letters): 'சேலம் ரயில்வே கோட்டத்தை மேம்படுத்தக் கோரிக்கை'
+ok gemini/gemini-3-flash-preview (13s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('முதலமைச்சர், அமைச்சர்கள் குறித்து அவதூறு பேச்சு- திமுக நிர்வாகி சேலம் சுஜாதாவுக்கு முன்ஜாமின்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
   sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-writing [N]: பெருந்துறை வேட்பாளர் யார்? எடப்பாடி ஆலோசனை
-ok gemini/gemini-3.5-flash-lite (3s)
-repair 1 gemini/gemini-3.5-flash-lite: 5 -> 2 problems
-  reel_script has 82 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('புத்தாண்டு கொண்டாட்டத்துக்கு நள்ளிரவு 1 மணி வரை அனுமதி: மாவட்ட காவல் கண்காணிப்பாளா்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-ok gemini/gemini-3.5-flash-lite (4s)
-attempt 1 gemini/gemini-3.5-flash-lite: 4 problems
-  reel_script has 89 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'மசினகுடி' and the news itself, e.g. 'மசினகுடி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok gemini/gemini-3.1-flash-lite (0s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
+  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('முதலமைச்சர், அமைச்சர்கள் குறித்து அவதூறு பேச்சு- திமுக நிர்வாகி சேலம் சுஜாதாவுக்கு முன்ஜாமின்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (45 letters): 'சேலம் ரயில்வே கோட்டத்தை மேம்படுத்தக் கோரிக்கை'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - சேலம் ரயில்வே கோட்டத்தை மேம்படுத்த அன்புமணி ராமதாஸ் கடிதம்: சென்னைக்கு காலை நேர 
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (31 letters): 'அவதூறு பேச்சு வழக்கில் தீர்ப்பு'
+proofread rejected (2 problems)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'மசினகுடி' and the news itself, e.g. 'மசினகுடி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+viral: caption - முதலமைச்சர் குறித்து அவதூறு பேச்சு: திமுக நிர்வாகி சேலம் சுஜாதாவுக்கு முன்ஜாமின்
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (1s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-1237","first":"RN-1214"}
+posting job started at once
+writing [N]: சென்னை செல்லும் பயணிகளுக்கு புதிய ரயில்... சேலத்தில் பிட் லை
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-1237","first":"RN-1215"}
+writing [N]: Salem Accident ஆதிபராசக்தி கோயிலுக்கு சென்று திரும்பிய பக்தர
+ok gemini/gemini-3.1-flash-lite (35s)
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('சென்னை: 20 ஆண்டுகளுக்கு முன் உருவாக்கப்பட்ட சேலம் தொடர்வண்டி')
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): சேலம் ('சேலம் மாவட்டம் ஆத்தூர் அருகே உள்ள வாழப்பாடி சேர்ந்த சுமார் 5')
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The slide 'ரூ.1.3 கோடி நிதி ஒதுக்கீடு' incorrectly states that funds have been allocated, whereas the article states it is only a proposal sent for approval.
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  fact-check: The slide 'ரூ.1.3 கோடி நிதி ஒதுக்கீடு' incorrectly states that funds have been allocated, whereas the article states it is only a proposal sent for approval.
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3.1-flash-lite (1s)
+factcheck: 1 flag(s) dropped - the date is the article's own day word, or the checker itself says it is right
+  The slides_spec contains a typo in the name of the Minister: 'அஷ்வினி வைஷ்ணவ்' is written as 'அஷ்வினி வைஷ்ணவிடம்' (the suffix 'விடம்' is correct, but the name itself is misspelled as 'அஷ்வினி வைஷ்ணவ்' vs 'அஷ்வினி வைஷ்ணவ்' in the article, wait, the article says 'அஷ்வினி வைஷ்ணவ்' and the slide says 'அஷ்வினி வைஷ்ணவ்' - actually, the slide says 'அஷ்வினி வைஷ்ணவிடம்' which is grammatically correct, but the name 'அஷ்வினி வைஷ்ணவ்' is spelled 'அஷ்வினி வைஷ்ணவ்' in the article. The slide has 'அஷ்வினி வைஷ்ணவ்' as 'அஷ்வினி வைஷ்ணவ்' but the name is spelled correctly. Wait, the problem is the slide says 'அஷ்வினி வைஷ்ணவிடம்' which is fine, but the name is 'அஷ்வினி வைஷ்ணவ்' in the article. Actually, the slide has 'அஷ்வினி வைஷ்ணவ்' as 'அஷ்வினி வைஷ்ணவ்'. The name is correct. Re-checking: The slide says 'அஷ்வினி வைஷ்ணவிடம்'. This is correct. Wait, the slide says 'அஷ்வினி வைஷ்ணவிடம்' but the article says 'அஷ்வினி வைஷ்ணவ்'. The name is correct. There is no problem.
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 stays whole (31 letters): 'மத்திய அமைச்சரிடம் அன்புமணி மனு'
+proofread rejected (3 problems)
+  reel_script has 73 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
   hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
-  copied sentences: the caption repeats 13 words in a row of the article - tell the same facts in your own short sentences
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0837","first":"RN-1208"}
-fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {
+viral: caption - சேலத்தில் புதிய ரயில், பிட் லைன் வசதி: மத்திய அமைச்சரிடம் அன்புமணி இராமதாஸ் கோரி
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: voice send line, caption - ஆத்தூர் அருகே லாரி மீது பஸ் மோதி விபத்து: 9 பேர் படுகாயம்
+ok gemini/gemini-3.1-flash-lite (2s)
+writing [N]: மேட்டூர் அணைக்கு நீர்வரத்து அதிகரிப்பு
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The slides_spec claims 'ரூ.1.3 கோடி நிதி ஒதுக்கீடு' (Rs 1.3 crore fund allocation) as a fact, whereas the article states it is only a 'திட்ட மதிப்பீடு' (project estimate) sent for approval.
+proofread rejected (1 problems)
+  fact-check: The slides_spec claims 'ரூ.1.3 கோடி நிதி ஒதுக்கீடு' (Rs 1.3 crore fund allocation) as a fact, whereas the article states it is only a 'திட்ட மதிப்பீடு' (project estimate) sent for approval.
+viral: caption - ஓமலூர் காய்கறி சந்தை சீரமைப்பு: ரூ.1.3 கோடி மதிப்பீட்டில் மேற்கூரை அமைக்க திட்டம
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing h
-writing [N]: கியூபா மீது தாக்குதலை கண்டித்து மனித சங்கிலி போராட்டம்
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
-ok gemini/gemini-3.5-flash-lite (3s)
-repair 2 gemini/gemini-3.5-flash-lite: 2 -> 2 problems
-  reel_script has 73 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('புத்தாண்டு கொண்டாட்டத்துக்கு நள்ளிரவு 1 மணி வரை அனுமதி: மாவட்ட காவல் கண்காணிப்பாளா்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-skip groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b: prompt ~3720 tokens, model takes 1000 - not sent
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-no other free model took it - waiting 37 s for Flash-Lite
-ok groq/openai/gpt-oss-120b (4s)
-repair 1 groq/openai/gpt-oss-120b: 4 -> 1 problems
-  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
-every free model is paused - waiting 36 s
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-no other free model took it - waiting 35 s for Flash-Lite
-ok gemini/gemini-3.1-flash-lite (0s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok gemini/gemini-3.1-flash-lite (3s)
-proofread by gemini/gemini-3.1-flash-lite: 2 problems
-viral: caption - சேலம் மாவட்டத்தில் புத்தாண்டு கொண்டாட்டத்துக்கு நள்ளிரவு 1 மணி வரை அனுமதி: எஸ்.க
-ok gemini/gemini-3.1-flash-lite (3s)
-proofread rejected (3 problems)
-  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
-viral: caption - சேலத்தில் அதிமுக வேட்பாளர் யார்? எடப்பாடி பழனிசாமி ஆலோசனை
 ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (6s)
 attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  slides must have 3 or 4 items
+  hl2 is 36 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (0s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0838","first":"RN-1209"}
-writing [N]: Salem Textile Park: 110 ஏக்கரில் ரூ.880 கோடி திட்டம்..! சேலத
-picture library: the private copy is used
-ok gemini/gemini-3.1-flash-lite (3s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script has 52 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-ok gemini/gemini-3.1-flash-lite (3s)
-hl2 stays whole (31 letters): 'மாவட்டம் முழுவதும் மனித சங்கிலி'
-proofread by gemini/gemini-3.1-flash-lite: 2 problems
-viral: caption - கியூபா மீதான தாக்குதலைக் கண்டித்து சேலம் மாவட்டம் முழுவதும் மனித சங்கிலிப் போராட
-library check: tn_chain_snatching_01.jpg 25, tn_new_year_01.jpg 85
-ok gemini/gemini-3.1-flash-lite (3s)
-ok gemini/gemini-3.1-flash-lite (8s)
-attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
-  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  hl1 (the first headline on screen) must name the place 'ஜாகீர் அம்மாபாளையம்', e.g. 'ஜாகீர் அம்மாபாளையம்: ...' or 'ஜாகீர் அம்மாபாளையம்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 53 ('கடந்த 2023ம் ஆண்டு சேலம் மாவட்ட நிர்வாகம் ஜாகீர் அம்மாபாளையத')
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-image match: True The scene depicts a police superintendent addressing an audience, which directly fits the news announcement about Salem 
-image match: True The scene displays a fire extinguisher and first aid kit with safety guidelines, which generally fits the theme of safet
-image match: refused - garbled letters on a board
-image match: True The illustration depicts safety guidelines for New Year celebrations, which fits the topic, but prominent text contains 
-image match: refused - garbled letters on a board
-image match: True The scene depicts an auditorium setting with an officer addressing a seated audience, fitting for an official announceme
-images made: 3 for 'New Year celebrations permitted until 1 '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0839","first":"RN-1210"}
-writing [N]: மேம்பால சுவரை உடைத்துச்சென்ற சரக்கு வாகனத்தால் மெக்கானிக் பல
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
-  slide 2 line 1 is cut off mid-phrase ('க்கர வாகன மெக்கானிக்') - write a complete short phrase
-  hl1 (the first headline on screen) must name the place 'கொண்டலாம்பட்டி', e.g. 'கொண்டலாம்பட்டி: ...' or 'கொண்டலாம்பட்டி-இல் ...' - viewers share news of their own area
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('இருசக்கர வாகன மெக்கானிக்') - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (1s)
-hl1 stays whole (41 letters): 'கொண்டலாம்பட்டி: மேம்பால சுவரை இடித்த வேன்'
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
-  slide 2 line 1 is cut off mid-phrase ('க்கர வாகன மெக்கானிக்') - write a complete short phrase
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('இருசக்கர வாகன மெக்கானிக்') - rewrite so it does not happen again
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0839","first":"RN-1211"}
-ok gemini/gemini-3.1-flash-lite (1s)
-repair not done: the repair changed nothing
-hl1 stays whole (41 letters): 'கொண்டலாம்பட்டி: மேம்பால சுவரை இடித்த வேன்'
-hl1 stays whole (41 letters): 'கொண்டலாம்பட்டி: மேம்பால சுவரை இடித்த வேன்'
-ok gemini/gemini-3.1-flash-lite (2s)
-hl1 stays whole (41 letters): 'கொண்டலாம்பட்டி: மேம்பால சுவரை இடித்த வேன்'
-proofread by gemini/gemini-3.1-flash-lite: 2 problems
-viral: voice send line, caption - சேலம் கொண்டலாம்பட்டி மேம்பால அடியில் சரக்கு வேன் மோதி மெக்கானிக் உயிரிழப்பு
-ok gemini/gemini-3.1-flash-lite (1s)
-library check: tn_death_condolence_01.jpg 25
-library check, gemini-3.6-flash: RuntimeError 429
-library check, gemini-3.5-flash: RuntimeError 429
-opening check: nothing fits
-ok gemini/gemini-3.1-flash-lite (34s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-1239","first":"RN-1216"}
+writing [N]: நன்றி நவிலல் | மேட்டூர் அணை ஓசை - 51
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - சேலம் ஜவுளிப் பூங்கா: ரூ.880 கோடி திட்டத்திற்கு எதிர்ப்பு; 10 ஆயிரம் வேலைவாய்ப்ப
+viral: caption - மேட்டூர் அணைக்கு நீர்வரத்து அதிகரிப்பு: நீர்வரத்து 240 கன அடியாக உயர்வு
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (3s)
+attempt 1 gemini/gemini-3.1-flash-lite: 5 problems
+  hl2 is 34 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  slide 3 line 1 is cut off mid-phrase ('ிய அபுல் கலாம் ஆசாத்') - write a complete short phrase
+  reel_script must tell how the story ENDED, as the article's last lines say ('| மேட்டூர் அணை ஓசை - 50 நன்றி நவிலல் | மேட்டூர் அணை ஓசை - 51') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  known issue card_cut_mid_phrase: card cut off mid-phrase (' உதவிய அபுல் கலாம் ஆசாத்') - rewrite so it does not happen again
 ok gemini/gemini-3.1-flash-lite (2s)
-image match: True The scene shows a white truck crashed against a bridge wall, matching the news story about a goods van crash under a bri
-image match: True The scene shows a heavily damaged goods van crashed into a bridge wall, which directly suits the news story about a van 
-image match: True The scene shows a road accident involving a goods van under a bridge, matching the news story, and there are no large mi
-images made: 3 for 'Mechanic killed after goods van crashes '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0840","first":"RN-1212"}
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0840","first":"RN-1213"}
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 5 -> 5 problems
+  slide 3 line 1 is cut off mid-phrase ('ிய அபுல் கலாம் ஆசாத்') - write a complete short phrase
+  reel_script leaves out the headline's key number(s) 80 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  reel_script has 52 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('| மேட்டூர் அணை ஓசை - 50 நன்றி நவிலல் | மேட்டூர் அணை ஓசை - 51') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  known issue card_cut_mid_phrase: card cut off mid-phrase (' உதவிய அபுல் கலாம் ஆசாத்') - rewrite so it does not happen again
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-1240","first":"RN-1217"}
+ok gemini/gemini-3.1-flash-lite (1s)
+picture library: the private copy is used
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+library check: nothing fits
+ok gemini/gemini-3.5-flash-lite (1s)
+repair 2 gemini/gemini-3.5-flash-lite: 5 -> 4 problems
+  slide 3 line 1 is cut off mid-phrase ('்த அபுல் கலாம் ஆசாத்') - write a complete short phrase
+  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('| மேட்டூர் அணை ஓசை - 50 நன்றி நவிலல் | மேட்டூர் அணை ஓசை - 51') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  known issue card_cut_mid_phrase: card cut off mid-phrase (' செய்த அபுல் கலாம் ஆசாத்') - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+ok gemini/gemini-3.5-flash-lite (1s)
+proofread by gemini/gemini-3.5-flash-lite: 3 problems
+viral: caption - மேட்டூர் அணை ஓசை - 51: நூலாக்கத்திற்கு உதவிய 80-க்கும் மேற்பட்டோருக்கு ஆசிரியர் 
+ok gemini/gemini-3.5-flash-lite (3s)
+opening check: th_accident_4.jpg 85, th_accident_5.jpg 70, th_accident_6.jpg 80, th_accident_7.jpg 65, th_accident_8.jpg 75, th_accident_1.jpg 80, th_accident_2.jpg 70, th_accident_3.jpg 60
+ok gemini/gemini-3.5-flash-lite (2s)
+image match: True The image shows the damaged front of a bus, which suits the story about a bus accident. There are no large garbled signs
+image match: True The illustration depicts a road accident involving a bus and a container lorry with police officers present, which corre
+images made: 3 for 'Bus hits container lorry near Attur: 9 p'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-1240","first":"RN-1218"}
+library check: tn_dam_level_01.jpg 85, tn_humanity_01.jpg 20
+opening check: th_water_3.jpg 70, th_water_2.jpg 50, th_water_1.jpg 95
+image match: True The scene depicts a stack of documents and a book with Tamil script in a meeting setting which fits the local news story
+image match: True The illustration depicts a public gathering/meeting in a hall, which is appropriate for a book release or author's grati
+images made: 3 for 'Mettur Dam Oosai - 51: Author expresses '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-1241","first":"RN-1219"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-salem/4418072/farmers-grievance-redressal-meeting-today
 manual link added (reserve): https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/30/theipirai-ashtami-special-puja-for-kala-bhairava-at-the-someswarar-temple-in-sankagiri
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/mechanic-killed-as-goods-train-hits-wall-of-flyover/4418070
-manual link added: https://tamil.abplive.com/news/salem/villagers-stubborn-against-proposed-textile-park-in-salem-rejects-sitpl-offers-project-details-infrastructure-news-283090
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/human-chain-protest-against-attack-on-cuba/4418082
-manual link added: https://www.dinakaran.com/news/perundurai_candidate_edappadi_consultation/amp
-manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/30/permission-granted-for-new-year-celebrations-until-100-am-district-superintendent-of-police
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/vaikuntha-ekadashi-festival-concludes-today/4418069
-manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/30/விஎன்பாளையம்-வஸந்த-வல்லபராஜப்-பெருமாள்-கோயிலை-புனரமைத்து-குடமுழுக்கு-நடத்த-மனு
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/tatkal-power-connection-with-subsidy-called-to-adi-dravidar-farmers/4418080
-candidate filter: collected=10
-to write: 10 Salem district candidates (max 8 stories)
-round: top 8 of 10 candidates
-candidates waiting: 10 Salem; time left 79 min
+manual link added (reserve): https://www.vikatan.com/science/history/mettur-dam-author-thanks-everyone-who-helped-with-the-series
+manual link added: https://www.maalaimalar.com/news/tamilnadu/increase-in-water-inflow-to-mettur-dam-11
+manual link added: https://www.thanthitv.com/news/tamilnadu/salem-accident-tragic-fate-of-devotees-returning-from-adhiparasakthi-temple
+manual link added: https://tamil.abplive.com/news/tamil-nadu/salem-railway-division-needs-to-be-improved-4-important-demands-including-a-morning-express-train-to-chennai-anbumani-s-letter-to-minister-ashwini-vaishnav-283110
+manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/31/request-for-comprehensive-development-of-salem-railway-division-introduction-of-additional-train-services
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/a-letter-asking-for-approval-of-the-roof-in-the-market/4418078
+manual link added: https://www.maalaimalar.com/news/tamilnadu/madras-hc-grants-in-antibail-petition-to-dmk-administrator-salem-sujatha
+candidate filter: collected=9
+to write: 9 Salem district candidates (max 6 stories)
+round: top 6 of 9 candidates
+candidates waiting: 9 Salem; time left 79 min
+try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/madras-hc-grants-
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/31/request-for-c
 auto images: 0 of 1 stories ({})
 posting job started at once
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
+try (N) manual=True: https://tamil.abplive.com/news/tamil-nadu/salem-railway-divi
 auto images: 0 of 1 stories ({})
-try (N) manual=True: https://www.dinakaran.com/news/perundurai_candidate_edappadi
+try (N) manual=True: https://www.thanthitv.com/news/tamilnadu/salem-accident-trag
+NOT filed (N) சென்னை செல்லும் பயணிகளுக்கு புதிய ரயில்... சேலத்தி: duplicate after write
+try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/increase-in-water
 auto images: 0 of 1 stories ({})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+try (N) manual=True: https://www.vikatan.com/science/history/mettur-dam-author-th
 auto images: 0 of 1 stories ({})
-try (N) manual=True: https://tamil.abplive.com/news/salem/villagers-stubborn-agai
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
-candidate loop ended: left 2, tried={'N': 8}, done={'N': 8}, time left 76 min
-filed: 8 Salem district stories (target 8), reels only
+candidate loop ended: left 2, tried={'N': 7}, done={'N': 6}, time left 75 min
+filed: 6 Salem district stories (target 6), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":8,"updated":2} 
-stories: 8
+All News sheet: {"ok":true,"added":6,"updated":3} 
+stories: 6
