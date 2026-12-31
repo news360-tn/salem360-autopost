@@ -115,34 +115,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-30 | `2b0ec1e` | Cinema news only when it happens in our district |
-| 2026-12-30 | `ad5560b` | stories shared / Instagram pause |
-| 2026-12-30 | `cbf574f` | stories shared / Instagram pause |
-| 2026-12-30 | `a721a63` | powercut: notices written |
-| 2026-12-30 | `d4a366e` | stories shared / Instagram pause |
-| 2026-12-30 | `f89330c` | stories shared / Instagram pause |
-| 2026-12-30 | `e08f751` | stories shared / Instagram pause |
-| 2026-12-30 | `448d861` | Website: the backfill sends only posted news the site does not have, without news of another district |
-| 2026-12-30 | `b5d3d81` | stories shared / Instagram pause |
-| 2026-12-30 | `293c37f` | stories shared / Instagram pause |
-| 2026-12-30 | `e513888` | autofix: corrected held news |
-| 2026-12-30 | `524c509` | stories shared / Instagram pause |
-| 2026-12-30 | `0ea7b97` | powercut: notices written |
-| 2026-12-30 | `f2f12f1` | stories shared / Instagram pause |
-| 2026-12-30 | `0fb60b7` | stories shared / Instagram pause |
-| 2026-12-30 | `e884373` | A town name that exists twice is read by its article; a news our own check refuses never stops the page; the fact check uses only the article |
-| 2026-12-30 | `684aed6` | stories shared / Instagram pause |
-| 2026-12-30 | `94fd7c1` | stories shared / Instagram pause |
-| 2026-12-30 | `21615e2` | stories shared / Instagram pause |
-| 2026-12-30 | `dabaf46` | powercut: notices written |
-| 2026-12-30 | `a45eecc` | stories shared / Instagram pause |
-| 2026-12-30 | `9821303` | powercut: notices written |
-| 2026-12-30 | `fb98a86` | stories shared / Instagram pause |
-| 2026-12-30 | `ee8f944` | stories shared / Instagram pause |
-| 2026-12-30 | `3b6be71` | pick: written and posted |
-| 2026-12-30 | `baac234` | pick: picked news saved |
-| 2026-12-30 | `94b1035` | pick: list sent |
-| 2026-12-30 | `7d0c5fd` | autofix: corrected held news |
-| 2026-12-30 | `2b73cf3` | facebook RN-1182 |
-| 2026-12-30 | `ec9e2d1` | posted RN-1182 |
+| 2026-12-31 | `6695bd0` | A thief's home town does not make a theft our news; the day in a dateline is read |
+| 2026-12-31 | `a7e8f56` | stories shared / Instagram pause |
+| 2026-12-31 | `74c3842` | autofix: corrected held news |
+| 2026-12-31 | `695c5c8` | facebook RN-1211 |
+| 2026-12-31 | `1fe26f8` | posted RN-1211 |
+| 2026-12-31 | `708cdf5` | stories shared / Instagram pause |
+| 2026-12-31 | `955e15e` | powercut: notices written |
+| 2026-12-31 | `9e41535` | stories shared / Instagram pause |
+| 2026-12-31 | `3c5504f` | stories shared / Instagram pause |
+| 2026-12-31 | `29bb575` | stories shared / Instagram pause |
+| 2026-12-31 | `bcf5bb0` | stories shared / Instagram pause |
+| 2026-12-31 | `3d14125` | stories shared / Instagram pause |
+| 2026-12-31 | `991309a` | stories shared / Instagram pause |
+| 2026-12-31 | `0e5723b` | powercut: notices written |
+| 2026-12-31 | `652f8f2` | stories shared / Instagram pause |
+| 2026-12-31 | `f71bef5` | stories shared / Instagram pause |
+| 2026-12-31 | `33c70e4` | autofix: corrected held news |
+| 2026-12-31 | `c4e158e` | posted RN-1208 |
+| 2026-12-31 | `90f54ab` | stories shared / Instagram pause |
+| 2026-12-31 | `6897ff3` | stories shared / Instagram pause |
+| 2026-12-31 | `6d584fe` | stories shared / Instagram pause |
+| 2026-12-31 | `1d56c4e` | stories shared / Instagram pause |
+| 2026-12-31 | `507d4a2` | powercut: notices written |
+| 2026-12-31 | `bec1802` | goldrate posted |
+| 2026-12-31 | `850a11e` | posted RN-1213 |
+| 2026-12-31 | `cd4752f` | stories shared / Instagram pause |
+| 2026-12-31 | `4803f4f` | stories shared / Instagram pause |
+| 2026-12-31 | `166a4b0` | stories shared / Instagram pause |
+| 2026-12-31 | `a8bd6a7` | facebook RN-1212 |
+| 2026-12-31 | `fe7340d` | posted RN-1212 |
 <!-- recent-changes:end -->
