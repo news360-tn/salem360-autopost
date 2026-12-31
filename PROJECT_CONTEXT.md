@@ -128,6 +128,25 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-31 | `2ef8db3` | Posts 15 minutes apart, a try again after 15 minutes, 15 news a day; Facebook and YouTube at most 10 a day with the power cuts |
+| 2026-12-31 | `74cf8be` | autofix: corrected held news |
+| 2026-12-31 | `510a99f` | powercut: notices written |
+| 2026-12-31 | `4dc2761` | autofix: corrected held news |
+| 2026-12-31 | `870cb8f` | powercut: notices written |
+| 2026-12-31 | `a8a0cbe` | autofix: corrected held news |
+| 2026-12-31 | `db2ec5d` | powercut: daily report |
+| 2026-12-31 | `af6d167` | powercut: notices written |
+| 2026-12-31 | `37d936f` | link messages |
+| 2026-12-31 | `623824a` | stories shared / Instagram pause |
+| 2026-12-31 | `28c1d0c` | posting started again by the owner |
+| 2026-12-31 | `1417b90` | pick: written and posted |
+| 2026-12-31 | `24bf014` | pick: list sent |
+| 2026-12-31 | `b056488` | stories shared / Instagram pause |
+| 2026-12-31 | `ad40222` | stories shared / Instagram pause |
+| 2026-12-31 | `6e23184` | autofix: corrected held news |
+| 2026-12-31 | `2caefc0` | stories shared / Instagram pause |
+| 2026-12-31 | `aeb37bd` | stories shared / Instagram pause |
+| 2026-12-31 | `072a67d` | stories shared / Instagram pause |
 | 2026-12-31 | `3f1a90a` | Power cuts: a stopped page gives an empty list, not a failed run |
 | 2026-12-31 | `72420e0` | autofix: corrected held news |
 | 2026-12-31 | `f092c3f` | powercut: notices written |
@@ -139,23 +158,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-31 | `3efcdf1` | stories shared / Instagram pause |
 | 2026-12-31 | `4c4aade` | autofix: corrected held news |
 | 2026-12-31 | `6b47d0f` | posted RN-1218 |
-| 2026-12-31 | `769dcaf` | Crime news is told in general: no private person's name, only role and town; tests follow the new rule |
-| 2026-12-31 | `e485831` | stories shared / Instagram pause |
-| 2026-12-31 | `b62774c` | pick: written and posted |
-| 2026-12-31 | `7dd6203` | pick: picked news saved |
-| 2026-12-31 | `29c6743` | stories shared / Instagram pause |
-| 2026-12-31 | `43102bb` | stories shared / Instagram pause |
-| 2026-12-31 | `cf40367` | pick: picked news saved |
-| 2026-12-31 | `94133ba` | pick: list sent |
-| 2026-12-31 | `747147f` | link messages |
-| 2026-12-31 | `7a1906d` | stories shared / Instagram pause |
-| 2026-12-31 | `3dd5ccf` | A LINK comment gets the full news link as a private message; the reel's voice, end card, caption and first comment say so |
-| 2026-12-31 | `fd37e69` | stories shared / Instagram pause |
-| 2026-12-31 | `9884a6c` | posted RN-1209 |
-| 2026-12-31 | `040541f` | stories shared / Instagram pause |
-| 2026-12-31 | `7c2aac5` | powercut: notices written |
-| 2026-12-31 | `37b1288` | stories shared / Instagram pause |
-| 2026-12-31 | `2e9bbd9` | stories shared / Instagram pause |
-| 2026-12-31 | `5604d72` | stories shared / Instagram pause |
-| 2026-12-31 | `b10a9bc` | Check whether a page may answer a LINK comment with a message (nothing is sent) |
 <!-- recent-changes:end -->
