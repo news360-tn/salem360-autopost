@@ -1,0 +1,104 @@
+writing [N]: மொபட் திருடிய 2 பேர் சிக்கினர்
+writing [N]: ஆற்று பாலத்தில் ஆண் சடலம் மீட்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (31s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  not grounded: location 'தட்டமேட்டுப்பட்டி' is not in the article
+  known issue meta_article: cards talks about the article instead of the news ('விவரம் தெரியவில்லை') - rewrite so it does not happen again
+ok gemini/gemini-3.6-flash (32s)
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The reel_script and slides_spec fail to mention the names of the two accused (Anand and Nandakumar) which are provided in the article.
+  The reel_script and slides_spec fail to mention the specific area of the accused (Panchanthangi Eri) which is provided in the article.
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  fact-check: The reel_script and slides_spec fail to mention the names of the two accused (Anand and Nandakumar) which are provided in the article.
+  fact-check: The reel_script and slides_spec fail to mention the specific area of the accused (Panchanthangi Eri) which is provided in the article.
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 50 ('சேலம்: சேலம், செரிரோடை சேர்ந்தவர் முத்துராமன், 50.')
+  known issue person_named_in_crime: a private person is named in a crime news (முத்துராமன், ஆனந்த், நந்தகுமார்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - ஓமலூர் அருகே சரபங்கா ஆற்றுப் பாலத்தின் கீழ் ஆண் சடலம் மீட்பு: போலீசார் தீவிர விச
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The reel_script and caption mention the arrest happened after the complaint, but they fail to mention the names of the accused (Anand and Nandakumar) or their specific area (Kugai, Panchathangi Lake) as provided in the article.
+  The slides_spec includes a recommendation ('வாகனங்களைப் பாதுகாப்பாக பூட்டி நிறுத்த போலீசார் அறிவுறுத்தல்') which is not mentioned in the article.
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  fact-check: The reel_script and caption mention the arrest happened after the complaint, but they fail to mention the names of the accused (Anand and Nandakumar) or their specific area (Kugai, Panchathangi Lake) as provided in the article.
+  fact-check: The slides_spec includes a recommendation ('வாகனங்களைப் பாதுகாப்பாக பூட்டி நிறுத்த போலீசார் அறிவுறுத்தல்') which is not mentioned in the article.
+ok gemini/gemini-3-flash-preview (6s)
+picture library: the private copy is used
+library check: nothing fits
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+image match: True The illustration depicts a police vehicle and officers investigating on a bridge over water, which suitably matches a ne
+image match: True The illustration depicts a river bridge and police officers searching with flashlights, which fits the news story of a b
+image match: True The illustration depicts a bridge scene with emergency response vehicles and investigators, which fits the news story of
+images made: 3 for 'Unidentified man's body recovered under '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-1237","first":"RN-1226"}
+posting job started at once
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (14s)
+attempt 2 gemini/gemini-3-flash-preview: 2 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம் & ஓமலூர்' and the news itself, e.g. 'சேலம் & ஓமலூர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  known issue guilt_word_before_verdict: cards calls a person guilty before any court verdict ('குற்றவாளிகளைக்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (2 problems)
+  not as in the article: caption tells a proof (உறுதி), the article does not - tell only what the article says
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - சேலத்தில் மொபட் திருடிய 2 பேர் கைது; ஓமலூரில் சந்தனக்கூடு உரூஸ் விழா உற்சாகம்
+ok gemini/gemini-3-flash-preview (7s)
+ok gemini/gemini-3-flash-preview (10s)
+library check: lib_two_wheeler_theft_2.jpg 65, lib_handcuffs_table_1.jpg 55, lib_arrest_escort_2.jpg 60
+opening check: th_theft_2.jpg 0, th_theft_1.jpg 0, th_theft_3.jpg 0, th_theft_4.jpg 0
+image match: True The illustration depicts a police scene in India with officers and a moped, which fits the news story about a moped thef
+image match: True The illustration depicts a moped in front of a building with security personnel, which is a suitable and relevant settin
+image match: True The illustration depicts a police station named Salem Town Station, which fits the news context about an arrest in Salem
+images made: 3 for 'Two arrested for moped theft in Salem; S'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-1239","first":"RN-1227"}
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added (reserve): https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/31/sexual-harassmentcase-registered-against-a-boy
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-salem/11-devotees-injured-as-bus-hits-lorry/4418946
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-salem/admit-of-transgender-prisoner-swallowed-by-remote-battery/4418958
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/mans-body-found-on-river-bridge/4418962
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/2-arrested-for-stealing-mobile-phones/4418951
+candidate filter: collected=5
+to write: 5 Salem district candidates (max 2 stories)
+round: top 2 of 5 candidates
+candidates waiting: 5 Salem; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+posting job started at once
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 77 min
+filed: 2 Salem district stories (target 2), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":2,"updated":3} 
+stories: 2
