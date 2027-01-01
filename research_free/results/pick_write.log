@@ -1,17 +1,14 @@
-held power cuts that never posted do not count as filed: ['RN-1220']
-writing [N]: லாரி மீது பேருந்து மோதியதில் 
-7 பெண்கள் காயம்
+writing [N]: சோமேஸ்வரா் கோயிலில் தேங்கும் மழைநீரை குளத்தில் மடைமாற்ற கோரி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+writing [N]: வழிப்பறி வழக்கில் கோர்ட்டில் ஆஜராகாமல் தலைமறைவாக இருந்த ரவுட
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
-writing [N]: ரயிலில் இருந்து விழுந்து காயம் அடைந்தவர் கைது
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
+writing [N]: கவுன்சிலர் பதவி 2 மாதத்தில் முடிவதால் தெருவிளக்கு அமைத்துக்க
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
     "code": 503,
@@ -26,131 +23,116 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 3 min
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+ok gemini/gemini-3-flash-preview (8s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  caption needs 5 hashtags (Instagram max), has 6
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  known issue person_named_in_crime: a private person is named in a crime news (நவீன், கண்ணன்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  known issue person_named_in_crime: a private person is named in a crime news (நவீன், கண்ணன்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
+hl2 stays whole (29 letters): 'வழிப்பறி வழக்கில் பிடிவாரண்ட்'
+hl2 stays whole (29 letters): 'வழிப்பறி வழக்கில் பிடிவாரண்ட்'
+ok gemini/gemini-3-flash-preview (13s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  reel_script leaves out the headline's key number(s) 2 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
-switching away from gemini/gemini-3.5-flash for 3 min
-ok gemini/gemini-3-flash-preview (13s)
-attempt 1 gemini/gemini-3-flash-preview: 4 problems
-  not as in the article: slide 3 line 1 tells a proof (உறுதி), the article does not - tell only what the article says
-  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (29 letters): 'வழிப்பறி வழக்கில் பிடிவாரண்ட்'
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: voice send line, caption - சேலம் அருகே வழிப்பறி வழக்கில் ஆஜராகாமல் தலைமறைவாக இருந்த வாலிபர் கைது
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  reel_script has numbers without their meaning (1, 2, 4, 16); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  reel_script has numbers without their meaning (1, 2, 4, 16); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - தாரமங்கலம் நகராட்சி கூட்டம்: 2 மாதத்தில் பதவி முடிவதால் தெருவிளக்கு அமைக்க கவுன்
+ok gemini/gemini-3-flash-preview (5s)
+picture library: the private copy is used
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+library check: lib_handcuffs_table_1.jpg 75, lib_arrest_escort_2.jpg 85
+ok gemini/gemini-3-flash-preview (11s)
+opening check: th_arrest_6.jpg 70, th_crime_3.jpg 80, th_crime_5.jpg 80, th_crime_7.jpg 80, th_arrest_3.jpg 95, th_arrest_1.jpg 90, th_arrest_4.jpg 80, th_arrest_5.jpg 90
+image match: True The scene features a police cap and a document on a desk, which suits a court warrant story, but the text on the paper (
+image match: refused - garbled letters on a board
+image match: True The illustration depicts a court setting with a police cap and warrant documents, which properly suits a story about a c
+image match: True The illustration depicts a police station with police officers, which matches the news story about a police arrest, and 
+images made: 3 for 'Absconding robbery accused arrested by V'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0838","first":"RN-1223"}
+posting job started at once
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-0838","first":"RN-1224"}
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (23s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
   caption needs 5 hashtags (Instagram max), has 6
 ok gemini/gemini-3.1-flash-lite (1s)
-hl1 stays whole (41 letters): 'சேலத்தில் ரயிலில் இருந்து குதித்தவர் கைது'
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The draft includes the specific street name 'ராஜீவ்காந்தி, 2வது தெரு' of the accused person, which is prohibited for crime news.
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
-  fact-check: The draft includes the specific street name 'ராஜீவ்காந்தி, 2வது தெரு' of the accused person, which is prohibited for crime news.
 ok gemini/gemini-3.1-flash-lite (1s)
-hl1 stays whole (41 letters): 'சேலத்தில் ரயிலில் இருந்து குதித்தவர் கைது'
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  known issue person_named_in_crime: a private person is named in a crime news (சுரேஷ்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
-ok gemini/gemini-3-flash-preview (9s)
-ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The draft includes the specific home street address ('ராஜீவ்காந்தி, 2வது தெரு') of the accused, which is prohibited for private persons in crime news.
-attempt 2 gemini/gemini-3-flash-preview: 1 problems
-  fact-check: The draft includes the specific home street address ('ராஜீவ்காந்தி, 2வது தெரு') of the accused, which is prohibited for private persons in crime news.
+  The draft presents a 'demand' or 'request' (to open toilets, to conduct camps, to take action against sand miners) as a 'decision' or 'order' in the caption's 'Action' field and in the reel_script's closing, whereas the article states these were requests made by farmers to the officials.
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  fact-check: The draft presents a 'demand' or 'request' (to open toilets, to conduct camps, to take action against sand miners) as a 'decision' or 'order' in the caption's 'Action' field and in the reel_script's closing, whereas the article states these were requests made by farmers to the officials.
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  known issue person_named_in_crime: a private person is named in a crime news (சுரேஷ்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The draft includes the specific home street address of the accused (செம்பாக்கம் ராஜீவ்காந்தி, 2வது தெரு), which violates the policy against disclosing the home street or door number of an accused person.
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  fact-check: The draft includes the specific home street address of the accused (செம்பாக்கம் ராஜீவ்காந்தி, 2வது தெரு), which violates the policy against disclosing the home street or door number of an accused person.
-ok gemini/gemini-3.5-flash (47s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The caption mentions the year as 2026, but the article context and the provided instructions establish the date as 2027.
-attempt 1 gemini/gemini-3.5-flash: 1 problems
-  fact-check: The caption mentions the year as 2026, but the article context and the provided instructions establish the date as 2027.
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The caption contains the home street name 'கண்ணைய நாயுடு தெரு' of a private person (Soundarya), which is prohibited.
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  fact-check: The caption contains the home street name 'கண்ணைய நாயுடு தெரு' of a private person (Soundarya), which is prohibited.
-ok gemini/gemini-3.1-flash-lite (0s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3-flash-preview (11s)
-hl2 stays whole (30 letters): 'திருட்டு வழக்கில் தேடப்பட்டவர்'
-attempt 3 gemini/gemini-3-flash-preview: 2 problems
-  caption needs 5 hashtags (Instagram max), has 6
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('தொடர்ந்து அவரிடம் விசாரித்ததில் செங்கல்பட்டு அருகே செம்பாக்க')
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
 ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (30 letters): 'திருட்டு வழக்கில் தேடப்பட்டவர்'
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  known issue accused_home_street: caption tells the home street of an accused person ('2-வது தெருவைச் சேர்ந்த') - tell only the town or area the person is from (<ஊர் / பகுதி>யைச் சேர்ந்த), never the street or door number; the street where it happened may stay - rewrite so it does not happen again
-  known issue person_named_in_crime: a private person is named in a crime news (சுரேஷ், சுந்தரம்) - name nobody but officers and politicians: say 'ஒருவர்', '2 பேர்' or what the person does ('ஆம்புலன்ஸ் டிரைவர் ஒருவர்') from the town or district, for the victim 'பாதிக்கப்பட்டவர்'; no age, no family, no exact area of the person - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 2 problems
-  The slides_spec claims 'தீவிர சிகிச்சை அளிக்கப்பட்டு வருகிறது' (undergoing intensive care), but the article only states they are admitted and receiving treatment for minor injuries.
-  The slides_spec mentions 'வாழப்பாடியைச் சேர்ந்த 7 பெண்கள்', but the article only specifies that one person (Soundarya) is from Valapadi.
-proofread rejected (2 problems)
-  fact-check: The slides_spec claims 'தீவிர சிகிச்சை அளிக்கப்பட்டு வருகிறது' (undergoing intensive care), but the article only states they are admitted and receiving treatment for minor injuries.
-  fact-check: The slides_spec mentions 'வாழப்பாடியைச் சேர்ந்த 7 பெண்கள்', but the article only specifies that one person (Soundarya) is from Valapadi.
-viral: voice send line, caption - ஆத்தூர் அருகே லாரி மீது பேருந்து மோதி விபத்து: 7 பெண்கள் காயம்
+proofread rejected (3 problems)
+  slide 2 title longer than 18 characters
+  slide 2 line 3 longer than 60 characters
+  slide 3 line 2 longer than 60 characters
+viral: caption - சங்ககிரியில் விவசாயிகள் குறைதீர் கூட்டம்: சோமேஸ்வரர் கோயில் மழைநீரை குளத்திற்கு 
 ok gemini/gemini-3-flash-preview (7s)
-picture library: the private copy is used
-library check: nothing fits
-ok gemini/gemini-3.1-flash-lite (0s)
-hl2 stays whole (30 letters): 'திருட்டு வழக்கில் தேடப்பட்டவர்'
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  known issue accused_home_street: caption tells the home street of an accused person ('2-வது தெருவைச் சேர்ந்தவர்') - tell only the town or area the person is from (<ஊர் / பகுதி>யைச் சேர்ந்த), never the street or door number; the street where it happened may stay - rewrite so it does not happen again
-hl2 stays whole (30 letters): 'திருட்டு வழக்கில் தேடப்பட்டவர்'
-hl2 stays whole (30 letters): 'திருட்டு வழக்கில் தேடப்பட்டவர்'
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (42 letters): 'திருட்டு வழக்கில் தேடப்பட்டவர் பிடிபட்டார்'
-proofread by gemini/gemini-3.1-flash-lite: 2 problems
-viral: caption - சேலம் ரயில் நிலையத்தில் ஓடும் ரயிலில் இருந்து குதித்த நபர் கைது: திருட்டு வழக்கு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-ok gemini/gemini-3-flash-preview (9s)
-library check, gemini-3.6-flash: RuntimeError 503
-library check, gemini-3.5-flash: RuntimeError 503
-opening check: nothing fits
-image match: True The illustration depicts a bus and a container lorry on a road with a police officer, fitting the context of a road acci
-ok gemini/gemini-3-flash-preview (8s)
-image match: True The illustration depicts a smashed truck or vehicle involved in an accident, which suits the story of a road accident; t
-image match: True The illustration depicts a road accident scene involving a bus and police vehicle, which suits the news story, and the t
-images made: 3 for 'Private tour bus hits container lorry ne'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0443","first":"RN-1221"}
-posting job started at once
-library check: tn_house_theft_02.jpg 35, lib_handcuffs_table_1.jpg 45, lib_arrest_escort_2.jpg 30
-opening check: th_theft_2.jpg 35, th_theft_1.jpg 30, th_theft_3.jpg 25, th_theft_4.jpg 40
-image match: True The illustration depicts a train platform with police officers, which matches the setting of the news story regarding a 
-image match: True The illustration depicts laptops on a table, which directly aligns with the story about laptop thefts.
-image match: True The scene shows a police vehicle and officers outside a hospital, which fits the context of an injured suspect being arr
-image match: refused - garbled letters on a board
-image match: True The illustration shows police officers and a police vehicle at a hospital, which fits the context of an injured suspect 
-images made: 3 for 'Man injured after jumping from moving tr'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-0444","first":"RN-1222"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-0841","first":"RN-1225"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-salem/mans-body-found-on-river-bridge/4418962
-manual link added (reserve): https://www.dinakaran.com/district/salem_010127_2/amp
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-salem/set-up-a-street-light-when-the-councilors-term-ends-in-2-months/4418960
-manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/31/லாரி-மீது-பேருந்து-மோதியதில்-7-பெண்கள்-காயம்
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/injured-after-falling-from-train-arrested/4418514
-candidate filter: collected=5
-to write: 5 Salem district candidates (max 2 stories)
-round: top 2 of 5 candidates
-candidates waiting: 5 Salem; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-salem/11-devotees-injured-as-bus-hits-lorry/4418946
+manual link added (reserve): https://www.dinakaran.com/district/salem_010127_2
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-salem/set-up-a-street-light-when-the-councilors-term-ends-in-2-months/4418960
+manual link added: https://www.dinamani.com/all-editions/edition-dharmapuri/salem/2026/Dec/31/சோமேஸ்வரா்-கோயிலில்-தேங்கும்-மழைநீரை-குளத்தில்-மடைமாற்ற-கோரிக்கை
+manual link added: https://www.dinakaran.com/district/salem_010127_2/amp
+candidate filter: collected=6
+to write: 6 Salem district candidates (max 3 stories)
+round: top 3 of 6 candidates
+candidates waiting: 6 Salem; time left 79 min
+try (N) manual=True: https://www.dinakaran.com/district/salem_010127_2/amp
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-dharmapuri/sal
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-sale
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
-candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 76 min
-filed: 2 Salem district stories (target 2), reels only
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+candidate loop ended: left 3, tried={'N': 3}, done={'N': 3}, time left 75 min
+filed: 3 Salem district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":2} 
-stories: 2
+All News sheet: {"ok":true,"added":3,"updated":3} 
+stories: 3
