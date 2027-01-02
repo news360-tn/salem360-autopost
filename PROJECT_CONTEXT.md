@@ -138,6 +138,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `4f5e062` | Under 18: age, class and town may be told; a sexual offence tells town and age, never the class |
+| 2027-01-02 | `f30cc09` | powercut: notices written |
+| 2027-01-02 | `8f043f7` | autofix: corrected held news |
 | 2027-01-02 | `c2ec98c` | LINK line asks only for a comment |
 | 2027-01-02 | `24af77b` | link messages |
 | 2027-01-02 | `f665792` | powercut: notices written |
@@ -165,7 +168,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `4e3f060` | link messages |
 | 2027-01-02 | `1a523c4` | News score: only the views decide, what goes far now counts at once |
 | 2027-01-02 | `1887256` | powercut: notices written |
-| 2027-01-02 | `2ea9068` | link messages |
-| 2027-01-02 | `c709a0c` | pick: written and posted |
-| 2027-01-02 | `8817c09` | pick: picked news saved |
 <!-- recent-changes:end -->
