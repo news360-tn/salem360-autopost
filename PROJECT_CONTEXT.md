@@ -135,6 +135,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `1a523c4` | News score: only the views decide, what goes far now counts at once |
+| 2027-01-02 | `1887256` | powercut: notices written |
+| 2027-01-02 | `2ea9068` | link messages |
+| 2027-01-02 | `c709a0c` | pick: written and posted |
+| 2027-01-02 | `8817c09` | pick: picked news saved |
+| 2027-01-02 | `7392035` | pick: list sent |
+| 2027-01-02 | `ae66954` | autofix: corrected held news |
 | 2027-01-02 | `ce143b7` | A village whose name ends in the name of another town is no other district (Karur RN-910) |
 | 2027-01-02 | `ca42ec9` | powercut: notices written |
 | 2027-01-02 | `a899924` | link messages |
@@ -158,11 +165,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `e07d58a` | facebook RN-1239 |
 | 2027-01-02 | `20f1c5d` | posted RN-1239 |
 | 2027-01-02 | `cae692a` | News score: a termite is no elephant, an accident of a liquor shop's worker is an accident |
-| 2027-01-02 | `7b453fd` | powercut: notices written |
-| 2027-01-02 | `cffffa0` | stories shared / Instagram pause |
-| 2027-01-02 | `844cc9f` | News score: word rules corrected after the first live round (drug tablets, fire-walking festival, a collector's name); hanging is found in both spellings |
-| 2027-01-02 | `9c0b533` | Rule gate: an old row of the queue is not told in the 4 PM mail; the log says that a news passed |
-| 2027-01-02 | `cb489a8` | link messages |
-| 2027-01-02 | `546e562` | First screen: an opening line that ends in a bare accident, or has 4 very short words, is asked for the whole matter |
-| 2027-01-02 | `be3c0c9` | News score: the gas price is no fire, a cake that is cut is no stabbing |
 <!-- recent-changes:end -->
