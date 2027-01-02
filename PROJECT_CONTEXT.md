@@ -137,6 +137,23 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `127d70e` | Crime told as an allegation until a court decides; the first sentence ends with the event; how-to columns are no news; every news in the 4 PM mail has its reason |
+| 2027-01-02 | `c95fa94` | powercut: notices written |
+| 2027-01-02 | `db1a9e1` | facebook RN-1241 |
+| 2027-01-02 | `dce6bf7` | posted RN-1241 |
+| 2027-01-02 | `f47564a` | pick: written and posted |
+| 2027-01-02 | `be027ba` | pick: picked news saved |
+| 2027-01-02 | `122a07c` | stories shared / Instagram pause |
+| 2027-01-02 | `de1ccca` | autofix: corrected held news |
+| 2027-01-02 | `8873398` | pick: picked news saved |
+| 2027-01-02 | `d4433ca` | pick: list sent |
+| 2027-01-02 | `0515adc` | powercut: notices written |
+| 2027-01-02 | `10ef206` | powercut: notices written |
+| 2027-01-02 | `df205ca` | autofix: corrected held news |
+| 2027-01-02 | `5c15020` | powercut: notices written |
+| 2027-01-02 | `6cb90e6` | link messages |
+| 2027-01-02 | `bf5b419` | pick: list sent |
+| 2027-01-02 | `4e3f060` | link messages |
 | 2027-01-02 | `1a523c4` | News score: only the views decide, what goes far now counts at once |
 | 2027-01-02 | `1887256` | powercut: notices written |
 | 2027-01-02 | `2ea9068` | link messages |
@@ -150,21 +167,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `5b77a73` | autofix: corrected held news |
 | 2027-01-02 | `c826fad` | Project notes: the fixes of the review of 2 January |
 | 2027-01-02 | `1fec05b` | Child check: the older, stricter messages come first; tests follow the new rules |
-| 2027-01-02 | `c474618` | Fixes after the review of 2 January: no sensitive news without a judged answer, the home of an accused person only by town, pick offers only what will be posted |
-| 2027-01-02 | `4a191d9` | powercut: notices written |
-| 2027-01-02 | `8310164` | News score: the type is decided by what happened, few posts do not take the top, useful news has a fair chance; politics rule corrected |
-| 2027-01-02 | `e23eb7b` | link messages |
-| 2027-01-02 | `b2fc2fc` | powercut: notices written |
-| 2027-01-02 | `da619a4` | autofix: corrected held news |
-| 2027-01-02 | `929974b` | link messages |
-| 2027-01-02 | `cfe25ef` | stories shared / Instagram pause |
-| 2027-01-02 | `db5e3f4` | powercut: notices written |
-| 2027-01-02 | `aad83bd` | facebook RN-1236 |
-| 2027-01-02 | `7799b46` | posted RN-1236 |
-| 2027-01-02 | `022244a` | link messages |
-| 2027-01-02 | `bcd2c05` | stories shared / Instagram pause |
-| 2027-01-02 | `d69478d` | autofix: corrected held news |
-| 2027-01-02 | `e07d58a` | facebook RN-1239 |
-| 2027-01-02 | `20f1c5d` | posted RN-1239 |
-| 2027-01-02 | `cae692a` | News score: a termite is no elephant, an accident of a liquor shop's worker is an accident |
 <!-- recent-changes:end -->
