@@ -135,6 +135,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `ce143b7` | A village whose name ends in the name of another town is no other district (Karur RN-910) |
+| 2027-01-02 | `ca42ec9` | powercut: notices written |
+| 2027-01-02 | `a899924` | link messages |
+| 2027-01-02 | `5b77a73` | autofix: corrected held news |
 | 2027-01-02 | `c826fad` | Project notes: the fixes of the review of 2 January |
 | 2027-01-02 | `1fec05b` | Child check: the older, stricter messages come first; tests follow the new rules |
 | 2027-01-02 | `c474618` | Fixes after the review of 2 January: no sensitive news without a judged answer, the home of an accused person only by town, pick offers only what will be posted |
@@ -161,8 +165,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `cb489a8` | link messages |
 | 2027-01-02 | `546e562` | First screen: an opening line that ends in a bare accident, or has 4 very short words, is asked for the whole matter |
 | 2027-01-02 | `be3c0c9` | News score: the gas price is no fire, a cake that is cut is no stabbing |
-| 2027-01-02 | `eb142f9` | pick: written and posted |
-| 2027-01-02 | `290e509` | pick: picked news saved |
-| 2027-01-02 | `3b1e051` | pick: picked news saved |
-| 2027-01-02 | `655682d` | pick: list sent |
 <!-- recent-changes:end -->
