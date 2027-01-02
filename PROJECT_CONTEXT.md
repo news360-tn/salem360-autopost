@@ -130,6 +130,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `29f0267` | Crime news: the accused person only by town, never the area, street or age; accident news without the driver's name |
+| 2027-01-02 | `d37c12f` | autofix: corrected held news |
+| 2027-01-02 | `832ca98` | powercut: notices written |
+| 2027-01-02 | `0a346a7` | autofix: corrected held news |
+| 2027-01-02 | `9fe74d1` | powercut: notices written |
+| 2027-01-02 | `d1b93c2` | link messages |
 | 2027-01-02 | `3ffe047` | Faults of 1 January fixed; LINK and SOURCE: one look in 15 minutes, one person every 5 minutes; closing line fits the news |
 | 2027-01-02 | `ab9a2bf` | stories shared / Instagram pause |
 | 2027-01-02 | `06e4e63` | powercut: notices written |
@@ -154,10 +160,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `6ed942b` | posted RN-1237 |
 | 2027-01-02 | `49aee7e` | pick: written and posted |
 | 2027-01-02 | `76d140a` | pick: picked news saved |
-| 2027-01-02 | `f8c78ef` | pick: picked news saved |
-| 2027-01-02 | `886e203` | pick: list sent |
-| 2027-01-02 | `b7fa343` | powercut: notices written |
-| 2027-01-02 | `591fcde` | autofix: corrected held news |
-| 2027-01-02 | `a9bd125` | powercut: notices written |
-| 2027-01-02 | `24cc91c` | autofix: corrected held news |
 <!-- recent-changes:end -->
