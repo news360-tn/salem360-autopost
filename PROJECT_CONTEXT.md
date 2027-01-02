@@ -134,6 +134,20 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `8310164` | News score: the type is decided by what happened, few posts do not take the top, useful news has a fair chance; politics rule corrected |
+| 2027-01-02 | `e23eb7b` | link messages |
+| 2027-01-02 | `b2fc2fc` | powercut: notices written |
+| 2027-01-02 | `da619a4` | autofix: corrected held news |
+| 2027-01-02 | `929974b` | link messages |
+| 2027-01-02 | `cfe25ef` | stories shared / Instagram pause |
+| 2027-01-02 | `db5e3f4` | powercut: notices written |
+| 2027-01-02 | `aad83bd` | facebook RN-1236 |
+| 2027-01-02 | `7799b46` | posted RN-1236 |
+| 2027-01-02 | `022244a` | link messages |
+| 2027-01-02 | `bcd2c05` | stories shared / Instagram pause |
+| 2027-01-02 | `d69478d` | autofix: corrected held news |
+| 2027-01-02 | `e07d58a` | facebook RN-1239 |
+| 2027-01-02 | `20f1c5d` | posted RN-1239 |
 | 2027-01-02 | `cae692a` | News score: a termite is no elephant, an accident of a liquor shop's worker is an accident |
 | 2027-01-02 | `7b453fd` | powercut: notices written |
 | 2027-01-02 | `cffffa0` | stories shared / Instagram pause |
@@ -150,18 +164,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `325c436` | Rule gate: a news that breaks a rule of Meta, the law or the press is not posted; last check on the final words, held news in the 4 PM mail |
 | 2027-01-02 | `587008c` | facebook RN-1235 |
 | 2027-01-02 | `d3912ea` | posted RN-1235 |
-| 2027-01-02 | `7f34f9e` | News score: errors of the web are cleaned before they are printed |
-| 2027-01-02 | `373234d` | link messages |
-| 2027-01-02 | `86c1246` | News score by type: every page learns its own table from its own views, the best news first; one event once; no political news; suicide news only with the police in the report |
-| 2027-01-02 | `1c9140d` | powercut: notices written |
-| 2027-01-02 | `389fc9b` | Errors are cleaned before they are printed or saved; LINK answers only a new request, waits 15 minutes after any error, one failing request holds up nobody; news waiting for pictures count in the day's plan |
-| 2027-01-02 | `b059831` | autofix: corrected held news |
-| 2027-01-02 | `72bd7d1` | powercut: notices written |
-| 2027-01-02 | `29f0267` | Crime news: the accused person only by town, never the area, street or age; accident news without the driver's name |
-| 2027-01-02 | `d37c12f` | autofix: corrected held news |
-| 2027-01-02 | `832ca98` | powercut: notices written |
-| 2027-01-02 | `0a346a7` | autofix: corrected held news |
-| 2027-01-02 | `9fe74d1` | powercut: notices written |
-| 2027-01-02 | `d1b93c2` | link messages |
-| 2027-01-02 | `3ffe047` | Faults of 1 January fixed; LINK and SOURCE: one look in 15 minutes, one person every 5 minutes; closing line fits the news |
 <!-- recent-changes:end -->
