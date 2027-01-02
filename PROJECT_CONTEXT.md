@@ -134,6 +134,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `844cc9f` | News score: word rules corrected after the first live round (drug tablets, fire-walking festival, a collector's name); hanging is found in both spellings |
 | 2027-01-02 | `9c0b533` | Rule gate: an old row of the queue is not told in the 4 PM mail; the log says that a news passed |
 | 2027-01-02 | `cb489a8` | link messages |
 | 2027-01-02 | `546e562` | First screen: an opening line that ends in a bare accident, or has 4 very short words, is asked for the whole matter |
@@ -163,5 +164,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `ab9a2bf` | stories shared / Instagram pause |
 | 2027-01-02 | `06e4e63` | powercut: notices written |
 | 2027-01-02 | `dea3b24` | link messages |
-| 2027-01-02 | `14754cc` | autofix: corrected held news |
 <!-- recent-changes:end -->
