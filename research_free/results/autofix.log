@@ -1,1 +1,39 @@
-20:28:29 0 held news to fix: []
+21:13:27 1 held news to fix: ['RN-1245']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (19s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'சேலம் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (46 letters): 'சேலம்: அரசுப் பள்ளிகளில் முன்னாள் மாணவர் தினம்'
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+hl1 stays whole (46 letters): 'சேலம்: அரசுப் பள்ளிகளில் முன்னாள் மாணவர் தினம்'
+hl1 stays whole (46 letters): 'சேலம்: அரசுப் பள்ளிகளில் முன்னாள் மாணவர் தினம்'
+ok gemini/gemini-3.1-flash-lite (4s)
+hl1 stays whole (46 letters): 'சேலம்: அரசுப் பள்ளிகளில் முன்னாள் மாணவர் தினம்'
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - சேலம் மாவட்ட அரசுப் பள்ளிகளில் ஜனவரி 13-ல் முன்னாள் மாணவர் தினம்: கலெக்டர் தகவல்
+21:17:35 RN-1245 FIXED - posts with the corrected text: சேலம் மாவட்ட அரசுப் பள்ளிகளில் ஜனவரி 13-ல் முன்னாள் மாணவர் தினம்: கலெக்டர் தகவல்
